@@ -25,7 +25,7 @@ Another provider: set its key and pass it on the command line. The grader for th
 
 ```bash
 cd evals/promptfoo
-npx promptfoo@0.123.1 eval -c promptfooconfig.yaml --providers openai:gpt-4.1-mini
+PROMPTFOO_DISABLE_TEMPLATING=1 npx promptfoo@0.123.1 eval -c promptfooconfig.yaml --providers openai:gpt-4.1-mini
 ```
 
 ## Narrow a run
@@ -64,3 +64,7 @@ node evals/promptfoo/tests.cjs --count
 Add it to [`evals/cases.json`](../cases.json). It appears here on the next run.
 
 Library: https://github.com/mohitagw15856/pm-claude-skills
+
+## Why templating is switched off
+
+Set `PROMPTFOO_DISABLE_TEMPLATING=1` on every run. promptfoo renders variables as templates by default, and a skill's text is passed in as a variable. Skills can contain braces that are not templates (a flashcard cloze such as `{{c1::answer}}`), which makes the render fail, and a skill must reach the model exactly as written in any case.

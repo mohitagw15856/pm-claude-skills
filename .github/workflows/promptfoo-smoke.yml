@@ -36,5 +36,8 @@ jobs:
           npx -y promptfoo@0.123.1 validate -c promptfooconfig.smoke.yaml
       - name: Smoke run, every case, echo provider
         working-directory: evals/promptfoo
-        env: { PROMPTFOO_DISABLE_TELEMETRY: '1', PROMPTFOO_DISABLE_UPDATE: '1' }
+        # Templating is off: a skill's text must reach the model exactly as written, and
+        # skills may contain braces (a flashcard cloze such as {{c1::answer}}) that the
+        # template engine would try, and fail, to render.
+        env: { PROMPTFOO_DISABLE_TELEMETRY: '1', PROMPTFOO_DISABLE_UPDATE: '1', PROMPTFOO_DISABLE_TEMPLATING: '1' }
         run: npx -y promptfoo@0.123.1 eval -c promptfooconfig.smoke.yaml --no-cache --no-write --no-progress-bar --no-table
