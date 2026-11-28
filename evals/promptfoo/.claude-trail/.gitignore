@@ -1,0 +1,4 @@
+# claude-trail keeps its log private by default. Run `trail config commit on` to version it.
+*
+!.gitignore
+!config.json
