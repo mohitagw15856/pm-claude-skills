@@ -9,6 +9,11 @@
   },
   "plugins": [
     {
+      "name": "pm-learning-product",
+      "source": "plugins/pm-learning-product",
+      "description": "For people who build learning products: learning outcome specs, placement test design, lesson difficulty calibration, a spaced review scheduler spec and a notification strategy that helps without guilt"
+    },
+    {
       "name": "pm-team-setup",
       "source": "plugins/pm-team-setup",
       "description": "Getting a team onto shared AI skills: the interview that builds the shared context file, a 30-day rollout plan, a project context primer and a personal memory file"

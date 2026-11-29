@@ -148,6 +148,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "agent-output-review": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "agent-project-file": {
    "role": "fast",
    "effort": "low",
@@ -2470,6 +2475,11 @@
    "effort": "high",
    "rule": "high-stakes"
   },
+  "ethical-notification-strategy": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "eulogy-and-obituary-writer": {
    "role": "deep",
    "effort": "high",
@@ -3094,6 +3104,11 @@
    "role": "fast",
    "effort": "low",
    "rule": "short"
+  },
+  "global-talent-evidence-map": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
   },
   "glossary-builder": {
    "role": "fast",
@@ -3835,6 +3850,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "learning-outcome-spec": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "lease-decoder": {
    "role": "deep",
    "effort": "high",
@@ -3859,6 +3879,11 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "lesson-difficulty-calibration": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "lesson-plan": {
    "role": "fast",
@@ -3954,6 +3979,11 @@
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "long-running-task-plan": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "long-term-care-options": {
    "role": "deep",
@@ -4724,6 +4754,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "vision"
+  },
+  "placement-test-design": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "plain-language-rewrite": {
    "role": "default",
@@ -5986,7 +6021,17 @@
    "effort": "medium",
    "rule": "base"
   },
+  "spaced-review-schedule-spec": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "speak-at-the-council": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "speaking-practice-coach": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
@@ -6877,6 +6922,11 @@
    "rule": "consequential"
   },
   "voice-agent-design": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "voice-note-to-document": {
    "role": "default",
    "effort": "medium",
    "rule": "base"

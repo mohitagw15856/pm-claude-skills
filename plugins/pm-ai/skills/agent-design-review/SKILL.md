@@ -11,7 +11,7 @@ architecture against the decisions that actually determine reliability, and rank
 the demo but not in prod" becomes a specific list of changes. (Writing a new agent spec? Use
 [`agent-spec`](../agent-spec/SKILL.md).)
 
-> **Not quite this?** Use `design-doc-review` when the document under review is a general engineering design document or RFC, not an agent's design.
+> **Not quite this?** Use `design-doc-review` when the document under review is a general engineering design document or RFC, not an agent's design. Use `agent-output-review` to check work an agent has already produced.
 
 ## Working from a brief
 

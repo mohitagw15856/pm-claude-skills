@@ -25,6 +25,13 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 - **Demo video on a skill's own page** when one exists, a Windows PowerShell installer (`scripts/install.ps1`), and a delivery playbook for Team Setup.
 - **`scripts/prune-merged-branches.mjs`:** lists merged branches that are safe to delete; deletes only with `--apply`.
 
+- **Ten more skills:** a `pm-learning-product` bundle (`learning-outcome-spec`, `placement-test-design`, `lesson-difficulty-calibration`, `spaced-review-schedule-spec`, `ethical-notification-strategy`), plus `long-running-task-plan`, `agent-output-review`, `voice-note-to-document`, `speaking-practice-coach` and `global-talent-evidence-map`.
+- **Uplift ledger** (`scripts/uplift-ledger.mjs`, `uplift.html`): a public record of with-skill and without-skill measurements, each pinned to the skill's exact text. It starts empty; measurements are run by contributors on their own keys.
+- **Experiment log** (`experiments.html`): every A/B test with its ratings, decision rule and verdict.
+- **"Last scored" line on skill pages**, from the existing evaluation results.
+- **Evidence pack** (`scripts/evidence-pack.mjs`): a dated snapshot of the project's public figures with the source of each.
+- **A technical report** on the evaluation of 400 skills, a study protocol, a case study kit, a standards proposal note and talk outlines, in `docs/papers/`, `docs/research/` and `docs/outreach/`.
+
 ### Changed
 - **The npm package no longer ships pre-built rule files for every tool.** The CLI builds the files for the one tool you install for, on first use. The package drops from about 165 MB unpacked to about 83 MB, and from 23,596 files to 6,951.
 - **Milestones table corrected** in `SKILL_REQUEST.md`: all four star milestones are passed, with what shipped for each and the two founder-kit items still open.

@@ -114,6 +114,8 @@
       ['partners.html', '🤝 Partners'],
       ['sponsor.html', '💛 Sponsor'],
       ['leaderboard.html', '📊 Leaderboard'],
+      ['uplift.html', '⚖️ Uplift ledger'],
+      ['experiments.html', '🧪 Experiment log'],
       ['jobs-exam.html', '📝 Jobs exam'],
       ['coverage.html', '📈 Eval coverage'],
       ['modelbench.html', '🤖 Model rankings'],

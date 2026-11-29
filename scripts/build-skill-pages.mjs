@@ -12,6 +12,28 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://mohitagw15856.github.io/pm-claude-skills';
+// "Last scored" line: which models a skill's eval case was last run on, and when
+// (evals/results.json). It records a past measurement; it is not a claim about newer models.
+const TESTED = (() => {
+  try {
+    const r = JSON.parse(readFileSync(join(root, 'evals', 'results.json'), 'utf8'));
+    const date = String(r.generatedAt || '').slice(0, 10);
+    const by = new Map();
+    for (const x of r.results || []) {
+      if (!x || typeof x.skill !== 'string' || typeof x.model !== 'string' || typeof x.overall !== 'number') continue;
+      if (!by.has(x.skill)) by.set(x.skill, []);
+      by.get(x.skill).push({ model: x.model, overall: x.overall });
+    }
+    return { date: /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : '', by };
+  } catch { return { date: '', by: new Map() }; }
+})();
+const testedBlock = (name) => {
+  const rows = TESTED.by.get(name);
+  if (!rows || !rows.length || !TESTED.date) return '';
+  const parts = rows.map((r) => `${esc(r.model)} (${r.overall.toFixed(2)} of 5)`).join(', ');
+  return `\n  <p class="tested"><small>Last scored ${TESTED.date} on ${parts}. A newer model may behave differently. <a href="../uplift.html">With and without comparisons</a> are in the uplift ledger.</small></p>`;
+};
+
 // Demo videos (web/demos.json): a skill that has one shows it on its own page.
 const DEMOS = (() => {
   try {
@@ -357,7 +379,7 @@ ${existsSync(join(root, 'skills-i18n', 'zh', s.name, 'SKILL.md')) ? `<link rel="
     </div>
   </div>
 
-  <p class="lead">${esc(s.description)}</p>${demoBlock(s.name)}
+  <p class="lead">${esc(s.description)}</p>${demoBlock(s.name)}${testedBlock(s.name)}
   ${s.source && s.source !== 'None' ? `<p class="source">📚 Based on ${esc(s.source).replace(/\*(.+?)\*/g, '<em>$1</em>')}</p>` : ''}
 
   <div class="cta">

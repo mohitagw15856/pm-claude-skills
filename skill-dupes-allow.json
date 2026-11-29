@@ -240,6 +240,11 @@
       "a": "agent-design-review",
       "b": "design-doc-review",
       "reason": "Reviewing the design of an AI agent (tools, permissions, autonomy) vs reviewing any engineering design document or RFC."
+    },
+    {
+      "a": "agent-design-review",
+      "b": "agent-output-review",
+      "reason": "Reviewing how an agent is designed (tools, permissions, autonomy) before it runs, vs checking the work one agent actually produced after it ran."
     }
   ]
 }

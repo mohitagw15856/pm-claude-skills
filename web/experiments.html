@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Experiment log: what we tested and what we decided | PM Skills</title>
+<meta name="description" content="Every A/B test run on PM Skills, in the open: the hypothesis, how many ratings each version has, the decision rule and the verdict. Updated weekly from real playground ratings." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/experiments.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .ex-wrap { max-width: 900px; margin: 0 auto; padding: 16px 22px 70px; }
+  .ex-wrap h1 { font-size: 28px; margin-bottom: 6px; }
+  .ex-wrap h2 { font-size: 19px; margin: 28px 0 8px; }
+  .lead, .muted { color: var(--muted); line-height: 1.6; }
+  .ex-wrap table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  .ex-wrap th, .ex-wrap td { text-align: left; vertical-align: top; padding: 9px 10px; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
+  .ex-wrap th { color: var(--muted); font-size: 13px; font-weight: 600; }
+  .ex-wrap li { line-height: 1.6; margin: 4px 0; }
+  .verdict { font-weight: 700; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="ex-wrap">
+  <h1>Experiment log</h1>
+  <p class="lead">When a skill is rewritten, the old and new versions can be shown to different visitors of the playground and rated. This page lists every such test: what was compared, how many ratings each side has, and what was decided. Nothing here is estimated.</p>
+
+  <h2 id="h-tests">Tests</h2>
+  <p class="muted" id="status" role="status">Loading…</p>
+  <table aria-labelledby="h-tests" id="table" hidden>
+    <thead><tr><th scope="col">Skill</th><th scope="col">Version A</th><th scope="col">Version B</th><th scope="col">Verdict</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <h2>How a test is decided</h2>
+  <ul>
+    <li><strong>The measure.</strong> The share of visitors who rate the output as helpful, for each version.</li>
+    <li><strong>The minimum.</strong> No verdict is given until both versions have the minimum number of ratings shown above the table. Until then the test reads "collecting".</li>
+    <li><strong>The rule.</strong> Version B replaces A only when B's worst plausible rate (the lower end of a 95% interval) is still above A's observed rate. A is kept by the same rule in reverse. Otherwise the verdict is "no clear difference" and A stays.</li>
+    <li><strong>Why so strict.</strong> With small numbers, a new version often looks better by chance. A change that cannot beat this rule is not shipped as an improvement.</li>
+    <li><strong>What it does not show.</strong> A rating is a visitor's opinion of one output. It is not proof that the document was right or that it was used.</li>
+  </ul>
+
+  <h2>Related</h2>
+  <p>Measured with-skill and without-skill comparisons are in the <a href="uplift.html">uplift ledger</a>. The project's public numbers are on the <a href="growth.html">growth</a> and <a href="status.html">vitals</a> pages.</p>
+</main>
+<script src="nav.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var WORDS = { 'collecting': 'Collecting ratings', 'promote-b': 'B is better: promoted', 'keep-a': 'A is better: kept', 'no-clear-difference': 'No clear difference: A kept' };
+  function td(text, cls) { var c = document.createElement('td'); c.textContent = text; if (cls) c.className = cls; return c; }
+  function side(x) {
+    if (!x || typeof x.total !== 'number') return 'no ratings yet';
+    if (!x.total) return 'no ratings yet';
+    return Math.round((x.up / x.total) * 100) + '% helpful (' + x.up + ' of ' + x.total + ')';
+  }
+  fetch('ab-status.json').then(function (r) { if (!r.ok) throw new Error('missing'); return r.json(); }).then(function (d) {
+    var tests = Array.isArray(d.tests) ? d.tests : [];
+    var min = typeof d.minVotes === 'number' ? d.minVotes : null;
+    var status = document.getElementById('status');
+    var when = d.generated ? ' Last updated ' + String(d.generated) + '.' : '';
+    if (!tests.length) {
+      status.textContent = 'No tests are running and none has been decided yet.' + (min ? ' A verdict needs at least ' + min + ' ratings for each version.' : '') + when;
+      return;
+    }
+    status.textContent = tests.length + ' test' + (tests.length === 1 ? '' : 's') + '.' + (min ? ' A verdict needs at least ' + min + ' ratings for each version.' : '') + when;
+    var rows = document.getElementById('rows');
+    tests.forEach(function (t) {
+      var tr = document.createElement('tr');
+      tr.appendChild(td(String(t.skill || '')));
+      tr.appendChild(td(side(t.a)));
+      tr.appendChild(td(side(t.b)));
+      tr.appendChild(td(WORDS[t.verdict] || String(t.verdict || ''), 'verdict'));
+      rows.appendChild(tr);
+    });
+    document.getElementById('table').hidden = false;
+  }).catch(function () { document.getElementById('status').textContent = 'The experiment data could not be loaded.'; });
+})();
+</script>
+</body>
+</html>

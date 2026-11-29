@@ -2220,6 +2220,46 @@
     {
       "skill": "stock-snapshot",
       "input": "Give me a snapshot for a listed company with ticker ABC on the main US exchange. I want the last price, the day's range and the 52-week range, and I need to know how fresh the numbers are. If you cannot fetch live data in this session, tell me exactly what you could not get instead of filling it in."
+    },
+    {
+      "skill": "learning-outcome-spec",
+      "input": "Write learning outcomes for a beginner unit in a language app: ordering food and drink in Spanish. Learners are adults with no prior Spanish, using a phone, about five minutes a day for a week. Today we judge success by whether they finish the unit. I want outcomes product, content and data can all use."
+    },
+    {
+      "skill": "placement-test-design",
+      "input": "Design a placement test for our coding course. Four entry points: never coded, knows variables and loops, can write functions, can build a small program. Today every new learner answers 30 multiple-choice questions and we think a lot of people leave partway through, though I do not have the numbers to hand. Phones and laptops, no audio."
+    },
+    {
+      "skill": "lesson-difficulty-calibration",
+      "input": "Lesson 4 of our fractions course has 10 items. First-attempt accuracy by item: 91, 88, 90, 86, 84, 41, 79, 83, 80, 85 percent. Retry accuracy on item 6 is 48 percent. 22 percent of learners who reach item 6 leave the lesson there. Item 6 is the first one that asks them to add fractions with different denominators; items 1 to 5 use the same denominator. Sample is about 1,900 learners."
+    },
+    {
+      "skill": "spaced-review-schedule-spec",
+      "input": "Spec a review scheduler for a vocabulary app. Exercises: pick the translation from four options, type the translation, and listen and type. Learners do about one session a day of three to five minutes, but a third of them disappear for a week or more and come back. We log correct or not, time taken and exercise type. Engineering wants something they can build this quarter and tune later."
+    },
+    {
+      "skill": "ethical-notification-strategy",
+      "input": "Review our reminders for a meditation app. Current pushes: 8pm daily 'Your streak is about to die', day 3 after last use 'We miss you. Your progress is fading', and day 7 'Last chance to save your 30-day streak'. A streak breaks after one missed day. Users set a daily goal at signup. Opt-outs have been rising but I do not have exact figures. Some users are under 18."
+    },
+    {
+      "skill": "long-running-task-plan",
+      "input": "Plan an overnight agent task: migrate our test suite from one test framework to another across about 140 test files in a monorepo. The agent can read and write the repo on a branch and run tests. It must not push to main, change production config or touch the CI secrets. I will be asleep; I can answer questions in the morning. Budget is roughly eight hours."
+    },
+    {
+      "skill": "agent-output-review",
+      "input": "Review this subagent report before I merge. Task I gave it: rename the function getUser to fetchUser everywhere in the repo and keep all tests passing. Its report: 'Renamed in 14 files. All tests pass. No other references remain.' I have the diff and can run commands. The repo also has a docs folder and a second package that imports from this one."
+    },
+    {
+      "skill": "voice-note-to-document",
+      "input": "Turn this dictation into an email to my team. Transcript: ok so um the launch I think we should move it not this Tuesday sorry Wednesday the following one so that's the the nineteenth I think and the reason is legal still hasn't signed off on the the terms page and also Priya or was it Pria is out till Monday um we can't ship without her on call. Budget stays the same forty no fourteen thousand. I haven't decided whether we tell the customer yet."
+    },
+    {
+      "skill": "speaking-practice-coach",
+      "input": "Practise speaking with me. I am learning Italian for a two-week holiday in the spring, roughly beginner: I know greetings, numbers and some food words. English is my first language. I would like to role-play checking into a small hotel. Correct me at the end, not as we go. Text is fine, about ten minutes."
+    },
+    {
+      "skill": "global-talent-evidence-map",
+      "input": "Map my evidence. I am aiming for the UK Global Talent route in digital technology, promise level, about four years in product roles. I have pasted the current official criteria below. Evidence: I created an open-source library with about 1,600 stars, 26 merged pull requests from outside contributors and a paying sponsor; it is published on npm with around 11,000 downloads a month; two demo videos; a release history. Much of the code was written with AI assistance and I made the product decisions. No conference talks yet, no press, no named case studies. Possible recommenders: a former manager, a sponsor contact, and a contributor I have never met in person. [criteria pasted]"
     }
   ]
 }
