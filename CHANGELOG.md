@@ -9,6 +9,10 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [84.2.0] - Learning, teams and evidence - 2026-11-29
+
+1,414 skills across 174 bundles (from 1,390 across 171 in v84.1.0).
+
 ### Added
 - **Nine skills:** `youtube-title-and-description`, `podcast-show-notes`, `sponsor-read-script`, `video-release-plan`, `team-context-interview`, `team-ai-rollout-plan`, `analytics-event-taxonomy`, `kpi-tree-builder` and `fundraising-memo`. New `pm-video` and `pm-team-setup` bundles.
 - **`pm-claude-skills team init`:** writes a team skill list, a shared context file and an onboarding checklist. Existing files are never overwritten.

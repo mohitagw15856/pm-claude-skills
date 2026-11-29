@@ -2,6 +2,24 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Learning, teams and evidence (v84.2.0)
+
+Twenty-four new skills, a way to set a whole team up, and public records of what has and has not been measured.
+
+**Learning products.** The [pm-learning-product](../plugins/pm-learning-product/) bundle is for people who build courses and learning apps: learning outcomes that product, content and data can share, a placement test, lesson difficulty calibration, a spaced review scheduler spec and a notification strategy that helps without guilt. For learners there are a flashcard deck builder with an Anki export, a past-paper marker, an essay feedback coach and a speaking practice coach.
+
+**Teams.** `npx pm-claude-skills team init` writes a team skill list, a shared context file and an onboarding checklist, and `team check` says whether they are still in order. The [pm-team-setup](../plugins/pm-team-setup/) bundle covers the rollout itself. The write-back relay can now send to Jira and Confluence.
+
+**Video.** [pm-video](../plugins/pm-video/) adds a YouTube title and description writer, podcast show notes, a sponsor read script and a video release plan. Skills with a demo video show it on their own page.
+
+**Working with agents.** `long-running-task-plan` sets up a task an agent will work on for hours, `agent-output-review` checks another agent's work claim by claim, and `voice-note-to-document` turns dictation into a document.
+
+**Evidence, in the open.** An [uplift ledger](https://mohitagw15856.github.io/pm-claude-skills/uplift.html) records with-skill and without-skill measurements pinned to a skill's exact text. An [experiment log](https://mohitagw15856.github.io/pm-claude-skills/experiments.html) lists every A/B test and its decision rule. `node scripts/evidence-pack.mjs` writes a dated snapshot of the project's public figures with a source for each. A [technical report](papers/skill-evaluation-2026.md) covers the evaluation of 400 skills.
+
+**More ways in, and a lighter package.** A Claude Desktop bundle, a VS Code extension, a Homebrew formula and a Windows PowerShell installer. The npm package no longer ships pre-built rule files for every tool; the CLI builds them for the one you install for.
+
+**What is honest to say.** The uplift ledger and the experiment log are empty: no with-and-without measurement has been submitted and no test has been decided. The technical report is an unreviewed draft, and its judge was the same model that wrote most of the outputs. The Korean translations are machine-made and awaiting native review. The VS Code extension and the Homebrew formula have not been published to their stores.
+
 ## Fieldwork and sponsors (v84.1.0)
 
 Sixteen new skills, tools that check work without calling a model, and a clear offer for sponsors.

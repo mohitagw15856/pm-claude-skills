@@ -1,57 +1,62 @@
-# v84.1.0: Fieldwork and sponsors
+# v84.2.0: Learning, teams and evidence
 
-**1,390 skills across 171 bundles** (from 1,374 across 167 in v84.0.0).
+**1,414 skills across 174 bundles** (from 1,390 across 171 in v84.1.0).
 
-This release adds sixteen skills, tools that check work without calling a model, more ways to install, and a published sponsorship offer. It also tidies how the repository is built and checked.
+This release adds twenty-four skills, a way to set up a whole team, more ways to install, and public records of what has and has not been measured. The npm package is also much smaller.
 
 ## New bundles
 
 | Bundle | Skills |
 |---|---|
-| **pm-fieldwork** | verified-security-audit, live-competitor-capture, product-knowledge-graph, failure-pattern-library, design-doc-review, scope-cutter, app-store-submission-guard, demo-video-kit, svg-diagram-studio, stitch-design-handoff, equity-research-note, current-practice-check |
-| **pm-seo** | technical-seo-audit, keyword-cluster-map, with the existing seo-content-brief, schema-markup, programmatic-seo and aeo-optimizer |
-| **pm-investor** | earnings-call-summary, portfolio-review, equity-research-note, with the existing stock-snapshot, investing-policy-statement and annual-report-tutor |
-| **pm-daily-ten** | The ten skills behind the README example and the slash commands |
+| **pm-learning-product** | learning-outcome-spec, placement-test-design, lesson-difficulty-calibration, spaced-review-schedule-spec, ethical-notification-strategy |
+| **pm-video** | youtube-title-and-description, podcast-show-notes, sponsor-read-script, video-release-plan, with six existing video skills |
+| **pm-team-setup** | team-context-interview, team-ai-rollout-plan, template-to-skill |
 
-Three skills ship tested helper scripts: `demo_video.py` (captions and ffmpeg commands from a shot list), `knowledge_graph.py` (a document graph from Markdown links and terms) and `capture_log.py` (a dated evidence log). The investing skills work only from figures you supply and are not financial advice.
+## More new skills
+
+- **For learners:** flashcard-deck-builder (with an export script for Anki), past-paper-marker, essay-feedback-coach, speaking-practice-coach.
+- **For working with agents:** long-running-task-plan, agent-output-review, voice-note-to-document.
+- **For product and business:** analytics-event-taxonomy, kpi-tree-builder, customer-kickoff-plan, fundraising-memo.
+- **For people organising their own evidence:** global-talent-evidence-map. General information, not immigration advice.
 
 ## Tools
 
-- **`npx pm-claude-skills lint <file.md>`**: a deterministic linter for finished documents. No model call. Also available as a GitHub Action at `.github/actions/doclint`.
-- **MCP tools `list_calculators` and `run_calculator`**: run a bundled Python calculator with no shell, in a temporary folder, with a time limit. Arguments that point outside that folder are refused.
-- **Four subagents**: `product-director` (coordinates the others), `research-lead`, `data-analyst` and `seo-lead`, and the `/ship-with-director` command.
+- **`npx pm-claude-skills team init`** writes a team skill list, a shared context file and an onboarding checklist. **`team check`** reports whether they are still in order.
+- **Document linter:** new types for OKRs, meeting notes, roadmaps and team context files, and a `--format github` output that annotates the line in a pull request. The linter is also an MCP tool, `lint_document`.
+- **Write-back relay:** Jira and Confluence destinations. The Atlassian site comes from configuration only.
+- **`scripts/evidence-pack.mjs`** writes a dated snapshot of the project's public figures, each with the address where it can be checked.
+- **`scripts/uplift-ledger.mjs`** collects receipts from `pm-claude-skills prove`, pinned to the exact text of the skill they measured.
 
 ## More ways to install
 
-- Cursor plugin marketplace manifests in `.cursor-plugin/`.
-- `npx skills add mohitagw15856/pm-claude-skills` through the skills CLI.
-- Two n8n workflow templates in `integrations/n8n/`.
-- One file of working rules, `templates/pm-rules/PM-RULES.md`.
-- A page for annotating a draft and sending the comments back, `annotate.html`.
+A Claude Desktop bundle (`downloads/pm-skills.mcpb` on the site), a VS Code extension in `integrations/vscode/`, a Homebrew formula in `Formula/` and a Windows PowerShell installer (`scripts/install.ps1`).
 
-## Sponsorship
+## On the site
 
-`SPONSORS.md` lists six placements, audience figures with their sources, terms and the rules for a labelled sponsored skill. Every README language has a sponsor section, and the site has a printable sponsor page. `scripts/sponsor-report.mjs` produces the monthly report for a sponsor.
+- [Uplift ledger](https://mohitagw15856.github.io/pm-claude-skills/uplift.html) and [experiment log](https://mohitagw15856.github.io/pm-claude-skills/experiments.html).
+- [Demo videos](https://mohitagw15856.github.io/pm-claude-skills/demos.html), also shown on the page of each skill that has one.
+- A "last scored" line on skill pages that have evaluation results.
 
-## For contributors
+## Translations
 
-- `npm run check` runs every gate and reports all failures. `npm run regen` runs every generator and syncs bundle copies. `scripts/sync-counts.mjs` updates skill and bundle counts in docs.
-- 220 bundle copies under `plugins/` had drifted from `skills/` and are now synced, with a gate to keep them so.
-- 43 eval cases added for the most-viewed and production-tier skills that had none.
-- Five workflows became two. Ten root documents moved to `docs/`. Six demo recordings moved to the `media` branch.
-- `data/skill-home.json` pins a skill's home bundle, so wiring it into a new bundle does not move its export path.
+Ten skills in Korean in `skills-i18n/ko/`, including the four Korea-specific ones. Machine translated and awaiting native review.
 
-## What is not verified
+## Changed
 
-- The n8n templates and Cursor manifests follow the published formats but have not been run in n8n or Cursor.
-- The app store rejection-pattern list gives no guideline section numbers and has not been reviewed against the current rules.
-- The sponsor sections in six README languages are machine translations awaiting review.
-- The weekly data workflow has not yet run on its schedule.
+- **The npm package no longer ships pre-built rule files for every tool.** The CLI builds the files for the one tool you install for, on first use.
+- A guard now fails a pull request that would move an existing skill's home bundle, so published paths stay stable.
+
+## Honest limits
+
+- The uplift ledger and the experiment log are empty. No with-and-without measurement has been submitted and no A/B test has been decided.
+- The technical report in `docs/papers/` is an unreviewed draft. Its judge was the same model that wrote most of the outputs.
+- The VS Code extension and the Homebrew formula are in the repository but not published to a store or a tap.
+- The learning-product skills were written without access to any learning product's data.
 
 ## Upgrade
 
 ```bash
-npx pm-claude-skills@latest add
+npx pm-claude-skills@latest add <bundle> --agent <your-tool>
 ```
 
 Full detail is in the [changelog](../CHANGELOG.md).

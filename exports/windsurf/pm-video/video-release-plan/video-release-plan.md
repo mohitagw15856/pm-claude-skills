@@ -86,5 +86,5 @@ Do not predict views or promise that any step will produce a result. Do not stat
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/video-release-plan.html
 
-<!-- pm-claude-skills v84.1.0 | skill: video-release-plan | source: skills/video-release-plan/SKILL.md | sha256: a8eb4182ace08d336f6c0825469abf05674f6337e53e0371adf1bb1aef7f0f1e | licence: MIT
+<!-- pm-claude-skills v84.2.0 | skill: video-release-plan | source: skills/video-release-plan/SKILL.md | sha256: a8eb4182ace08d336f6c0825469abf05674f6337e53e0371adf1bb1aef7f0f1e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

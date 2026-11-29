@@ -95,5 +95,5 @@ If the evidence is not available, say that the review covered the report only, a
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/agent-output-review.html
 
-<!-- pm-claude-skills v84.1.0 | skill: agent-output-review | source: skills/agent-output-review/SKILL.md | sha256: ecde9e8fa01ccb1599a31429b44a2261082df73c7cc6b2cdea87ded502671213 | licence: MIT
+<!-- pm-claude-skills v84.2.0 | skill: agent-output-review | source: skills/agent-output-review/SKILL.md | sha256: ecde9e8fa01ccb1599a31429b44a2261082df73c7cc6b2cdea87ded502671213 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

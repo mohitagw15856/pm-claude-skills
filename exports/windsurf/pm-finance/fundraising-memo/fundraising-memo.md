@@ -106,5 +106,5 @@ Use only the figures and facts supplied. Never invent a market size, a growth ra
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/fundraising-memo.html
 
-<!-- pm-claude-skills v84.1.0 | skill: fundraising-memo | source: skills/fundraising-memo/SKILL.md | sha256: 44919045e1c9042a7656915f6d88e19e47e1ab32550a2c36328bea0ed74e1c37 | licence: MIT
+<!-- pm-claude-skills v84.2.0 | skill: fundraising-memo | source: skills/fundraising-memo/SKILL.md | sha256: 44919045e1c9042a7656915f6d88e19e47e1ab32550a2c36328bea0ed74e1c37 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
