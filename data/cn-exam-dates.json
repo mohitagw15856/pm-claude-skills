@@ -67,6 +67,11 @@
           "date": "2026-11-29",
           "confirmed": false,
           "note": "Forecast for the 2027 national exam; the notice is due mid-October 2026 at bm.scs.gov.cn"
+        },
+        "2027": {
+          "date": "2027-11-28",
+          "confirmed": false,
+          "note": "Forecast for the 2028 national exam (last weekend of November); confirm against the notice due mid-October 2027 at bm.scs.gov.cn"
         }
       },
       "span": 1,

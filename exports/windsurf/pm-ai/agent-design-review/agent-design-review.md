@@ -11,7 +11,7 @@ architecture against the decisions that actually determine reliability, and rank
 the demo but not in prod" becomes a specific list of changes. (Writing a new agent spec? Use
 [`agent-spec`](../agent-spec/SKILL.md).)
 
-> **Not quite this?** Use `design-doc-review` when the document under review is a general engineering design document or RFC, not an agent's design.
+> **Not quite this?** Use `design-doc-review` when the document under review is a general engineering design document or RFC, not an agent's design. Use `agent-output-review` to check work an agent has already produced.
 
 ## Working from a brief
 
@@ -85,5 +85,5 @@ LLM agent design practice — bounded control flow, least-privilege tool use, co
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/agent-design-review.html
 
-<!-- pm-claude-skills v84.1.0 | skill: agent-design-review | source: skills/agent-design-review/SKILL.md | sha256: 77af6b378e9c6d8de2df2594ddbef197bfb860f28095c02e7377f9086b7f79f3 | licence: MIT
+<!-- pm-claude-skills v84.1.0 | skill: agent-design-review | source: skills/agent-design-review/SKILL.md | sha256: b6b01872f1fa8a6851b87651e630bb2ceae6a7c0a708302372d267ca2cef5d99 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

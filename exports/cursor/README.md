@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1416 skills exported. Copy a `.mdc rule` into the tool to use it.
+1426 skills exported. Copy a `.mdc rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -34,6 +34,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Agent Kill Switch Plan | `pm-duet` | `pm-duet/agent-kill-switch-plan/agent-kill-switch-plan.mdc` |
 | Agent Negotiation Brief | `pm-agentnative` | `pm-agentnative/agent-negotiation-brief/agent-negotiation-brief.mdc` |
 | Agent Observability Spec | `pm-agentops` | `pm-agentops/agent-observability-spec/agent-observability-spec.mdc` |
+| Agent Output Review | `pm-method` | `pm-method/agent-output-review/agent-output-review.mdc` |
 | Agent Project File | `pm-agentnative` | `pm-agentnative/agent-project-file/agent-project-file.mdc` |
 | Agent Readiness Audit | `pm-agentnative` | `pm-agentnative/agent-readiness-audit/agent-readiness-audit.mdc` |
 | Agent Severance | `pm-2027` | `pm-2027/agent-severance/agent-severance.mdc` |
@@ -498,6 +499,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Essay Feedback Coach | `pm-students` | `pm-students/essay-feedback-coach/essay-feedback-coach.mdc` |
 | Estate Planning Kit | `pm-money` | `pm-money/estate-planning-kit/estate-planning-kit.mdc` |
 | Estate Settlement Organizer | `pm-estate` | `pm-estate/estate-settlement-organizer/estate-settlement-organizer.mdc` |
+| Ethical Notification Strategy | `pm-learning-product` | `pm-learning-product/ethical-notification-strategy/ethical-notification-strategy.mdc` |
 | Eulogy & Obituary Writer | `pm-grief` | `pm-grief/eulogy-and-obituary-writer/eulogy-and-obituary-writer.mdc` |
 | Eulogy Writer | `pm-lifeadmin` | `pm-lifeadmin/eulogy-writer/eulogy-writer.mdc` |
 | Euthanasia Conversation | `pm-veterinary` | `pm-veterinary/euthanasia-conversation/euthanasia-conversation.mdc` |
@@ -623,6 +625,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | GitHub Repo Vitals | `pm-live` | `pm-live/github-repo-vitals/github-repo-vitals.mdc` |
 | Give Hard Feedback Kindly | `other` | `other/give-hard-feedback-kindly/give-hard-feedback-kindly.mdc` |
 | Giving Feedback | `pm-comms` | `pm-comms/giving-feedback/giving-feedback.mdc` |
+| Global Talent Evidence Map | `pm-personal` | `pm-personal/global-talent-evidence-map/global-talent-evidence-map.mdc` |
 | Glossary Builder | `pm-localization` | `pm-localization/glossary-builder/glossary-builder.mdc` |
 | Go-Bag Builder | `pm-emergency` | `pm-emergency/go-bag-builder/go-bag-builder.mdc` |
 | Go-To-Market | `pm-gtm` | `pm-gtm/go-to-market/go-to-market.mdc` |
@@ -771,11 +774,13 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Layoff: First 72 Hours | `pm-career` | `pm-career/layoff-first-72-hours/layoff-first-72-hours.mdc` |
 | Learn-Anything Roadmap | `pm-learning` | `pm-learning/learn-anything-roadmap/learn-anything-roadmap.mdc` |
 | Learn From a Project | `pm-learning` | `pm-learning/learn-from-a-project/learn-from-a-project.mdc` |
+| Learning Outcome Spec | `pm-learning-product` | `pm-learning-product/learning-outcome-spec/learning-outcome-spec.mdc` |
 | Lease Decoder | `pm-decoders` | `pm-decoders/lease-decoder/lease-decoder.mdc` |
 | Legacy Letter | `other` | `other/legacy-letter/legacy-letter.mdc` |
 | Legal Brief | `pm-legal` | `pm-legal/legal-brief/legal-brief.mdc` |
 | Lemon Law Check | `pm-legal` | `pm-legal/lemon-law-check/lemon-law-check.mdc` |
 | Lending Risk Brief | `pm-banking` | `pm-banking/lending-risk-brief/lending-risk-brief.mdc` |
+| Lesson Difficulty Calibration | `pm-learning-product` | `pm-learning-product/lesson-difficulty-calibration/lesson-difficulty-calibration.mdc` |
 | Lesson Plan | `pm-education` | `pm-education/lesson-plan/lesson-plan.mdc` |
 | Lesson Plan Builder | `pm-teaching` | `pm-teaching/lesson-plan-builder/lesson-plan-builder.mdc` |
 | Licence and Notice Auditor | `pm-oss-launch` | `pm-oss-launch/licence-notice-auditor/licence-notice-auditor.mdc` |
@@ -795,6 +800,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Localization Brief | `pm-localization` | `pm-localization/localization-brief/localization-brief.mdc` |
 | Logistics Incident Report | `pm-supplychain` | `pm-supplychain/logistics-incident-report/logistics-incident-report.mdc` |
 | Long-Distance Relationship Plan | `pm-family` | `pm-family/long-distance-relationship-plan/long-distance-relationship-plan.mdc` |
+| Long-Running Task Plan | `pm-method` | `pm-method/long-running-task-plan/long-running-task-plan.mdc` |
 | Long-Term Care Options | `pm-caregiving` | `pm-caregiving/long-term-care-options/long-term-care-options.mdc` |
 | Lost Documents Replacement | `pm-emergency` | `pm-emergency/lost-documents-replacement/lost-documents-replacement.mdc` |
 | Love-Letter Helper | `pm-family` | `pm-family/love-letter-helper/love-letter-helper.mdc` |
@@ -949,6 +955,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Pitch Vs Teach | `pm-cowork` | `pm-cowork/pitch-vs-teach/pitch-vs-teach.mdc` |
 | Pivot Analysis Planner | `pm-cowork` | `pm-cowork/pivot-analysis-planner/pivot-analysis-planner.mdc` |
 | Pixel GIF Maker | `other` | `other/pixel-gif-maker/pixel-gif-maker.mdc` |
+| Placement Test Design | `pm-learning-product` | `pm-learning-product/placement-test-design/placement-test-design.mdc` |
 | Plain Language Rewrite | `pm-cowork` | `pm-cowork/plain-language-rewrite/plain-language-rewrite.mdc` |
 | Plan My Day | `pm-rituals` | `pm-rituals/plan-my-day/plan-my-day.mdc` |
 | Planning Application Statement | `pm-architecture` | `pm-architecture/planning-application-statement/planning-application-statement.mdc` |
@@ -1201,7 +1208,9 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Sourcing Strategy | `pm-recruiting` | `pm-recruiting/sourcing-strategy/sourcing-strategy.mdc` |
 | Sourdough Troubleshooter | `pm-hobbies` | `pm-hobbies/sourdough-troubleshooter/sourdough-troubleshooter.mdc` |
 | Spaced-Repetition Setup | `pm-learning` | `pm-learning/spaced-repetition-setup/spaced-repetition-setup.mdc` |
+| Spaced Review Schedule Spec | `pm-learning-product` | `pm-learning-product/spaced-review-schedule-spec/spaced-review-schedule-spec.mdc` |
 | Speak At The Council | `pm-committee` | `pm-committee/speak-at-the-council/speak-at-the-council.mdc` |
+| Speaking Practice Coach | `pm-students` | `pm-students/speaking-practice-coach/speaking-practice-coach.mdc` |
 | Sponsor Read Script | `pm-video` | `pm-video/sponsor-read-script/sponsor-read-script.mdc` |
 | Spoon Planner | `pm-invisible-illness` | `pm-invisible-illness/spoon-planner/spoon-planner.mdc` |
 | Sports Parent Comms | `pm-sports-coaching` | `pm-sports-coaching/sports-parent-comms/sports-parent-comms.mdc` |
@@ -1380,6 +1389,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Viral Content Framework | `pm-social` | `pm-social/viral-content-framework/viral-content-framework.mdc` |
 | Viva Prep Pack | `pm-phd` | `pm-phd/viva-prep-pack/viva-prep-pack.mdc` |
 | Voice Agent Design | `pm-agentnative` | `pm-agentnative/voice-agent-design/voice-agent-design.mdc` |
+| Voice Note to Document | `pm-essentials` | `pm-essentials/voice-note-to-document/voice-note-to-document.mdc` |
 | Voice of Customer Program | `pm-pmm` | `pm-pmm/voice-of-customer-program/voice-of-customer-program.mdc` |
 | Volunteer Treasurer Basics | `pm-committee` | `pm-committee/volunteer-treasurer-basics/volunteer-treasurer-basics.mdc` |
 | Voting Navigator | `pm-civic` | `pm-civic/voting-navigator/voting-navigator.mdc` |
