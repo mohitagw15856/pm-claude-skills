@@ -1,27 +1,11 @@
 {
- "updated": "2026-11-23T19:21:38.885Z",
+ "updated": "2026-11-30T20:22:24.522Z",
  "window_days": 90,
  "note": "Counts only. npmmirror, Gitee and ModelScope are reachable in mainland China; npmjs.org is included for scale. Mirror downloads include bots and CI.",
- "mirror_share_30d_percent": 1.6,
+ "mirror_share_30d_percent": 2.3,
  "sources": {
   "npmmirror": {
    "daily": [
-    {
-     "day": "2026-08-25",
-     "downloads": 2
-    },
-    {
-     "day": "2026-08-26",
-     "downloads": 1
-    },
-    {
-     "day": "2026-08-27",
-     "downloads": 1
-    },
-    {
-     "day": "2026-08-28",
-     "downloads": 1
-    },
     {
      "day": "2026-09-01",
      "downloads": 13
@@ -297,42 +281,42 @@
     {
      "day": "2026-11-22",
      "downloads": 2
+    },
+    {
+     "day": "2026-11-23",
+     "downloads": 1
+    },
+    {
+     "day": "2026-11-24",
+     "downloads": 5
+    },
+    {
+     "day": "2026-11-25",
+     "downloads": 4
+    },
+    {
+     "day": "2026-11-26",
+     "downloads": 28
+    },
+    {
+     "day": "2026-11-27",
+     "downloads": 42
+    },
+    {
+     "day": "2026-11-28",
+     "downloads": 40
+    },
+    {
+     "day": "2026-11-29",
+     "downloads": 30
     }
    ],
-   "last7": 20,
-   "last30": 178,
-   "last90": 911
+   "last7": 150,
+   "last30": 272,
+   "last90": 1056
   },
   "npm": {
    "daily": [
-    {
-     "day": "2026-08-25",
-     "downloads": 56
-    },
-    {
-     "day": "2026-08-26",
-     "downloads": 56
-    },
-    {
-     "day": "2026-08-27",
-     "downloads": 132
-    },
-    {
-     "day": "2026-08-28",
-     "downloads": 45
-    },
-    {
-     "day": "2026-08-29",
-     "downloads": 71
-    },
-    {
-     "day": "2026-08-30",
-     "downloads": 99
-    },
-    {
-     "day": "2026-08-31",
-     "downloads": 346
-    },
     {
      "day": "2026-09-01",
      "downloads": 182
@@ -391,7 +375,7 @@
     },
     {
      "day": "2026-09-15",
-     "downloads": 0
+     "downloads": 899
     },
     {
      "day": "2026-09-16",
@@ -475,7 +459,7 @@
     },
     {
      "day": "2026-10-06",
-     "downloads": 0
+     "downloads": 525
     },
     {
      "day": "2026-10-07",
@@ -511,7 +495,7 @@
     },
     {
      "day": "2026-10-15",
-     "downloads": 0
+     "downloads": 138
     },
     {
      "day": "2026-10-16",
@@ -664,22 +648,50 @@
     {
      "day": "2026-11-22",
      "downloads": 267
+    },
+    {
+     "day": "2026-11-23",
+     "downloads": 255
+    },
+    {
+     "day": "2026-11-24",
+     "downloads": 400
+    },
+    {
+     "day": "2026-11-25",
+     "downloads": 230
+    },
+    {
+     "day": "2026-11-26",
+     "downloads": 473
+    },
+    {
+     "day": "2026-11-27",
+     "downloads": 301
+    },
+    {
+     "day": "2026-11-28",
+     "downloads": 188
+    },
+    {
+     "day": "2026-11-29",
+     "downloads": 422
     }
    ],
-   "last7": 3135,
-   "last30": 10665,
-   "last90": 42486
+   "last7": 2269,
+   "last30": 11626,
+   "last90": 45512
   },
   "gitee": {
    "stars": 1,
    "forks": 0,
    "watchers": 1,
-   "pushed_at": "2026-11-23T20:50:36+08:00",
-   "clones30": 5
+   "pushed_at": "2026-12-01T00:57:04+08:00",
+   "clones30": 12
   },
   "modelscope": {
-   "dataset_downloads": 16,
-   "model_downloads": 6
+   "dataset_downloads": 20,
+   "model_downloads": 8
   }
  },
  "history": [
@@ -706,6 +718,14 @@
    "gitee_stars": 1,
    "ms_dataset": 16,
    "ms_model": 6
+  },
+  {
+   "date": "2026-11-30",
+   "npmmirror_30d": 272,
+   "npm_30d": 11626,
+   "gitee_stars": 1,
+   "ms_dataset": 20,
+   "ms_model": 8
   }
  ],
  "errors": []

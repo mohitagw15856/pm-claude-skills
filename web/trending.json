@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-23T19:21:38.839Z",
+  "generatedAt": "2026-11-30T20:22:24.475Z",
   "window": "7d",
   "skills": [
     {
       "name": "youtube-script-writer",
-      "count": 6
+      "count": 8
     },
     {
-      "name": "system-design-interview",
-      "count": 3
-    },
-    {
-      "name": "short-form-script",
+      "name": "clip-factory",
       "count": 2
     },
     {
-      "name": "meeting-notes",
-      "count": 2
-    },
-    {
-      "name": "hook-writer",
+      "name": "explain-simply",
       "count": 1
     },
     {
-      "name": "ab-test-planner",
+      "name": "flight-tracker",
       "count": 1
     },
     {
-      "name": "dental-clinical-note",
+      "name": "sop-writer",
       "count": 1
     },
     {
-      "name": "resignation-letter",
+      "name": "board-game-designer",
+      "count": 1
+    },
+    {
+      "name": "sycophancy-challenger",
+      "count": 1
+    },
+    {
+      "name": "entity-relationship-diagram",
       "count": 1
     }
   ]
