@@ -11,7 +11,7 @@ Usage
     python3 freelance_rate.py --target 90000 --billable-pct 55 --overhead 14000 --json
 """
 from __future__ import annotations
-import argparse, json, sys
+import argparse, json, math, sys
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Day/hourly rate derived from target income + honest utilization.")
@@ -23,14 +23,17 @@ def main(argv=None):
     ap.add_argument("--hours-week", type=float, default=40)
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
+    # Refuse inputs that would divide by zero or give a negative rate, with a plain message.
+    if not all(math.isfinite(v) for v in (a.target, a.overhead, a.extra_tax_pct, a.weeks_off, a.billable_pct, a.hours_week)):
+        ap.error("every figure must be a finite number")
     if a.target <= 0:
-        raise ValueError('target must be > 0')
+        ap.error("--target must be greater than 0")
     if not (0 <= a.weeks_off < 52):
-        raise ValueError('weeks_off must be in [0, 52)')
+        ap.error("--weeks-off must be at least 0 and below 52")
     if not (0 < a.billable_pct <= 100):
-        raise ValueError('billable_pct must be in (0, 100]')
+        ap.error("--billable-pct must be above 0 and at most 100")
     if a.hours_week <= 0:
-        raise ValueError('hours_week must be > 0')
+        ap.error("--hours-week must be greater than 0")
 
     need = a.target * (1 + a.extra_tax_pct / 100) + a.overhead
     working_weeks = 52 - a.weeks_off
