@@ -239,5 +239,50 @@ class FlashcardTests(unittest.TestCase):
                 self.assertNotIn("Traceback", result.stderr)
 
 
+class ScriptFixTests(unittest.TestCase):
+    """Fixes contributed in pull request 548."""
+
+    def run_script(self, rel, *args, cwd=None):
+        return subprocess.run([sys.executable, str(ROOT / rel), *args], capture_output=True, text=True, cwd=cwd)
+
+    def test_sheet_name_with_quote_gives_valid_xml(self):
+        import zipfile
+        from xml.dom import minidom
+        with tempfile.TemporaryDirectory() as tmp:
+            out = str(Path(tmp) / "o.xlsx")
+            data = json.dumps({'Q"1 & <2>': [["a", 1]]})
+            result = self.run_script("skills/excel-model/scripts/xlsx_tool.py", "create", "--data", data, out)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            xml = zipfile.ZipFile(out).read("xl/workbook.xml").decode("utf-8")
+            minidom.parseString(xml)
+            self.assertIn("Q&quot;1 &amp; &lt;2&gt;", xml)
+
+    def test_arabic_paragraph_is_right_to_left_and_latin_is_not(self):
+        import zipfile
+        from xml.dom import minidom
+        with tempfile.TemporaryDirectory() as tmp:
+            out = str(Path(tmp) / "o.docx")
+            text = "# \u0639\u0646\u0648\u0627\u0646\n\n- \u0628\u0646\u062f **\u0645\u0647\u0645**\n\nplain *x*\n"
+            result = self.run_script("skills/word-document/scripts/docx_tool.py", "create", "--text", text, out)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            xml = zipfile.ZipFile(out).read("word/document.xml").decode("utf-8")
+            minidom.parseString(xml)
+            self.assertIn('<w:pStyle w:val="Heading1"/><w:bidi/>', xml)
+            self.assertIn("</w:numPr><w:bidi/>", xml)
+            self.assertIn('<w:p><w:r><w:t xml:space="preserve">plain </w:t>', xml)
+
+    def test_freelance_rate_refuses_bad_input_without_a_traceback(self):
+        script = "skills/freelance-rate/scripts/freelance_rate.py"
+        for args in (["--target", "0"], ["--target", "80000", "--weeks-off", "52"], ["--target", "80000", "--billable-pct", "0"],
+                     ["--target", "80000", "--hours-week", "-1"], ["--target", "nan"]):
+            with self.subTest(args=args):
+                result = self.run_script(script, *args)
+                self.assertEqual(result.returncode, 2)
+                self.assertNotIn("Traceback", result.stderr)
+        ok = self.run_script(script, "--target", "80000", "--json")
+        self.assertEqual(ok.returncode, 0, ok.stderr)
+        self.assertGreater(json.loads(ok.stdout)["hourly"], 0)
+
+
 if __name__ == "__main__":
     unittest.main()
