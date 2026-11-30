@@ -107,9 +107,13 @@ export const REACH_LABELS = {
 // Which language each document with a reach table is written in.
 export const REACH_FILES = { 'README.md': 'en', 'SPONSORS.md': 'en', 'README.zh-CN.md': 'zh-CN', 'README.zh-TW.md': 'zh-TW', 'README.ko.md': 'ko', 'README.ja.md': 'ja', 'README.es.md': 'es', 'README.pt-BR.md': 'pt-BR' };
 
+const NUMBER_LOCALE = { es: 'es', 'pt-BR': 'pt-BR' };
+
 export function renderReach({ when, date, lang = 'en', stars, forks, views14, uniques14, front, npmWeek, npmMonth, topReferrer }) {
   const L = REACH_LABELS[lang] || REACH_LABELS.en;
-  const num = (n) => Number(n).toLocaleString('en-GB');   // one number format everywhere, so figures match across languages
+  // Spanish and Portuguese use the comma as the decimal mark, so "1,608" reads as one point six
+  // there. Those two get their own grouping (1608 and 14.366; 1.608 and 14.366). The rest share one.
+  const num = (n) => Number(n).toLocaleString(NUMBER_LOCALE[lang] || 'en-GB');
   if (when) date = when.toLocaleDateString(L.locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   const row = (label, value, source) => (value == null ? null : `| ${label} | ${value} | ${source} |`);
   const lines = [
@@ -184,8 +188,11 @@ function selftest() {
   const zh = renderReach({ when: new Date(Date.UTC(2026, 10, 26)), lang: 'zh-CN', stars: 1608, front: { count: 1720, uniques: 1380 }, topReferrer: { referrer: 'Google', count: 4772 } });
   eq('a translated table uses its own labels and date, the same digits', [zh.includes('数据截至 2026年11月26日：'), zh.includes('| GitHub 星标 | 1,608 | GitHub |'), zh.includes('1,720 (1,380 独立访客)'), zh.includes('Google，4,772 次浏览')], [true, true, true, true]);
   eq('every language has every label', Object.values(REACH_LABELS).map((l) => Object.keys(l).length), Object.values(REACH_LABELS).map(() => Object.keys(REACH_LABELS.en).length));
+  const es = renderReach({ date: 'x', lang: 'es', stars: 1608, views14: 14366 });
+  const pt = renderReach({ date: 'x', lang: 'pt-BR', stars: 1608, views14: 14366 });
+  eq('Spanish and Portuguese do not use a comma to group thousands', [es.includes('| 1608 |'), es.includes('| 14.366 |'), pt.includes('| 1.608 |'), /\d,\d/.test(es + pt)], [true, true, true, false]);
   eq('an unknown language falls back to English', renderReach({ date: 'x', lang: 'xx', stars: 1 }).includes('| GitHub stars | 1 | GitHub |'), true);
-  console.log(fails ? `sponsor-report selftest: ${fails} failure(s)` : 'sponsor-report selftest: 15 passed ✓');
+  console.log(fails ? `sponsor-report selftest: ${fails} failure(s)` : 'sponsor-report selftest: 16 passed ✓');
   return fails ? 1 : 0;
 }
 

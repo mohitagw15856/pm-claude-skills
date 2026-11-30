@@ -224,19 +224,19 @@ npx --registry=https://registry.npmmirror.com pm-claude-skills add --agent trae 
 把你的产品放到使用这个技能库的产品经理、工程师、创业者和运营人员面前。共有六个赞助位，每个赞助位在约定期限内只给一家赞助方。
 
 <!-- sponsor-reach:start (written by scripts/sponsor-report.mjs --update-docs) -->
-数据截至 2026年11月26日：
+数据截至 2026年11月30日：
 
 | 指标 | 数值 | 来源 |
 |---|---:|---|
-| GitHub 星标 | 1,608 | GitHub |
-| Fork 数 | 290 | GitHub |
-| 仓库页面浏览量（近 14 天） | 14,366 | GitHub 流量统计 |
-| 仓库独立访客（近 14 天） | 6,860 | GitHub 流量统计 |
-| 仓库首页浏览量，即 README 横幅所在页面（近 14 天） | 1,720 (1,380 独立访客) | GitHub 流量统计 |
-| npm 下载量（近 7 天） | 1,962 | npm |
-| npm 下载量（近 30 天） | 11,086 | npm |
+| GitHub 星标 | 1,619 | GitHub |
+| Fork 数 | 296 | GitHub |
+| 仓库页面浏览量（近 14 天） | 14,246 | GitHub 流量统计 |
+| 仓库独立访客（近 14 天） | 6,706 | GitHub 流量统计 |
+| 仓库首页浏览量，即 README 横幅所在页面（近 14 天） | 1,783 (1,351 独立访客) | GitHub 流量统计 |
+| npm 下载量（近 7 天） | 2,269 | npm |
+| npm 下载量（近 30 天） | 11,626 | npm |
 
-这 14 天里最大的访客来源：Google，4,772 次浏览。
+这 14 天里最大的访客来源：Google，4,647 次浏览。
 <!-- sponsor-reach:end -->
 
 | 可预订的位置 | 展示在哪里 |

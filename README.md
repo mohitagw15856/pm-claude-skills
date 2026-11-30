@@ -275,19 +275,19 @@ An honest summary of what is checked, measured and still unreviewed, computed fr
 Put your product in front of the product managers, engineers, founders and operators who use this library. The banner at the top of this page is one of six placements; each is exclusive to one sponsor for its term.
 
 <!-- sponsor-reach:start (written by scripts/sponsor-report.mjs --update-docs) -->
-Figures as of 26 November 2026:
+Figures as of 30 November 2026:
 
 | Measure | Figure | Source |
 |---|---:|---|
-| GitHub stars | 1,608 | GitHub |
-| Forks | 290 | GitHub |
-| Repository page views, last 14 days | 14,366 | GitHub traffic |
-| Unique repository visitors, last 14 days | 6,860 | GitHub traffic |
-| Views of the repository front page, where the README banner sits, last 14 days | 1,720 (1,380 unique) | GitHub traffic |
-| npm downloads, last 7 days | 1,962 | npm |
-| npm downloads, last 30 days | 11,086 | npm |
+| GitHub stars | 1,619 | GitHub |
+| Forks | 296 | GitHub |
+| Repository page views, last 14 days | 14,246 | GitHub traffic |
+| Unique repository visitors, last 14 days | 6,706 | GitHub traffic |
+| Views of the repository front page, where the README banner sits, last 14 days | 1,783 (1,351 unique) | GitHub traffic |
+| npm downloads, last 7 days | 2,269 | npm |
+| npm downloads, last 30 days | 11,626 | npm |
 
-Top source of visitors in those 14 days: Google, 4,772 views.
+Top source of visitors in those 14 days: Google, 4,647 views.
 <!-- sponsor-reach:end -->
 
 | You can book | Where it appears |

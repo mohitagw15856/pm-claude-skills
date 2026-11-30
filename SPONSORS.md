@@ -23,19 +23,19 @@ This library is free and MIT-licensed. Sponsorship pays for the work that keeps 
 The audience is product managers, engineers, founders and operators who use AI assistants for professional work, plus a Chinese-speaking audience through the Chinese README and the Gitee and GitCode mirrors.
 
 <!-- sponsor-reach:start (written by scripts/sponsor-report.mjs --update-docs) -->
-Figures as of 26 November 2026:
+Figures as of 30 November 2026:
 
 | Measure | Figure | Source |
 |---|---:|---|
-| GitHub stars | 1,608 | GitHub |
-| Forks | 290 | GitHub |
-| Repository page views, last 14 days | 14,366 | GitHub traffic |
-| Unique repository visitors, last 14 days | 6,860 | GitHub traffic |
-| Views of the repository front page, where the README banner sits, last 14 days | 1,720 (1,380 unique) | GitHub traffic |
-| npm downloads, last 7 days | 1,962 | npm |
-| npm downloads, last 30 days | 11,086 | npm |
+| GitHub stars | 1,619 | GitHub |
+| Forks | 296 | GitHub |
+| Repository page views, last 14 days | 14,246 | GitHub traffic |
+| Unique repository visitors, last 14 days | 6,706 | GitHub traffic |
+| Views of the repository front page, where the README banner sits, last 14 days | 1,783 (1,351 unique) | GitHub traffic |
+| npm downloads, last 7 days | 2,269 | npm |
+| npm downloads, last 30 days | 11,626 | npm |
 
-Top source of visitors in those 14 days: Google, 4,772 views.
+Top source of visitors in those 14 days: Google, 4,647 views.
 <!-- sponsor-reach:end -->
 
 Most visitors arrive from search. Stars and weekly npm downloads refresh daily in the image below. Playground visit counts are available on request.
