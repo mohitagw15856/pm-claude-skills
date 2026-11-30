@@ -2168,6 +2168,98 @@
     {
       "skill": "fundraising-memo",
       "input": "Write an investment memo. We make software that reads supplier invoices for small construction firms and matches them to purchase orders. Seed round: raising 1.5m on a priced round to reach 100 paying customers. Evidence as of 15 November 2026: 23 paying customers at 290 a month each, first customer signed in March 2026, two have churned, 61 on the waiting list. Team: two founders, one was a quantity surveyor for nine years, the other led engineering at an accounting software company. What is not working: onboarding takes us about four hours per customer by hand. I do not have a sourced market size."
+    },
+    {
+      "skill": "flashcard-deck-builder",
+      "input": "Make flashcards from my biology notes for a first-year exam. Notes: Enzymes are biological catalysts. They lower the activation energy of a reaction. Each enzyme has an active site that fits a specific substrate (lock and key; induced fit is the updated model). Rate rises with temperature until the enzyme denatures. Optimum pH for pepsin is about 2. Competitive inhibitors bind the active site; non-competitive inhibitors bind elsewhere and change its shape. I can review about 20 cards a day and I use Anki."
+    },
+    {
+      "skill": "past-paper-marker",
+      "input": "Mark this. Question (4 marks): Explain why the rate of an enzyme-controlled reaction falls above the optimum temperature. Mark scheme: bonds in the enzyme break / tertiary structure changes (1); active site changes shape (1); substrate no longer fits / fewer enzyme-substrate complexes form (1); enzyme is denatured (1). Reject: enzyme is killed. My answer: Above the optimum the enzyme gets too hot and is killed, so it stops working. The active site is destroyed so the reaction is slower."
+    },
+    {
+      "skill": "essay-feedback-coach",
+      "input": "Feedback on my draft please, do not rewrite it. Question: To what extent was the Treaty of Versailles responsible for the outbreak of the Second World War? Rubric: argument and judgement (40%), use of evidence (30%), structure (20%), written accuracy (10%). 1,500 words, second-year undergraduate, first draft. My draft opens by describing the terms of the treaty for three paragraphs, then covers the Depression, then appeasement, and concludes that many factors were responsible. [draft pasted]"
+    },
+    {
+      "skill": "template-to-skill",
+      "input": "Turn our weekly stakeholder update into a skill. Template sections: Headline, Decisions needed, Progress, Risks, Next week. I have pasted two updates the team thinks are good and one that got complaints. In the good ones the headline is always one sentence with a status word, Decisions needed has at most two items each with a named decider and a date, and Progress is never more than five bullets. The bad one lists twelve activities and no decision. We never name individual customers in these. [three updates pasted, customer names removed]"
+    },
+    {
+      "skill": "customer-kickoff-plan",
+      "input": "Plan the kickoff. We sold a 12-week implementation of our scheduling software to a 300-bed hospital group. Contract: go-live for two wards by week 8, all wards by week 12, integration with their staff records system. Signed by their COO; our contact since then is the nursing operations manager. Sales notes say the COO wants to cut agency staff spend, and that we said we could import historical rotas, which is not in the contract. Their IT security review has not started. Kickoff is next Tuesday, 60 minutes."
+    },
+    {
+      "skill": "subtitle-caption",
+      "input": "Write English captions for this 40 second clip and keep them readable. Speaker talks fast. Transcript with rough times: 0:00 So the thing nobody tells you about sourdough is that the starter is almost never the problem. 0:06 It is the proofing. You are under-proofing because you are following the clock instead of the dough. 0:14 Poke it. If it springs back slowly and leaves a small dent, it is ready. 0:21 If it springs back at once, give it another thirty minutes. Output as SRT."
+    },
+    {
+      "skill": "ai-context-primer",
+      "input": "I am about to ask an assistant to draft a migration plan for moving our customer support tickets from an old helpdesk to a new one. Build the context it needs. What I know: 140,000 tickets over six years, 22 agents, we must keep attachments, the old tool's export is CSV only, go-live must avoid month end, and our support lead worries about losing macros. I have not decided who signs off."
+    },
+    {
+      "skill": "build-my-memory-file",
+      "input": "Interview me and build my memory file. I am a product manager at a logistics software company. I tend to over-commit on dates, I prefer written decisions over meetings, and I have been burned twice by starting a build before the data model was agreed. I do not want anything about my salary or my colleagues' names stored."
+    },
+    {
+      "skill": "programmatic-seo",
+      "input": "Plan programmatic SEO for a site that lists co-working spaces. Data I have per space: city, neighbourhood, price per day, opening hours, amenities, and number of desks, for about 2,400 spaces in 90 cities. I want pages like co-working spaces in [city] and co-working with [amenity] in [city]. I have no keyword volumes yet. I am worried about thin pages."
+    },
+    {
+      "skill": "schema-markup",
+      "input": "Write structured data for this page: a recipe for lemon drizzle cake on my baking blog. Prep 20 minutes, bake 45 minutes, serves 10. Ingredients and six method steps are on the page. There is one photo. I have 14 reader ratings averaging 4.6 shown on the page. Author is me, Hannah Okafor. I do not have nutrition information."
+    },
+    {
+      "skill": "seo-content-brief",
+      "input": "Write a content brief for the keyword how to write a product requirements document. Site: a blog for a product management tool, audience is new product managers. From my keyword tool: volume 2,900 a month, difficulty 41. The pages ranking now are long templates from two competitors and a university guide. Our angle: most PRDs fail because the problem section is weak. I want the writer to include our free template."
+    },
+    {
+      "skill": "investing-policy-statement",
+      "input": "Help me write my investing policy statement. I am 34, investing for retirement in about 30 years and for a house deposit in 5. I can put away 600 a month. I panicked and sold in 2020 and regretted it. I want rules that stop me doing that again. I hold a global index fund and some cash. I do not want to pick individual shares."
+    },
+    {
+      "skill": "stock-snapshot",
+      "input": "Give me a snapshot for a listed company with ticker ABC on the main US exchange. I want the last price, the day's range and the 52-week range, and I need to know how fresh the numbers are. If you cannot fetch live data in this session, tell me exactly what you could not get instead of filling it in."
+    },
+    {
+      "skill": "learning-outcome-spec",
+      "input": "Write learning outcomes for a beginner unit in a language app: ordering food and drink in Spanish. Learners are adults with no prior Spanish, using a phone, about five minutes a day for a week. Today we judge success by whether they finish the unit. I want outcomes product, content and data can all use."
+    },
+    {
+      "skill": "placement-test-design",
+      "input": "Design a placement test for our coding course. Four entry points: never coded, knows variables and loops, can write functions, can build a small program. Today every new learner answers 30 multiple-choice questions and we think a lot of people leave partway through, though I do not have the numbers to hand. Phones and laptops, no audio."
+    },
+    {
+      "skill": "lesson-difficulty-calibration",
+      "input": "Lesson 4 of our fractions course has 10 items. First-attempt accuracy by item: 91, 88, 90, 86, 84, 41, 79, 83, 80, 85 percent. Retry accuracy on item 6 is 48 percent. 22 percent of learners who reach item 6 leave the lesson there. Item 6 is the first one that asks them to add fractions with different denominators; items 1 to 5 use the same denominator. Sample is about 1,900 learners."
+    },
+    {
+      "skill": "spaced-review-schedule-spec",
+      "input": "Spec a review scheduler for a vocabulary app. Exercises: pick the translation from four options, type the translation, and listen and type. Learners do about one session a day of three to five minutes, but a third of them disappear for a week or more and come back. We log correct or not, time taken and exercise type. Engineering wants something they can build this quarter and tune later."
+    },
+    {
+      "skill": "ethical-notification-strategy",
+      "input": "Review our reminders for a meditation app. Current pushes: 8pm daily 'Your streak is about to die', day 3 after last use 'We miss you. Your progress is fading', and day 7 'Last chance to save your 30-day streak'. A streak breaks after one missed day. Users set a daily goal at signup. Opt-outs have been rising but I do not have exact figures. Some users are under 18."
+    },
+    {
+      "skill": "long-running-task-plan",
+      "input": "Plan an overnight agent task: migrate our test suite from one test framework to another across about 140 test files in a monorepo. The agent can read and write the repo on a branch and run tests. It must not push to main, change production config or touch the CI secrets. I will be asleep; I can answer questions in the morning. Budget is roughly eight hours."
+    },
+    {
+      "skill": "agent-output-review",
+      "input": "Review this subagent report before I merge. Task I gave it: rename the function getUser to fetchUser everywhere in the repo and keep all tests passing. Its report: 'Renamed in 14 files. All tests pass. No other references remain.' I have the diff and can run commands. The repo also has a docs folder and a second package that imports from this one."
+    },
+    {
+      "skill": "voice-note-to-document",
+      "input": "Turn this dictation into an email to my team. Transcript: ok so um the launch I think we should move it not this Tuesday sorry Wednesday the following one so that's the the nineteenth I think and the reason is legal still hasn't signed off on the the terms page and also Priya or was it Pria is out till Monday um we can't ship without her on call. Budget stays the same forty no fourteen thousand. I haven't decided whether we tell the customer yet."
+    },
+    {
+      "skill": "speaking-practice-coach",
+      "input": "Practise speaking with me. I am learning Italian for a two-week holiday in the spring, roughly beginner: I know greetings, numbers and some food words. English is my first language. I would like to role-play checking into a small hotel. Correct me at the end, not as we go. Text is fine, about ten minutes."
+    },
+    {
+      "skill": "global-talent-evidence-map",
+      "input": "Map my evidence. I am aiming for the UK Global Talent route in digital technology, promise level, about four years in product roles. I have pasted the current official criteria below. Evidence: I created an open-source library with about 1,600 stars, 26 merged pull requests from outside contributors and a paying sponsor; it is published on npm with around 11,000 downloads a month; two demo videos; a release history. Much of the code was written with AI assistance and I made the product decisions. No conference talks yet, no press, no named case studies. Possible recommenders: a former manager, a sponsor contact, and a contributor I have never met in person. [criteria pasted]"
     }
   ]
 }

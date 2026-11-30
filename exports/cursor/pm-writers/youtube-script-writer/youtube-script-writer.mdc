@@ -123,5 +123,5 @@ Install only this skill: `npx pm-claude-skills add --skills youtube-script-write
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/youtube-script-writer.html
 
-<!-- pm-claude-skills v84.1.0 | skill: youtube-script-writer | source: skills/youtube-script-writer/SKILL.md | sha256: 559ba128173a7097944815e3e8208dd2361f9b3ffeaacee43fa719260cf52dd1 | licence: MIT
+<!-- pm-claude-skills v84.2.0 | skill: youtube-script-writer | source: skills/youtube-script-writer/SKILL.md | sha256: 559ba128173a7097944815e3e8208dd2361f9b3ffeaacee43fa719260cf52dd1 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

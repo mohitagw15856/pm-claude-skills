@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 173,
-  "skills": 1377,
+  "bundles": 174,
+  "skills": 1392,
   "items": [
     {
       "bundle": "pm-2027",
@@ -2313,6 +2313,10 @@
           "description": "Build a customer health scorecard for a specific account."
         },
         {
+          "name": "customer-kickoff-plan",
+          "description": "Plan the start of work with a new customer: the kickoff meeting agenda, who does what on both sides, what success means and by when, the first two weeks day by day, and the risks to raise before they bite."
+        },
+        {
           "name": "customer-success-plan",
           "description": "Build a joint customer success plan for a specific account."
         },
@@ -3518,6 +3522,10 @@
         {
           "name": "user-research-synthesis",
           "description": "Analyze and synthesize user research findings into structured, actionable insights."
+        },
+        {
+          "name": "voice-note-to-document",
+          "description": "Turn a spoken ramble, a dictated note or a voice memo transcript into a clean written document, keeping what was meant and marking what was unclear."
         },
         {
           "name": "which-skill",
@@ -4880,6 +4888,37 @@
       ]
     },
     {
+      "bundle": "pm-learning-product",
+      "description": "For people who build learning products: learning outcome specs, placement test design, lesson difficulty calibration, a spaced review scheduler spec and a notification strategy that helps without guilt",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-learning-product@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-learning-product"
+      },
+      "skills": [
+        {
+          "name": "ethical-notification-strategy",
+          "description": "Design a notification and reminder strategy that helps people keep a habit they chose, without guilt, false urgency or pressure they did not ask for."
+        },
+        {
+          "name": "learning-outcome-spec",
+          "description": "Write the learning outcomes for a lesson, unit or product feature as things a learner can observably do, each with the evidence that would show it and the way it will be assessed."
+        },
+        {
+          "name": "lesson-difficulty-calibration",
+          "description": "Diagnose whether a lesson, level or exercise set is too hard, too easy or uneven, from the performance data supplied, and propose specific changes."
+        },
+        {
+          "name": "placement-test-design",
+          "description": "Design a short placement test that puts a new learner at the right starting level without boring the advanced or discouraging the beginner."
+        },
+        {
+          "name": "spaced-review-schedule-spec",
+          "description": "Specify how a learning product decides what a learner should review and when: what counts as an item, what signals update its strength, how the next review is timed, and how the daily session is assembled."
+        }
+      ]
+    },
+    {
       "bundle": "pm-legal",
       "description": "Legal skills: Contract Review, NDA Analyser, Legal Brief, Compliance Checklist, Privacy Policy Drafter, Demand Letter, Clause Explainer. Flag risks in contracts and NDAs, draft legal memos in IRAC format, generate GDPR/SOC 2/FCA compliance checklists, draft plain-language privacy policies and demand letters, and decode any contract clause. Not a substitute for qualified legal advice.",
       "category": "productivity",
@@ -5275,6 +5314,10 @@
       },
       "skills": [
         {
+          "name": "agent-output-review",
+          "description": "Review work that another AI agent produced, the way a careful supervisor would: check it against the task, verify its claims instead of trusting its summary, and decide whether to accept, send back or escalate."
+        },
+        {
           "name": "brainstorming",
           "description": "Run a real brainstorm — divergent generation without judgment, then convergent selection with explicit criteria — instead of listing ten obvious ideas and calling it creativity."
         },
@@ -5297,6 +5340,10 @@
         {
           "name": "interview-me",
           "description": "Elicit the real requirements by interviewing the requester BEFORE building or writing anything — one question at a time, until the brief is buildable."
+        },
+        {
+          "name": "long-running-task-plan",
+          "description": "Plan a task that an AI agent will work on for hours or across several sessions: the goal as a checkable end state, milestones, what to write down at each checkpoint, when to stop and ask, and what the agent may and may not do unattended."
         },
         {
           "name": "receipts-audit",
@@ -5824,6 +5871,10 @@
         {
           "name": "gift-finder",
           "description": "Find a genuinely good gift for a specific person and occasion within a budget — thoughtful and non-obvious, not a generic 'top 10 gifts' list."
+        },
+        {
+          "name": "global-talent-evidence-map",
+          "description": "Map a person's achievements to the criteria of a talent-based visa endorsement, such as the UK Global Talent route for digital technology, and show where the evidence is strong, weak or missing."
         },
         {
           "name": "immigration-document-checklist",
@@ -6827,6 +6878,10 @@
       },
       "skills": [
         {
+          "name": "essay-feedback-coach",
+          "description": "Give a student feedback on an essay draft against their own rubric or assignment brief, without rewriting it: what the argument is, where it holds, where it breaks, and the three changes that would improve it most."
+        },
+        {
           "name": "exam-prep-planner",
           "description": "Build a realistic exam-prep schedule with spaced repetition and retrieval practice — the plan that survives contact with an actual week."
         },
@@ -6839,6 +6894,10 @@
           "description": "Write a financial-aid appeal or scholarship request letter that aid offices act on — factual, documented, and specific about the ask."
         },
         {
+          "name": "flashcard-deck-builder",
+          "description": "Turn notes, a chapter or a syllabus into flashcards built for spaced repetition: one fact per card, questions that force recall, and a file ready to import into Anki or a similar app."
+        },
+        {
           "name": "language-learning-plan",
           "description": "Build a realistic plan to learn a language for your actual goal — travel, conversation, work, or fluency — focused on what moves the needle instead of endless app streaks."
         },
@@ -6847,12 +6906,20 @@
           "description": "Structure a literature review that argues, not lists — thematic synthesis from your sources with the debate mapped and the gap identified."
         },
         {
+          "name": "past-paper-marker",
+          "description": "Mark a student's answer against the mark scheme they supply, point by point, and show exactly where marks were earned and lost and what a full-mark answer would have added."
+        },
+        {
           "name": "personal-statement",
           "description": "Write a personal statement for a university, grad-school, or job application that's specific, coherent, and unmistakably you — showing fit and motivation, not a résumé in prose."
         },
         {
           "name": "scholarship-essay",
           "description": "Write a scholarship essay that stands out — a genuine, specific story that answers the prompt and shows why you deserve the award, without clichés."
+        },
+        {
+          "name": "speaking-practice-coach",
+          "description": "Run a spoken practice session in a language the learner is studying: a realistic scenario at their level, corrections that do not break the flow, and a short review of what to work on."
         },
         {
           "name": "statement-coach",
@@ -7024,6 +7091,10 @@
         {
           "name": "team-context-interview",
           "description": "Interview a team lead to build the shared context file that makes an AI assistant useful for the whole team: the product, customers, terminology, standards, templates and what the assistant must never do."
+        },
+        {
+          "name": "template-to-skill",
+          "description": "Turn a company's existing document template, with one or two good filled-in examples, into a skill that produces documents the way that company writes them."
         }
       ]
     },

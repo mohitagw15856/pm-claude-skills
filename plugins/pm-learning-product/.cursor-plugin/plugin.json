@@ -1,0 +1,21 @@
+{
+  "name": "pm-learning-product",
+  "displayName": "PM Skills: Learning Product",
+  "version": "1.0.0",
+  "description": "For people who build learning products: learning outcome specs, placement test design, lesson difficulty calibration, a spaced review scheduler spec and a notification strategy that helps without guilt",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "education",
+    "edtech",
+    "retention"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

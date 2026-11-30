@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1411 skills exported. Copy a `.md rule` into the tool to use it.
+1426 skills exported. Copy a `.md rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -34,6 +34,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Agent Kill Switch Plan | `pm-duet` | `pm-duet/agent-kill-switch-plan/agent-kill-switch-plan.md` |
 | Agent Negotiation Brief | `pm-agentnative` | `pm-agentnative/agent-negotiation-brief/agent-negotiation-brief.md` |
 | Agent Observability Spec | `pm-agentops` | `pm-agentops/agent-observability-spec/agent-observability-spec.md` |
+| Agent Output Review | `pm-method` | `pm-method/agent-output-review/agent-output-review.md` |
 | Agent Project File | `pm-agentnative` | `pm-agentnative/agent-project-file/agent-project-file.md` |
 | Agent Readiness Audit | `pm-agentnative` | `pm-agentnative/agent-readiness-audit/agent-readiness-audit.md` |
 | Agent Severance | `pm-2027` | `pm-2027/agent-severance/agent-severance.md` |
@@ -350,6 +351,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Customer Advisory Board | `pm-pmm` | `pm-pmm/customer-advisory-board/customer-advisory-board.md` |
 | Customer Incident Update | `pm-crisis` | `pm-crisis/customer-incident-update/customer-incident-update.md` |
 | Customer Journey Map | `pm-discovery` | `pm-discovery/customer-journey-map/customer-journey-map.md` |
+| Customer Kickoff Plan | `pm-cs` | `pm-cs/customer-kickoff-plan/customer-kickoff-plan.md` |
 | Customer Outage Notice | `pm-crisis` | `pm-crisis/customer-outage-notice/customer-outage-notice.md` |
 | Customer Success Plan | `pm-cs` | `pm-cs/customer-success-plan/customer-success-plan.md` |
 | CV Word Export | `pm-cv` | `pm-cv/cv-docx-export/cv-docx-export.md` |
@@ -494,8 +496,10 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Escalation Email | `pm-cowork` | `pm-cowork/escalation-email/escalation-email.md` |
 | Escalation Tree | `pm-support` | `pm-support/escalation-tree/escalation-tree.md` |
 | ESG Disclosure Draft | `pm-climate` | `pm-climate/esg-disclosure-draft/esg-disclosure-draft.md` |
+| Essay Feedback Coach | `pm-students` | `pm-students/essay-feedback-coach/essay-feedback-coach.md` |
 | Estate Planning Kit | `pm-money` | `pm-money/estate-planning-kit/estate-planning-kit.md` |
 | Estate Settlement Organizer | `pm-estate` | `pm-estate/estate-settlement-organizer/estate-settlement-organizer.md` |
+| Ethical Notification Strategy | `pm-learning-product` | `pm-learning-product/ethical-notification-strategy/ethical-notification-strategy.md` |
 | Eulogy & Obituary Writer | `pm-grief` | `pm-grief/eulogy-and-obituary-writer/eulogy-and-obituary-writer.md` |
 | Eulogy Writer | `pm-lifeadmin` | `pm-lifeadmin/eulogy-writer/eulogy-writer.md` |
 | Euthanasia Conversation | `pm-veterinary` | `pm-veterinary/euthanasia-conversation/euthanasia-conversation.md` |
@@ -580,6 +584,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | First Maintainer Month | `pm-maintainer` | `pm-maintainer/first-maintainer-month/first-maintainer-month.md` |
 | Five Minds | `pm-thinking` | `pm-thinking/five-minds/five-minds.md` |
 | Flare Day Planner | `pm-invisible-illness` | `pm-invisible-illness/flare-day-planner/flare-day-planner.md` |
+| Flashcard Deck Builder | `pm-students` | `pm-students/flashcard-deck-builder/flashcard-deck-builder.md` |
 | Fleet Compliance Audit Preparation | `pm-fleet` | `pm-fleet/fleet-compliance-audit-prep/fleet-compliance-audit-prep.md` |
 | Fleet Maintenance Programme | `pm-fleet` | `pm-fleet/fleet-maintenance-programme/fleet-maintenance-programme.md` |
 | Flight-Delay Compensation | `pm-lifeadmin` | `pm-lifeadmin/flight-delay-compensation/flight-delay-compensation.md` |
@@ -620,6 +625,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | GitHub Repo Vitals | `pm-live` | `pm-live/github-repo-vitals/github-repo-vitals.md` |
 | Give Hard Feedback Kindly | `other` | `other/give-hard-feedback-kindly/give-hard-feedback-kindly.md` |
 | Giving Feedback | `pm-comms` | `pm-comms/giving-feedback/giving-feedback.md` |
+| Global Talent Evidence Map | `pm-personal` | `pm-personal/global-talent-evidence-map/global-talent-evidence-map.md` |
 | Glossary Builder | `pm-localization` | `pm-localization/glossary-builder/glossary-builder.md` |
 | Go-Bag Builder | `pm-emergency` | `pm-emergency/go-bag-builder/go-bag-builder.md` |
 | Go-To-Market | `pm-gtm` | `pm-gtm/go-to-market/go-to-market.md` |
@@ -768,11 +774,13 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Layoff: First 72 Hours | `pm-career` | `pm-career/layoff-first-72-hours/layoff-first-72-hours.md` |
 | Learn-Anything Roadmap | `pm-learning` | `pm-learning/learn-anything-roadmap/learn-anything-roadmap.md` |
 | Learn From a Project | `pm-learning` | `pm-learning/learn-from-a-project/learn-from-a-project.md` |
+| Learning Outcome Spec | `pm-learning-product` | `pm-learning-product/learning-outcome-spec/learning-outcome-spec.md` |
 | Lease Decoder | `pm-decoders` | `pm-decoders/lease-decoder/lease-decoder.md` |
 | Legacy Letter | `other` | `other/legacy-letter/legacy-letter.md` |
 | Legal Brief | `pm-legal` | `pm-legal/legal-brief/legal-brief.md` |
 | Lemon Law Check | `pm-legal` | `pm-legal/lemon-law-check/lemon-law-check.md` |
 | Lending Risk Brief | `pm-banking` | `pm-banking/lending-risk-brief/lending-risk-brief.md` |
+| Lesson Difficulty Calibration | `pm-learning-product` | `pm-learning-product/lesson-difficulty-calibration/lesson-difficulty-calibration.md` |
 | Lesson Plan | `pm-education` | `pm-education/lesson-plan/lesson-plan.md` |
 | Lesson Plan Builder | `pm-teaching` | `pm-teaching/lesson-plan-builder/lesson-plan-builder.md` |
 | Licence and Notice Auditor | `pm-oss-launch` | `pm-oss-launch/licence-notice-auditor/licence-notice-auditor.md` |
@@ -792,6 +800,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Localization Brief | `pm-localization` | `pm-localization/localization-brief/localization-brief.md` |
 | Logistics Incident Report | `pm-supplychain` | `pm-supplychain/logistics-incident-report/logistics-incident-report.md` |
 | Long-Distance Relationship Plan | `pm-family` | `pm-family/long-distance-relationship-plan/long-distance-relationship-plan.md` |
+| Long-Running Task Plan | `pm-method` | `pm-method/long-running-task-plan/long-running-task-plan.md` |
 | Long-Term Care Options | `pm-caregiving` | `pm-caregiving/long-term-care-options/long-term-care-options.md` |
 | Lost Documents Replacement | `pm-emergency` | `pm-emergency/lost-documents-replacement/lost-documents-replacement.md` |
 | Love-Letter Helper | `pm-family` | `pm-family/love-letter-helper/love-letter-helper.md` |
@@ -916,6 +925,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Partnership Proposal | `pm-sales` | `pm-sales/partnership-proposal/partnership-proposal.md` |
 | Passive-Income Reality Check | `pm-wealth` | `pm-wealth/passive-income-reality-check/passive-income-reality-check.md` |
 | Password & 2FA Setup | `pm-digital-safety` | `pm-digital-safety/password-and-2fa-setup/password-and-2fa-setup.md` |
+| Past Paper Marker | `pm-students` | `pm-students/past-paper-marker/past-paper-marker.md` |
 | Patient Communication | `pm-research` | `pm-research/patient-communication/patient-communication.md` |
 | Patient Education Explainer | `pm-physio` | `pm-physio/patient-education-explainer/patient-education-explainer.md` |
 | Pay Stub Decoder | `pm-decoders` | `pm-decoders/pay-stub-decoder/pay-stub-decoder.md` |
@@ -945,6 +955,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Pitch Vs Teach | `pm-cowork` | `pm-cowork/pitch-vs-teach/pitch-vs-teach.md` |
 | Pivot Analysis Planner | `pm-cowork` | `pm-cowork/pivot-analysis-planner/pivot-analysis-planner.md` |
 | Pixel GIF Maker | `other` | `other/pixel-gif-maker/pixel-gif-maker.md` |
+| Placement Test Design | `pm-learning-product` | `pm-learning-product/placement-test-design/placement-test-design.md` |
 | Plain Language Rewrite | `pm-cowork` | `pm-cowork/plain-language-rewrite/plain-language-rewrite.md` |
 | Plan My Day | `pm-rituals` | `pm-rituals/plan-my-day/plan-my-day.md` |
 | Planning Application Statement | `pm-architecture` | `pm-architecture/planning-application-statement/planning-application-statement.md` |
@@ -1197,7 +1208,9 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Sourcing Strategy | `pm-recruiting` | `pm-recruiting/sourcing-strategy/sourcing-strategy.md` |
 | Sourdough Troubleshooter | `pm-hobbies` | `pm-hobbies/sourdough-troubleshooter/sourdough-troubleshooter.md` |
 | Spaced-Repetition Setup | `pm-learning` | `pm-learning/spaced-repetition-setup/spaced-repetition-setup.md` |
+| Spaced Review Schedule Spec | `pm-learning-product` | `pm-learning-product/spaced-review-schedule-spec/spaced-review-schedule-spec.md` |
 | Speak At The Council | `pm-committee` | `pm-committee/speak-at-the-council/speak-at-the-council.md` |
+| Speaking Practice Coach | `pm-students` | `pm-students/speaking-practice-coach/speaking-practice-coach.md` |
 | Sponsor Read Script | `pm-video` | `pm-video/sponsor-read-script/sponsor-read-script.md` |
 | Spoon Planner | `pm-invisible-illness` | `pm-invisible-illness/spoon-planner/spoon-planner.md` |
 | Sports Parent Comms | `pm-sports-coaching` | `pm-sports-coaching/sports-parent-comms/sports-parent-comms.md` |
@@ -1279,6 +1292,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Technical SEO Audit | `pm-seo` | `pm-seo/technical-seo-audit/technical-seo-audit.md` |
 | Technical Spec Template | `pm-delivery` | `pm-delivery/technical-spec-template/technical-spec-template.md` |
 | Template Designer | `pm-cowork` | `pm-cowork/template-designer/template-designer.md` |
+| Template to Skill | `pm-team-setup` | `pm-team-setup/template-to-skill/template-to-skill.md` |
 | Tenant Rights Explainer | `pm-legal` | `pm-legal/tenant-rights-explainer/tenant-rights-explainer.md` |
 | Tenant Screening Guide | `pm-realestate` | `pm-realestate/tenant-screening-guide/tenant-screening-guide.md` |
 | Test Case Writer | `pm-qa` | `pm-qa/test-case-writer/test-case-writer.md` |
@@ -1375,6 +1389,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Viral Content Framework | `pm-social` | `pm-social/viral-content-framework/viral-content-framework.md` |
 | Viva Prep Pack | `pm-phd` | `pm-phd/viva-prep-pack/viva-prep-pack.md` |
 | Voice Agent Design | `pm-agentnative` | `pm-agentnative/voice-agent-design/voice-agent-design.md` |
+| Voice Note to Document | `pm-essentials` | `pm-essentials/voice-note-to-document/voice-note-to-document.md` |
 | Voice of Customer Program | `pm-pmm` | `pm-pmm/voice-of-customer-program/voice-of-customer-program.md` |
 | Volunteer Treasurer Basics | `pm-committee` | `pm-committee/volunteer-treasurer-basics/volunteer-treasurer-basics.md` |
 | Voting Navigator | `pm-civic` | `pm-civic/voting-navigator/voting-navigator.md` |

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Uplift ledger: does a skill still help? | PM Skills</title>
+<meta name="description" content="Measured comparisons of the same tasks with and without a skill, each pinned to the exact text of the skill and the model it was run on. Submitted by contributors from their own runs." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/uplift.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .up-wrap { max-width: 980px; margin: 0 auto; padding: 16px 22px 70px; }
+  .up-wrap h1 { font-size: 28px; margin-bottom: 6px; }
+  .up-wrap h2 { font-size: 19px; margin: 28px 0 8px; }
+  .lead, .muted { color: var(--muted); line-height: 1.6; }
+  .up-wrap table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  .up-wrap th, .up-wrap td { text-align: left; vertical-align: top; padding: 9px 10px; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
+  .up-wrap th { color: var(--muted); font-size: 13px; font-weight: 600; }
+  .up-wrap li { line-height: 1.6; margin: 4px 0; }
+  .up-wrap pre { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px; overflow-x: auto; }
+  .scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="up-wrap">
+  <h1>Uplift ledger</h1>
+  <p class="lead">Models keep getting better, so a skill has to keep earning its place. Each row here is one measured comparison: the same tasks run with a skill and without it, on one model. Every row is pinned to the exact text of the skill it measured, and is marked stale once that skill is edited.</p>
+
+  <h2 id="h-rows">Measurements</h2>
+  <p class="muted" id="status" role="status">Loading…</p>
+  <div class="scroll">
+    <table aria-labelledby="h-rows" id="table" hidden>
+      <thead><tr><th scope="col">Skill</th><th scope="col">Model</th><th scope="col">Date</th><th scope="col">Tasks × runs</th><th scope="col">Blind judge</th><th scope="col">Output length change</th><th scope="col">Skill text cost</th><th scope="col">Status</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <h2>How to read a row</h2>
+  <ul>
+    <li><strong>Blind judge.</strong> How often the with-skill output was preferred when a judge compared the two without knowing which was which. This is the column that speaks to quality.</li>
+    <li><strong>Output length change.</strong> The median change in output length with the skill. Longer is not better; it is shown so the cost is visible.</li>
+    <li><strong>Skill text cost.</strong> The extra input the skill adds to each request, in tokens.</li>
+    <li><strong>Stale.</strong> The skill has changed since it was measured, so the row describes an older version.</li>
+    <li><strong>Limits.</strong> One model, a handful of tasks. A row supports a claim about those tasks on that model and no further.</li>
+  </ul>
+
+  <h2>Add a measurement</h2>
+  <p>This project does not spend credit running these. You can, on your own key, in two commands:</p>
+  <pre><code>npx pm-claude-skills prove --skill skills/meeting-notes --tasks tasks.txt --runs 2 --judge
+node scripts/uplift-ledger.mjs add prove-receipt.json --by your-github-handle</code></pre>
+  <p>The first prints how many calls it will make and asks before spending. The second adds the receipt to <code>data/uplift-ledger.json</code>; open a pull request with that file.</p>
+</main>
+<script src="nav.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  function td(text) { var c = document.createElement('td'); c.textContent = text; return c; }
+  var signed = function (n) { return (n > 0 ? '+' : '') + n + '%'; };
+  fetch('uplift.json').then(function (r) { if (!r.ok) throw new Error('missing'); return r.json(); }).then(function (d) {
+    var entries = Array.isArray(d.entries) ? d.entries : [];
+    var status = document.getElementById('status');
+    if (!entries.length) { status.textContent = 'No measurements have been submitted yet. The steps to add the first one are below.'; return; }
+    status.textContent = entries.length + ' measurement' + (entries.length === 1 ? '' : 's') + ' across ' + Number(d.skills || 0) + ' skill' + (d.skills === 1 ? '' : 's') + '.';
+    var rows = document.getElementById('rows');
+    entries.forEach(function (e) {
+      var tr = document.createElement('tr');
+      tr.appendChild(td(String(e.skill)));
+      tr.appendChild(td(String(e.model)));
+      tr.appendChild(td(String(e.date)));
+      tr.appendChild(td(Number(e.tasks) + ' × ' + Number(e.runs)));
+      tr.appendChild(td(e.judge ? 'skill preferred ' + Number(e.judge.wins) + ', not preferred ' + Number(e.judge.losses) + ', tied ' + Number(e.judge.ties) : 'not judged'));
+      tr.appendChild(td(typeof e.output_delta_pct === 'number' ? signed(e.output_delta_pct) : ''));
+      tr.appendChild(td(typeof e.skill_input_overhead_tokens === 'number' ? e.skill_input_overhead_tokens + ' tokens' : ''));
+      tr.appendChild(td(e.current ? 'current' : 'stale'));
+      rows.appendChild(tr);
+    });
+    document.getElementById('table').hidden = false;
+  }).catch(function () { document.getElementById('status').textContent = 'The ledger could not be loaded.'; });
+})();
+</script>
+</body>
+</html>

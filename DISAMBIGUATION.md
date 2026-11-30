@@ -1,7 +1,7 @@
 # 🧭 Disambiguation — you want *this* one, not that one
 
 > **Generated — do not edit.** Run `node scripts/build-disambiguation.mjs`.
-> 1399 live skills across 173 bundles, plus 12 retired names that still resolve.
+> 1414 live skills across 174 bundles, plus 12 retired names that still resolve.
 
 At this size the hard part is not finding *a* skill — it is telling two similar ones apart, and
 knowing whether the thing you are about to write already exists under a different noun.
@@ -19,6 +19,7 @@ choosing between them.
 | These two get confused | | | How to choose |
 |---|---|---|---|
 | Acquirer Red Team / Red-Team My Plan | `acquirer-red-team` | `red-team-my-plan` | Modelling how an acquirer will attack your numbers in diligence vs general plan stress-testing. |
+| Agent Design Review / Agent Output Review | `agent-design-review` | `agent-output-review` | Reviewing how an agent is designed (tools, permissions, autonomy) before it runs, vs checking the work one agent actually produced after it ran. |
 | Agent Design Review / Design Doc Review | `agent-design-review` | `design-doc-review` | Reviewing the design of an AI agent (tools, permissions, autonomy) vs reviewing any engineering design document or RFC. |
 | Agent Incident Postmortem / Incident Postmortem | `agent-incident-postmortem` | `incident-postmortem` | Agent incidents have failure modes (runaway tool use, shipped hallucinations) that a general postmortem does not prompt for. |
 | Agent Observability Spec / Agent Spec | `agent-observability-spec` | `agent-spec` | Specifying an agent's behaviour before building vs specifying its tracing and alerting in production. |
@@ -127,7 +128,7 @@ assuming the skill you want is missing.
 - `the-worry-decompiler` · pm-focus — Turn an anxious spiral into a concrete list — separate the specific worries from the vague dread, sort what you can act on from what you can't, and get one action.
 - `the-year-of-firsts` · pm-grief — Get through the first year after losing someone — the birthdays, holidays, and ordinary triggers that ambush you — with a gentle plan for the hard days instead of being blindsided.
 
-**`agent-*`** (12)
+**`agent-*`** (13)
 
 - `agent-design-review` · pm-ai — Review an LLM agent design and find where it will be unreliable, expensive, or unsafe.
 - `agent-era-pricing` · pm-agentnative — Redesign seat-based pricing for the agent era — when one human runs ten agents, per-seat models collapse.
@@ -136,6 +137,7 @@ assuming the skill you want is missing.
 - `agent-kill-switch-plan` · pm-duet — Prepare, before you need it, the runbook for stopping a proactive agent that is misbehaving: how to pause it in seconds, which connections to revoke in what order, how to check what it did, who to tell, and how to restart safely.
 - `agent-negotiation-brief` · pm-agentnative — Brief an AI agent that will negotiate for you with another party's agent or a person (a refund, a price, a meeting time, a contract term): your goal, your opening, your limits, your walk-away point, what it must never reveal, and when it must come back to you.
 - `agent-observability-spec` · pm-agentops — Specify the tracing, metrics, and alerting for an AI agent or LLM feature in production.
+- `agent-output-review` · pm-method — Review work that another AI agent produced, the way a careful supervisor would: check it against the task, verify its claims instead of trusting its summary, and decide whether to accept, send back or escalate.
 - `agent-project-file` · pm-agentnative — Set up the project file an AI agent keeps for work that runs over days or weeks: the goal, the definition of done, milestones, the current state, decisions made, open questions, and the exact point to resume from after an interruption.
 - `agent-readiness-audit` · pm-agentnative — Audit whether AI agents can actually use your product — docs, APIs, onboarding, errors, and discoverability, evaluated from a non-human user's perspective.
 - `agent-severance` · pm-2027 — Offboard an AI agent the way you'd offboard an employee — inventory what it knew and touched, export then purge its memory, revoke every credential and access grant, and write the handover for its successor (human or agent).
@@ -201,6 +203,15 @@ assuming the skill you want is missing.
 - `product-positioning-doc` · pm-gtm — Write a product positioning document and messaging framework.
 - `product-recall-check` · pm-lifeadmin — Find out whether something you own — a car, appliance, car seat, food item, or gadget — is under a safety recall, and what to do about it.
 
+**`customer-*`** (6)
+
+- `customer-advisory-board` · pm-pmm — Plan and run a customer advisory board (CAB).
+- `customer-incident-update` · pm-crisis — Write the customer-facing incident update during an outage — status-page post or email — that's honest about impact without over-promising.
+- `customer-journey-map` · pm-discovery — Build a customer journey map for a product, service, or experience.
+- `customer-kickoff-plan` · pm-cs — Plan the start of work with a new customer: the kickoff meeting agenda, who does what on both sides, what success means and by when, the first two weeks day by day, and the risks to raise before they bite.
+- `customer-outage-notice` · pm-crisis — Write clear customer-facing outage and service-disruption notifications.
+- `customer-success-plan` · pm-cs — Build a joint customer success plan for a specific account.
+
 **`email-*`** (6)
 
 - `email-agent-preflight` · pm-seatbelt — Run the pre-flight checklist before an agent touches an inbox — the read-vs-send permission line, the injection-in-email-body threat, the send-guard rules, and the blast-radius limits that keep a compromised agent from mailing the company.
@@ -244,14 +255,6 @@ assuming the skill you want is missing.
 - `client-offboarding` · pm-freelance — Wrap up a client project the right way — a clean handoff, a strong final impression, and the moves that turn a finished project into referrals and repeat work.
 - `client-onboarding-kit` · pm-freelance — Build a smooth client-onboarding process that starts projects on the right foot — clear expectations, the info you need, and a professional first impression that prevents problems later.
 - `client-red-flags` · pm-freelance — Spot a bad client before you sign — the warning signs of the projects that turn into unpaid, scope-creeping nightmares, and how to screen, price, or decline them.
-
-**`customer-*`** (5)
-
-- `customer-advisory-board` · pm-pmm — Plan and run a customer advisory board (CAB).
-- `customer-incident-update` · pm-crisis — Write the customer-facing incident update during an outage — status-page post or email — that's honest about impact without over-promising.
-- `customer-journey-map` · pm-discovery — Build a customer journey map for a product, service, or experience.
-- `customer-outage-notice` · pm-crisis — Write clear customer-facing outage and service-disruption notifications.
-- `customer-success-plan` · pm-cs — Build a joint customer success plan for a specific account.
 
 **`deck-*`** (5)
 

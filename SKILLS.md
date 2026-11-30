@@ -1,4 +1,4 @@
-# 🗂️ All 1399 Skills — full catalog
+# 🗂️ All 1414 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -8,7 +8,7 @@
 
 **Jump to:** [🚀 Product](#product) · [📣 Marketing & Growth](#marketing-growth) · [💻 Engineering & AI](#engineering-ai) · [📊 Data & Analytics](#data-analytics) · [🎨 Design & Content](#design-content) · [🤝 Customers & Sales](#customers-sales) · [💰 Finance, Ops & Business](#finance-ops-business) · [⚖️ Legal & Compliance](#legal-compliance) · [🧑 You & Career](#you-career) · [🌍 Industries & Public Sector](#industries-public-sector)
 
-## 🚀 Product (50 skills)
+## 🚀 Product (51 skills)
 
 ### `pm-advanced` — 6 skills · 1 eval-scored
 
@@ -49,7 +49,7 @@
 | **Job Story Mapper** (`job-story-mapper`) | Write Jobs-to-be-Done (JTBD) job stories and map customer jobs across functional, social, and emotional dimensions. | — |
 | **User Interview Synthesis** (`user-interview-synthesis`) | Synthesises user interview transcripts into structured research findings. | — |
 
-### `pm-essentials` — 10 skills · 5 eval-scored
+### `pm-essentials` — 11 skills · 5 eval-scored
 
 | Skill | What it does | Eval |
 |---|---|---|
@@ -62,6 +62,7 @@
 | **Stakeholder Update** (`stakeholder-update`) | Create concise executive stakeholder updates using the BLUF (Bottom Line Up Front) framework. | ✅ 4.8/5 |
 | **Style Fingerprint** (`style-fingerprint`) | Study 3-5 documents the user actually shipped and distil a compact style card — so every skill writes in their voice, not the model's. | ✅ 4.8/5 |
 | **User Research Synthesis** (`user-research-synthesis`) | Analyze and synthesize user research findings into structured, actionable insights. | — |
+| **Voice Note to Document** (`voice-note-to-document`) | Turn a spoken ramble, a dictated note or a voice memo transcript into a clean written document, keeping what was meant and marking what was unclear. | — |
 | **Which Skill Router** (`which-skill`) | Route a fuzzy request to the right skill in this library. | ✅ 4/5 |
 
 ### `pm-planning` — 8 skills · 4 eval-scored
@@ -385,15 +386,16 @@
 | **Thumbnail Creator Skill (via Gemini)** (`thumbnail-creator`) | Generate article or newsletter thumbnail candidates using the Gemini API from inside Claude Code. | — |
 | **YouTube Script Writer** (`youtube-script-writer`) | Write a high-retention YouTube script — explainer, tutorial, video essay, review, or talking head — on the packaging then cold-open then… | — |
 
-## 🤝 Customers & Sales (26 skills)
+## 🤝 Customers & Sales (27 skills)
 
-### `pm-cs` — 7 skills · 2 eval-scored
+### `pm-cs` — 8 skills · 2 eval-scored
 
 | Skill | What it does | Eval |
 |---|---|---|
 | **Churn Analysis** (`churn-analysis`) | Produce a structured churn analysis that separates avoidable from unavoidable churn. | ✅ 4.5/5 |
 | **Customer Escalation Brief** (`cs-escalation-brief`) | Write a structured escalation brief for an at-risk customer account. | — |
 | **Customer Health Scorecard** (`cs-health-scorecard`) | Build a customer health scorecard for a specific account. | ✅ 4.8/5 |
+| **Customer Kickoff Plan** (`customer-kickoff-plan`) | Plan the start of work with a new customer: the kickoff meeting agenda, who does what on both sides, what success means and by when, the first two… | — |
 | **Customer Success Plan** (`customer-success-plan`) | Build a joint customer success plan for a specific account. | — |
 | **QBR Deck** (`qbr-deck`) | Build a Quarterly Business Review (QBR) deck structure and narrative for a customer account. | — |
 | **Renewal Playbook** (`renewal-playbook`) | Build a structured renewal playbook for a customer account. | — |
@@ -606,7 +608,7 @@
 | **Tenant Rights Explainer** (`tenant-rights-explainer`) | Understand your rights as a renter in a specific situation — repairs ignored, a rent increase, an eviction notice, deposit disputes, or entry… | — |
 | **Witness Statement Writer** (`witness-statement-writer`) | Write a clear, factual witness statement or account of an incident — for an insurance claim, small claims, a workplace matter, or the police —… | — |
 
-## 🧑 You & Career (83 skills)
+## 🧑 You & Career (84 skills)
 
 ### `pm-career` — 15 skills
 
@@ -710,13 +712,14 @@
 | **Team Health Check** (`team-health-check`) | Runs a structured team health assessment across key dimensions. | — |
 | **Team Offsite Planner** (`team-offsite-planner`) | Plan a team offsite that earns its cost — the purpose split (connection vs decisions vs planning, weighted deliberately), an agenda that… | — |
 
-### `pm-personal` — 11 skills · 1 eval-scored
+### `pm-personal` — 12 skills · 1 eval-scored
 
 | Skill | What it does | Eval |
 |---|---|---|
 | **Cover Letter** (`cover-letter`) | Write a specific, non-generic cover letter that connects your evidence to the role. | — |
 | **Decision Helper** (`decision-helper`) | Help me decide between options with a weighted pros/cons that actually reaches a recommendation — not just two lists. | — |
 | **Gift Finder** (`gift-finder`) | Find a genuinely good gift for a specific person and occasion within a budget — thoughtful and non-obvious, not a generic 'top 10 gifts' list. | — |
+| **Global Talent Evidence Map** (`global-talent-evidence-map`) | Map a person's achievements to the criteria of a talent-based visa endorsement, such as the UK Global Talent route for digital technology, and… | — |
 | **Immigration Document Checklist** (`immigration-document-checklist`) | Organise the document pile for a visa, work-permit, or residency application — what to gather, in what order, and the common rejection triggers to… | — |
 | **LinkedIn Profile** (`linkedin-profile`) | Optimise a LinkedIn profile to be found and to convert. | — |
 | **One-Pager** (`one-pager`) | Distil anything — a startup, product, project, or idea — into a single persuasive page. | — |
@@ -726,7 +729,7 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (934 skills)
+## 🌍 Industries & Public Sector (946 skills)
 
 ### `other` — 22 skills · 12 eval-scored
 
@@ -1751,6 +1754,16 @@
 | **Spaced-Repetition Setup** (`spaced-repetition-setup`) | Set up a spaced-repetition system to actually remember what you learn — good cards, the right review rhythm, and the mistakes that make flashcards… | — |
 | **Teach Me in Layers** (`teach-me-in-layers`) | Learn a complex topic in progressive layers — a one-sentence version, then a paragraph, then the real depth — so you build a mental scaffold… | — |
 
+### `pm-learning-product` — 5 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Ethical Notification Strategy** (`ethical-notification-strategy`) | Design a notification and reminder strategy that helps people keep a habit they chose, without guilt, false urgency or pressure they did not ask for. | — |
+| **Learning Outcome Spec** (`learning-outcome-spec`) | Write the learning outcomes for a lesson, unit or product feature as things a learner can observably do, each with the evidence that would show it… | — |
+| **Lesson Difficulty Calibration** (`lesson-difficulty-calibration`) | Diagnose whether a lesson, level or exercise set is too hard, too easy or uneven, from the performance data supplied, and propose specific changes. | — |
+| **Placement Test Design** (`placement-test-design`) | Design a short placement test that puts a new learner at the right starting level without boring the advanced or discouraging the beginner. | — |
+| **Spaced Review Schedule Spec** (`spaced-review-schedule-spec`) | Specify how a learning product decides what a learner should review and when: what counts as an item, what signals update its strength, how the… | — |
+
 ### `pm-live` — 21 skills
 
 | Skill | What it does | Eval |
@@ -1805,16 +1818,18 @@
 | **KSA Labour Contract Decoder** (`ksa-labour-contract-decoder`) | Decode an employment contract under Saudi labour law for an employee: contract term, probation, wages and allowances, hours and overtime, leave… | — |
 | **UAE Gratuity Calculator** (`uae-gratuity-calculator`) | Estimate end-of-service gratuity for a private-sector employee in the United Arab Emirates and check a final settlement: service length, basic… | — |
 
-### `pm-method` — 10 skills · 8 eval-scored
+### `pm-method` — 12 skills · 8 eval-scored
 
 | Skill | What it does | Eval |
 |---|---|---|
+| **Agent Output Review** (`agent-output-review`) | Review work that another AI agent produced, the way a careful supervisor would: check it against the task, verify its claims instead of trusting… | — |
 | **Brainstorming** (`brainstorming`) | Run a real brainstorm — divergent generation without judgment, then convergent selection with explicit criteria — instead of listing ten obvious… | ✅ 5/5 |
 | **Code Simplification** (`code-simplification`) | Simplify code that works — remove speculative abstraction, dead flexibility, and needless indirection while keeping behaviour identical and verified. | ✅ 4/5 |
 | **Decision Forensics** (`decision-forensics`) | Reconstruct the decision actually made in a messy Slack, email, or meeting thread into a proper decision record — commitments named, silent… | — |
 | **Executing Plans** (`executing-plans`) | Execute a written plan with discipline — verify each step before advancing, surface deviations instead of improvising around them, and keep a… | ✅ 5/5 |
 | **Incremental Implementation** (`incremental-implementation`) | Build in small, individually-verified increments that each leave the system working — instead of big-bang changes that fail mysteriously at the end. | ✅ 5/5 |
 | **Interview Me** (`interview-me`) | Elicit the real requirements by interviewing the requester BEFORE building or writing anything — one question at a time, until the brief is buildable. | ✅ 3.3/5 |
+| **Long-Running Task Plan** (`long-running-task-plan`) | Plan a task that an AI agent will work on for hours or across several sessions: the goal as a checkable end state, milestones, what to write down… | — |
 | **Receipts Audit** (`receipts-audit`) | Audit any document against its own sources — every factual claim extracted and graded as evidenced, partially evidenced, unsupported, or… | — |
 | **Subagent Orchestration** (`subagent-orchestration`) | Decompose work across parallel subagents properly — task slicing that avoids collisions, briefs that stand alone, and result integration that… | ✅ 4.8/5 |
 | **Verification Before Completion** (`verification-before-completion`) | Verify work actually meets its brief BEFORE declaring it done — a structured self-review pass that catches the gaps, unmet requirements, and… | ✅ 4.8/5 |
@@ -2100,17 +2115,21 @@
 | **Match Review** (`match-review`) | Review a match or competition for a team coach: what the plan was, what happened in each phase of the game, three things that worked and three to… | — |
 | **Sports Parent Comms** (`sports-parent-comms`) | Write messages from a youth sports coach or team manager to parents: the season welcome, weekly logistics, selection and playing-time… | — |
 
-### `pm-students` — 11 skills
+### `pm-students` — 15 skills
 
 | Skill | What it does | Eval |
 |---|---|---|
+| **Essay Feedback Coach** (`essay-feedback-coach`) | Give a student feedback on an essay draft against their own rubric or assignment brief, without rewriting it: what the argument is, where it… | — |
 | **Exam Prep Planner** (`exam-prep-planner`) | Build a realistic exam-prep schedule with spaced repetition and retrieval practice — the plan that survives contact with an actual week. | — |
 | **Exam Study Plan** (`exam-study-plan`) | Build a backward-planned study schedule for an exam — using proven learning methods, not just re-reading — so you cover what matters and actually… | — |
 | **Financial Aid Appeal** (`financial-aid-appeal`) | Write a financial-aid appeal or scholarship request letter that aid offices act on — factual, documented, and specific about the ask. | — |
+| **Flashcard Deck Builder** (`flashcard-deck-builder`) | Turn notes, a chapter or a syllabus into flashcards built for spaced repetition: one fact per card, questions that force recall, and a file ready… | — |
 | **Language-Learning Plan** (`language-learning-plan`) | Build a realistic plan to learn a language for your actual goal — travel, conversation, work, or fluency — focused on what moves the needle… | — |
 | **Literature Review Builder** (`literature-review-builder`) | Structure a literature review that argues, not lists — thematic synthesis from your sources with the debate mapped and the gap identified. | — |
+| **Past Paper Marker** (`past-paper-marker`) | Mark a student's answer against the mark scheme they supply, point by point, and show exactly where marks were earned and lost and what a… | — |
 | **Personal Statement** (`personal-statement`) | Write a personal statement for a university, grad-school, or job application that's specific, coherent, and unmistakably you — showing fit and… | — |
 | **Scholarship Essay** (`scholarship-essay`) | Write a scholarship essay that stands out — a genuine, specific story that answers the prompt and shows why you deserve the award, without clichés. | — |
+| **Speaking Practice Coach** (`speaking-practice-coach`) | Run a spoken practice session in a language the learner is studying: a realistic scenario at their level, corrections that do not break the flow… | — |
 | **Statement Coach** (`statement-coach`) | Coach a statement of purpose or personal essay to admission strength — structural diagnosis, specific feedback, and revision plans on YOUR draft… | — |
 | **Study Notes Synthesizer** (`study-notes-synthesizer`) | Turn lecture notes, slides, and readings into one exam-ready study guide — synthesis, not summary. | — |
 | **The Thesis Defense** (`the-thesis-defense`) | Simulate your thesis defense before the real one — a committee of examiner archetypes probing YOUR actual thesis, the questions you hoped nobody… | — |
@@ -2146,12 +2165,13 @@
 | **Lesson Plan Builder** (`lesson-plan-builder`) | Build a standards-aligned K-12 lesson plan with clear objectives, a timed activity sequence, checks for understanding, and differentiation. | — |
 | **Parent Conference Prep** (`parent-conference-prep`) | Prepare for a K-12 parent-teacher conference — including the hard ones. | — |
 
-### `pm-team-setup` — 2 skills
+### `pm-team-setup` — 3 skills
 
 | Skill | What it does | Eval |
 |---|---|---|
 | **Team AI Rollout Plan** (`team-ai-rollout-plan`) | Plan how a team adopts shared AI skills over 30 days: what to standardise first, who owns the shared context and skills, how people are onboarded… | — |
 | **Team Context Interview** (`team-context-interview`) | Interview a team lead to build the shared context file that makes an AI assistant useful for the whole team: the product, customers, terminology… | — |
+| **Template to Skill** (`template-to-skill`) | Turn a company's existing document template, with one or two good filled-in examples, into a skill that produces documents the way that company… | — |
 
 ### `pm-thinking` — 25 skills · 1 eval-scored
 
@@ -2294,4 +2314,4 @@
 
 ---
 
-_1399 skills across 173 bundles · 399 eval-scored (29%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1414 skills across 174 bundles · 399 eval-scored (28%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

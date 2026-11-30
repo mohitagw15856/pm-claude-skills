@@ -12,6 +12,42 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://mohitagw15856.github.io/pm-claude-skills';
+// "Last scored" line: which models a skill's eval case was last run on, and when
+// (evals/results.json). It records a past measurement; it is not a claim about newer models.
+const TESTED = (() => {
+  try {
+    const r = JSON.parse(readFileSync(join(root, 'evals', 'results.json'), 'utf8'));
+    const date = String(r.generatedAt || '').slice(0, 10);
+    const by = new Map();
+    for (const x of r.results || []) {
+      if (!x || typeof x.skill !== 'string' || typeof x.model !== 'string' || typeof x.overall !== 'number') continue;
+      if (!by.has(x.skill)) by.set(x.skill, []);
+      by.get(x.skill).push({ model: x.model, overall: x.overall });
+    }
+    return { date: /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : '', by };
+  } catch { return { date: '', by: new Map() }; }
+})();
+const testedBlock = (name) => {
+  const rows = TESTED.by.get(name);
+  if (!rows || !rows.length || !TESTED.date) return '';
+  const parts = rows.map((r) => `${esc(r.model)} (${r.overall.toFixed(2)} of 5)`).join(', ');
+  return `\n  <p class="tested"><small>Last scored ${TESTED.date} on ${parts}. A newer model may behave differently. <a href="../uplift.html">With and without comparisons</a> are in the uplift ledger.</small></p>`;
+};
+
+// Demo videos (web/demos.json): a skill that has one shows it on its own page.
+const DEMOS = (() => {
+  try {
+    const list = JSON.parse(readFileSync(join(root, 'web', 'demos.json'), 'utf8')).videos || [];
+    return new Map(list.filter((v) => v && /^[A-Za-z0-9_-]{11}$/.test(String(v.id)) && typeof v.skill === 'string').map((v) => [v.skill, v]));
+  } catch { return new Map(); }
+})();
+const demoBlock = (name) => {
+  const v = DEMOS.get(name);
+  if (!v) return '';
+  const watch = `https://www.youtube.com/watch?v=${v.id}`;
+  return `\n  <p class="demo"><a href="${watch}" rel="noopener"><img src="https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg" alt="Watch on YouTube: ${esc(v.title || name)}" width="560" loading="lazy" style="max-width:100%;height:auto;border-radius:10px" /></a><br /><a href="${watch}" rel="noopener">Watch the short demo on YouTube</a></p>`;
+};
+
 // A skill's own share image when one has been rendered into web/og/, else the site card.
 // Only some skills have their own image, and pointing at a file that does not exist
 // leaves the link preview blank on every social platform.
@@ -343,7 +379,7 @@ ${existsSync(join(root, 'skills-i18n', 'zh', s.name, 'SKILL.md')) ? `<link rel="
     </div>
   </div>
 
-  <p class="lead">${esc(s.description)}</p>
+  <p class="lead">${esc(s.description)}</p>${demoBlock(s.name)}${testedBlock(s.name)}
   ${s.source && s.source !== 'None' ? `<p class="source">📚 Based on ${esc(s.source).replace(/\*(.+?)\*/g, '<em>$1</em>')}</p>` : ''}
 
   <div class="cta">

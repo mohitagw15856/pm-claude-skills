@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use PM Skills or SkillBench in research or writing, please cite it as below."
-title: "PM Skills: 771 Professional Agent Skills"
+title: "PM Skills: Professional Agent Skills"
 type: software
 authors:
   - family-names: Aggarwal
@@ -8,8 +8,8 @@ authors:
 repository-code: "https://github.com/mohitagw15856/pm-claude-skills"
 url: "https://mohitagw15856.github.io/pm-claude-skills/"
 license: MIT
-version: 62.1.0
-date-released: 2026-07-25
+version: 84.2.0
+date-released: 2026-11-29
 keywords:
   - agent-skills
   - ai-agents
