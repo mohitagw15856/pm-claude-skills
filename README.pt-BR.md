@@ -70,19 +70,19 @@ Os 174 bundles com comandos de instalação: [docs/catalogue.md](docs/catalogue.
 Coloque seu produto na frente dos product managers, engenheiros, fundadores e profissionais de operações que usam esta biblioteca. São seis espaços de patrocínio, e cada um é exclusivo de um patrocinador durante o período contratado.
 
 <!-- sponsor-reach:start (written by scripts/sponsor-report.mjs --update-docs) -->
-Números em 26 de novembro de 2026:
+Números em 30 de novembro de 2026:
 
 | Medida | Número | Fonte |
 |---|---:|---|
-| Estrelas no GitHub | 1,608 | GitHub |
-| Forks | 290 | GitHub |
-| Visualizações de páginas do repositório, últimos 14 dias | 14,366 | Tráfego do GitHub |
-| Visitantes únicos do repositório, últimos 14 dias | 6,860 | Tráfego do GitHub |
-| Visualizações da página inicial do repositório, onde fica o banner do README, últimos 14 dias | 1,720 (1,380 únicos) | Tráfego do GitHub |
-| Downloads no npm, últimos 7 dias | 1,962 | npm |
-| Downloads no npm, últimos 30 dias | 11,086 | npm |
+| Estrelas no GitHub | 1.619 | GitHub |
+| Forks | 296 | GitHub |
+| Visualizações de páginas do repositório, últimos 14 dias | 14.246 | Tráfego do GitHub |
+| Visitantes únicos do repositório, últimos 14 dias | 6.706 | Tráfego do GitHub |
+| Visualizações da página inicial do repositório, onde fica o banner do README, últimos 14 dias | 1.783 (1.351 únicos) | Tráfego do GitHub |
+| Downloads no npm, últimos 7 dias | 2.269 | npm |
+| Downloads no npm, últimos 30 dias | 11.626 | npm |
 
-Principal origem das visitas nesses 14 dias: Google, 4,772 visualizações.
+Principal origem das visitas nesses 14 dias: Google, 4.647 visualizações.
 <!-- sponsor-reach:end -->
 
 | Você pode reservar | Onde aparece |

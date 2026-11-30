@@ -21,8 +21,10 @@ jobs:
         with:
           node-version: '24'
           registry-url: 'https://registry.npmjs.org'
+      # web/skills.json is not committed; the tools are generated from it, so build it first.
       - name: Freshness + self-test
         run: |
+          node web/build-skills.mjs
           node scripts/build-tools-exports.mjs
           node --input-type=module -e "import { pick, toOpenAI } from './tools-pkg/tools.mjs'; if (toOpenAI(pick(['prd_template'])).length !== 1) process.exit(1); console.log('self-test ok');"
       # Trusted publishing needs npm 11.5.1 or newer.

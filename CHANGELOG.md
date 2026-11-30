@@ -9,6 +9,11 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+### Fixed
+- **Helper scripts** (thanks to @mlubbad, #548): a sheet name containing a double quote no longer breaks the workbook, Word documents mark Arabic paragraphs as right to left, the freelance-rate calculator refuses impossible inputs with a plain message, the promoter scan redacts home-folder paths, and the router tokenises Arabic.
+- **Spanish README** (thanks to @SantiagoAgudelo369, #537): nine wording fixes from a native review. Figures in the Spanish and Portuguese sponsor tables no longer use a comma to group thousands, which read as a decimal.
+- The workflow that publishes `pm-skills-tools` builds the catalogue file before generating the tools.
+
 ## [84.2.0] - Learning, teams and evidence - 2026-11-29
 
 1,414 skills across 174 bundles (from 1,390 across 171 in v84.1.0).
