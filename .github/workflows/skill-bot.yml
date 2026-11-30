@@ -11,9 +11,15 @@ name: Skill Bot (ChatOps)
 # random external commenters can't trigger paid API calls. Needs the
 # ANTHROPIC_API_KEY repo secret.
 
+# Parked: this needs ALLOW_API_SPEND, which is off, so every comment on every issue and pull
+# request started a run that was then skipped (about 50 runs a week). To switch the bot back
+# on, set the ALLOW_API_SPEND repository variable to true and restore this trigger:
+#
+#   on:
+#     issue_comment:
+#       types: [created]
 on:
-  issue_comment:
-    types: [created]
+  workflow_dispatch:
 
 permissions:
   issues: write

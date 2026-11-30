@@ -1,4 +1,37 @@
 {
   "_comment": "With-skill versus without-skill receipts from \"pm-claude-skills prove\", added by scripts/uplift-ledger.mjs. Measurements are run by contributors on their own keys.",
-  "entries": []
+  "entries": [
+    {
+      "skill": "meeting-notes",
+      "sha256_16": "49d1d9b4d2902dc2",
+      "date": "2026-11-30",
+      "model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 67.3,
+      "skill_input_overhead_tokens": 3361,
+      "judge": {
+        "wins": 2,
+        "losses": 4,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856"
+    },
+    {
+      "skill": "meeting-notes",
+      "sha256_16": "49d1d9b4d2902dc2",
+      "date": "2026-11-30",
+      "model": "local:llama3.1:8b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 101,
+      "skill_input_overhead_tokens": 3229,
+      "judge": {
+        "wins": 3,
+        "losses": 3,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856"
+    }
+  ]
 }

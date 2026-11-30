@@ -50,6 +50,17 @@ python3 scripts/ab_significance.py 10000 800 10000 880
 python3 scripts/ab_significance.py 10000 800 10000 880 --json
 ```
 
+Before reading the result, check the split between arms, and check the test had enough users. `scripts/experiment_stats.py` (standard library only) does both:
+
+```bash
+# Is the split between arms what was planned?
+python3 scripts/experiment_stats.py srm --observed 50440 49560
+# How many users per arm were needed to detect the change you cared about?
+python3 scripts/experiment_stats.py sample-size --baseline 0.08 --mde 0.10 --daily 4000
+```
+
+A sample-ratio mismatch means assignment or logging is broken, and the result should not be read until it is explained.
+
 ## Quality Checks
 
 - [ ] Lift, p-value, and a confidence interval are computed (not just "higher")

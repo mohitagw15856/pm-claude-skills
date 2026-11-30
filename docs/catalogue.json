@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 174,
-  "skills": 1392,
+  "bundles": 175,
+  "skills": 1396,
   "items": [
     {
       "bundle": "pm-2027",
@@ -4884,6 +4884,33 @@
         {
           "name": "teach-me-in-layers",
           "description": "Learn a complex topic in progressive layers — a one-sentence version, then a paragraph, then the real depth — so you build a mental scaffold instead of drowning in detail."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-learning-growth",
+      "description": "Growth for learning and habit products, measured by whether people keep learning: streak design, onboarding experiments, guardrail metrics and a welcome back for learners who have been away",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-learning-growth@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-learning-growth"
+      },
+      "skills": [
+        {
+          "name": "guardrail-metric-picker",
+          "description": "Choose the guardrail metrics for an experiment or a launch: the things that must not get worse while the main number improves, each with a threshold and an action."
+        },
+        {
+          "name": "learner-reengagement-plan",
+          "description": "Plan how a learning product welcomes back someone who has been away: what they see first, how much they are assumed to have forgotten, and what is asked of them, so that returning is easy and not embarrassing."
+        },
+        {
+          "name": "onboarding-experiment-plan",
+          "description": "Plan experiments on a product's first-run experience: find where new users drop, turn the biggest drop into a testable hypothesis, and define what success means beyond the first session."
+        },
+        {
+          "name": "streak-mechanic-design",
+          "description": "Design or review a streak mechanic for a habit product so that it supports the habit without punishing people: what counts as a day, how a missed day is handled, what is shown, and how to tell whether it is helping."
         }
       ]
     },

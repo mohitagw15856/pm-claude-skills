@@ -31,7 +31,7 @@ const testedBlock = (name) => {
   const rows = TESTED.by.get(name);
   if (!rows || !rows.length || !TESTED.date) return '';
   const parts = rows.map((r) => `${esc(r.model)} (${r.overall.toFixed(2)} of 5)`).join(', ');
-  return `\n  <p class="tested"><small>Last scored ${TESTED.date} on ${parts}. A newer model may behave differently. <a href="../uplift.html">With and without comparisons</a> are in the uplift ledger.</small></p>`;
+  return `\n  <p class="tested"><small>Last scored ${TESTED.date} on ${parts}. The skill may have been edited since, and a newer model may behave differently. <a href="../uplift.html">With and without comparisons</a> are in the uplift ledger.</small></p>`;
 };
 
 // Demo videos (web/demos.json): a skill that has one shows it on its own page.

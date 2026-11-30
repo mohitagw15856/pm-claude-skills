@@ -9,6 +9,24 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+### Added
+- **`prove --local`:** run a with-skill and without-skill measurement on a model on your own machine (Ollama, LM Studio, llama.cpp). Free, and nothing leaves the machine; only localhost addresses are accepted.
+- **First rows in the uplift ledger:** `meeting-notes` on two local models. The skill was preferred in 3 of 6 comparisons on one and 2 of 6 on the other, so these runs show no uplift on small local models.
+- **First live A/B test:** `release-day-countdown` with and without a "work from a short brief" section.
+- **Linter rule D014** (`--brief`): flags figures in a document that the brief it was written from never mentions. Also in the `lint_document` MCP tool.
+- **Experiment calculator** (`skills/experiment-readout/scripts/experiment_stats.py`): sample size per arm and a sample-ratio mismatch check, standard library only.
+- **Four skills in a new `pm-learning-growth` bundle:** `streak-mechanic-design`, `onboarding-experiment-plan`, `guardrail-metric-picker`, `learner-reengagement-plan`.
+- **Spaced review on the Daily Challenge:** completed challenges come back after 1, 3, 7, 16 and 35 days, and the streak forgives one missed day in seven.
+- **A five-question check** at the end of the learn page.
+- **Contributors page** (`contributors.html`, `docs/CONTRIBUTORS.md`), built from the pull request history, and a **press kit** (`press.html`).
+- **"Suggest a correction"** on the side-by-side translation viewer, which opens a prefilled issue.
+- **Six more skills in Arabic** (ten in total), machine translated and awaiting native review.
+- **Monthly report** (`scripts/state-of-library.mjs`, `docs/reports/`), **what we accept** (`docs/SKILL-ACCEPTANCE.md`), an **Actions run budget** script and a weekly **OpenSSF Scorecard** workflow.
+
+### Changed
+- The comment bot and the automatic pull request description workflows are parked. Both need API spending, which is off, so each started a run that was then skipped, about 85 runs a week between them.
+- Skill pages and the technical report now say that a score describes the skill as it was when scored.
+
 ### Fixed
 - **Helper scripts** (thanks to @mlubbad, #548): a sheet name containing a double quote no longer breaks the workbook, Word documents mark Arabic paragraphs as right to left, the freelance-rate calculator refuses impossible inputs with a plain message, the promoter scan redacts home-folder paths, and the router tokenises Arabic.
 - **Spanish README** (thanks to @SantiagoAgudelo369, #537): nine wording fixes from a native review. Figures in the Spanish and Portuguese sponsor tables no longer use a comma to group thousands, which read as a decimal.

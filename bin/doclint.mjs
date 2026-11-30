@@ -226,8 +226,35 @@ export function lint(text, opts = {}) {
     if (filler) add('D008', 'info', i + 1, `filler word "${filler[0]}"`);
   });
 
+  // D014: with the brief supplied, a figure in the document that the brief never mentions.
+  // It may be a fair calculation or it may be invented; either way a person should look.
+  if (typeof opts.brief === 'string' && opts.brief.trim()) {
+    const known = new Set(figuresIn(opts.brief).map((f) => f.value));
+    lines.forEach((line, i) => {
+      const seen = new Set();
+      for (const f of figuresIn(line.replace(/^\s*(?:#+\s*)?\d+[.)]\s/, ''))) {
+        if (f.small || known.has(f.value) || seen.has(f.value)) continue;
+        seen.add(f.value);
+        add('D014', 'warning', i + 1, `the figure ${f.text} is not in the brief; check it was calculated, not invented`);
+      }
+    });
+  }
+
   findings.sort((a, b) => a.line - b.line || a.rule.localeCompare(b.rule));
   return { type, findings };
+}
+
+// Figures in a piece of text, reduced to their numeric value so "1,200", "1200" and "$1,200.00"
+// match. A bare number below 10 is marked small: those are too common to be worth flagging.
+export function figuresIn(text) {
+  const out = [];
+  const re = /(?<![\w.,])([$£€]?)(\d{1,3}(?:,\d{3})+|\d+)(\.\d+)?(%?)(?![\w]|[.,]\d)/g;
+  let m;
+  while ((m = re.exec(String(text)))) {
+    const value = String(parseFloat(m[2].replace(/,/g, '') + (m[3] || '')));
+    out.push({ text: m[0], value, small: parseFloat(value) < 10 && !m[1] && !m[4] });
+  }
+  return out;
 }
 
 export function summarise(findings) {
@@ -262,34 +289,42 @@ function selftest() {
   eq('unfilled context file', rules(ctx), ['D001@3', 'D012@3', 'D011@6']);
   eq('a filled context file is clean', rules(ctx.replace('[name]', 'Priya').replace('[Two sentences: the product.]', 'Rota software.')), []);
   eq('context with no owner line or date', rules('# Team context\n\n## What we make\nX.\n\n## Customers\nY.\n\n## Glossary\nZ.\n\n## Rules\n- Never invent.\n', { type: 'context' }), ['D012@1', 'D013@1']);
-  console.log(fails ? `doclint selftest: ${fails} failure(s)` : 'doclint selftest: 21 passed ✓');
+  const brief = 'Launch moved to 19 March. Budget is $14,000. 3 teams. Conversion was 4.5% last quarter.';
+  eq('figures the brief never gave are flagged, the ones it gave are not', rules('# Update\n\nLaunch is 19 March with a budget of $14000.00 across 3 teams.\n\nConversion rose from 4.5% to 6.2%, about 1,200 more orders.\n', { type: 'generic', brief }), ['D014@5', 'D014@5']);
+  eq('without a brief the rule is silent, and list numbers are not figures', [rules('# Update\n\n1. Revenue was 1,200.\n', { type: 'generic' }), rules('# Update\n\n12. Budget is $14,000.\n', { type: 'generic', brief })], [[], []]);
+  eq('figures are compared by value', [figuresIn('£1,200.50 and 7 and 7%').map((f) => [f.value, f.small]), figuresIn('v84.2.0 and 3.14.1').length], [[['1200.5', false], ['7', true], ['7', false]], 0]);
+  console.log(fails ? `doclint selftest: ${fails} failure(s)` : 'doclint selftest: 24 passed ✓');
   return fails ? 1 : 0;
 }
 
 export function run(argv = process.argv.slice(2)) {
   if (argv.includes('--selftest')) return selftest();
   if (argv.includes('--help') || argv.includes('-h')) {
-    console.log('Usage: pm-claude-skills lint <file.md> [more files] [--type auto|prd|update|postmortem|okr|meeting|roadmap|context|generic] [--strict] [--json] [--format github]\n\nRules: D000 empty document · D001 placeholder left in · D002 empty section · D003 missing section for the type\n       D004 PRD metrics with no number · D005 action item with no owner · D006 action item with no date\n       D007 vague timing · D008 filler word · D009 key result with no number · D010 roadmap table with no outcome column\n       D011 context template line not filled in · D012 context file with no owner · D013 context file with no review date');
+    console.log('Usage: pm-claude-skills lint <file.md> [more files] [--type auto|prd|update|postmortem|okr|meeting|roadmap|context|generic] [--strict] [--json] [--format github] [--brief brief.md]\n\nWith --brief, the file holding what the writer was given, figures in the document that the brief never mentions are flagged (D014).\n\nRules: D000 empty document · D001 placeholder left in · D002 empty section · D003 missing section for the type\n       D004 PRD metrics with no number · D005 action item with no owner · D006 action item with no date\n       D007 vague timing · D008 filler word · D009 key result with no number · D010 roadmap table with no outcome column\n       D011 context template line not filled in · D012 context file with no owner · D013 context file with no review date\n       D014 figure that is not in the brief (only with --brief)');
     return 0;
   }
   const flag = (f) => argv.includes(f);
   let type = 'auto';
   let format = 'text';
+  let briefFile = null;
   const files = [];
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--type') { type = argv[++i]; continue; }
     if (argv[i] === '--format') { format = argv[++i]; continue; }
+    if (argv[i] === '--brief') { briefFile = argv[++i]; continue; }
     if (argv[i].startsWith('--')) continue;
     files.push(argv[i]);
   }
   if (!['auto', 'generic', ...Object.keys(TYPES)].includes(type)) { console.error(`Unknown --type "${type}". Use auto, generic, ${Object.keys(TYPES).join(', ')}.`); return 2; }
   if (!['text', 'github'].includes(format)) { console.error(`Unknown --format "${format}". Use text or github.`); return 2; }
   if (!files.length) { console.error('Give at least one Markdown file. See --help.'); return 2; }
+  let brief;
+  if (briefFile) { try { brief = readFileSync(briefFile, 'utf8'); } catch (e) { console.error(`Cannot read the brief ${briefFile}: ${e.code || e.message}`); return 2; } }
   const report = [];
   for (const file of files) {
     let text;
     try { text = readFileSync(file, 'utf8'); } catch (e) { console.error(`Cannot read ${file}: ${e.code || e.message}`); return 2; }
-    report.push({ file, ...lint(text, { type }) });
+    report.push({ file, ...lint(text, { type, brief }) });
   }
   const all = report.flatMap((r) => r.findings);
   const totals = summarise(all);

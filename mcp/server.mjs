@@ -156,6 +156,7 @@ const TOOLS = [
       properties: {
         markdown: { type: 'string', description: 'The document text.' },
         type: { type: 'string', enum: ['auto', 'prd', 'update', 'postmortem', 'okr', 'meeting', 'roadmap', 'context', 'generic'], description: 'The kind of document. Defaults to auto, which detects it.' },
+        brief: { type: 'string', description: 'Optional. The brief or notes the document was written from. When given, figures in the document that the brief never mentions are flagged (rule D014).' },
       },
       required: ['markdown'],
     },
@@ -668,7 +669,7 @@ function runTool(name, args = {}) {
   if (name === 'lint_document') {
     if (typeof args.markdown !== 'string') throw new Error('markdown is required and must be text');
     if (args.markdown.length > 400000) throw new Error('the document is too long to lint (limit 400,000 characters)');
-    const { type, findings } = lintDocument(args.markdown, { type: args.type || 'auto' });
+    const { type, findings } = lintDocument(args.markdown, { type: args.type || 'auto', brief: typeof args.brief === 'string' ? args.brief : undefined });
     const totals = summariseLint(findings);
     const text = findings.length
       ? `${totals.errors} error(s), ${totals.warnings} warning(s) in a ${type} document:\n${findings.map((f) => `- line ${f.line} ${f.rule} (${f.severity}): ${f.message}`).join('\n')}`

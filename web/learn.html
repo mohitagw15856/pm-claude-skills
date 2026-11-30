@@ -21,6 +21,13 @@
   .pick li { margin: 8px 0; }
   .pick b { color: var(--accent-2); }
   .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin: 22px 0; }
+  .quiz-q { border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; margin: 14px 0; }
+  .quiz-q legend { font-weight: 700; padding: 0 6px; }
+  .quiz-opt { display: block; padding: 6px 0; cursor: pointer; }
+  .quiz-opt.is-right { font-weight: 700; text-decoration: underline; }
+  .quiz-opt.is-wrong { text-decoration: line-through; }
+  .quiz-why, .quiz-intro { color: var(--muted); line-height: 1.6; margin: 6px 0 0; }
+  .quiz-score { font-weight: 700; }
 </style>
 </head>
 <body>
@@ -67,7 +74,7 @@
     <li><b>Always in context (tiny):</b> just each skill's <code>name</code> + <code>description</code> — ~100 tokens each. This is how the model <em>decides</em> what's relevant (and why the description is the most important line in a SKILL.md).</li>
     <li><b>Loaded on demand:</b> the full body — a few thousand tokens — enters context <em>only</em> when that skill is picked.</li>
   </ol>
-  <p>So 1414 skills cost almost nothing until one is actually used. <b>Broad capability, narrow cost.</b></p>
+  <p>So 1418 skills cost almost nothing until one is actually used. <b>Broad capability, narrow cost.</b></p>
 
   <h2>See it in practice</h2>
   <div class="cta-row">
@@ -76,6 +83,8 @@
     <a class="tool" href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/connectors/composio.md" style="text-decoration:none">⚡ Ground in 500+ apps (Composio)</a>
     <a class="tool" href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/writing-great-skills/SKILL.md" style="text-decoration:none">✍️ Write your own skill</a>
   </div>
+  <section id="quiz" data-src="learn-quiz.json" hidden></section>
+
   <p style="color:var(--muted);font-size:13px">Full written version with links: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/concepts.md">docs/concepts.md</a>.</p>
 </div>
 
@@ -83,5 +92,6 @@
 
 <script src="a11y.js"></script>
 <script src="nav.js"></script>
+<script src="quiz.js" defer></script>
 </body>
 </html>

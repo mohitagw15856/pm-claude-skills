@@ -72,6 +72,34 @@
       "contributions": [
         "plugin"
       ]
+    },
+    {
+      "login": "mlubbad",
+      "name": "Mohammed Lubbad",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2379793?v=4",
+      "profile": "https://github.com/mlubbad",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "Kiddo4993",
+      "name": "Dylan Duan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/233211146?v=4",
+      "profile": "https://github.com/Kiddo4993",
+      "contributions": [
+        "translation"
+      ]
+    },
+    {
+      "login": "SantiagoAgudelo369",
+      "name": "Jeremy Agudelo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/165341912?v=4",
+      "profile": "https://github.com/SantiagoAgudelo369",
+      "contributions": [
+        "translation",
+        "review"
+      ]
     }
   ]
 }

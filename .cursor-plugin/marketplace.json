@@ -9,6 +9,11 @@
   },
   "plugins": [
     {
+      "name": "pm-learning-growth",
+      "source": "plugins/pm-learning-growth",
+      "description": "Growth for learning and habit products, measured by whether people keep learning: streak design, onboarding experiments, guardrail metrics and a welcome back for learners who have been away"
+    },
+    {
       "name": "pm-learning-product",
       "source": "plugins/pm-learning-product",
       "description": "For people who build learning products: learning outcome specs, placement test design, lesson difficulty calibration, a spaced review scheduler spec and a notification strategy that helps without guilt"

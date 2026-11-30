@@ -1,0 +1,260 @@
+{
+  "_comment": "Built by scripts/contributors-record.mjs. Do not edit by hand.",
+  "asOf": "2026-11-30",
+  "people": [
+    {
+      "login": "thejesh23",
+      "count": 14,
+      "first": "2026-07-13",
+      "latest": "2026-07-21",
+      "pulls": [
+        {
+          "number": 122,
+          "title": "fix: quote argument-hint YAML values so Copilot CLI ≥1.0.65 loads all skills (closes #121)",
+          "merged": "2026-07-13"
+        },
+        {
+          "number": 146,
+          "title": "fix(exports): show the correct file extension in generated README hints",
+          "merged": "2026-07-14"
+        },
+        {
+          "number": 147,
+          "title": "fix(cli): include kilocode in `list` and derive agents from the registry",
+          "merged": "2026-07-14"
+        },
+        {
+          "number": 148,
+          "title": "fix(postinstall): count skills at install time instead of hardcoding 232",
+          "merged": "2026-07-14"
+        },
+        {
+          "number": 177,
+          "title": "fix(build-exports): tolerate CRLF in SKILL.md frontmatter",
+          "merged": "2026-07-19"
+        },
+        {
+          "number": 178,
+          "title": "fix(cli): don't pollute parent of a custom --target with claude extras",
+          "merged": "2026-07-19"
+        },
+        {
+          "number": 179,
+          "title": "fix(cli): validate --limit in search instead of silently clamping",
+          "merged": "2026-07-19"
+        },
+        {
+          "number": 180,
+          "title": "feat: add oncall-handoff skill for end-of-shift SRE handovers",
+          "merged": "2026-07-19"
+        },
+        {
+          "number": 183,
+          "title": "fix(skill-audit): sort findings by real severity, not string order",
+          "merged": "2026-07-19"
+        },
+        {
+          "number": 184,
+          "title": "fix(generate): guard against silent overwrite of existing SKILL.md",
+          "merged": "2026-07-19"
+        },
+        {
+          "number": 192,
+          "title": "fix(skillpack): correct path-traversal check for pack member paths",
+          "merged": "2026-07-21"
+        },
+        {
+          "number": 193,
+          "title": "fix(reckoning): accept confidence 0, 1, and 100 in the calibration ledger",
+          "merged": "2026-07-21"
+        },
+        {
+          "number": 194,
+          "title": "fix(lib/anthropic): tolerate CRLF in parseSkill frontmatter",
+          "merged": "2026-07-21"
+        },
+        {
+          "number": 195,
+          "title": "fix(lib/scheduler): escape XML in plist and shell-quote crontab values",
+          "merged": "2026-07-21"
+        }
+      ]
+    },
+    {
+      "login": "LucideLarp",
+      "count": 1,
+      "first": "2026-07-21",
+      "latest": "2026-07-21",
+      "pulls": [
+        {
+          "number": 185,
+          "title": "community: add Crew",
+          "merged": "2026-07-21"
+        }
+      ]
+    },
+    {
+      "login": "InsightFactoryAPP",
+      "count": 1,
+      "first": "2026-09-15",
+      "latest": "2026-09-15",
+      "pulls": [
+        {
+          "number": 254,
+          "title": "community: add YYLO Skills",
+          "merged": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "login": "mblode",
+      "count": 1,
+      "first": "2026-09-15",
+      "latest": "2026-09-15",
+      "pulls": [
+        {
+          "number": 256,
+          "title": "community: add mblode/agent-skills",
+          "merged": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "login": "aleksandarperak33-hub",
+      "count": 1,
+      "first": "2026-11-01",
+      "latest": "2026-11-01",
+      "pulls": [
+        {
+          "number": 487,
+          "title": "community: add Tokenrip Handoff Kit",
+          "merged": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "login": "cis2042",
+      "count": 1,
+      "first": "2026-11-01",
+      "latest": "2026-11-01",
+      "pulls": [
+        {
+          "number": 461,
+          "title": "community: add UX3 Product Design Harness",
+          "merged": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "login": "korey2028-prog",
+      "count": 1,
+      "first": "2026-11-01",
+      "latest": "2026-11-01",
+      "pulls": [
+        {
+          "number": 486,
+          "title": "community: add resume-claim-guard",
+          "merged": "2026-11-01"
+        }
+      ]
+    },
+    {
+      "login": "EminBudak",
+      "count": 1,
+      "first": "2026-11-10",
+      "latest": "2026-11-10",
+      "pulls": [
+        {
+          "number": 501,
+          "title": "community: add easybrandkit",
+          "merged": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "login": "brajendrak00068",
+      "count": 1,
+      "first": "2026-11-26",
+      "latest": "2026-11-26",
+      "pulls": [
+        {
+          "number": 514,
+          "title": "community: add Levea AI Video Editor",
+          "merged": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "login": "pushkarsingh32",
+      "count": 1,
+      "first": "2026-11-26",
+      "latest": "2026-11-26",
+      "pulls": [
+        {
+          "number": 516,
+          "title": "community: add YouTube Transcript",
+          "merged": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "login": "xiaoxuux",
+      "count": 1,
+      "first": "2026-11-26",
+      "latest": "2026-11-26",
+      "pulls": [
+        {
+          "number": 515,
+          "title": "community: add RedYA Xiaohongshu",
+          "merged": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "login": "yuanzhixiang",
+      "count": 1,
+      "first": "2026-11-26",
+      "latest": "2026-11-26",
+      "pulls": [
+        {
+          "number": 517,
+          "title": "community: add Auteo Skills",
+          "merged": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "login": "Kiddo4993",
+      "count": 1,
+      "first": "2026-11-27",
+      "latest": "2026-11-27",
+      "pulls": [
+        {
+          "number": 544,
+          "title": "zh-TW: fix Simplified-to-Traditional conversion errors in README and skills (#534)",
+          "merged": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "login": "mlubbad",
+      "count": 1,
+      "first": "2026-11-30",
+      "latest": "2026-11-30",
+      "pulls": [
+        {
+          "number": 548,
+          "title": "fix(skills,router): escape XML sheet quotes, add DOCX RTL/pPr support, validate calculator inputs, and redact user paths",
+          "merged": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "thanks": [
+    {
+      "login": "SantiagoAgudelo369",
+      "for": "reviewed the Spanish README as a native speaker and found a number-format bug",
+      "ref": 537
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "_comment": "Questions for the short check at the end of learn.html. Each has one correct answer (index into options) and a one-line reason shown after answering.",
+  "id": "concepts-1",
+  "questions": [
+    {
+      "q": "You paste the same long instruction into a chat every Monday to write the weekly update. What should it become?",
+      "options": ["An MCP server", "A skill", "A subagent", "A hook"],
+      "answer": 1,
+      "why": "A skill is reusable know-how for a recurring task. If you keep pasting the same prompt, promote it to a skill."
+    },
+    {
+      "q": "The assistant needs to read open tickets from your issue tracker. What gives it that ability?",
+      "options": ["A skill", "A longer prompt", "An MCP server", "A hook"],
+      "answer": 2,
+      "why": "An MCP server gives the model new actions and live data. A skill shapes the output; it cannot reach a system by itself."
+    },
+    {
+      "q": "With hundreds of skills installed, what is in the model's context before any skill is used?",
+      "options": ["Every skill in full", "Only each skill's name and description", "Nothing at all", "The ten most recent skills in full"],
+      "answer": 1,
+      "why": "Only the name and description are always loaded. The body enters the context when that skill is picked."
+    },
+    {
+      "q": "You want a formatter to run automatically after every file edit, without asking. Which fits?",
+      "options": ["A hook", "A skill", "A prompt", "An MCP server"],
+      "answer": 0,
+      "why": "A hook is a script that runs on an event, such as after a tool is used. It is automation, not expertise."
+    },
+    {
+      "q": "A skill's description is vague: \"Helps with documents.\" What is the most likely result?",
+      "options": ["It uses more tokens", "It loads for every request", "The model does not pick it when it should, or picks it when it should not", "It stops working offline"],
+      "answer": 2,
+      "why": "The description is how the model decides what is relevant. A vague one gives it nothing to match on."
+    }
+  ]
+}

@@ -116,6 +116,8 @@
       ['leaderboard.html', '📊 Leaderboard'],
       ['uplift.html', '⚖️ Uplift ledger'],
       ['experiments.html', '🧪 Experiment log'],
+      ['contributors.html', '🙌 Contributors'],
+      ['press.html', '📰 Press kit'],
       ['jobs-exam.html', '📝 Jobs exam'],
       ['coverage.html', '📈 Eval coverage'],
       ['modelbench.html', '🤖 Model rankings'],

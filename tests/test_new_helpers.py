@@ -284,5 +284,40 @@ class ScriptFixTests(unittest.TestCase):
         self.assertGreater(json.loads(ok.stdout)["hourly"], 0)
 
 
+
+class ExperimentStatsTests(unittest.TestCase):
+    def setUp(self):
+        self.mod, self.path = load("experiment-readout", "experiment_stats")
+
+    def run_cli(self, *args):
+        return subprocess.run([sys.executable, str(self.path), *args], capture_output=True, text=True)
+
+    def test_sample_size_matches_the_textbook_figure(self):
+        out = self.mod.sample_size(0.08, 0.10)
+        self.assertEqual(out["per_arm"], 18872)
+        self.assertEqual(out["total"], 37744)
+        self.assertGreater(self.mod.sample_size(0.08, 0.05)["per_arm"], out["per_arm"] * 3)
+
+    def test_chi_square_tail_matches_known_critical_values(self):
+        for x, df in ((3.841, 1), (5.991, 2), (18.307, 10)):
+            self.assertAlmostEqual(self.mod.chi_square_sf(x, df), 0.05, places=3)
+        self.assertEqual(self.mod.chi_square_sf(0, 1), 1.0)
+
+    def test_srm_flags_a_broken_split_and_passes_a_fair_one(self):
+        self.assertTrue(self.mod.srm([52000, 48000])["mismatch"])
+        self.assertFalse(self.mod.srm([50100, 49900])["mismatch"])
+        self.assertFalse(self.mod.srm([9000, 1000], [9, 1])["mismatch"])
+
+    def test_bad_input_is_refused_without_a_traceback(self):
+        for args in (["sample-size", "--baseline", "8", "--mde", "0.1"], ["sample-size", "--baseline", "0.08", "--mde", "0"],
+                     ["sample-size", "--baseline", "0.5", "--mde", "1.2"], ["sample-size", "--baseline", "nan", "--mde", "0.1"],
+                     ["srm", "--observed", "100"], ["srm", "--observed", "0", "0"], ["srm", "--observed", "5", "5", "--ratio", "1"],
+                     ["srm", "--observed", "5", "5", "--ratio", "1", "0"]):
+            with self.subTest(args=args):
+                result = self.run_cli(*args)
+                self.assertEqual(result.returncode, 2)
+                self.assertNotIn("Traceback", result.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()
