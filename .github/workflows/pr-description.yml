@@ -5,9 +5,15 @@ name: Auto PR description
 # `uses: ./action`. Requires the ANTHROPIC_API_KEY repo secret; skips quietly
 # without it (and on forks, which can't read secrets).
 
+# Parked: this needs ALLOW_API_SPEND, which is off, so every new pull request started a run
+# that was then skipped (about 35 runs a week). To switch it back on, set the ALLOW_API_SPEND
+# repository variable to true and restore this trigger:
+#
+#   on:
+#     pull_request:
+#       types: [opened]
 on:
-  pull_request:
-    types: [opened]
+  workflow_dispatch:
 
 permissions:
   contents: read

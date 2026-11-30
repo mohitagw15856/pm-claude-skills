@@ -2626,9 +2626,9 @@
    "rule": "base"
   },
   "experiment-readout": {
-   "role": "fast",
-   "effort": "low",
-   "rule": "short"
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "expert-interview-prep": {
    "role": "default",
@@ -3179,6 +3179,11 @@
    "role": "fast",
    "effort": "low",
    "rule": "short"
+  },
+  "guardrail-metric-picker": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "guest-incident-log": {
    "role": "fast",
@@ -3850,6 +3855,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "learner-reengagement-plan": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "learning-outcome-spec": {
    "role": "default",
    "effort": "medium",
@@ -4479,6 +4489,11 @@
    "role": "fast",
    "effort": "low",
    "rule": "short"
+  },
+  "onboarding-experiment-plan": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "onboarding-plan": {
    "role": "default",
@@ -6215,6 +6230,11 @@
    "role": "fast",
    "effort": "low",
    "rule": "short"
+  },
+  "streak-mechanic-design": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "stretching-routine": {
    "role": "default",

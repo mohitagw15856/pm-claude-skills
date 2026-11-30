@@ -1,4 +1,4 @@
-# 🗂️ All 1414 Skills — full catalog
+# 🗂️ All 1418 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -729,7 +729,7 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (946 skills)
+## 🌍 Industries & Public Sector (950 skills)
 
 ### `other` — 22 skills · 12 eval-scored
 
@@ -1754,6 +1754,15 @@
 | **Spaced-Repetition Setup** (`spaced-repetition-setup`) | Set up a spaced-repetition system to actually remember what you learn — good cards, the right review rhythm, and the mistakes that make flashcards… | — |
 | **Teach Me in Layers** (`teach-me-in-layers`) | Learn a complex topic in progressive layers — a one-sentence version, then a paragraph, then the real depth — so you build a mental scaffold… | — |
 
+### `pm-learning-growth` — 4 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Guardrail Metric Picker** (`guardrail-metric-picker`) | Choose the guardrail metrics for an experiment or a launch: the things that must not get worse while the main number improves, each with a… | — |
+| **Learner Re-engagement Plan** (`learner-reengagement-plan`) | Plan how a learning product welcomes back someone who has been away: what they see first, how much they are assumed to have forgotten, and what is… | — |
+| **Onboarding Experiment Plan** (`onboarding-experiment-plan`) | Plan experiments on a product's first-run experience: find where new users drop, turn the biggest drop into a testable hypothesis, and define what… | — |
+| **Streak Mechanic Design** (`streak-mechanic-design`) | Design or review a streak mechanic for a habit product so that it supports the habit without punishing people: what counts as a day, how a missed… | — |
+
 ### `pm-learning-product` — 5 skills
 
 | Skill | What it does | Eval |
@@ -2314,4 +2323,4 @@
 
 ---
 
-_1414 skills across 174 bundles · 399 eval-scored (28%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1418 skills across 175 bundles · 399 eval-scored (28%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

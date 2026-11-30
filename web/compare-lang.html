@@ -31,6 +31,8 @@
   .colhead { display: grid; grid-template-columns: 1fr 1fr; gap: 0 22px; position: sticky; top: 0; background: var(--bg); padding: 8px 0; font-weight: 700; z-index: 2; }
   .empty { color: var(--muted); padding: 30px 0; }
   @media (max-width: 760px) { .pair, .colhead { grid-template-columns: 1fr; } .pair > div + div { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); } .colhead { display: none; } }
+  .fix { margin: 10px 0 0; font-size: 14px; }
+  .fix-note { color: var(--muted); }
 </style>
 </head>
 <body>
@@ -49,6 +51,7 @@
     </div>
     <span class="count" id="count" aria-live="polite"></span>
   </div>
+  <p class="fix"><a id="fix" href="https://github.com/mohitagw15856/pm-claude-skills/issues" hidden>✍️ Suggest a correction to this translation · 提出译文修改建议</a> <span class="fix-note">Opens a GitHub issue with the file already named. You only fill in the lines you would change. 会打开一个已填好文件名的 GitHub issue。</span></p>
   <div id="view"><p class="empty">Loading… 加载中…</p></div>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js" integrity="sha384-NNQgBjjuhtXzPmmy4gurS5X7P4uTt1DThyevz4Ua0IVK5+kazYQI1W27JHjbbxQz" crossorigin="anonymous"></script>
@@ -94,6 +97,12 @@
     if (!LANG.test(lang) || !NAME.test(skill)) return;
     var q = new URLSearchParams({ skill: skill, lang: lang });
     history.replaceState(null, '', '?' + q.toString());
+    // A prefilled issue, so a native speaker can report a fix without finding the file first.
+    var file = 'skills-i18n/' + lang + '/' + skill + '/SKILL.md';
+    var body = 'File: `' + file + '`\n\nI am a native or fluent speaker of this language: yes / no\n\n| Now | Better | Why |\n|---|---|---|\n| | | |\n\nAnything that reads well and should stay as it is:\n';
+    var fix = document.getElementById('fix');
+    fix.href = 'https://github.com/mohitagw15856/pm-claude-skills/issues/new?' + new URLSearchParams({ title: 'Translation fix (' + lang + '): ' + skill, body: body, labels: 'translation' }).toString();
+    fix.hidden = false;
     view.innerHTML = '<p class="empty">Loading… 加载中…</p>';
     Promise.all([fetchText('i18n/en/' + skill + '.md'), fetchText('i18n/' + lang + '/' + skill + '.md')]).then(function (pair) {
       var a = sections(pair[0]), b = sections(pair[1]);

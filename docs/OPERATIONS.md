@@ -78,3 +78,29 @@ After that, publishing a GitHub release publishes to npm by itself and no two-fa
 
 `node scripts/prune-merged-branches.mjs` lists branches whose pull request merged and whose tip has not moved since. It changes nothing unless run with `--apply`. Branches named in a workflow, branches with an open pull request, and `main`, `media` and `exports` are always kept.
 
+## Keeping Actions runs down
+
+The account was flagged once after a day with more than 200 runs. `node scripts/actions-budget.mjs` shows runs per day for the last week, the busiest workflows and the triggers, and exits 1 if any day went over the budget (120 by default; change it with `--budget`). Run it before a day with several pull requests. It is read-only and starts no runs.
+
+Two workflows are parked because they need API spending, which is off: `skill-bot.yml` and `pr-description.yml`. Each used to start a run on every comment or new pull request and then skip. The header of each file says how to switch it back on.
+
+## Reading the Daily Challenge numbers
+
+The Daily Challenge sends anonymous event counts to GoatCounter, with no user identifier: `daily/done` (a challenge completed), `daily/done-returning` (completed on a streak of two days or more), `daily/review-good`, `daily/review-hard`, `daily/share-grid` and `daily/remind-on`. In the GoatCounter dashboard, filter paths by `daily/`. The share of `daily/done-returning` in `daily/done` is the closest honest measure of people coming back. It counts events, not people, so do not report it as a retention rate without saying so.
+
+## Checks on pull requests from forks
+
+Checks do not start on a first-time contributor's pull request until a maintainer approves them: open the pull request, and press **Approve and run** in the banner above the checks. To change the rule, go to **Settings → Actions → General → Fork pull request workflows from outside collaborators**. "Require approval for first-time contributors" is the safer setting and is worth keeping; the cost is one click per new contributor.
+
+## Still to do by hand (from the November batches)
+
+| What | Where | Steps |
+|---|---|---|
+| Publish the VS Code extension | `integrations/vscode/` | `cd integrations/vscode && npx @vscode/vsce package`, then upload the `.vsix` at https://marketplace.visualstudio.com/manage under publisher `mohitagw15856` |
+| OpenSSF Scorecard badge | `.github/workflows/scorecard.yml` | Run the workflow once from the Actions tab. When it passes, the score is at https://scorecard.dev/viewer/?uri=github.com/mohitagw15856/pm-claude-skills and the badge can go in the README |
+| OpenSSF Best Practices badge | https://www.bestpractices.dev | Sign in with GitHub, add the repository and answer the questionnaire. Most answers are in `SECURITY.md`, `CONTRIBUTING.md` and the release process |
+| Community plugin directory entry | Issue #116 | The directory entry still points at the repository root. The replacement entries are in the issue; only the directory maintainers can change it |
+| A DOI for the technical report | https://zenodo.org | Sign in with GitHub, switch this repository on, and the next release is archived with a DOI. Add it to `CITATION.cff` and `docs/papers/` |
+| Monthly report | `scripts/state-of-library.mjs` | Run on the first of each month and commit `docs/reports/YYYY-MM.md` |
+| Contributors page | `scripts/contributors-record.mjs --refresh` | Run after merging a pull request from a fork, and commit the result |
+

@@ -82,6 +82,10 @@ const CASES = [
     args: ['nps', '2', '1', '1', '2', '4', '5', '5', '10', '10', '25', '35'], expect: /NPS|nps/i },
   { name: 'A/B z-test', script: 'skills/experiment-readout/scripts/ab_significance.py',
     args: ['1000', '100', '1000', '130', '--json'], expect: /p_value|significant/i },
+  { name: 'experiment sample size', script: 'skills/experiment-readout/scripts/experiment_stats.py',
+    args: ['sample-size', '--baseline', '0.08', '--mde', '0.10', '--json'], expect: /"per_arm": 18872/ },
+  { name: 'experiment sample-ratio mismatch', script: 'skills/experiment-readout/scripts/experiment_stats.py',
+    args: ['srm', '--observed', '52000', '48000', '--json'], expect: /"mismatch": true/ },
   { name: 'RICE ranking', script: 'skills/rice-prioritisation/scripts/rice_calculator.py',
     args: [w('rice.json', JSON.stringify([
       { name: 'A', reach: 5000, impact: 2, confidence: 0.8, effort: 3 },

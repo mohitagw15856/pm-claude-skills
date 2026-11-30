@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Press kit: facts, figures and images | PM Skills</title>
+<meta name="description" content="What PM Skills is in one paragraph, current figures with their sources, images you may use, and who to contact. For journalists, newsletter writers and event organisers." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/press.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .pk-wrap { max-width: 880px; margin: 0 auto; padding: 16px 22px 70px; }
+  .pk-wrap h1 { font-size: 28px; margin-bottom: 6px; }
+  .pk-wrap h2 { font-size: 19px; margin: 28px 0 8px; }
+  .lead, .muted { color: var(--muted); line-height: 1.6; }
+  .pk-wrap p, .pk-wrap li { line-height: 1.65; }
+  .pk-wrap table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  .pk-wrap th, .pk-wrap td { text-align: left; vertical-align: top; padding: 9px 10px; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
+  .pk-wrap th { color: var(--muted); font-size: 13px; font-weight: 600; }
+  .pk-wrap blockquote { margin: 10px 0; padding: 12px 16px; border-left: 3px solid var(--accent); background: var(--panel); border-radius: 8px; }
+  .imgs { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .imgs figure { margin: 0; border: 1px solid var(--border); border-radius: 12px; padding: 10px; background: var(--panel); }
+  .imgs img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  .imgs figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="pk-wrap">
+  <h1>Press kit</h1>
+  <p class="lead">For anyone writing or speaking about PM Skills. Everything here may be quoted and reused with credit.</p>
+
+  <h2>In one sentence</h2>
+  <blockquote>PM Skills is a free, open-source library of instructions that teach AI assistants to produce finished professional documents, such as a product requirements document, meeting notes or a postmortem, to a consistent standard.</blockquote>
+
+  <h2>In one paragraph</h2>
+  <blockquote>An AI assistant will write a product requirements document if you ask, but what comes back varies with how you ask. PM Skills is a library of "skills": plain text files that tell an assistant how a professional would produce a specific piece of work, what to ask for first, what the output must contain and what to avoid. The same file works in Claude, Cursor, Copilot and other assistants. The project is open source under the MIT licence, was started in January 2026 by Mohit Aggarwal, and is maintained in public with contributions from outside developers.</blockquote>
+
+  <h2 id="h-figures">Figures</h2>
+  <p class="muted" id="asof" role="status">Loading current figures…</p>
+  <table aria-labelledby="h-figures" id="figures" hidden>
+    <thead><tr><th scope="col">Measure</th><th scope="col">Figure</th><th scope="col">Where to check</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="muted">A fuller, dated record with a source for every line is in the <a href="https://github.com/mohitagw15856/pm-claude-skills/tree/main/docs/evidence">evidence pack</a>. Please do not round these up.</p>
+
+  <h2>What is measured, and what is not</h2>
+  <ul>
+    <li>An evaluation covering 400 of the skills is published as a <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/papers/skill-evaluation-2026.md">technical report</a>, including its limits.</li>
+    <li>With and without comparisons are recorded in the <a href="uplift.html">uplift ledger</a>. It is new and holds very few measurements.</li>
+    <li>Stars and downloads count events, not people or organisations. The project does not know how many people use it.</li>
+  </ul>
+
+  <h2>Images</h2>
+  <div class="imgs">
+    <figure><img src="assets/icon-512.png" alt="PM Skills icon: square, 512 pixels" width="512" height="512" loading="lazy" /><figcaption>Icon, PNG, 512 pixels. <a href="assets/icon-512.png" download>Download</a></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/docs/readme-assets/banner.svg" alt="PM Skills banner on a dark background" loading="lazy" /><figcaption>Banner, dark, SVG. <a href="https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/docs/readme-assets/banner.svg">Open</a></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/docs/readme-assets/banner-light.svg" alt="PM Skills banner on a light background" loading="lazy" /><figcaption>Banner, light, SVG. <a href="https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/docs/readme-assets/banner-light.svg">Open</a></figcaption></figure>
+  </div>
+  <p class="muted">Demo videos are on the <a href="demos.html">demos page</a> and may be embedded.</p>
+
+  <h2>Names</h2>
+  <ul>
+    <li>The project is <strong>PM Skills</strong>. The repository and npm package are <code>pm-claude-skills</code>.</li>
+    <li>It is an independent project. It is not made or endorsed by Anthropic or any other AI company.</li>
+    <li>"Skill" here means an Agent Skill: a <code>SKILL.md</code> file in the open format.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Mohit Aggarwal, maintainer: <a href="mailto:mohit15856@gmail.com">mohit15856@gmail.com</a>. For sponsorship, see the <a href="sponsor.html">sponsor page</a>.</p>
+</main>
+<script src="nav.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var REPO = 'https://github.com/mohitagw15856/pm-claude-skills';
+  var fmt = function (n) { return Number(n).toLocaleString('en-GB'); };
+  function row(label, value, href, source) {
+    var tr = document.createElement('tr');
+    [label, value].forEach(function (t) { var c = document.createElement('td'); c.textContent = t; tr.appendChild(c); });
+    var c = document.createElement('td'); var a = document.createElement('a'); a.href = href; a.textContent = source; c.appendChild(a); tr.appendChild(c);
+    return tr;
+  }
+  Promise.all([
+    fetch('sponsor-reach.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+    fetch('contributors.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+  ]).then(function (res) {
+    var d = res[0], c = res[1];
+    var rows = document.getElementById('rows');
+    if (!d || typeof d.stars !== 'number') { document.getElementById('asof').textContent = 'Current figures could not be loaded. They are in the evidence pack linked below.'; return; }
+    document.getElementById('asof').textContent = 'As of ' + String(d.asOf) + '.';
+    rows.appendChild(row('GitHub stars', fmt(d.stars), REPO + '/stargazers', 'GitHub'));
+    if (typeof d.forks === 'number') rows.appendChild(row('Forks', fmt(d.forks), REPO + '/forks', 'GitHub'));
+    if (typeof d.npmMonth === 'number') rows.appendChild(row('npm downloads, last 30 days', fmt(d.npmMonth), 'https://www.npmjs.com/package/pm-claude-skills', 'npm'));
+    if (c && Array.isArray(c.people)) rows.appendChild(row('Outside contributors with a merged pull request', fmt(c.people.length), 'contributors.html', 'Contributors page'));
+    rows.appendChild(row('Licence', 'MIT', REPO + '/blob/main/LICENSE', 'Repository'));
+    rows.appendChild(row('Started', 'January 2026', REPO, 'Repository'));
+    document.getElementById('figures').hidden = false;
+  });
+})();
+</script>
+</body>
+</html>

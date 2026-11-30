@@ -6,6 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Please read [what we accept](../blob/main/docs/SKILL-ACCEPTANCE.md) first: one job per skill, tool-neutral, not named after a product.
+
         Before you file: search [SKILLS.md](../blob/main/SKILLS.md) and the [open requests](../issues?q=is%3Aissue+label%3Askill-request). If a close match exists, add a 👍 there instead. Requests with the most 👍 get built first.
   - type: input
     id: name

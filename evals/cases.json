@@ -2260,6 +2260,22 @@
     {
       "skill": "global-talent-evidence-map",
       "input": "Map my evidence. I am aiming for the UK Global Talent route in digital technology, promise level, about four years in product roles. I have pasted the current official criteria below. Evidence: I created an open-source library with about 1,600 stars, 26 merged pull requests from outside contributors and a paying sponsor; it is published on npm with around 11,000 downloads a month; two demo videos; a release history. Much of the code was written with AI assistance and I made the product decisions. No conference talks yet, no press, no named case studies. Possible recommenders: a former manager, a sponsor contact, and a contributor I have never met in person. [criteria pasted]"
+    },
+    {
+      "skill": "streak-mechanic-design",
+      "input": "Review our streak. Fitness app, adults. A day counts if you open the app. Miss one day and the streak resets to 0 and that is all we show. We sell a streak repair for 1.99. People with streaks over 30 days retain much better so leadership wants to push streaks harder. I do not have numbers on what happens after someone loses a streak. Healthy use is probably three or four workouts a week."
+    },
+    {
+      "skill": "onboarding-experiment-plan",
+      "input": "Plan onboarding experiments for a budgeting app. Steps and the share of new users reaching each: install 100, create account 71, connect bank 38, set first budget 31, come back in week one 17. About 6,000 new users a week. Activation moment is setting a first budget. We already shortened the account form and completion went up 4 points but week-one return did not move. The team wants to redesign the welcome screens."
+    },
+    {
+      "skill": "guardrail-metric-picker",
+      "input": "Pick guardrails for a test. We are adding a second daily push notification at 7pm in a language learning app to raise daily active users. Applies to all users with notifications on, including a teen segment. Test is two weeks, about 200,000 users per arm. I know daily actives and opt-out rate baselines (opt-outs run about 0.4 percent a week); I do not know normal variation in lesson accuracy."
+    },
+    {
+      "skill": "learner-reengagement-plan",
+      "input": "Design a comeback flow for a maths practice app for adults returning to study. Today a returning user lands on the lesson they left, with a banner saying their streak was lost. We can see last level and which topics they got wrong. We email lapsed users every three days indefinitely. I do not have return rates by time away. Topics build on each other, so a month away usually means the earlier steps are shaky."
     }
   ]
 }

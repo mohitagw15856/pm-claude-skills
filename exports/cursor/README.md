@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1426 skills exported. Copy a `.mdc rule` into the tool to use it.
+1430 skills exported. Copy a `.mdc rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -640,6 +640,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Grocery Budget Audit | `pm-kitchen` | `pm-kitchen/grocery-budget-audit/grocery-budget-audit.mdc` |
 | Group Trip Negotiator | `other` | `other/group-trip-negotiator/group-trip-negotiator.mdc` |
 | Growth Experiment Backlog | `pm-growth` | `pm-growth/growth-experiment-backlog/growth-experiment-backlog.mdc` |
+| Guardrail Metric Picker | `pm-learning-growth` | `pm-learning-growth/guardrail-metric-picker/guardrail-metric-picker.mdc` |
 | Guest Incident Log | `pm-hospitality` | `pm-hospitality/guest-incident-log/guest-incident-log.mdc` |
 | Gulf Job Offer Check | `pm-mena` | `pm-mena/gulf-job-offer-check/gulf-job-offer-check.mdc` |
 | Gulf Residence Visa Admin | `pm-mena` | `pm-mena/gulf-residence-visa-admin/gulf-residence-visa-admin.mdc` |
@@ -774,6 +775,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Layoff: First 72 Hours | `pm-career` | `pm-career/layoff-first-72-hours/layoff-first-72-hours.mdc` |
 | Learn-Anything Roadmap | `pm-learning` | `pm-learning/learn-anything-roadmap/learn-anything-roadmap.mdc` |
 | Learn From a Project | `pm-learning` | `pm-learning/learn-from-a-project/learn-from-a-project.mdc` |
+| Learner Re-engagement Plan | `pm-learning-growth` | `pm-learning-growth/learner-reengagement-plan/learner-reengagement-plan.mdc` |
 | Learning Outcome Spec | `pm-learning-product` | `pm-learning-product/learning-outcome-spec/learning-outcome-spec.mdc` |
 | Lease Decoder | `pm-decoders` | `pm-decoders/lease-decoder/lease-decoder.mdc` |
 | Legacy Letter | `other` | `other/legacy-letter/legacy-letter.mdc` |
@@ -900,6 +902,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | OKR Builder | `pm-planning` | `pm-planning/okr-builder/okr-builder.mdc` |
 | Onboarding Buddy Plan | `pm-cowork` | `pm-cowork/onboarding-buddy-plan/onboarding-buddy-plan.mdc` |
 | Onboarding Copy | `pm-uxwriting` | `pm-uxwriting/onboarding-copy/onboarding-copy.mdc` |
+| Onboarding Experiment Plan | `pm-learning-growth` | `pm-learning-growth/onboarding-experiment-plan/onboarding-experiment-plan.mdc` |
 | Onboarding Plan | `pm-hr` | `pm-hr/onboarding-plan/onboarding-plan.mdc` |
 | On-Call Handoff | `pm-engineering` | `pm-engineering/oncall-handoff/oncall-handoff.mdc` |
 | On-Call Runbook | `pm-engineering` | `pm-engineering/oncall-runbook/oncall-runbook.mdc` |
@@ -1247,6 +1250,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Story Pitch | `pm-journalism` | `pm-journalism/story-pitch/story-pitch.mdc` |
 | Strategic Narrative Generator | `pm-strategy` | `pm-strategy/strategic-narrative-generator/strategic-narrative-generator.mdc` |
 | Strategy Memo | `pm-business` | `pm-business/strategy-memo/strategy-memo.mdc` |
+| Streak Mechanic Design | `pm-learning-growth` | `pm-learning-growth/streak-mechanic-design/streak-mechanic-design.mdc` |
 | Stretching Routine | `pm-wellbeing` | `pm-wellbeing/stretching-routine/stretching-routine.mdc` |
 | Student Feedback | `pm-education` | `pm-education/student-feedback/student-feedback.mdc` |
 | Student Loan Strategy | `pm-calculators` | `pm-calculators/student-loan-strategy/student-loan-strategy.mdc` |

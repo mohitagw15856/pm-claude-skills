@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-learning-growth",
+  "version": "1.0.0",
+  "description": "Growth for learning and habit products, measured by whether people keep learning: streak design, onboarding experiments, guardrail metrics and a welcome back for learners who have been away",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "growth",
+    "retention",
+    "experiments"
+  ]
+}

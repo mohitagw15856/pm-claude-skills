@@ -51,6 +51,17 @@ python3 scripts/ab_significance.py 10000 800 10000 880
 python3 scripts/ab_significance.py 10000 800 10000 880 --json
 ```
 
+Before reading the result, check the split between arms, and check the test had enough users. `scripts/experiment_stats.py` (standard library only) does both:
+
+```bash
+# Is the split between arms what was planned?
+python3 scripts/experiment_stats.py srm --observed 50440 49560
+# How many users per arm were needed to detect the change you cared about?
+python3 scripts/experiment_stats.py sample-size --baseline 0.08 --mde 0.10 --daily 4000
+```
+
+A sample-ratio mismatch means assignment or logging is broken, and the result should not be read until it is explained.
+
 ## Quality Checks
 
 - [ ] Lift, p-value, and a confidence interval are computed (not just "higher")
@@ -81,5 +92,5 @@ Frequentist A/B analysis — two-proportion z-test, confidence intervals, guardr
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/experiment-readout.html
 
-<!-- pm-claude-skills v84.2.0 | skill: experiment-readout | source: skills/experiment-readout/SKILL.md | sha256: 15033db90b5fd4e6c830548045f8e738e4bb85fc36bf5e06b571a37bd4e7a810 | licence: MIT
+<!-- pm-claude-skills v84.2.0 | skill: experiment-readout | source: skills/experiment-readout/SKILL.md | sha256: b84fa2ce29f46ac1cd4f0529e7f0003ecdead195caf4ab3eb9a209ed667c420f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

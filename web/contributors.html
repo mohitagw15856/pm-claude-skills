@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contributors: who built this with us | PM Skills</title>
+<meta name="description" content="Everyone outside the maintainer who has had a pull request merged into PM Skills, with what each one did and a link to the pull request." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/contributors.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .co-wrap { max-width: 940px; margin: 0 auto; padding: 16px 22px 70px; }
+  .co-wrap h1 { font-size: 28px; margin-bottom: 6px; }
+  .co-wrap h2 { font-size: 19px; margin: 28px 0 8px; }
+  .lead, .muted { color: var(--muted); line-height: 1.6; }
+  .co-wrap table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  .co-wrap th, .co-wrap td { text-align: left; vertical-align: top; padding: 9px 10px; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
+  .co-wrap th { color: var(--muted); font-size: 13px; font-weight: 600; }
+  .co-wrap li { line-height: 1.6; margin: 4px 0; }
+  .scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="co-wrap">
+  <h1>Contributors</h1>
+  <p class="lead" id="status" role="status">Loading…</p>
+
+  <h2 id="h-people">Merged pull requests</h2>
+  <div class="scroll">
+    <table aria-labelledby="h-people" id="table" hidden>
+      <thead><tr><th scope="col">Contributor</th><th scope="col">Merged</th><th scope="col">First</th><th scope="col">What they did</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <div id="thanksBlock" hidden>
+    <h2>Also thanks to</h2>
+    <ul id="thanks"></ul>
+  </div>
+
+  <h2>Join the list</h2>
+  <p>Open a pull request: a fix, a skill, or a correction to a translation. The <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/CONTRIBUTING.md">contributing guide</a> has the steps, and <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/SKILL-ACCEPTANCE.md">what we accept</a> says what a new skill needs. To check a translation, use the <a href="compare-lang.html">side by side viewer</a>.</p>
+</main>
+<script src="nav.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var REPO = 'https://github.com/mohitagw15856/pm-claude-skills';
+  var LOGIN = /^[A-Za-z0-9][A-Za-z0-9-]{0,38}$/;
+  function link(href, text) { var a = document.createElement('a'); a.href = href; a.textContent = text; return a; }
+  function td(node) { var c = document.createElement('td'); if (typeof node === 'string') c.textContent = node; else c.appendChild(node); return c; }
+  fetch('contributors.json').then(function (r) { if (!r.ok) throw new Error('missing'); return r.json(); }).then(function (d) {
+    var people = (Array.isArray(d.people) ? d.people : []).filter(function (p) { return p && LOGIN.test(p.login) && Array.isArray(p.pulls); });
+    var total = people.reduce(function (n, p) { return n + p.pulls.length; }, 0);
+    document.getElementById('status').textContent = people.length + ' people outside the maintainer have had ' + total + ' pull requests merged, as of ' + String(d.asOf) + '. Thank you. Every line links to the pull request, so anyone can check it.';
+    var rows = document.getElementById('rows');
+    people.forEach(function (p) {
+      var tr = document.createElement('tr');
+      tr.appendChild(td(link('https://github.com/' + p.login, p.login)));
+      tr.appendChild(td(String(p.pulls.length)));
+      tr.appendChild(td(String(p.first)));
+      var what = document.createElement('span');
+      p.pulls.slice(0, 3).forEach(function (x, i) {
+        if (i) what.appendChild(document.createTextNode('; '));
+        what.appendChild(document.createTextNode(String(x.title) + ' ('));
+        what.appendChild(link(REPO + '/pull/' + Number(x.number), '#' + Number(x.number)));
+        what.appendChild(document.createTextNode(')'));
+      });
+      if (p.pulls.length > 3) what.appendChild(document.createTextNode('; and ' + (p.pulls.length - 3) + ' more'));
+      tr.appendChild(td(what));
+      rows.appendChild(tr);
+    });
+    document.getElementById('table').hidden = false;
+    var thanks = (Array.isArray(d.thanks) ? d.thanks : []).filter(function (t) { return t && LOGIN.test(t.login); });
+    if (thanks.length) {
+      var ul = document.getElementById('thanks');
+      thanks.forEach(function (t) {
+        var li = document.createElement('li');
+        li.appendChild(link('https://github.com/' + t.login, t.login));
+        li.appendChild(document.createTextNode(': ' + String(t.for)));
+        if (t.ref) { li.appendChild(document.createTextNode(' (')); li.appendChild(link(REPO + '/issues/' + Number(t.ref), '#' + Number(t.ref))); li.appendChild(document.createTextNode(')')); }
+        ul.appendChild(li);
+      });
+      document.getElementById('thanksBlock').hidden = false;
+    }
+  }).catch(function () { document.getElementById('status').textContent = 'The contributor list could not be loaded.'; });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+name: OpenSSF Scorecard
+
+# An independent, automated score of this repository's security practices (pinned
+# dependencies, branch protection, token permissions and so on), published at
+# https://scorecard.dev/viewer/?uri=github.com/mohitagw15856/pm-claude-skills
+#
+# Weekly and by hand only. It does not run on pushes or pull requests, to keep the number of
+# Actions runs down.
+on:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+
+permissions: read-all
+
+jobs:
+  analysis:
+    name: Scorecard analysis
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write   # reserved for uploading results to code scanning
+      id-token: write          # lets the result be published and shown on the badge
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: ossf/scorecard-action@v2.6.0
+        with:
+          results_file: results.sarif
+          results_format: sarif
+          publish_results: true
+      - uses: actions/upload-artifact@v7
+        with:
+          name: scorecard-results
+          path: results.sarif
+          retention-days: 14

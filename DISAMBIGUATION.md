@@ -1,7 +1,7 @@
 # 🧭 Disambiguation — you want *this* one, not that one
 
 > **Generated — do not edit.** Run `node scripts/build-disambiguation.mjs`.
-> 1414 live skills across 174 bundles, plus 12 retired names that still resolve.
+> 1418 live skills across 175 bundles, plus 12 retired names that still resolve.
 
 At this size the hard part is not finding *a* skill — it is telling two similar ones apart, and
 knowing whether the thing you are about to write already exists under a different noun.
@@ -456,6 +456,13 @@ assuming the skill you want is missing.
 - `nursing-family-update` · pm-nursing — Prepare a plain-language update for a patient's family or carer: what has happened, how the patient is now, what happens next, and what the family can do, checked against consent and what the nurse is allowed to share.
 - `nursing-incident-report` · pm-nursing — Write a factual clinical incident report for a nurse: what happened in time order, what was observed, the immediate actions, who was told and when, with opinion and blame kept out.
 - `nursing-shift-handover` · pm-nursing — Write a nursing shift handover for a ward, unit or community caseload in ISBAR order, patient by patient, with the sickest first, outstanding tasks timed and owned, and the risks the next shift must watch.
+
+**`onboarding-*`** (4)
+
+- `onboarding-buddy-plan` · pm-cowork — Design the buddy system that makes new-hire onboarding human — the buddy's actual job (context and safety, not training), the 30-day touchpoint plan, the ask-me-anything contract, and the buddy selection that avoids the two classic miscasts.
+- `onboarding-copy` · pm-uxwriting — Write in-product onboarding copy that gets users to value fast.
+- `onboarding-experiment-plan` · pm-learning-growth — Plan experiments on a product's first-run experience: find where new users drop, turn the biggest drop into a testable hypothesis, and define what success means beyond the first session.
+- `onboarding-plan` · pm-hr — Create a structured 30/60/90-day onboarding plan for any new hire.
 
 **`promoter-*`** (4)
 

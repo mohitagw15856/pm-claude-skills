@@ -40,6 +40,8 @@ We ran one curated task per skill for 400 skills of an open-source library of ag
 
 **The lowest scores** on the larger model were `returner-cv` (1.00), `context-bankruptcy` (1.25), `schedule-recipe` (1.25), `release-day-countdown` (2.00) and `tabletop-negotiator` (2.25).
 
+A caution on these five. Four of them were rewritten on the day of the run, after they were scored, to produce a draft from a short brief instead of replying with questions. They have not been scored again, because scoring costs credit. The figures above therefore describe versions that no longer exist. The fifth, `release-day-countdown`, is now in a live A/B test of the same change, recorded in the [experiment log](https://mohitagw15856.github.io/pm-claude-skills/experiments.html).
+
 ## What the results support
 
 1. **Skills reliably produce the requested shape.** Structure is near the ceiling on both models. A skill is, among other things, a format specification, and models follow it.
@@ -54,6 +56,7 @@ We ran one curated task per skill for 400 skills of an open-source library of ag
 - **One case and one run per skill.** There is no estimate of variance. A skill's score could move on a second run or a different case.
 - **Cases were written by the project.** They are realistic but not sampled from real use, and they were written by the same people who wrote the skills.
 - **Coverage is partial.** 400 of roughly 1,400 skills were scored. The scored set is not a random sample.
+- **Scores describe the text at the time.** Skills are edited after they are scored. A score is tied to the version that was run, not to the skill as it reads today.
 - **A score is not an outcome.** Nothing here measures whether a document was used, approved or correct.
 
 ## What we changed, and what should be measured next

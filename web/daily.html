@@ -23,6 +23,8 @@
   .msg { min-height: 20px; font-size: 13px; color: var(--accent-2); margin-top: 10px; }
   .sub { text-align: center; color: #95a0b0; font-size: 14px; margin-top: 22px; }
   .done-note { color: #6ee7b7; font-weight: 600; }
+  .review { margin-top: 18px; }
+  .review-how { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0 0 14px; }
 </style>
 </head>
 <body>
@@ -55,11 +57,26 @@
     <div class="msg" id="msg"></div>
   </div>
 
-  <p class="sub" id="comeBack">Come back tomorrow for a new one — miss a day and the streak resets.</p>
+  <section class="card-day review" id="reviewCard" aria-labelledby="reviewHead" hidden>
+    <div class="eyebrow" id="reviewCount">Due for review</div>
+    <h2 id="reviewHead">…</h2>
+    <span class="skill-chip" id="reviewSkill">skill</span>
+    <div class="prompt" id="reviewPrompt"></div>
+    <p class="review-how">You did this one before. Try it again from scratch, then say how it went. If it went well it comes back after a longer gap; if it was hard it comes back tomorrow.</p>
+    <div class="cta">
+      <a class="btn btn-primary" id="reviewRun" href="#">▶ Do it again</a>
+      <button class="btn btn-ghost" id="reviewGood" type="button">That went well</button>
+      <button class="btn btn-ghost" id="reviewHard" type="button">Still hard</button>
+    </div>
+    <div class="msg" id="reviewMsg" role="status"></div>
+  </section>
+
+  <p class="sub" id="comeBack">Come back tomorrow for a new one. One missed day a week is forgiven, and reviews wait for you.</p>
 </div>
 
 <script src="a11y.js"></script>
 <script src="nav.js"></script>
+<script src="spaced-review.js"></script>
 <script>
 (function () {
   // Curated challenges — each maps to a real skill. Picked deterministically by date,
@@ -110,6 +127,37 @@
 
   var st = load();
   if (typeof st.streak !== 'number') st = { streak: 0, total: 0, lastDay: null };
+  var SR = window.SpacedReview;
+  st.reviews = SR.clean(st.reviews);
+  function challengeFor(skill) { for (var k = 0; k < CHALLENGES.length; k++) if (CHALLENGES[k].skill === skill) return CHALLENGES[k]; return null; }
+  function playgroundLink(c) { return PLAYGROUND + '?skill=' + encodeURIComponent(c.skill) + '&i=' + btoa(unescape(encodeURIComponent(JSON.stringify([c.prompt])))); }
+
+  // Spaced review: challenges done before come back after widening gaps. Today's own
+  // challenge is left out so the two cards never show the same thing.
+  function renderReview() {
+    var card = document.getElementById('reviewCard');
+    var dueNow = SR.due(st.reviews, today).filter(function (it) { return it.id !== ch.skill && challengeFor(it.id); });
+    if (!dueNow.length) { card.hidden = true; return; }
+    var c = challengeFor(dueNow[0].id);
+    card.hidden = false;
+    card.setAttribute('data-id', c.skill);
+    document.getElementById('reviewCount').textContent = dueNow.length === 1 ? 'Due for review' : 'Due for review (1 of ' + dueNow.length + ')';
+    document.getElementById('reviewHead').textContent = c.title;
+    document.getElementById('reviewSkill').textContent = c.skill;
+    document.getElementById('reviewPrompt').textContent = c.prompt;
+    document.getElementById('reviewRun').href = playgroundLink(c);
+  }
+  function recordReview(outcome) {
+    var id = document.getElementById('reviewCard').getAttribute('data-id');
+    if (!id) return;
+    st.reviews = SR.review(st.reviews, id, today, outcome);
+    save(st);
+    var again = st.reviews.filter(function (it) { return it.id === id; })[0];
+    var gap = again ? again.due - today : 1;
+    document.getElementById('reviewMsg').textContent = outcome === 'good' ? 'Good. It comes back in ' + gap + ' days.' : 'Noted. It comes back tomorrow.';
+    if (window.pmTrack) pmTrack('daily/review-' + (outcome === 'good' ? 'good' : 'hard'));
+    renderReview();
+  }
 
   function render() {
     document.getElementById('streakN').textContent = st.streak || 0;
@@ -118,8 +166,7 @@
     document.getElementById('chSkill').textContent = ch.skill;
     document.getElementById('chPrompt').textContent = ch.prompt;
     // Deep-link into the playground, prefilling the first input with the challenge prompt.
-    var i = btoa(unescape(encodeURIComponent(JSON.stringify([ch.prompt]))));
-    document.getElementById('runBtn').href = PLAYGROUND + '?skill=' + encodeURIComponent(ch.skill) + '&i=' + i;
+    document.getElementById('runBtn').href = playgroundLink(ch);
     if (st.lastDay === today) {
       document.getElementById('doneBtn').textContent = '✓ Done today';
       document.getElementById('doneBtn').disabled = true;
@@ -129,15 +176,19 @@
 
   function markDone() {
     if (st.lastDay === today) return;
-    if (st.lastDay === today - 1) st.streak = (st.streak || 0) + 1; // consecutive day
-    else st.streak = 1;                                            // first day or streak broken
+    var next = SR.nextStreak(st, today);   // one missed day in seven is forgiven
+    st.streak = next.streak;
+    st.graceDay = next.graceDay;
     st.total = (st.total || 0) + 1;
     st.lastDay = today;
+    st.reviews = SR.start(st.reviews, ch.skill, today);
+    // Anonymous counts only: how many completions, and how many of them were on a day-two-or-later streak.
+    if (window.pmTrack) { pmTrack('daily/done'); if (st.streak > 1) pmTrack('daily/done-returning'); }
     st.days = (st.days || []).filter(function (d) { return d > today - 60; });
     if (st.days.indexOf(today) < 0) st.days.push(today);
     save(st);
     render();
-    document.getElementById('msg').textContent = 'Streak updated — 🔥 ' + st.streak + ' day' + (st.streak === 1 ? '' : 's') + '. See you tomorrow!';
+    document.getElementById('msg').textContent = 'Streak updated — 🔥 ' + st.streak + ' day' + (st.streak === 1 ? '' : 's') + '.' + (next.forgiven ? ' Yesterday was forgiven.' : '') + ' This one comes back for review tomorrow.';
   }
 
   // Count a run as completing the challenge.
@@ -182,7 +233,11 @@
     } catch (e) { msg.textContent = 'Reminders unavailable here: ' + (e.message || e); }
   });
 
+  document.getElementById('reviewGood').addEventListener('click', function () { recordReview('good'); });
+  document.getElementById('reviewHard').addEventListener('click', function () { recordReview('hard'); });
+
   render();
+  renderReview();
 })();
 </script>
 </body>
