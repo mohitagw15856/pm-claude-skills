@@ -10,6 +10,20 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 ## [Unreleased]
 
 ### Added
+- **Slim versions** (`SLIM.md`) of `meeting-notes`, `prd-template` and `stakeholder-update`: about a tenth of the size, for small models and tight context windows. `scripts/check-slim.mjs` keeps them slim. Guide in `docs/small-models.md`.
+- **Six new measurements in the uplift ledger**, with a separate judge model. `prd-template` and `stakeholder-update` were preferred in 6 of 6 comparisons (slim versions: 4 and 5 of 6). `meeting-notes` was preferred in 3 of 6, and its slim version in 0 of 6.
+- **`scripts/measure-local.mjs`:** works through a queue of with-and-without measurements on local models and adds them to the uplift ledger. Free, resumable, and skips anything already measured.
+- **`prove --judge-model`:** a different model judges the answers, so a model does not mark its own work. The ledger records and shows the judge.
+- **Retirement rule** (`docs/RETIREMENT-POLICY.md`): a skill not preferred on three or more models goes under review. Computed in the ledger and shown on the uplift page.
+- **RFC 0004 and a JSON Schema** for measurement receipts, and `docs/research/reproduce.md` for rerunning our results.
+- **Self-check of the worked examples** (`scripts/selfcheck-examples.mjs`): no model call. It lints each example's output and counts figures the request never gave, as a baseline that cannot get worse.
+- **Signed skill packs:** `skillpack keygen`, `pack --sign-key` and `verify --pubkey` (Ed25519). A hash shows a pack is intact; a signature shows who published it.
+- **`ai-assistance-statement` skill:** an honest statement of what a person decided and did, and what the AI produced.
+- **Adaptive difficulty on the Daily Challenge:** one added line, stretch or gentler, chosen from recent review outcomes. It can be switched off.
+- **"Where to start"** (`placement.html`): four questions, then one pack, three skills and a first step.
+- **Learning metrics page** (`learning-metrics.html`) and `scripts/learning-metrics.mjs`, which reads an analytics export. No figures are published yet.
+
+### Added
 - **`prove --local`:** run a with-skill and without-skill measurement on a model on your own machine (Ollama, LM Studio, llama.cpp). Free, and nothing leaves the machine; only localhost addresses are accepted.
 - **First rows in the uplift ledger:** `meeting-notes` on two local models. The skill was preferred in 3 of 6 comparisons on one and 2 of 6 on the other, so these runs show no uplift on small local models.
 - **First live A/B test:** `release-day-countdown` with and without a "work from a short brief" section.

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Learning metrics: is anyone coming back? | PM Skills</title>
+<meta name="description" content="Weekly counts from the Daily Challenge and the lessons: challenges completed, how many on a streak, and how reviews went. Anonymous event counts, published as they are." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/learning-metrics.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .lm-wrap { max-width: 900px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lm-wrap h1 { font-size: 28px; margin-bottom: 6px; }
+  .lm-wrap h2 { font-size: 19px; margin: 28px 0 8px; }
+  .lead, .muted { color: var(--muted); line-height: 1.6; }
+  .lm-wrap table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  .lm-wrap th, .lm-wrap td { text-align: left; vertical-align: top; padding: 9px 10px; border-top: 1px solid var(--border); }
+  .lm-wrap th { color: var(--muted); font-size: 13px; font-weight: 600; }
+  .lm-wrap li { line-height: 1.6; margin: 4px 0; }
+  .scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="lm-wrap">
+  <h1>Learning metrics</h1>
+  <p class="lead">The Daily Challenge and the lessons are a small learning product. This page shows whether people finish things and come back, week by week, with nothing rounded up.</p>
+
+  <h2 id="h-weeks">By week</h2>
+  <p class="muted" id="status" role="status">Loading…</p>
+  <div class="scroll">
+    <table aria-labelledby="h-weeks" id="table" hidden>
+      <thead><tr><th scope="col">Week starting</th><th scope="col">Challenges completed</th><th scope="col">Of those, on a streak</th><th scope="col">Reviews that went well</th><th scope="col">Reviews that were hard</th><th scope="col">Quizzes finished</th><th scope="col">Placements done</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <h2>What these numbers are</h2>
+  <ul>
+    <li><strong>Counts of events, not people.</strong> One person completing five challenges counts as five. The site stores no user identifier, so it cannot count people.</li>
+    <li><strong>"On a streak"</strong> means the challenge was completed on a streak of two days or more. Its share of all completions is the nearest honest signal of people returning. It is not a retention rate.</li>
+    <li><strong>Reviews</strong> are challenges that came back for a second attempt, and how the learner said it went.</li>
+    <li><strong>Blockers.</strong> Browsers that block analytics are not counted, so every figure is a floor.</li>
+  </ul>
+
+  <h2>How it is produced</h2>
+  <p>The maintainer exports the events from the analytics account and runs <code>node scripts/learning-metrics.mjs export.csv</code>, which writes the file this page reads. The script and its tests are in the repository. How the practice itself is designed is described on the <a href="daily.html">Daily Challenge</a> page and in the <code>spaced-review-schedule-spec</code> and <code>streak-mechanic-design</code> skills.</p>
+</main>
+<script src="nav.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  function td(text) { var c = document.createElement('td'); c.textContent = text; return c; }
+  var n = function (v) { return typeof v === 'number' && isFinite(v) ? String(v) : '0'; };
+  fetch('learning-metrics.json').then(function (r) { if (!r.ok) throw new Error('missing'); return r.json(); }).then(function (d) {
+    var weeks = Array.isArray(d.weeks) ? d.weeks : [];
+    var status = document.getElementById('status');
+    if (!weeks.length) { status.textContent = 'No figures have been published yet. The events have been collected since late November 2026; the first export will appear here.'; return; }
+    status.textContent = 'Up to ' + String(d.asOf) + '. ' + n(d.events) + ' events in total.';
+    var rows = document.getElementById('rows');
+    weeks.forEach(function (w) {
+      var tr = document.createElement('tr');
+      tr.appendChild(td(String(w.week)));
+      tr.appendChild(td(n(w.done)));
+      tr.appendChild(td(w.done ? n(w.returning) + ' (' + Math.round((w.returning / w.done) * 100) + '%)' : n(w.returning)));
+      tr.appendChild(td(n(w.review_good)));
+      tr.appendChild(td(n(w.review_hard)));
+      tr.appendChild(td(n(w.quiz_done)));
+      tr.appendChild(td(n(w.placement_done)));
+      rows.appendChild(tr);
+    });
+    document.getElementById('table').hidden = false;
+  }).catch(function () { document.getElementById('status').textContent = 'The figures could not be loaded.'; });
+})();
+</script>
+</body>
+</html>

@@ -1,7 +1,57 @@
 {
   "_comment": "Built by scripts/uplift-ledger.mjs from data/uplift-ledger.json. Do not edit by hand.",
-  "count": 2,
-  "skills": 1,
+  "count": 8,
+  "skills": 3,
+  "verdicts": [
+    {
+      "skill": "meeting-notes",
+      "variant": "full",
+      "models": 2,
+      "ahead": 0,
+      "not_ahead": 2,
+      "verdict": "not-enough-data"
+    },
+    {
+      "skill": "meeting-notes",
+      "variant": "slim",
+      "models": 1,
+      "ahead": 0,
+      "not_ahead": 1,
+      "verdict": "not-enough-data"
+    },
+    {
+      "skill": "prd-template",
+      "variant": "full",
+      "models": 1,
+      "ahead": 1,
+      "not_ahead": 0,
+      "verdict": "not-enough-data"
+    },
+    {
+      "skill": "prd-template",
+      "variant": "slim",
+      "models": 1,
+      "ahead": 1,
+      "not_ahead": 0,
+      "verdict": "not-enough-data"
+    },
+    {
+      "skill": "stakeholder-update",
+      "variant": "full",
+      "models": 1,
+      "ahead": 1,
+      "not_ahead": 0,
+      "verdict": "not-enough-data"
+    },
+    {
+      "skill": "stakeholder-update",
+      "variant": "slim",
+      "models": 1,
+      "ahead": 1,
+      "not_ahead": 0,
+      "verdict": "not-enough-data"
+    }
+  ],
   "entries": [
     {
       "skill": "meeting-notes",
@@ -18,6 +68,7 @@
         "ties": 0
       },
       "submitted_by": "mohitagw15856",
+      "variant": "full",
       "current": true
     },
     {
@@ -32,6 +83,121 @@
       "judge": {
         "wins": 3,
         "losses": 3,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856",
+      "variant": "full",
+      "current": true
+    },
+    {
+      "skill": "meeting-notes",
+      "variant": "full",
+      "sha256_16": "49d1d9b4d2902dc2",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 125,
+      "skill_input_overhead_tokens": 3229,
+      "judge": {
+        "wins": 3,
+        "losses": 3,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856",
+      "current": true
+    },
+    {
+      "skill": "meeting-notes",
+      "variant": "slim",
+      "sha256_16": "7e854cd758388d1f",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 20.9,
+      "skill_input_overhead_tokens": 274,
+      "judge": {
+        "wins": 0,
+        "losses": 6,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856",
+      "current": true
+    },
+    {
+      "skill": "prd-template",
+      "variant": "full",
+      "sha256_16": "66a4761f5472ac57",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 46.8,
+      "skill_input_overhead_tokens": 2801,
+      "judge": {
+        "wins": 6,
+        "losses": 0,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856",
+      "current": true
+    },
+    {
+      "skill": "prd-template",
+      "variant": "slim",
+      "sha256_16": "c543827f22ca7994",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 30.8,
+      "skill_input_overhead_tokens": 364,
+      "judge": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856",
+      "current": true
+    },
+    {
+      "skill": "stakeholder-update",
+      "variant": "full",
+      "sha256_16": "28692408b37b42fe",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 70.6,
+      "skill_input_overhead_tokens": 3091,
+      "judge": {
+        "wins": 6,
+        "losses": 0,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856",
+      "current": true
+    },
+    {
+      "skill": "stakeholder-update",
+      "variant": "slim",
+      "sha256_16": "135d36f0fd62022d",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": -4.1,
+      "skill_input_overhead_tokens": 310,
+      "judge": {
+        "wins": 5,
+        "losses": 1,
         "ties": 0
       },
       "submitted_by": "mohitagw15856",

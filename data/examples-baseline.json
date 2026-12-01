@@ -1,0 +1,545 @@
+{
+  "_comment": "Ratchet for scripts/selfcheck-examples.mjs. Examples not listed are clean. A number may only go down: fix the example, then run --update.",
+  "examples": {
+    "401k-plan-decoder-example.md": {
+      "errors": 0,
+      "figures": 21
+    },
+    "ab-test-planner-example.md": {
+      "errors": 1,
+      "figures": 10
+    },
+    "agent-project-file-example.md": {
+      "errors": 0,
+      "figures": 4
+    },
+    "agent-spending-mandate-example.md": {
+      "errors": 0,
+      "figures": 5
+    },
+    "api-docs-writer-example.md": {
+      "errors": 0,
+      "figures": 8
+    },
+    "architecture-decision-record-example.md": {
+      "errors": 3,
+      "figures": 4
+    },
+    "assumption-mapper-example.md": {
+      "errors": 0,
+      "figures": 9
+    },
+    "auto-repair-estimate-decoder-example.md": {
+      "errors": 1,
+      "figures": 1
+    },
+    "benefits-decoder-example.md": {
+      "errors": 0,
+      "figures": 7
+    },
+    "brief-builder-example.md": {
+      "errors": 0,
+      "figures": 6
+    },
+    "car-lease-decoder-example.md": {
+      "errors": 0,
+      "figures": 16
+    },
+    "care-home-contract-decoder-example.md": {
+      "errors": 1,
+      "figures": 10
+    },
+    "cash-watch-example.md": {
+      "errors": 0,
+      "figures": 6
+    },
+    "changelog-generator-example.md": {
+      "errors": 1,
+      "figures": 1
+    },
+    "churn-analysis-example.md": {
+      "errors": 0,
+      "figures": 14
+    },
+    "claim-denial-decoder-example.md": {
+      "errors": 3,
+      "figures": 1
+    },
+    "closing-disclosure-decoder-example.md": {
+      "errors": 1,
+      "figures": 20
+    },
+    "cn-5s-audit-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "cn-8d-report-example.md": {
+      "errors": 0,
+      "figures": 24
+    },
+    "cn-civil-exam-interview-example.md": {
+      "errors": 0,
+      "figures": 4
+    },
+    "cn-class-meeting-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "cn-customs-docs-example.md": {
+      "errors": 0,
+      "figures": 2
+    },
+    "cn-extracurricular-plan-example.md": {
+      "errors": 0,
+      "figures": 13
+    },
+    "cn-help-parents-admin-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "cn-homework-helper-parent-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "cn-inquiry-reply-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "cn-jargon-translator-example.md": {
+      "errors": 0,
+      "figures": 4
+    },
+    "cn-lesson-plan-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "cn-letter-of-credit-check-example.md": {
+      "errors": 0,
+      "figures": 7
+    },
+    "cn-next-year-plan-example.md": {
+      "errors": 0,
+      "figures": 6
+    },
+    "cn-open-class-example.md": {
+      "errors": 0,
+      "figures": 2
+    },
+    "cn-parent-meeting-example.md": {
+      "errors": 0,
+      "figures": 2
+    },
+    "cn-quality-traceability-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "cn-severance-calculator-example.md": {
+      "errors": 0,
+      "figures": 11
+    },
+    "cn-shuzhi-deck-example.md": {
+      "errors": 0,
+      "figures": 2
+    },
+    "cn-trade-quotation-example.md": {
+      "errors": 0,
+      "figures": 10
+    },
+    "cn-weekly-report-example.md": {
+      "errors": 0,
+      "figures": 14
+    },
+    "cn-year-end-bonus-example.md": {
+      "errors": 0,
+      "figures": 10
+    },
+    "code-review-checklist-example.md": {
+      "errors": 0,
+      "figures": 2
+    },
+    "cohort-analysis-example.md": {
+      "errors": 0,
+      "figures": 8
+    },
+    "cohort-curve-model-example.md": {
+      "errors": 0,
+      "figures": 4
+    },
+    "competitive-analysis-example.md": {
+      "errors": 1,
+      "figures": 3
+    },
+    "competitor-teardown-example.md": {
+      "errors": 1,
+      "figures": 1
+    },
+    "computer-use-runbook-example.md": {
+      "errors": 1,
+      "figures": 0
+    },
+    "content-repurposer-example.md": {
+      "errors": 1,
+      "figures": 3
+    },
+    "creator-brand-kit-example.md": {
+      "errors": 2,
+      "figures": 3
+    },
+    "crm-hygiene-sweep-example.md": {
+      "errors": 0,
+      "figures": 5
+    },
+    "cs-escalation-brief-example.md": {
+      "errors": 5,
+      "figures": 4
+    },
+    "cs-health-scorecard-example.md": {
+      "errors": 0,
+      "figures": 16
+    },
+    "customer-journey-map-example.md": {
+      "errors": 0,
+      "figures": 4
+    },
+    "customer-success-plan-example.md": {
+      "errors": 1,
+      "figures": 16
+    },
+    "daily-cash-book-example.md": {
+      "errors": 0,
+      "figures": 5
+    },
+    "data-analysis-standard-example.md": {
+      "errors": 0,
+      "figures": 9
+    },
+    "decision-journal-example.md": {
+      "errors": 2,
+      "figures": 4
+    },
+    "decision-panel-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "demo-clip-storyboard-example.md": {
+      "errors": 0,
+      "figures": 8
+    },
+    "demo-data-generator-example.md": {
+      "errors": 1,
+      "figures": 12
+    },
+    "disability-insurance-decoder-example.md": {
+      "errors": 0,
+      "figures": 14
+    },
+    "discovery-interview-guide-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "docx-tracked-changes-example.md": {
+      "errors": 0,
+      "figures": 10
+    },
+    "emergency-grant-application-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "exam-prep-planner-example.md": {
+      "errors": 0,
+      "figures": 15
+    },
+    "executive-summary-example.md": {
+      "errors": 3,
+      "figures": 6
+    },
+    "explorer-interface-brief-example.md": {
+      "errors": 0,
+      "figures": 8
+    },
+    "explorer-pipeline-example.md": {
+      "errors": 1,
+      "figures": 2
+    },
+    "explorer-viewer-builder-example.md": {
+      "errors": 1,
+      "figures": 0
+    },
+    "feature-prioritisation-example.md": {
+      "errors": 0,
+      "figures": 9
+    },
+    "five-minds-example.md": {
+      "errors": 0,
+      "figures": 4
+    },
+    "fortnightly-release-planner-example.md": {
+      "errors": 0,
+      "figures": 2
+    },
+    "franchise-decoder-example.md": {
+      "errors": 1,
+      "figures": 4
+    },
+    "functional-assessment-prep-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "funeral-pricing-decoder-example.md": {
+      "errors": 1,
+      "figures": 14
+    },
+    "importer-scaffolder-example.md": {
+      "errors": 1,
+      "figures": 1
+    },
+    "incident-postmortem-example.md": {
+      "errors": 3,
+      "figures": 3
+    },
+    "investor-cold-email-example.md": {
+      "errors": 3,
+      "figures": 4
+    },
+    "job-story-mapper-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "kr-cover-letter-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "kr-severance-pay-example.md": {
+      "errors": 0,
+      "figures": 14
+    },
+    "lease-decoder-example.md": {
+      "errors": 0,
+      "figures": 9
+    },
+    "market-stall-pricing-example.md": {
+      "errors": 0,
+      "figures": 10
+    },
+    "meeting-action-extractor-example.md": {
+      "errors": 4,
+      "figures": 5
+    },
+    "meeting-notes-example.md": {
+      "errors": 4,
+      "figures": 0
+    },
+    "metrics-framework-example.md": {
+      "errors": 1,
+      "figures": 1
+    },
+    "microloan-comparison-example.md": {
+      "errors": 0,
+      "figures": 11
+    },
+    "model-prompt-pack-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "okr-builder-example.md": {
+      "errors": 0,
+      "figures": 8
+    },
+    "outcome-tracker-example.md": {
+      "errors": 2,
+      "figures": 6
+    },
+    "outreach-message-example.md": {
+      "errors": 2,
+      "figures": 3
+    },
+    "overwhelm-triage-example.md": {
+      "errors": 0,
+      "figures": 2
+    },
+    "payroll-eve-check-example.md": {
+      "errors": 0,
+      "figures": 9
+    },
+    "pixel-gif-maker-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "pm-figma-example.md": {
+      "errors": 3,
+      "figures": 7
+    },
+    "prd-template-example.md": {
+      "errors": 0,
+      "figures": 7
+    },
+    "press-release-example.md": {
+      "errors": 4,
+      "figures": 1
+    },
+    "pricing-sensitivity-model-example.md": {
+      "errors": 0,
+      "figures": 11
+    },
+    "product-health-analysis-example.md": {
+      "errors": 1,
+      "figures": 2
+    },
+    "product-launch-checklist-example.md": {
+      "errors": 2,
+      "figures": 5
+    },
+    "product-positioning-doc-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "qbr-deck-example.md": {
+      "errors": 4,
+      "figures": 6
+    },
+    "readme-benefit-writer-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "readonly-mcp-wrapper-example.md": {
+      "errors": 1,
+      "figures": 1
+    },
+    "renewal-playbook-example.md": {
+      "errors": 0,
+      "figures": 9
+    },
+    "retention-analysis-example.md": {
+      "errors": 0,
+      "figures": 12
+    },
+    "retro-analysis-example.md": {
+      "errors": 0,
+      "figures": 5
+    },
+    "rice-impact-matrix-example.md": {
+      "errors": 0,
+      "figures": 5
+    },
+    "rice-prioritisation-example.md": {
+      "errors": 0,
+      "figures": 11
+    },
+    "roadmap-narrative-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "runbook-writer-example.md": {
+      "errors": 1,
+      "figures": 9
+    },
+    "runway-monte-carlo-example.md": {
+      "errors": 0,
+      "figures": 16
+    },
+    "runway-planner-example.md": {
+      "errors": 0,
+      "figures": 14
+    },
+    "salary-negotiation-example.md": {
+      "errors": 0,
+      "figures": 10
+    },
+    "schedule-monte-carlo-example.md": {
+      "errors": 0,
+      "figures": 13
+    },
+    "self-host-packager-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "signature-pipeline-watch-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "sprint-brief-example.md": {
+      "errors": 0,
+      "figures": 7
+    },
+    "sprint-planning-example.md": {
+      "errors": 0,
+      "figures": 13
+    },
+    "stakeholder-update-example.md": {
+      "errors": 2,
+      "figures": 4
+    },
+    "standing-orders-example.md": {
+      "errors": 0,
+      "figures": 6
+    },
+    "startup-idea-validator-example.md": {
+      "errors": 0,
+      "figures": 6
+    },
+    "store-watch-example.md": {
+      "errors": 0,
+      "figures": 3
+    },
+    "study-notes-synthesizer-example.md": {
+      "errors": 1,
+      "figures": 3
+    },
+    "style-fingerprint-example.md": {
+      "errors": 1,
+      "figures": 2
+    },
+    "support-staffing-model-example.md": {
+      "errors": 0,
+      "figures": 25
+    },
+    "task-to-first-step-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "technical-debt-register-example.md": {
+      "errors": 0,
+      "figures": 5
+    },
+    "technical-spec-template-example.md": {
+      "errors": 0,
+      "figures": 4
+    },
+    "test-strategy-doc-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "the-third-answer-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "tornado-sensitivity-example.md": {
+      "errors": 0,
+      "figures": 19
+    },
+    "user-interview-synthesis-example.md": {
+      "errors": 2,
+      "figures": 0
+    },
+    "user-research-synthesis-example.md": {
+      "errors": 0,
+      "figures": 6
+    },
+    "user-story-writer-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "where-do-i-start-example.md": {
+      "errors": 0,
+      "figures": 1
+    },
+    "win-loss-analysis-example.md": {
+      "errors": 0,
+      "figures": 14
+    },
+    "word-document-example.md": {
+      "errors": 1,
+      "figures": 4
+    }
+  }
+}

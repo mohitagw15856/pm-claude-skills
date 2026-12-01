@@ -30,16 +30,28 @@
   <p class="muted" id="status" role="status">Loading…</p>
   <div class="scroll">
     <table aria-labelledby="h-rows" id="table" hidden>
-      <thead><tr><th scope="col">Skill</th><th scope="col">Model</th><th scope="col">Date</th><th scope="col">Tasks × runs</th><th scope="col">Blind judge</th><th scope="col">Output length change</th><th scope="col">Skill text cost</th><th scope="col">Status</th></tr></thead>
+      <thead><tr><th scope="col">Skill</th><th scope="col">Model</th><th scope="col">Judge</th><th scope="col">Date</th><th scope="col">Tasks × runs</th><th scope="col">Blind judge</th><th scope="col">Output length change</th><th scope="col">Skill text cost</th><th scope="col">Status</th></tr></thead>
       <tbody id="rows"></tbody>
     </table>
   </div>
+
+  <h2 id="h-verdicts">Does each skill still earn its place?</h2>
+  <p class="muted" id="verdictStatus" role="status"></p>
+  <div class="scroll">
+    <table aria-labelledby="h-verdicts" id="verdictTable" hidden>
+      <thead><tr><th scope="col">Skill</th><th scope="col">Models measured</th><th scope="col">Preferred on</th><th scope="col">Not preferred on</th><th scope="col">Verdict</th></tr></thead>
+      <tbody id="verdictRows"></tbody>
+    </table>
+  </div>
+  <p class="muted">A skill is "under review" when, on three or more models, it was not preferred more often than not. It is "earning its place" when it was preferred on three or more. Fewer than three models is not enough to say. Only current, judged measurements with at least six comparisons count. The full rule is in the <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/RETIREMENT-POLICY.md">retirement policy</a>.</p>
 
   <h2>How to read a row</h2>
   <ul>
     <li><strong>Blind judge.</strong> How often the with-skill output was preferred when a judge compared the two without knowing which was which. This is the column that speaks to quality.</li>
     <li><strong>Output length change.</strong> The median change in output length with the skill. Longer is not better; it is shown so the cost is visible.</li>
     <li><strong>Skill text cost.</strong> The extra input the skill adds to each request, in tokens.</li>
+    <li><strong>Judge.</strong> The model that compared the two answers. "Same model" means the writer marked its own work, which tends to flatter it; a different judge is more trustworthy.</li>
+    <li><strong>Slim.</strong> A short version of the skill, measured separately from the full one.</li>
     <li><strong>Stale.</strong> The skill has changed since it was measured, so the row describes an older version.</li>
     <li><strong>Limits.</strong> One model, a handful of tasks. A row supports a claim about those tasks on that model and no further.</li>
   </ul>
@@ -48,6 +60,8 @@
   <p>This project does not spend credit running these. You can, on your own key, in two commands:</p>
   <pre><code>npx pm-claude-skills prove --skill skills/meeting-notes --tasks tasks.txt --runs 2 --judge
 node scripts/uplift-ledger.mjs add prove-receipt.json --by your-github-handle</code></pre>
+  <p>Or measure for free on a model on your own machine, with a second model as the judge:</p>
+  <pre><code>node scripts/measure-local.mjs --model llama3.1:8b --judge-model gemma3:12b --by your-github-handle</code></pre>
   <p>The first prints how many calls it will make and asks before spending. The second adds the receipt to <code>data/uplift-ledger.json</code>; open a pull request with that file.</p>
 </main>
 <script src="nav.js" defer></script>
@@ -64,8 +78,9 @@ node scripts/uplift-ledger.mjs add prove-receipt.json --by your-github-handle</c
     var rows = document.getElementById('rows');
     entries.forEach(function (e) {
       var tr = document.createElement('tr');
-      tr.appendChild(td(String(e.skill)));
+      tr.appendChild(td(String(e.skill) + (e.variant === 'slim' ? ' (slim)' : '')));
       tr.appendChild(td(String(e.model)));
+      tr.appendChild(td(!e.judge ? 'none' : (!e.judge_model || e.judge_model === e.model) ? 'same model' : String(e.judge_model)));
       tr.appendChild(td(String(e.date)));
       tr.appendChild(td(Number(e.tasks) + ' × ' + Number(e.runs)));
       tr.appendChild(td(e.judge ? 'skill preferred ' + Number(e.judge.wins) + ', not preferred ' + Number(e.judge.losses) + ', tied ' + Number(e.judge.ties) : 'not judged'));
@@ -75,6 +90,20 @@ node scripts/uplift-ledger.mjs add prove-receipt.json --by your-github-handle</c
       rows.appendChild(tr);
     });
     document.getElementById('table').hidden = false;
+    var WORDS = { 'under-review': 'Under review', 'earning-its-place': 'Earning its place', 'not-enough-data': 'Not enough data yet' };
+    var verdicts = Array.isArray(d.verdicts) ? d.verdicts : [];
+    if (!verdicts.length) { document.getElementById('verdictStatus').textContent = 'No skill has a judged, current measurement yet.'; return; }
+    var vr = document.getElementById('verdictRows');
+    verdicts.forEach(function (v) {
+      var tr = document.createElement('tr');
+      tr.appendChild(td(String(v.skill) + (v.variant === 'slim' ? ' (slim)' : '')));
+      tr.appendChild(td(String(Number(v.models))));
+      tr.appendChild(td(String(Number(v.ahead))));
+      tr.appendChild(td(String(Number(v.not_ahead))));
+      tr.appendChild(td(WORDS[v.verdict] || String(v.verdict)));
+      vr.appendChild(tr);
+    });
+    document.getElementById('verdictTable').hidden = false;
   }).catch(function () { document.getElementById('status').textContent = 'The ledger could not be loaded.'; });
 })();
 </script>

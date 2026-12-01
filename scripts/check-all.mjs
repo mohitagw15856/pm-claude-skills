@@ -77,6 +77,8 @@ export const STEPS = [
   "node scripts/build-sponsor-block.mjs --check",
   "node scripts/uplift-ledger.mjs --check",
   "node scripts/contributors-record.mjs --check",
+  "node scripts/check-slim.mjs",
+  "node scripts/selfcheck-examples.mjs",
   "node scripts/build-cursor-plugins.mjs --check",
   "node scripts/skill-audit.mjs",
 ];

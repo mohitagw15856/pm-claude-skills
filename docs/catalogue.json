@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
   "bundles": 175,
-  "skills": 1396,
+  "skills": 1397,
   "items": [
     {
       "bundle": "pm-2027",
@@ -5887,6 +5887,10 @@
         "any_tool": "npx pm-claude-skills add --bundle pm-personal"
       },
       "skills": [
+        {
+          "name": "ai-assistance-statement",
+          "description": "Write an honest statement of how AI was used in a piece of work, for a job application, a visa or grant application, a publication, a client deliverable or a portfolio."
+        },
         {
           "name": "cover-letter",
           "description": "Write a specific, non-generic cover letter that connects your evidence to the role."

@@ -198,6 +198,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "ai-assistance-statement": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "ai-assisted-performance-review": {
    "role": "default",
    "effort": "medium",

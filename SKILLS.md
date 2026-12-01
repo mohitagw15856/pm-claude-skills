@@ -1,4 +1,4 @@
-# 🗂️ All 1418 Skills — full catalog
+# 🗂️ All 1419 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -608,7 +608,7 @@
 | **Tenant Rights Explainer** (`tenant-rights-explainer`) | Understand your rights as a renter in a specific situation — repairs ignored, a rent increase, an eviction notice, deposit disputes, or entry… | — |
 | **Witness Statement Writer** (`witness-statement-writer`) | Write a clear, factual witness statement or account of an incident — for an insurance claim, small claims, a workplace matter, or the police —… | — |
 
-## 🧑 You & Career (84 skills)
+## 🧑 You & Career (85 skills)
 
 ### `pm-career` — 15 skills
 
@@ -712,10 +712,11 @@
 | **Team Health Check** (`team-health-check`) | Runs a structured team health assessment across key dimensions. | — |
 | **Team Offsite Planner** (`team-offsite-planner`) | Plan a team offsite that earns its cost — the purpose split (connection vs decisions vs planning, weighted deliberately), an agenda that… | — |
 
-### `pm-personal` — 12 skills · 1 eval-scored
+### `pm-personal` — 13 skills · 1 eval-scored
 
 | Skill | What it does | Eval |
 |---|---|---|
+| **AI Assistance Statement** (`ai-assistance-statement`) | Write an honest statement of how AI was used in a piece of work, for a job application, a visa or grant application, a publication, a client… | — |
 | **Cover Letter** (`cover-letter`) | Write a specific, non-generic cover letter that connects your evidence to the role. | — |
 | **Decision Helper** (`decision-helper`) | Help me decide between options with a weighted pros/cons that actually reaches a recommendation — not just two lists. | — |
 | **Gift Finder** (`gift-finder`) | Find a genuinely good gift for a specific person and occasion within a budget — thoughtful and non-obvious, not a generic 'top 10 gifts' list. | — |
@@ -2323,4 +2324,4 @@
 
 ---
 
-_1418 skills across 175 bundles · 399 eval-scored (28%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1419 skills across 175 bundles · 399 eval-scored (28%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

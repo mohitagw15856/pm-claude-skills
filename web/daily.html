@@ -24,6 +24,8 @@
   .sub { text-align: center; color: #95a0b0; font-size: 14px; margin-top: 22px; }
   .done-note { color: #6ee7b7; font-weight: 600; }
   .review { margin-top: 18px; }
+  .level { color: var(--muted); font-size: 14px; margin: -4px 0 14px; }
+  .linkish { background: none; border: none; padding: 0; color: var(--accent-2); font: inherit; text-decoration: underline; cursor: pointer; }
   .review-how { color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0 0 14px; }
 </style>
 </head>
@@ -48,6 +50,7 @@
     <h2 id="chTitle">…</h2>
     <span class="skill-chip" id="chSkill">skill</span>
     <div class="prompt" id="chPrompt">Loading today's challenge…</div>
+    <p class="level" id="levelRow" hidden><span id="levelText"></span> <button class="linkish" id="levelToggle" type="button">Use the standard version</button></p>
     <div class="cta">
       <a class="btn btn-primary" id="runBtn" href="#">▶ Do it now — run in the playground</a>
       <button class="btn btn-ghost" id="doneBtn" type="button">✓ Mark done</button>
@@ -129,6 +132,20 @@
   if (typeof st.streak !== 'number') st = { streak: 0, total: 0, lastDay: null };
   var SR = window.SpacedReview;
   st.reviews = SR.clean(st.reviews);
+  st.outcomes = SR.cleanOutcomes(st.outcomes);
+  // Adaptive difficulty: one extra line on today's prompt, chosen from recent review outcomes.
+  // The learner can switch it off; the choice is kept.
+  function currentLevel() { return st.levelOff ? 'standard' : SR.level(st.outcomes); }
+  function todaysPrompt() { return SR.applyLevel(ch.prompt, currentLevel()); }
+  function renderLevel() {
+    var natural = SR.level(st.outcomes);
+    var row = document.getElementById('levelRow');
+    if (natural === 'standard') { row.hidden = true; return; }
+    row.hidden = false;
+    var why = natural === 'stretch' ? 'your recent reviews went well' : 'your recent reviews were hard';
+    document.getElementById('levelText').textContent = st.levelOff ? 'Standard version (adaptive difficulty is off).' : (natural === 'stretch' ? 'Stretch version' : 'Gentler version') + ', because ' + why + '.';
+    document.getElementById('levelToggle').textContent = st.levelOff ? 'Turn adaptive difficulty back on' : 'Use the standard version';
+  }
   function challengeFor(skill) { for (var k = 0; k < CHALLENGES.length; k++) if (CHALLENGES[k].skill === skill) return CHALLENGES[k]; return null; }
   function playgroundLink(c) { return PLAYGROUND + '?skill=' + encodeURIComponent(c.skill) + '&i=' + btoa(unescape(encodeURIComponent(JSON.stringify([c.prompt])))); }
 
@@ -151,7 +168,9 @@
     var id = document.getElementById('reviewCard').getAttribute('data-id');
     if (!id) return;
     st.reviews = SR.review(st.reviews, id, today, outcome);
+    st.outcomes = SR.addOutcome(st.outcomes, outcome);
     save(st);
+    render();
     var again = st.reviews.filter(function (it) { return it.id === id; })[0];
     var gap = again ? again.due - today : 1;
     document.getElementById('reviewMsg').textContent = outcome === 'good' ? 'Good. It comes back in ' + gap + ' days.' : 'Noted. It comes back tomorrow.';
@@ -164,9 +183,10 @@
     document.getElementById('totalN').textContent = st.total || 0;
     document.getElementById('chTitle').textContent = ch.title;
     document.getElementById('chSkill').textContent = ch.skill;
-    document.getElementById('chPrompt').textContent = ch.prompt;
+    document.getElementById('chPrompt').textContent = todaysPrompt();
+    renderLevel();
     // Deep-link into the playground, prefilling the first input with the challenge prompt.
-    document.getElementById('runBtn').href = playgroundLink(ch);
+    document.getElementById('runBtn').href = playgroundLink({ skill: ch.skill, prompt: todaysPrompt() });
     if (st.lastDay === today) {
       document.getElementById('doneBtn').textContent = '✓ Done today';
       document.getElementById('doneBtn').disabled = true;
@@ -233,6 +253,7 @@
     } catch (e) { msg.textContent = 'Reminders unavailable here: ' + (e.message || e); }
   });
 
+  document.getElementById('levelToggle').addEventListener('click', function () { st.levelOff = !st.levelOff; save(st); render(); });
   document.getElementById('reviewGood').addEventListener('click', function () { recordReview('good'); });
   document.getElementById('reviewHard').addEventListener('click', function () { recordReview('hard'); });
 

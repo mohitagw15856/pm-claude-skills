@@ -116,6 +116,8 @@
       ['leaderboard.html', '📊 Leaderboard'],
       ['uplift.html', '⚖️ Uplift ledger'],
       ['experiments.html', '🧪 Experiment log'],
+      ['learning-metrics.html', '📈 Learning metrics'],
+      ['placement.html', '🧭 Where to start'],
       ['contributors.html', '🙌 Contributors'],
       ['press.html', '📰 Press kit'],
       ['jobs-exam.html', '📝 Jobs exam'],

@@ -101,6 +101,8 @@ Checks do not start on a first-time contributor's pull request until a maintaine
 | OpenSSF Best Practices badge | https://www.bestpractices.dev | Sign in with GitHub, add the repository and answer the questionnaire. Most answers are in `SECURITY.md`, `CONTRIBUTING.md` and the release process |
 | Community plugin directory entry | Issue #116 | The directory entry still points at the repository root. The replacement entries are in the issue; only the directory maintainers can change it |
 | A DOI for the technical report | https://zenodo.org | Sign in with GitHub, switch this repository on, and the next release is archived with a DOI. Add it to `CITATION.cff` and `docs/papers/` |
+| Learning metrics page | `scripts/learning-metrics.mjs` | In GoatCounter: Settings, Export, download the CSV. Then `node scripts/learning-metrics.mjs export.csv` and commit `web/learning-metrics.json`. The export's column names were written from memory; if the script says the file does not look like an export, send me the header line |
+| Free overnight measurements | `scripts/measure-local.mjs` | `ollama serve`, then `node scripts/measure-local.mjs --model llama3.1:8b --judge-model gemma3:12b --by mohitagw15856`. It resumes where it stopped. Commit `data/uplift-ledger.json` and `web/uplift.json` |
 | Monthly report | `scripts/state-of-library.mjs` | Run on the first of each month and commit `docs/reports/YYYY-MM.md` |
 | Contributors page | `scripts/contributors-record.mjs --refresh` | Run after merging a pull request from a fork, and commit the result |
 

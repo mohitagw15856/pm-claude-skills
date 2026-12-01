@@ -94,6 +94,8 @@ token counts taken from the API's real usage fields. Options:
   --out FILE     receipt JSON path (default prove-receipt.json)
   --yes          skip the cost confirmation
   --dry-run      print the plan and estimated calls; spend nothing
+  --judge-model m  a different model for the blind judge, so a model does not mark its own
+                 work (with --local, another model installed on this machine)
   --local [URL]  use a model on this machine instead of the API: free, nothing leaves the
                  machine. Needs --model (for example --local --model llama3.2). The URL is
                  any chat-completions server on localhost (default http://localhost:11434/v1)
@@ -116,6 +118,10 @@ The receipt pins the skill's sha256 — publish it with your claim.`);
     if (!getArg(argv, 'model')) { console.error('--local needs --model, the name of a model installed on this machine (for example --model llama3.2).'); return 1; }
   }
   const model = local ? `local:${getArg(argv, 'model')}` : getArg(argv, 'model') || modelFor('default');
+  // The judge defaults to the same model. A different one avoids a model preferring its own style.
+  const judgeArg = getArg(argv, 'judge-model');
+  const judgeModel = judgeArg ? (local ? `local:${judgeArg}` : judgeArg) : model;
+  const variant = /(^|[\\/])SLIM\.md$/.test(file) ? 'slim' : 'full';
   const maxTokens = Math.max(256, parseInt(getArg(argv, 'max-tokens') || '2048', 10) || 2048);
   const judge = argv.includes('--judge');
   const outPath = getArg(argv, 'out') || 'prove-receipt.json';
@@ -157,8 +163,8 @@ The receipt pins the skill's sha256 — publish it with your claim.`);
         // blind judging: shuffle which response is "1" vs "2" per pair
         const flip = Math.random() < 0.5;
         const [r1, r2] = flip ? [on.text, off.text] : [off.text, on.text];
-        const verdictRaw = await (local ? (o) => ask(o).then((r) => r.text) : complete)({
-          apiKey, model, maxTokens: 300,
+        const verdictRaw = await (local ? (o) => localComplete({ base, model: judgeModel.slice('local:'.length), maxTokens: o.maxTokens, system: o.system, messages: o.messages }).then((r) => r.text) : complete)({
+          apiKey, model: judgeModel, maxTokens: 300,
           system: 'You judge which of two responses better completes a task. Answer with strict JSON: {"winner": 1 or 2 or 0, "why": "one sentence"} where 0 means a tie. Judge on task completion, correctness, and usefulness — NOT on length.',
           messages: [{ role: 'user', content: `Task:\n${task}\n\nResponse 1:\n${r1}\n\nResponse 2:\n${r2}` }],
         });
@@ -181,8 +187,8 @@ The receipt pins the skill's sha256 — publish it with your claim.`);
 
   const receipt = {
     tool: 'pm-claude-skills prove', version: 1, date: new Date().toISOString(),
-    skill: { name: meta.name || null, file, sha256_16: sha },
-    config: { model, runs, maxTokens, tasks: tasks.length, judge, local },
+    skill: { name: meta.name || null, file, sha256_16: sha, variant },
+    config: { model, runs, maxTokens, tasks: tasks.length, judge, local, judge_model: judge ? judgeModel : null },
     summary: {
       median_output_delta_tokens: median(outDeltas),
       median_output_delta_pct: Math.round(median(outPct) * 10) / 10,
@@ -193,6 +199,7 @@ The receipt pins the skill's sha256 — publish it with your claim.`);
       'measured on one model with these tasks - claims transfer only that far',
       local ? 'measured on a local model: results say little about larger hosted models' : null,
       runs < 2 ? 'single run per task: token counts vary between identical calls; use --runs 2+ before publishing' : null,
+      judge && judgeModel === model ? 'the judge is the same model that wrote the answers, which tends to flatter them: use --judge-model' : null,
       'output-token deltas are not quality: pair with --judge or human review before claiming better',
     ].filter(Boolean),
     results,

@@ -32,6 +32,114 @@
         "ties": 0
       },
       "submitted_by": "mohitagw15856"
+    },
+    {
+      "skill": "meeting-notes",
+      "variant": "full",
+      "sha256_16": "49d1d9b4d2902dc2",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 125,
+      "skill_input_overhead_tokens": 3229,
+      "judge": {
+        "wins": 3,
+        "losses": 3,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856"
+    },
+    {
+      "skill": "meeting-notes",
+      "variant": "slim",
+      "sha256_16": "7e854cd758388d1f",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 20.9,
+      "skill_input_overhead_tokens": 274,
+      "judge": {
+        "wins": 0,
+        "losses": 6,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856"
+    },
+    {
+      "skill": "prd-template",
+      "variant": "full",
+      "sha256_16": "66a4761f5472ac57",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 46.8,
+      "skill_input_overhead_tokens": 2801,
+      "judge": {
+        "wins": 6,
+        "losses": 0,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856"
+    },
+    {
+      "skill": "prd-template",
+      "variant": "slim",
+      "sha256_16": "c543827f22ca7994",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 30.8,
+      "skill_input_overhead_tokens": 364,
+      "judge": {
+        "wins": 4,
+        "losses": 2,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856"
+    },
+    {
+      "skill": "stakeholder-update",
+      "variant": "full",
+      "sha256_16": "28692408b37b42fe",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": 70.6,
+      "skill_input_overhead_tokens": 3091,
+      "judge": {
+        "wins": 6,
+        "losses": 0,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856"
+    },
+    {
+      "skill": "stakeholder-update",
+      "variant": "slim",
+      "sha256_16": "135d36f0fd62022d",
+      "date": "2026-12-01",
+      "model": "local:llama3.1:8b",
+      "judge_model": "local:gemma3:12b",
+      "tasks": 3,
+      "runs": 2,
+      "output_delta_pct": -4.1,
+      "skill_input_overhead_tokens": 310,
+      "judge": {
+        "wins": 5,
+        "losses": 1,
+        "ties": 0
+      },
+      "submitted_by": "mohitagw15856"
     }
   ]
 }

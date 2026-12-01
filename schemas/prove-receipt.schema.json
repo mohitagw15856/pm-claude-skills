@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mohitagw15856.github.io/pm-claude-skills/schemas/prove-receipt.schema.json",
+  "title": "Skill measurement receipt",
+  "description": "The record written by `pm-claude-skills prove`: the same tasks run with a skill and without it on one model, pinned to the exact text of the skill. Specified in docs/rfcs/0004-skill-measurement-receipt.md.",
+  "type": "object",
+  "required": ["tool", "version", "date", "skill", "config", "summary", "results"],
+  "properties": {
+    "tool": { "type": "string", "description": "The program that produced the receipt" },
+    "version": { "const": 1 },
+    "date": { "type": "string", "description": "When the measurement finished, ISO 8601" },
+    "skill": {
+      "type": "object",
+      "required": ["name", "sha256_16"],
+      "properties": {
+        "name": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "file": { "type": "string" },
+        "sha256_16": { "type": "string", "pattern": "^[0-9a-f]{16}$", "description": "First 16 hex characters of the SHA-256 of the skill file as it was run" },
+        "variant": { "enum": ["full", "slim"], "description": "Absent means full" }
+      }
+    },
+    "config": {
+      "type": "object",
+      "required": ["model", "runs", "tasks"],
+      "properties": {
+        "model": { "type": "string", "description": "The model that wrote both answers. A model on the measurer's own machine is prefixed local:" },
+        "judge_model": { "type": ["string", "null"], "description": "The model that compared the answers. Absent or equal to model means the writer judged its own work" },
+        "runs": { "type": "integer", "minimum": 1 },
+        "tasks": { "type": "integer", "minimum": 1 },
+        "maxTokens": { "type": "integer", "minimum": 1 },
+        "judge": { "type": "boolean" },
+        "local": { "type": "boolean" }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": ["median_output_delta_pct", "median_skill_input_overhead_tokens"],
+      "properties": {
+        "median_output_delta_tokens": { "type": "number" },
+        "median_output_delta_pct": { "type": "number" },
+        "median_skill_input_overhead_tokens": { "type": "number" },
+        "judge": {
+          "type": ["object", "null"],
+          "required": ["skill_wins", "skill_losses", "ties"],
+          "properties": {
+            "skill_wins": { "type": "integer", "minimum": 0 },
+            "skill_losses": { "type": "integer", "minimum": 0 },
+            "ties": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "caveats": { "type": "array", "items": { "type": "string" } },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["task", "run", "off", "on"],
+        "properties": {
+          "task": { "type": "integer", "minimum": 1 },
+          "run": { "type": "integer", "minimum": 1 },
+          "off": { "type": "object", "required": ["in", "out"] },
+          "on": { "type": "object", "required": ["in", "out"] },
+          "judge": { "type": "object", "properties": { "winner": { "enum": ["on", "off", "tie", "unparseable"] }, "why": { "type": "string" } } }
+        }
+      }
+    }
+  }
+}

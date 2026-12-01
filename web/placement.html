@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Where to start: four questions, one starting point | PM Skills</title>
+<meta name="description" content="Four short questions about your work and how you use AI today, and a suggested first pack, three skills to try and a first step. Nothing is sent anywhere." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/placement.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .pl-wrap { max-width: 760px; margin: 0 auto; padding: 16px 22px 70px; }
+  .pl-wrap h1 { font-size: 28px; margin-bottom: 6px; }
+  .pl-wrap h2 { font-size: 19px; margin: 26px 0 8px; }
+  .lead, .muted { color: var(--muted); line-height: 1.6; }
+  .pl-wrap fieldset { border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; margin: 14px 0; }
+  .pl-wrap legend { font-weight: 700; padding: 0 6px; }
+  .pl-wrap label { display: block; padding: 6px 0; cursor: pointer; }
+  .pl-btn { padding: 11px 18px; border-radius: 10px; font-weight: 700; font-size: 15px; cursor: pointer; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); }
+  .pl-result { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 18px 20px; margin-top: 18px; }
+  .pl-result li { line-height: 1.6; margin: 4px 0; }
+  .pl-result pre { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; overflow-x: auto; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="pl-wrap">
+  <h1>Where to start</h1>
+  <p class="lead">The library is large. Answer four questions and get one pack, three skills and a first step that fit where you are. Your answers stay in this page and are not sent anywhere.</p>
+
+  <form id="form">
+    <fieldset>
+      <legend>1. What best describes your work?</legend>
+      <label><input type="radio" name="work" value="product" required /> Product management</label>
+      <label><input type="radio" name="work" value="engineering" /> Engineering</label>
+      <label><input type="radio" name="work" value="sales" /> Sales or customer success</label>
+      <label><input type="radio" name="work" value="marketing" /> Marketing</label>
+      <label><input type="radio" name="work" value="design" /> Design</label>
+      <label><input type="radio" name="work" value="data" /> Data and analytics</label>
+      <label><input type="radio" name="work" value="operations" /> Finance, people or operations</label>
+      <label><input type="radio" name="work" value="founder" /> Founder or running a small company</label>
+      <label><input type="radio" name="work" value="learning" /> Building a course or learning product</label>
+      <label><input type="radio" name="work" value="student" /> Student</label>
+      <label><input type="radio" name="work" value="jobseeker" /> Looking for a job</label>
+    </fieldset>
+    <fieldset>
+      <legend>2. How much have you used an AI assistant for real work?</legend>
+      <label><input type="radio" name="experience" value="new" required /> Not yet, or once or twice</label>
+      <label><input type="radio" name="experience" value="some" /> A few times a week</label>
+      <label><input type="radio" name="experience" value="daily" /> Most days</label>
+    </fieldset>
+    <fieldset>
+      <legend>3. Is this for you or for a team?</legend>
+      <label><input type="radio" name="scope" value="me" required /> Just me</label>
+      <label><input type="radio" name="scope" value="team" /> A team I am setting up</label>
+    </fieldset>
+    <fieldset>
+      <legend>4. What do you want first?</legend>
+      <label><input type="radio" name="goal" value="document" required /> One finished document, today</label>
+      <label><input type="radio" name="goal" value="habit" /> A few minutes of practice a day</label>
+      <label><input type="radio" name="goal" value="understand" /> To understand how skills work before using them</label>
+    </fieldset>
+    <button class="pl-btn" type="submit">Show my starting point</button>
+  </form>
+
+  <section class="pl-result" id="result" aria-live="polite" hidden>
+    <h2 id="rTitle"></h2>
+    <p id="rWhy"></p>
+    <h2>Three skills to try first</h2>
+    <ul id="rSkills"></ul>
+    <h2>Your first step</h2>
+    <p id="rStep"></p>
+    <div id="rInstall" hidden>
+      <h2>Install the pack</h2>
+      <pre><code id="rCommand"></code></pre>
+      <p class="muted">Replace <code>claude</code> with your tool if you use another one.</p>
+    </div>
+    <p class="muted" id="rTeam" hidden></p>
+  </section>
+
+  <p class="muted">Prefer to describe a task in your own words? Use <a href="find.html">Find a skill</a>.</p>
+</main>
+<script src="nav.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var PACKS = {
+    product: { pack: 'pm-daily-ten', name: 'the ten everyday product skills', skills: ['prd-template', 'meeting-notes', 'stakeholder-update'] },
+    engineering: { pack: 'pm-engineering', name: 'the engineering pack', skills: ['technical-spec-template', 'code-review-checklist', 'incident-postmortem'] },
+    sales: { pack: 'pm-sales', name: 'the sales pack', skills: ['discovery-call-prep', 'account-plan', 'cs-health-scorecard'] },
+    marketing: { pack: 'pm-gtm', name: 'the go-to-market pack', skills: ['content-calendar', 'competitor-teardown', 'one-pager'] },
+    design: { pack: 'pm-design', name: 'the design pack', skills: ['design-critique', 'accessibility-audit', 'one-pager'] },
+    data: { pack: 'pm-data', name: 'the data pack', skills: ['ab-test-readout', 'analytics-event-taxonomy', 'stakeholder-update'] },
+    operations: { pack: 'pm-finance', name: 'the finance pack', skills: ['budget-variance-analysis', 'job-description-writer', 'meeting-notes'] },
+    founder: { pack: 'pm-founders', name: 'the founders pack', skills: ['investor-update', 'one-pager', 'competitor-teardown'] },
+    learning: { pack: 'pm-learning-product', name: 'the learning product pack', skills: ['learning-outcome-spec', 'placement-test-design', 'prd-template'] },
+    student: { pack: 'pm-students', name: 'the students pack', skills: ['exam-study-plan', 'flashcard-deck-builder', 'essay-feedback-coach'] },
+    jobseeker: { pack: 'pm-jobsearch', name: 'the job search pack', skills: ['resume', 'interview-prep', 'company-brief'] }
+  };
+  var STEPS = {
+    understand: { text: 'Read the short explainer, then answer its five questions.', href: 'learn.html', label: 'How skills work' },
+    habit: { text: 'Do today\'s challenge. It takes a few minutes, and the ones you finish come back for review.', href: 'daily.html', label: 'Daily Challenge' },
+    document: { text: 'Open the first skill below in the playground, paste your notes and run it.', href: null, label: null }
+  };
+  function link(href, text) { var a = document.createElement('a'); a.href = href; a.textContent = text; return a; }
+  function value(form, name) { var el = form.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : null; }
+
+  document.getElementById('form').addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var form = ev.target;
+    var p = PACKS[value(form, 'work')]; var exp = value(form, 'experience'); var scope = value(form, 'scope'); var goal = value(form, 'goal');
+    if (!p || !exp || !scope || !STEPS[goal]) return;
+    // Someone new to assistants is better served by understanding first, whatever they asked for.
+    var step = exp === 'new' && goal === 'document' ? STEPS.understand : STEPS[goal];
+    document.getElementById('rTitle').textContent = 'Start with ' + p.name;
+    document.getElementById('rWhy').textContent = exp === 'new'
+      ? 'You are new to this, so begin small: one pack, and one skill from it.'
+      : exp === 'daily' ? 'You already use an assistant most days, so install the pack and use it on real work.' : 'You have some experience, so try these on a real task this week.';
+    var ul = document.getElementById('rSkills'); ul.textContent = '';
+    p.skills.forEach(function (s) { var li = document.createElement('li'); li.appendChild(link('skill/' + s + '.html', s)); ul.appendChild(li); });
+    var stepEl = document.getElementById('rStep'); stepEl.textContent = step.text + ' ';
+    if (step.href) stepEl.appendChild(link(step.href, step.label)); else stepEl.appendChild(link('index.html?skill=' + encodeURIComponent(p.skills[0]), 'Open ' + p.skills[0] + ' in the playground'));
+    var install = document.getElementById('rInstall');
+    install.hidden = exp === 'new';
+    document.getElementById('rCommand').textContent = 'npx pm-claude-skills@latest add ' + p.pack + ' --agent claude';
+    var team = document.getElementById('rTeam');
+    team.hidden = scope !== 'team';
+    if (scope === 'team') { team.textContent = 'For a team, also run "npx pm-claude-skills team init": it writes a shared skill list, a context file and an onboarding checklist. '; team.appendChild(link('https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/team-setup.md', 'Team setup guide')); }
+    var result = document.getElementById('result'); result.hidden = false;
+    if (result.scrollIntoView) result.scrollIntoView({ block: 'nearest' });
+    if (window.pmTrack) window.pmTrack('placement/done');
+  });
+})();
+</script>
+</body>
+</html>
