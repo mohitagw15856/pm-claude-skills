@@ -32,5 +32,13 @@ eq('a second missed day within seven is not', S.nextStreak({ streak: 5, lastDay:
 eq('but is forgiven again after seven days', S.nextStreak({ streak: 9, lastDay: 18, graceDay: 11 }, 20).forgiven, true);
 eq('two missed days in a row reset it', S.nextStreak({ streak: 4, lastDay: 10 }, 13).streak, 1);
 eq('nonsense state is treated as a fresh start', S.nextStreak({ streak: 'many', lastDay: 'x' }, 5).streak, 1);
+
+eq('a new learner starts on standard', [S.level([]), S.level(['good', 'good']), S.level(undefined)], ['standard', 'standard', 'standard']);
+eq('mostly good recent reviews raise the level', S.level(['good', 'good', 'good', 'hard', 'good']), 'stretch');
+eq('mostly hard recent reviews lower it', S.level(['hard', 'good', 'hard', 'hard']), 'gentle');
+eq('a mixed record stays standard', S.level(['good', 'hard', 'good', 'hard', 'good']), 'standard');
+eq('only the last five outcomes count, so the level follows the learner', S.level(['hard', 'hard', 'hard', 'hard', 'good', 'good', 'good', 'good', 'good']), 'stretch');
+eq('outcomes are capped and nonsense is dropped', [S.addOutcome(['good', 'x', 'hard', 'good', 'good', 'good'], 'hard'), S.addOutcome(null, 'maybe')], [['hard', 'good', 'good', 'good', 'hard'], []]);
+eq('the level adds one line and never changes the task', [S.applyLevel('Write a PRD.', 'standard'), S.applyLevel('Write a PRD.', 'stretch').startsWith('Write a PRD. Stretch:'), S.applyLevel('Write a PRD.', 'nonsense')], ['Write a PRD.', true, 'Write a PRD.']);
 console.log(fails ? `spaced-review: ${fails} failure(s)` : `spaced-review: ${n} passed ✓`);
 process.exit(fails ? 1 : 0);

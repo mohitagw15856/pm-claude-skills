@@ -2276,6 +2276,10 @@
     {
       "skill": "learner-reengagement-plan",
       "input": "Design a comeback flow for a maths practice app for adults returning to study. Today a returning user lands on the lesson they left, with a banner saying their streak was lost. We can see last level and which topics they got wrong. We email lapsed users every three days indefinitely. I do not have return rates by time away. Topics build on each other, so a month away usually means the earlier steps are shaky."
+    },
+    {
+      "skill": "ai-assistance-statement",
+      "input": "Write an AI assistance statement for a job application. The work is an open-source library I maintain. An AI assistant wrote most of the code and the first drafts of most documents, working under my direction over about ten months. I decided what to build, rejected a lot of what it proposed, reviewed every pull request before merging, ran the releases, signed the first sponsor and handled contributors. I had it measure the skills against the bare model and published the results even though they did not favour us. The automated checks run on every change; I did not personally read every generated file. The employer has no stated policy on AI use. Proof I have: the commit history showing AI co-authorship, the public issue and pull request threads, and the published measurement page."
     }
   ]
 }

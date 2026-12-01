@@ -61,5 +61,35 @@
     return { streak: 1, lastDay: today, graceDay: grace, forgiven: false };
   }
 
-  return { INTERVALS: INTERVALS, start: start, review: review, due: due, clean: clean, nextStreak: nextStreak };
+  // Adaptive difficulty. From the learner's last few review outcomes, choose how today's
+  // challenge is set: "stretch" when recent reviews mostly went well, "gentle" when they mostly
+  // did not, otherwise "standard". It needs at least three outcomes, so a new learner always
+  // starts on standard, and it only looks at the last five so it follows the learner quickly.
+  var WINDOW = 5;
+  function cleanOutcomes(list) {
+    if (!Array.isArray(list)) return [];
+    return list.filter(function (o) { return o === 'good' || o === 'hard'; }).slice(-WINDOW);
+  }
+  function addOutcome(list, outcome) {
+    var out = cleanOutcomes(list);
+    if (outcome === 'good' || outcome === 'hard') out.push(outcome);
+    return out.slice(-WINDOW);
+  }
+  function level(list) {
+    var recent = cleanOutcomes(list);
+    if (recent.length < 3) return 'standard';
+    var good = recent.filter(function (o) { return o === 'good'; }).length;
+    if (good / recent.length >= 0.8) return 'stretch';
+    if (good / recent.length <= 0.4) return 'gentle';
+    return 'standard';
+  }
+  // The same challenge for everyone, with one added line for the level. The task itself is
+  // never changed, so people on different levels can still compare notes.
+  var MODIFIERS = {
+    stretch: 'Stretch: keep it to about half the usual length, and end with a short list of what you had to assume.',
+    gentle: 'Take it in two steps: first list the sections you will write, then fill them in one at a time.'
+  };
+  function applyLevel(prompt, lvl) { return MODIFIERS[lvl] ? String(prompt) + ' ' + MODIFIERS[lvl] : String(prompt); }
+
+  return { INTERVALS: INTERVALS, start: start, review: review, due: due, clean: clean, nextStreak: nextStreak, level: level, addOutcome: addOutcome, cleanOutcomes: cleanOutcomes, applyLevel: applyLevel, MODIFIERS: MODIFIERS };
 });
