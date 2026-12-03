@@ -40,17 +40,19 @@ Use this formula (provide the output, not the formula, to the user):
 - **Baseline conversion rate:** Current rate of primary metric
 - **MDE:** Smallest change worth detecting (recommend 10–20% relative lift for most features)
 - **Statistical power:** 80% (standard)
-- **Significance level:** 95% (p < 0.05)
+- **Significance level:** 5% (two-sided α = 0.05, which is 95% confidence)
 
 For common scenarios, provide pre-calculated estimates:
 
 | Baseline Rate | MDE (Relative) | Required Sample per Variant |
 |---|---|---|
-| 5% | 20% | ~19,000 |
-| 10% | 15% | ~14,000 |
-| 20% | 10% | ~15,000 |
-| 40% | 10% | ~9,500 |
-| 60% | 5% | ~42,000 |
+| 5% | 20% | ~8,200 |
+| 10% | 15% | ~6,700 |
+| 20% | 10% | ~6,500 |
+| 40% | 10% | ~2,400 |
+| 60% | 5% | ~4,100 |
+
+These use the two-proportion formula at two-sided α = 0.05 and 80% power: `n = (1.96 + 0.84)² × (p1(1 − p1) + p2(1 − p2)) ÷ (p2 − p1)²`, where `p2 = p1 × (1 + MDE)`. For any other baseline or MDE, compute it with the formula; do not interpolate from the table.
 
 Always warn: "These are estimates. Use a tool like Evan Miller's calculator or Statsig for precision."
 

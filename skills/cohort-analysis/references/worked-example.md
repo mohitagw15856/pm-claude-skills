@@ -41,7 +41,7 @@ ChairTime — a fictional UK SaaS that handles appointment booking for independe
 
 #### 2. Retention Curve
 
-**How to read:** each cell = % of the cohort that processed ≥1 booking in period N after signup. Period 0 = 100% by definition.
+**How to read:** each cell = % of the cohort that processed ≥1 booking in period N after signup. Period 0 is the signup month and is shown as the 100% baseline. The query in section 8 returns the real share with a processed booking in the signup month (the activation rate). That is below 100% because some accounts never activate (see the segment table), so it is reported there and not in the P0 column.
 
 | Cohort | P0 | P1 | P2 | P3 | P6 | P12 |
 |---|---|---|---|---|---|---|
@@ -172,8 +172,8 @@ Adapted to the supplied schema (Postgres):
 SELECT
   date_trunc('month', a.created_at)                                 AS cohort_month,
   date_trunc('month', b.booked_at)                                  AS activity_month,
-  (extract(year  from age(b.booked_at, a.created_at)) * 12
-   + extract(month from age(b.booked_at, a.created_at)))::int       AS period,
+  (extract(year  from age(date_trunc('month', b.booked_at), date_trunc('month', a.created_at))) * 12
+   + extract(month from age(date_trunc('month', b.booked_at), date_trunc('month', a.created_at))))::int AS period,
   count(DISTINCT b.account_id)                                      AS retained_accounts,
   max(cs.cohort_size)                                               AS cohort_size,
   round(count(DISTINCT b.account_id) * 100.0

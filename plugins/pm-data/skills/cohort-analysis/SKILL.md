@@ -79,7 +79,7 @@ Produce the following sections in order. Omit a section only if explicitly out o
 
 ## 2. Retention Curve
 
-**How to read:** Each cell shows the percentage of the cohort that performed the key retention event in period N. Period 0 = 100% by definition.
+**How to read:** Each cell shows the percentage of the cohort that performed the key retention event in period N. Period 0 is the signup period and is shown as the 100% baseline. The share of the cohort that performed the key event in period 0 is the activation rate: the SQL template returns it as the period 0 row, so report it separately and do not expect that row to read 100%.
 
 | Cohort | P0 | P1 | P2 | P3 | P6 | P12 |
 |---|---|---|---|---|---|---|

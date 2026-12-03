@@ -15,6 +15,7 @@ Work from what is given. If any of these is missing, still produce the complete 
 - **Research method** (interviews, surveys, usability tests, etc.)
 - **Number of participants** and their profiles (role, context)
 - **Research questions** the study aimed to answer
+- **Project context** (what already exists, what is decided, what is still open: a roadmap, backlog, milestone list or one-page summary). Read it before the data and tie each finding to a named item in it, or mark the finding as new. If none is given and none can be read from the workspace, ask for it once; if it is still unavailable, carry on and mark the output *(not tied to project context)*. Never bend the evidence to fit the plan: a finding that contradicts a decision already made is reported as such
 
 ## Reads from / Writes to the Brain
 

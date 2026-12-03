@@ -171,7 +171,7 @@ A burn rate of 1 = consuming the budget at exactly the rate that would exhaust i
 
 | Alert | Burn rate | Window | Severity | Response |
 |---|---|---|---|---|
-| Page (critical) | >14× | 1 hour | P1 | Page on-call immediately — budget exhausted in <2 hours |
+| Page (critical) | >14× | 1 hour | P1 | Page on-call immediately — budget exhausted in <2 days |
 | Page (high) | >6× | 6 hours | P2 | Page on-call — budget exhausted in <5 days |
 | Ticket (warning) | >3× | 3 days | P3 | Create ticket — review at next team meeting |
 | Info | >1× | 28 days | Info | Log only — budget on track to exhaust by end of window |
@@ -284,5 +284,5 @@ This policy defines what to do with the error budget — both when it's healthy 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/slo-error-budget.html
 
-<!-- pm-claude-skills v84.2.0 | skill: slo-error-budget | source: skills/slo-error-budget/SKILL.md | sha256: 91fd0deda249ce376f805e904daeb3c81c2bc279546b6b8e97dbaa7ed85c5096 | licence: MIT
+<!-- pm-claude-skills v84.2.0 | skill: slo-error-budget | source: skills/slo-error-budget/SKILL.md | sha256: 5d3e61374509f3cff6a85aa89ec1b5d09de01c49d8622dc969b0098069cf053b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

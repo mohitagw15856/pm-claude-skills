@@ -13,6 +13,7 @@ Work from what is given. If any of these is missing, still produce the complete 
 - **Signal sources** (interviews, support tickets, NPS verbatims, app reviews, sales calls, analytics — any combination)
 - **Time period** covered by the data
 - **Product area or feature** the signals relate to (if scoped)
+- **Project context** (what already exists, what is decided, what is still open: a roadmap, backlog, milestone list or one-page summary). Read it before the data and tie each insight to a named item in it, or mark the insight as new. If none is given and none can be read from the workspace, ask for it once; if it is still unavailable, carry on and mark the output *(not tied to project context)*. Never bend the evidence to fit the plan: a insight that contradicts a decision already made is reported as such
 
 ## Source Weighting (default — adapt to context)
 
@@ -78,5 +79,5 @@ Work from what is given. If any of these is missing, still produce the complete 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/multi-source-signal-synthesiser.html
 
-<!-- pm-claude-skills v84.2.0 | skill: multi-source-signal-synthesiser | source: skills/multi-source-signal-synthesiser/SKILL.md | sha256: b7a7196d448c7239ebd19bad8090da3f274c4175aee094f1edc8765048a6fac5 | licence: MIT
+<!-- pm-claude-skills v84.2.0 | skill: multi-source-signal-synthesiser | source: skills/multi-source-signal-synthesiser/SKILL.md | sha256: 4c83fb787387e13395eb81e3350be76e5833fe015a14dc7ba5749ba44b81c0ff | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

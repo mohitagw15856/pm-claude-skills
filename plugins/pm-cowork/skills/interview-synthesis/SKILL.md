@@ -23,6 +23,7 @@ Ask for these if not provided:
 - **The questions the interviews served** — what the study was trying to learn; themes get organized against them (plus the "unexpected" bucket, often the best one)
 - **The sample's shape** — who these people are, how selected (12 enthusiastic volunteers ≠ 12 representative users — the selection shapes what claims are legal)
 - **What the team already believes** — stated up front as hypotheses; the synthesis marks confirms/contradicts explicitly (the contradicts are the expensive-to-lose ones)
+- **The project the findings feed**: what exists, what is decided, what is still open (a roadmap, backlog or one-page summary). Each finding is tied to a named item in it or marked as new. If there is none to read, ask once, then carry on and say the findings are not tied to project context
 
 ## Framework: The Synthesis Rules
 
