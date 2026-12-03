@@ -36,6 +36,7 @@ A directory of **skill repos and packs built by the community** that follow the
 
 | resume-claim-guard | [Korey Wang Tianru](https://korey2028.tech) | Interviews candidates to lock a verified fact sheet before tailoring resumes to job descriptions, preventing hallucinated metrics | [korey2028-prog/resume-claim-guard](https://github.com/korey2028-prog/resume-claim-guard) |
 | [YouTube Transcript](https://github.com/tubeagentkit/youtube-transcript-skills) | [@tubeagentkit](https://github.com/tubeagentkit) | Fetches a YouTube video's transcript (any caption language it has, with timestamps), searches YouTube and lists channel or playlist videos, for summarizing or quoting talks, demos and interviews. | https://github.com/tubeagentkit/youtube-transcript-skills |
+| [App Store Optimization Reviews](https://github.com/johnisanerd/claude-skill-app-store-optimization-reviews) | [@johnisanerd](https://github.com/johnisanerd) | Pulls most-critical and most-recent Apple App Store reviews for your app and competitors across 52 country stores and turns them into complaint themes, rating trends by version and per-country feedback. | https://github.com/johnisanerd/claude-skill-app-store-optimization-reviews |
 <!-- COMMUNITY-SKILLS:ROWS-BELOW
   Add your row directly above this comment, keeping the four columns in order:
   | [Name](https://github.com/you/your-repo) | [@you](https://github.com/you) | One concise line — what it produces and when to use it. | https://github.com/you/your-repo |
