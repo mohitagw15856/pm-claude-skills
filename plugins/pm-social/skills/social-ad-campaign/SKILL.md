@@ -302,7 +302,7 @@ Run structured tests — change one variable at a time:
 | 4 | Audience | Interest-based | Lookalike 1% | CPL | [Equal budget split] |
 
 **Testing rules:**
-- Run each test for minimum [7] days or [1,000 impressions] — whichever comes first
+- Run each test for a minimum of [7] days and [1,000 impressions] per variant, whichever comes later, and never stop before the pre-computed sample size is reached
 - Change one variable at a time — never two in the same test
 - Document results and apply winning variant to all future campaigns
 

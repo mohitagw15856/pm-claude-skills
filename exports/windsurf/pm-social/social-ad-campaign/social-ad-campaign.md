@@ -302,7 +302,7 @@ Run structured tests — change one variable at a time:
 | 4 | Audience | Interest-based | Lookalike 1% | CPL | [Equal budget split] |
 
 **Testing rules:**
-- Run each test for minimum [7] days or [1,000 impressions] — whichever comes first
+- Run each test for a minimum of [7] days and [1,000 impressions] per variant, whichever comes later, and never stop before the pre-computed sample size is reached
 - Change one variable at a time — never two in the same test
 - Document results and apply winning variant to all future campaigns
 
@@ -337,5 +337,5 @@ Run structured tests — change one variable at a time:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/social-ad-campaign.html
 
-<!-- pm-claude-skills v84.2.0 | skill: social-ad-campaign | source: skills/social-ad-campaign/SKILL.md | sha256: efd2d01eff0e44989e0ee1b34f1f5180d8ffea7748080875bc497e484de1e481 | licence: MIT
+<!-- pm-claude-skills v84.2.0 | skill: social-ad-campaign | source: skills/social-ad-campaign/SKILL.md | sha256: b069d84fb57cd52a51c7c39a358b7c982d1c63057e328b3da800f0f2f98e1f50 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

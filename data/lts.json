@@ -44,12 +44,17 @@
     {
       "name": "cohort-analysis",
       "pinned": "8767f95e861ed54be8d02f09d4c159644a4b23042cb8594a656efaaa1a722432",
-      "sha256": "a746da5692e430662de9cf0121ccd160cc71dbb12a47f68d0b83e2d28e789d03",
+      "sha256": "925ce879492627b597133d2cf292309de6899782c6860b93b5874b4a6d462a6b",
       "revisions": [
         {
           "date": "2026-11-07",
           "sha256": "a746da5692e430662de9cf0121ccd160cc71dbb12a47f68d0b83e2d28e789d03",
           "note": "Added the closing line linking to the skill's browser page; no change to the instructions"
+        },
+        {
+          "date": "2026-12-03",
+          "sha256": "925ce879492627b597133d2cf292309de6899782c6860b93b5874b4a6d462a6b",
+          "note": "Fix retention query: cohort size is counted before the join to events, so retention_rate is no longer always 100% (issue 567); add a PostgreSQL note"
         }
       ]
     },

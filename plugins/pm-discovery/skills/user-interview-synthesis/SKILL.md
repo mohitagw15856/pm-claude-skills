@@ -14,14 +14,16 @@ Work from what is given. If any of these is missing, still produce the complete 
 - **Number of participants and their profiles** (role, company size, context)
 - **Research questions** (what was the study trying to answer?)
 - **Date range** of research (for context)
+- **Project context** (what already exists, what is decided, what is still open: a roadmap, backlog, milestone list or one-page summary). If none is given and none can be read from the workspace, ask for it once; if it is still unavailable, carry on and mark the synthesis *(not tied to project context)*
 
 ## Process
-1. Read all provided transcripts fully before drawing conclusions
-2. Identify recurring themes (minimum 3 mentions to qualify as a theme)
-3. Categorize findings into: Pain Points, Workflow Insights, Feature Requests, Delight Moments
-4. Select 2-3 verbatim quotes per theme that best represent the pattern
-5. Draft "So What" implications for each theme — what does this mean for the product?
-6. **Validate** — Confirm every theme has quotes from at least 3 participants. Flag any insight resting on fewer as low-confidence.
+1. Read the project context first (existing features, decisions made, open questions), so themes can be tied to the reader's actual work
+2. Read all provided transcripts fully before drawing conclusions
+3. Identify recurring themes (minimum 3 mentions to qualify as a theme)
+4. Categorize findings into: Pain Points, Workflow Insights, Feature Requests, Delight Moments
+5. Select 2-3 verbatim quotes per theme that best represent the pattern
+6. Draft "So What" implications for each theme — what does this mean for the product? Tie each one to a named item in the project context (a milestone, backlog item or open decision), or state that it is new and fits nothing existing. Do not bend the evidence to fit the plan: a theme that contradicts a decision already made is reported as such
+7. **Validate** — Confirm every theme has quotes from at least 3 participants. Flag any insight resting on fewer as low-confidence.
 
 ## Output Structure
 
@@ -34,6 +36,7 @@ Work from what is given. If any of these is missing, still produce the complete 
 - Summary (2-3 sentences)
 - Supporting quotes (from at least 3 participants)
 - Implication for product
+- Ties to: [milestone, backlog item or open decision from the project context, or "new"]
 
 [Repeat for each theme]
 
@@ -68,6 +71,7 @@ Score any output of this skill before handing it over; 32+ is ship-quality.
 - [ ] Researcher bias check: no leading language, findings don't all support one hypothesis
 - [ ] Single-source signals are flagged separately, not mixed into main themes
 - [ ] Research questions from the study brief are each addressed (even if the answer is "inconclusive")
+- [ ] Each theme is tied to a named item in the project context, or marked as new; if no context was available, the synthesis says so
 
 ## Anti-Patterns
 
