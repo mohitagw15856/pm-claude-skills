@@ -15,6 +15,7 @@ Work from what is given. If any of these is missing, still produce the complete 
 - **Research method** (interviews, surveys, usability tests, etc.)
 - **Number of participants** and their profiles (role, context)
 - **Research questions** the study aimed to answer
+- **Project context** (what already exists, what is decided, what is still open: a roadmap, backlog, milestone list or one-page summary). Read it before the data and tie each finding to a named item in it, or mark the finding as new. If none is given and none can be read from the workspace, ask for it once; if it is still unavailable, carry on and mark the output *(not tied to project context)*. Never bend the evidence to fit the plan: a finding that contradicts a decision already made is reported as such
 
 ## Reads from / Writes to the Brain
 
@@ -271,5 +272,5 @@ When synthesizing research, use this structure:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/user-research-synthesis.html
 
-<!-- pm-claude-skills v84.2.0 | skill: user-research-synthesis | source: skills/user-research-synthesis/SKILL.md | sha256: ba7441d2ee30d1176676307f38bba5bb2b73687af5ab94bd2f79cda970c0238a | licence: MIT
+<!-- pm-claude-skills v84.2.0 | skill: user-research-synthesis | source: skills/user-research-synthesis/SKILL.md | sha256: 21eefcf5eaa61f5fcc9333deaafdd6f415cb70abb4e79af55607a18c96eb8632 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

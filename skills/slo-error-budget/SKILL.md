@@ -170,7 +170,7 @@ A burn rate of 1 = consuming the budget at exactly the rate that would exhaust i
 
 | Alert | Burn rate | Window | Severity | Response |
 |---|---|---|---|---|
-| Page (critical) | >14× | 1 hour | P1 | Page on-call immediately — budget exhausted in <2 hours |
+| Page (critical) | >14× | 1 hour | P1 | Page on-call immediately — budget exhausted in <2 days |
 | Page (high) | >6× | 6 hours | P2 | Page on-call — budget exhausted in <5 days |
 | Ticket (warning) | >3× | 3 days | P3 | Create ticket — review at next team meeting |
 | Info | >1× | 28 days | Info | Log only — budget on track to exhaust by end of window |

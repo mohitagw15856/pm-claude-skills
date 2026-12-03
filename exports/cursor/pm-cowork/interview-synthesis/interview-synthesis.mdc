@@ -24,6 +24,7 @@ Ask for these if not provided:
 - **The questions the interviews served** — what the study was trying to learn; themes get organized against them (plus the "unexpected" bucket, often the best one)
 - **The sample's shape** — who these people are, how selected (12 enthusiastic volunteers ≠ 12 representative users — the selection shapes what claims are legal)
 - **What the team already believes** — stated up front as hypotheses; the synthesis marks confirms/contradicts explicitly (the contradicts are the expensive-to-lose ones)
+- **The project the findings feed**: what exists, what is decided, what is still open (a roadmap, backlog or one-page summary). Each finding is tied to a named item in it or marked as new. If there is none to read, ask once, then carry on and say the findings are not tied to project context
 
 ## Framework: The Synthesis Rules
 
@@ -75,5 +76,5 @@ Ask for these if not provided:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/interview-synthesis.html
 
-<!-- pm-claude-skills v84.2.0 | skill: interview-synthesis | source: skills/interview-synthesis/SKILL.md | sha256: d9b67600b705682ccf2075de404e43fb4154545c0ac8d5dd86309af440108f03 | licence: MIT
+<!-- pm-claude-skills v84.2.0 | skill: interview-synthesis | source: skills/interview-synthesis/SKILL.md | sha256: 155240e03e92f396037b158dc0d6e74d763ab1bb9dd6e36ad850d50bfa8d742d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

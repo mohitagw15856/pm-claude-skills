@@ -47,11 +47,11 @@ Para escenarios comunes, proporciona estimaciones precalculadas:
 
 | Tasa Base | MDE (Relativo) | Muestra Requerida por Variante |
 |---|---|---|
-| 5% | 20% | ~19,000 |
-| 10% | 15% | ~14,000 |
-| 20% | 10% | ~15,000 |
-| 40% | 10% | ~9,500 |
-| 60% | 5% | ~42,000 |
+| 5% | 20% | ~8,200 |
+| 10% | 15% | ~6,700 |
+| 20% | 10% | ~6,500 |
+| 40% | 10% | ~2,400 |
+| 60% | 5% | ~4,100 |
 
 Siempre advierte: "Estas son estimaciones. Usa una herramienta como la calculadora de Evan Miller o Statsig para precisión."
 

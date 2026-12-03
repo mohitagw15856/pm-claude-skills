@@ -8,12 +8,17 @@
     {
       "name": "ab-test-planner",
       "pinned": "f26f6efd8af1a054c896c1d05dd3959ea4c1823d5b95af226f32f37970b5150a",
-      "sha256": "b55434342b3987bb1a142adc12eaad2186793f23ef2b13ee84c5d2c995356c19",
+      "sha256": "4c73ccc5169a75638c5dbf46c1a65d685397a69e3e80a29eadd4577963bd9bb5",
       "revisions": [
         {
           "date": "2026-11-07",
           "sha256": "b55434342b3987bb1a142adc12eaad2186793f23ef2b13ee84c5d2c995356c19",
           "note": "Added the closing line linking to the skill's browser page; no change to the instructions"
+        },
+        {
+          "date": "2026-12-03",
+          "sha256": "4c73ccc5169a75638c5dbf46c1a65d685397a69e3e80a29eadd4577963bd9bb5",
+          "note": "Correct the sample-size lookup table (figures were 2x to 10x too high) and state the formula; significance level worded as 5% (95% confidence)"
         }
       ]
     },
@@ -44,7 +49,7 @@
     {
       "name": "cohort-analysis",
       "pinned": "8767f95e861ed54be8d02f09d4c159644a4b23042cb8594a656efaaa1a722432",
-      "sha256": "925ce879492627b597133d2cf292309de6899782c6860b93b5874b4a6d462a6b",
+      "sha256": "6a986689ebc1360284f933f515adfb648ee850e2f921013444e8f1f8731e7d64",
       "revisions": [
         {
           "date": "2026-11-07",
@@ -55,6 +60,11 @@
           "date": "2026-12-03",
           "sha256": "925ce879492627b597133d2cf292309de6899782c6860b93b5874b4a6d462a6b",
           "note": "Fix retention query: cohort size is counted before the join to events, so retention_rate is no longer always 100% (issue 567); add a PostgreSQL note"
+        },
+        {
+          "date": "2026-12-03",
+          "sha256": "6a986689ebc1360284f933f515adfb648ee850e2f921013444e8f1f8731e7d64",
+          "note": "Clarify that period 0 is the 100% baseline and that the query's period 0 row is the activation rate"
         }
       ]
     },

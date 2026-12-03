@@ -125,13 +125,12 @@ ALTER TABLE users
     ADD COLUMN org_id UUID NULL
         REFERENCES organisations(id) ON DELETE RESTRICT;
 
--- Add index NOW, not in Phase 3 — building index on large table during Phase 3 is risky
-CREATE INDEX CONCURRENTLY users_org_id_idx ON users (org_id);
-
--- Note: CONCURRENTLY does not lock the table; safe on live traffic
--- Note: Cannot run CONCURRENTLY inside a transaction block; run separately if needed
-
 COMMIT;
+
+-- Add index NOW, not in Phase 3 — building index on large table during Phase 3 is risky
+-- CONCURRENTLY does not block writes, so it is safe on live traffic.
+-- It cannot run inside a transaction block, so it sits after COMMIT as its own statement.
+CREATE INDEX CONCURRENTLY users_org_id_idx ON users (org_id);
 ```
 
 **Validation after Phase 1:**
@@ -150,10 +149,9 @@ WHERE tablename = 'users' AND indexname = 'users_org_id_idx';
 
 **Rollback (Phase 1 only):**
 ```sql
-BEGIN;
+-- DROP INDEX CONCURRENTLY cannot run inside a transaction block: run it on its own, first
 DROP INDEX CONCURRENTLY IF EXISTS users_org_id_idx;
 ALTER TABLE users DROP COLUMN IF EXISTS org_id;
-COMMIT;
 ```
 
 ---
@@ -181,15 +179,26 @@ DECLARE
     affected    INT;
 BEGIN
     LOOP
-        UPDATE users
-        SET    org_id = accounts.organisation_id
-        FROM   accounts
-        WHERE  users.account_id = accounts.id
-          AND  users.org_id IS NULL
-        LIMIT  batch_size;
+        -- PostgreSQL has no UPDATE ... LIMIT, so pick each batch by primary key
+        UPDATE users u
+        SET    org_id = a.organisation_id
+        FROM   accounts a
+        WHERE  u.account_id = a.id
+          AND  u.id IN (
+                 SELECT u2.id
+                 FROM   users u2
+                 JOIN   accounts a2 ON a2.id = u2.account_id
+                 WHERE  u2.org_id IS NULL
+                   AND  a2.organisation_id IS NOT NULL
+                 LIMIT  batch_size
+               );
 
         GET DIAGNOSTICS affected = ROW_COUNT;
         EXIT WHEN affected = 0;
+
+        -- Commit each batch so its row locks are released (PostgreSQL 11+;
+        -- run this DO block outside an explicit transaction)
+        COMMIT;
 
         -- Pause between batches to avoid saturating I/O
         PERFORM pg_sleep(0.1);
