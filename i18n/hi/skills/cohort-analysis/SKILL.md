@@ -202,27 +202,38 @@ description: "रिटेंशन, LTV या व्यवहार पैट�
 ```sql
 -- Retention cohort query
 -- Replace: users, events, created_at, event_date, user_id, event_type, [start_date], [key_retention_event]
-SELECT
-  DATE_TRUNC('month', u.created_at)    AS cohort_month,
-  DATE_TRUNC('month', e.event_date)    AS activity_month,
-  DATEDIFF('month', u.created_at, e.event_date) AS period,
-  COUNT(DISTINCT e.user_id)            AS retained_users,
-  COUNT(DISTINCT c.user_id)            AS cohort_size,
-  ROUND(
-    COUNT(DISTINCT e.user_id) * 100.0
-    / NULLIF(COUNT(DISTINCT c.user_id), 0), 1
-  )                                    AS retention_rate
-FROM users u
-JOIN (
+WITH cohort AS (
   SELECT user_id, DATE_TRUNC('month', created_at) AS cohort_month
   FROM users
   WHERE created_at >= '[start_date]'
-) c ON u.user_id = c.user_id
-   AND DATE_TRUNC('month', u.created_at) = c.cohort_month
-JOIN events e
-  ON u.user_id = e.user_id
- AND e.event_type = '[key_retention_event]'
-GROUP BY 1, 2, 3
+),
+cohort_sizes AS (
+  -- Everyone who signed up in the cohort, with or without the key event
+  SELECT cohort_month, COUNT(*) AS cohort_size
+  FROM cohort
+  GROUP BY 1
+),
+activity AS (
+  SELECT
+    c.cohort_month,
+    DATE_TRUNC('month', e.event_date)  AS activity_month,
+    DATEDIFF('month', c.cohort_month, DATE_TRUNC('month', e.event_date)) AS period,
+    COUNT(DISTINCT e.user_id)          AS retained_users
+  FROM cohort c
+  JOIN events e
+    ON e.user_id = c.user_id
+   AND e.event_type = '[key_retention_event]'
+  GROUP BY 1, 2, 3
+)
+SELECT
+  a.cohort_month,
+  a.activity_month,
+  a.period,
+  a.retained_users,
+  s.cohort_size,
+  ROUND(a.retained_users * 100.0 / NULLIF(s.cohort_size, 0), 1) AS retention_rate
+FROM activity a
+JOIN cohort_sizes s ON s.cohort_month = a.cohort_month
 ORDER BY 1, 3;
 ```
 
