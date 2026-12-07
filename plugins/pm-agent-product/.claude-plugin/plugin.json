@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-agent-product",
+  "version": "1.0.0",
+  "description": "For teams building or serving AI agents that act: an access policy for visiting agents, an approval prompt teardown, a human-in-the-loop disclosure check, agent traffic metrics, usage meter design, a launch gate for features that take real-world actions, and a per-country rollout gate.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent",
+    "product",
+    "launch",
+    "pricing"
+  ]
+}

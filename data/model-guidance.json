@@ -88,6 +88,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "action-feature-launch-gate": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "action-receipt": {
    "role": "default",
    "effort": "medium",
@@ -118,6 +123,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "agent-access-policy-writer": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "agent-checkout-readiness": {
    "role": "default",
    "effort": "medium",
@@ -134,6 +144,11 @@
    "rule": "base"
   },
   "agent-hiring-panel": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "agent-inbox-rules": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
@@ -194,6 +209,16 @@
    "rule": "base"
   },
   "agent-spending-mandate": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "agent-traffic-metrics": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "agent-usage-budgeter": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -382,6 +407,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "approval-ux-teardown": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
   },
   "architectural-programme-brief": {
    "role": "default",
@@ -712,6 +742,11 @@
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "business-call-brief": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "business-idea-validator": {
    "role": "default",
@@ -1544,6 +1579,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "content-pillar-audit": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "content-repurposer": {
    "role": "default",
    "effort": "medium",
@@ -1665,6 +1705,11 @@
    "rule": "base"
   },
   "creator-media-kit": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "creator-weekly-review": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -2140,6 +2185,11 @@
    "rule": "consequential"
   },
   "desk-research-sprint": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "desktop-access-scope": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
@@ -3380,6 +3430,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "human-in-loop-disclosure-check": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "human-in-the-loop-design": {
    "role": "default",
    "effort": "medium",
@@ -3539,6 +3594,11 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "instagram-insights-verifier": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "instagram-post-downloader": {
    "role": "default",
@@ -3965,6 +4025,11 @@
    "effort": "medium",
    "rule": "vision"
   },
+  "live-page-teardown": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
+  },
   "livestream-sales-script": {
    "role": "fast",
    "effort": "low",
@@ -4074,6 +4139,11 @@
    "role": "fast",
    "effort": "low",
    "rule": "short"
+  },
+  "market-rollout-gate": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "market-stall-pricing": {
    "role": "default",
@@ -5716,6 +5786,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "save-worthiness-scorer": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "savings-goal-plan": {
    "role": "default",
    "effort": "high",
@@ -6711,6 +6786,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "third-party-consent-check": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "thread-to-decision": {
    "role": "default",
    "effort": "medium",
@@ -6860,6 +6940,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "vision"
+  },
+  "usage-meter-design": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "used-car-decoder": {
    "role": "default",

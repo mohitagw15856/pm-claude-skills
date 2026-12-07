@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1439 skills exported. Copy a `.mdc rule` into the tool to use it.
+1456 skills exported. Copy a `.mdc rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -22,16 +22,19 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Account Plan | `pm-sales` | `pm-sales/account-plan/account-plan.mdc` |
 | Account Recovery Plan | `pm-digital-safety` | `pm-digital-safety/account-recovery-plan/account-recovery-plan.mdc` |
 | Acquirer Red Team | `pm-simulators` | `pm-simulators/acquirer-red-team/acquirer-red-team.mdc` |
+| Action Feature Launch Gate | `pm-agent-product` | `pm-agent-product/action-feature-launch-gate/action-feature-launch-gate.mdc` |
 | Action Receipt | `pm-muse` | `pm-muse/action-receipt/action-receipt.mdc` |
 | Action Runner | `pm-cross` | `pm-cross/action-runner/action-runner.mdc` |
 | Ad Copy | `pm-copy` | `pm-copy/ad-copy/ad-copy.mdc` |
 | AEO Optimizer | `pm-writers` | `pm-writers/aeo-optimizer/aeo-optimizer.mdc` |
 | After The Disaster | `pm-emergency` | `pm-emergency/after-the-disaster/after-the-disaster.mdc` |
 | Agenda Or Cancel | `pm-cowork` | `pm-cowork/agenda-or-cancel/agenda-or-cancel.mdc` |
+| Agent Access Policy Writer | `pm-agent-product` | `pm-agent-product/agent-access-policy-writer/agent-access-policy-writer.mdc` |
 | Agent Checkout Readiness | `pm-muse` | `pm-muse/agent-checkout-readiness/agent-checkout-readiness.mdc` |
 | Agent Design Review | `pm-ai` | `pm-ai/agent-design-review/agent-design-review.mdc` |
 | Agent Era Pricing | `pm-agentnative` | `pm-agentnative/agent-era-pricing/agent-era-pricing.mdc` |
 | Agent Hiring Panel | `pm-2027` | `pm-2027/agent-hiring-panel/agent-hiring-panel.mdc` |
+| Agent Inbox Rules | `pm-muse` | `pm-muse/agent-inbox-rules/agent-inbox-rules.mdc` |
 | Agent Incident Postmortem | `pm-agentops` | `pm-agentops/agent-incident-postmortem/agent-incident-postmortem.mdc` |
 | Agent Kill Switch Plan | `pm-duet` | `pm-duet/agent-kill-switch-plan/agent-kill-switch-plan.mdc` |
 | Agent Memory Audit | `pm-muse` | `pm-muse/agent-memory-audit/agent-memory-audit.mdc` |
@@ -44,6 +47,8 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Agent Severance | `pm-2027` | `pm-2027/agent-severance/agent-severance.mdc` |
 | Agent Spec | `pm-ai` | `pm-ai/agent-spec/agent-spec.mdc` |
 | Agent Spending Mandate | `pm-agentnative` | `pm-agentnative/agent-spending-mandate/agent-spending-mandate.mdc` |
+| Agent Traffic Metrics | `pm-agent-product` | `pm-agent-product/agent-traffic-metrics/agent-traffic-metrics.mdc` |
+| Agent Usage Budgeter | `pm-muse` | `pm-muse/agent-usage-budgeter/agent-usage-budgeter.mdc` |
 | Aging-in-Place Assessment | `pm-caregiving` | `pm-caregiving/aging-in-place-assessment/aging-in-place-assessment.mdc` |
 | Aging Parent Talks | `pm-aging-parents` | `pm-aging-parents/aging-parent-talks/aging-parent-talks.mdc` |
 | AGM In A Box | `pm-committee` | `pm-committee/agm-in-a-box/agm-in-a-box.mdc` |
@@ -81,6 +86,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Application Tracker | `pm-cv` | `pm-cv/application-tracker/application-tracker.mdc` |
 | Apprentice First Week | `pm-trades` | `pm-trades/apprentice-first-week/apprentice-first-week.mdc` |
 | Approval Policy Designer | `pm-duet` | `pm-duet/approval-policy-designer/approval-policy-designer.mdc` |
+| Approval Ux Teardown | `pm-agent-product` | `pm-agent-product/approval-ux-teardown/approval-ux-teardown.mdc` |
 | Architectural Programme Brief | `pm-architecture` | `pm-architecture/architectural-programme-brief/architectural-programme-brief.mdc` |
 | Architectural Specification Section | `pm-architecture` | `pm-architecture/architectural-specification/architectural-specification.mdc` |
 | Architecture Client Presentation | `pm-architecture` | `pm-architecture/architecture-client-presentation/architecture-client-presentation.mdc` |
@@ -147,6 +153,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Bug Triage Pack | `pm-qa` | `pm-qa/bug-triage-pack/bug-triage-pack.mdc` |
 | Build My Memory File | `pm-focus` | `pm-focus/build-my-memory-file/build-my-memory-file.mdc` |
 | Burnout Recovery Plan | `pm-career` | `pm-career/burnout-recovery-plan/burnout-recovery-plan.mdc` |
+| Business Call Brief | `pm-muse` | `pm-muse/business-call-brief/business-call-brief.mdc` |
 | Business-Idea Validator | `pm-freelance` | `pm-freelance/business-idea-validator/business-idea-validator.mdc` |
 | Calendar Defrag | `pm-operator` | `pm-operator/calendar-defrag/calendar-defrag.mdc` |
 | Candidate Scorecard | `pm-recruiting` | `pm-recruiting/candidate-scorecard/candidate-scorecard.mdc` |
@@ -313,6 +320,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Consulting and Banking CV | `pm-cv` | `pm-cv/consulting-banking-cv/consulting-banking-cv.mdc` |
 | Consulting Proposal | `pm-consulting` | `pm-consulting/consulting-proposal/consulting-proposal.mdc` |
 | Content Calendar | `pm-gtm` | `pm-gtm/content-calendar/content-calendar.mdc` |
+| Content Pillar Audit | `pm-creator` | `pm-creator/content-pillar-audit/content-pillar-audit.mdc` |
 | Content Repurposer | `pm-creator` | `pm-creator/content-repurposer/content-repurposer.mdc` |
 | Content Style Guide | `pm-uxwriting` | `pm-uxwriting/content-style-guide/content-style-guide.mdc` |
 | Context Bankruptcy | `pm-2027` | `pm-2027/context-bankruptcy/context-bankruptcy.mdc` |
@@ -338,6 +346,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Creator Brand Kit | `pm-creator` | `pm-creator/creator-brand-kit/creator-brand-kit.mdc` |
 | Creator Deal Decoder | `pm-newgen` | `pm-newgen/creator-deal-decoder/creator-deal-decoder.mdc` |
 | Creator Media Kit | `pm-creator` | `pm-creator/creator-media-kit/creator-media-kit.mdc` |
+| Creator Weekly Review | `pm-creator` | `pm-creator/creator-weekly-review/creator-weekly-review.mdc` |
 | Credential Recognition | `pm-newcomer` | `pm-newcomer/credential-recognition/credential-recognition.mdc` |
 | Credit From Scratch | `pm-newcomer` | `pm-newcomer/credit-from-scratch/credit-from-scratch.mdc` |
 | Credit Memo | `pm-banking` | `pm-banking/credit-memo/credit-memo.mdc` |
@@ -433,6 +442,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Design System Generate | `pm-design` | `pm-design/design-system-generate/design-system-generate.mdc` |
 | Desk Ergonomics Audit | `pm-wellbeing` | `pm-wellbeing/desk-ergonomics-audit/desk-ergonomics-audit.mdc` |
 | Desk Research Sprint | `pm-cowork` | `pm-cowork/desk-research-sprint/desk-research-sprint.mdc` |
+| Desktop Access Scope | `pm-muse` | `pm-muse/desktop-access-scope/desktop-access-scope.mdc` |
 | Desktop Zero | `pm-cowork` | `pm-cowork/desktop-zero/desktop-zero.mdc` |
 | Developer Onboarding Document | `pm-engineering` | `pm-engineering/developer-onboarding-doc/developer-onboarding-doc.mdc` |
 | Devil's Advocate On Demand | `pm-thinking` | `pm-thinking/devils-advocate-on-demand/devils-advocate-on-demand.mdc` |
@@ -680,6 +690,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Houseplant Care | `pm-hobbies` | `pm-hobbies/houseplant-care/houseplant-care.mdc` |
 | Housing With a Record | `pm-reentry` | `pm-reentry/housing-with-a-record/housing-with-a-record.mdc` |
 | 新马华文商务写作 (Singapore and Malaysia Chinese business writing) | `pm-sea` | `pm-sea/huawen-business-writing/huawen-business-writing.mdc` |
+| Human In Loop Disclosure Check | `pm-agent-product` | `pm-agent-product/human-in-loop-disclosure-check/human-in-loop-disclosure-check.mdc` |
 | Human-in-the-Loop Design | `pm-agentnative` | `pm-agentnative/human-in-the-loop-design/human-in-the-loop-design.mdc` |
 | Hydration & Energy Plan | `pm-wellbeing` | `pm-wellbeing/hydration-and-energy-plan/hydration-and-energy-plan.mdc` |
 | Hyperfocus Exit | `pm-focus` | `pm-focus/hyperfocus-exit/hyperfocus-exit.mdc` |
@@ -712,6 +723,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Infrastructure-as-Code Review | `pm-engineering` | `pm-engineering/infra-as-code-review/infra-as-code-review.mdc` |
 | Injection Spotter | `pm-seatbelt` | `pm-seatbelt/injection-spotter/injection-spotter.mdc` |
 | Inspection Report Decoder | `pm-decoders` | `pm-decoders/inspection-report-decoder/inspection-report-decoder.mdc` |
+| Instagram Insights Verifier | `pm-creator` | `pm-creator/instagram-insights-verifier/instagram-insights-verifier.mdc` |
 | Instagram Post Downloader | `pm-writers` | `pm-writers/instagram-post-downloader/instagram-post-downloader.mdc` |
 | Insurance Claim | `pm-lifeadmin` | `pm-lifeadmin/insurance-claim/insurance-claim.mdc` |
 | Insurance Claim Appeal | `pm-insurance` | `pm-insurance/insurance-claim-appeal/insurance-claim-appeal.mdc` |
@@ -797,6 +809,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Literature Review | `pm-research` | `pm-research/literature-review/literature-review.mdc` |
 | Literature Review Builder | `pm-students` | `pm-students/literature-review-builder/literature-review-builder.mdc` |
 | Live Competitor Capture | `pm-fieldwork` | `pm-fieldwork/live-competitor-capture/live-competitor-capture.mdc` |
+| Live Page Teardown | `pm-muse` | `pm-muse/live-page-teardown/live-page-teardown.mdc` |
 | Livestream Sales Script (直播带货) | `pm-zh-content` | `pm-zh-content/livestream-sales-script/livestream-sales-script.mdc` |
 | LLM Cost & Latency Budget | `pm-ai` | `pm-ai/llm-cost-latency-budget/llm-cost-latency-budget.mdc` |
 | LLM Guardrails Spec | `pm-ai` | `pm-ai/llm-guardrails-spec/llm-guardrails-spec.mdc` |
@@ -819,6 +832,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Malaysia EPF Explainer (KWSP) | `pm-sea` | `pm-sea/malaysia-epf-explainer/malaysia-epf-explainer.mdc` |
 | Manager First 90 Days | `pm-people` | `pm-people/manager-first-90-days/manager-first-90-days.mdc` |
 | Managing Up | `pm-comms` | `pm-comms/managing-up/managing-up.mdc` |
+| Market Rollout Gate | `pm-agent-product` | `pm-agent-product/market-rollout-gate/market-rollout-gate.mdc` |
 | Market Stall Pricing | `pm-sidehustle` | `pm-sidehustle/market-stall-pricing/market-stall-pricing.mdc` |
 | Marketing Funnel Plan | `pm-growth` | `pm-growth/marketing-funnel-plan/marketing-funnel-plan.mdc` |
 | Marketing Psychology | `pm-growth` | `pm-growth/marketing-psychology/marketing-psychology.mdc` |
@@ -1147,6 +1161,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Sales Enablement Kit | `pm-pmm` | `pm-pmm/sales-enablement-kit/sales-enablement-kit.mdc` |
 | Sales Forecasting Model | `pm-sales` | `pm-sales/sales-forecasting-model/sales-forecasting-model.mdc` |
 | Sales Page | `pm-copy` | `pm-copy/sales-page/sales-page.mdc` |
+| Save Worthiness Scorer | `pm-creator` | `pm-creator/save-worthiness-scorer/save-worthiness-scorer.mdc` |
 | Savings Goal Plan | `pm-money` | `pm-money/savings-goal-plan/savings-goal-plan.mdc` |
 | Saying No | `pm-comms` | `pm-comms/saying-no/saying-no.mdc` |
 | Saying No Kindly | `pm-cowork` | `pm-cowork/saying-no-kindly/saying-no-kindly.mdc` |
@@ -1346,6 +1361,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Thesis Chapter Plan | `pm-phd` | `pm-phd/thesis-chapter-plan/thesis-chapter-plan.mdc` |
 | Thesis Outline | `pm-students` | `pm-students/thesis-outline/thesis-outline.mdc` |
 | Think From Another Angle | `pm-thinking` | `pm-thinking/think-from-another-angle/think-from-another-angle.mdc` |
+| Third Party Consent Check | `pm-muse` | `pm-muse/third-party-consent-check/third-party-consent-check.mdc` |
 | Thread To Decision | `pm-cowork` | `pm-cowork/thread-to-decision/thread-to-decision.mdc` |
 | Thread to Decision (Live) | `pm-cowork-live` | `pm-cowork-live/thread-to-decision-live/thread-to-decision-live.mdc` |
 | Threat Model | `pm-security` | `pm-security/threat-model/threat-model.mdc` |
@@ -1376,6 +1392,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Underwriting Narrative | `pm-insurance` | `pm-insurance/underwriting-narrative/underwriting-narrative.mdc` |
 | Unit Economics | `pm-calculators` | `pm-calculators/unit-economics/unit-economics.mdc` |
 | Usage-Based Pricing Model | `other` | `other/usage-based-pricing-model/usage-based-pricing-model.mdc` |
+| Usage Meter Design | `pm-agent-product` | `pm-agent-product/usage-meter-design/usage-meter-design.mdc` |
 | Used Car Decoder | `other` | `other/used-car-decoder/used-car-decoder.mdc` |
 | User Interview Synthesis | `pm-discovery` | `pm-discovery/user-interview-synthesis/user-interview-synthesis.mdc` |
 | User Journey Map | `pm-visuals` | `pm-visuals/user-journey-map/user-journey-map.mdc` |

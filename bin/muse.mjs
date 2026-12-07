@@ -10,6 +10,9 @@
 //   pm-claude-skills muse card prd-template --full              # the whole skill, not condensed
 //   pm-claude-skills muse pack muse-first-week                  # every card in a starter pack
 //   pm-claude-skills muse packs                                 # list the packs
+//   pm-claude-skills muse card weekly-rollup --chat             # add the chat-sized rules (WhatsApp and other messaging apps)
+//   pm-claude-skills muse spaces                                # list the ready-made Space specs
+//   pm-claude-skills muse space competitor-watch                # print one as a setup prompt
 //
 // Muse Code (the coding agent) is different: it reads SKILL.md folders, so use
 //   pm-claude-skills add --agent muse
@@ -30,7 +33,34 @@ function packs() {
   return [];
 }
 
-export function card(name, { full = false } = {}) {
+function spaces() {
+  const p = join(ROOT, 'data', 'agent-spaces.json');
+  if (!existsSync(p)) return [];
+  try { return JSON.parse(readFileSync(p, 'utf8')).spaces || []; } catch { return []; }
+}
+
+// The chat-sized rules (output-styles/chat-sized.md), as one paragraph for a card.
+const CHAT_RULES = 'When you use this skill here, write for a chat thread on a phone: the answer first, at most 120 words a message, no tables or headings, at most three short bullets and three figures. If there is more, say what else you have and offer it. A request to send, pay, book, sign, post or delete goes in a message of its own.';
+
+// A Space spec as the prompt that sets it up: fields, update rules, views, review.
+export function spacePrompt(s) {
+  return [
+    `Set up a space called "${s.title}". ${s.for}`,
+    '',
+    'Fields, one row per item:',
+    ...s.fields.map((f) => `- ${f.name} (${f.type})${f.note ? `: ${f.note}` : ''}`),
+    '',
+    'Rules for keeping it up to date:',
+    ...s.update_rules.map((r, i) => `${i + 1}. ${r}`),
+    '',
+    `Views I want: ${s.views.join('; ')}.`,
+    `Review: ${s.review}`,
+    '',
+    'Before you start, show me the fields and rules as you understood them and wait for my yes. Do not send, post, pay, book or delete anything from this space without asking me first, every time.',
+  ].join('\n');
+}
+
+export function card(name, { full = false, chat = false } = {}) {
   if (!isName(name)) throw new Error(`"${name}" is not a skill name.`);
   const file = join(ROOT, 'skills', name, 'SKILL.md');
   if (!existsSync(file)) throw new Error(`No skill named ${name}. Find one: npx pm-claude-skills find "what you need"`);
@@ -49,18 +79,20 @@ export function card(name, { full = false } = {}) {
     body,
     '--- skill ends ---',
     '',
+    ...(chat ? [CHAT_RULES, ''] : []),
     `Reply with one line confirming you have stored "${name}". If I later ask for it and you no longer have these instructions, say so and ask me to paste the card again; do not improvise it.`,
   ].join('\n');
 }
 
 export async function run(argv) {
   const full = argv.includes('--full');
+  const chat = argv.includes('--chat');
   const args = argv.filter((a) => !a.startsWith('--'));
   const sub = args[0] || 'help';
   try {
     if (sub === 'card') {
       if (!args[1]) { console.error('Usage: pm-claude-skills muse card <skill> [--full]'); return 2; }
-      const out = card(args[1], { full });
+      const out = card(args[1], { full, chat });
       console.log(out);
       console.error(`\n(${out.length} characters${full ? '' : ', condensed; --full for the whole skill'}. Paste it into a Muse chat.)`);
       return 0;
@@ -71,14 +103,27 @@ export async function run(argv) {
       for (const p of all) console.log(`${p.id}: ${p.title}\n   ${p.skills.join(', ')}`);
       return 0;
     }
+    if (sub === 'spaces') {
+      const all = spaces();
+      if (!all.length) { console.error('No space specs found in this install.'); return 2; }
+      for (const s of all) console.log(`${s.id}: ${s.title}\n   ${s.for}`);
+      return 0;
+    }
+    if (sub === 'space') {
+      const s = spaces().find((x) => x.id === args[1]);
+      if (!s) { console.error(`No space "${args[1] || ''}". List them: pm-claude-skills muse spaces`); return 2; }
+      console.log(spacePrompt(s));
+      console.error('\n(Paste this into your agent where it creates a space, project or tracker. Not run on Muse.)');
+      return 0;
+    }
     if (sub === 'pack') {
       const p = packs().find((x) => x.id === args[1]);
       if (!p) { console.error(`No pack "${args[1] || ''}". List them: pm-claude-skills muse packs`); return 2; }
-      console.log(p.skills.map((s) => card(s, { full })).join('\n\n==========\n\n'));
+      console.log(p.skills.map((s) => card(s, { full, chat })).join('\n\n==========\n\n'));
       console.error(`\n(${p.skills.length} cards for "${p.title}". Paste them one at a time and wait for each confirmation.)`);
       return 0;
     }
   } catch (e) { console.error(`Error: ${e.message}`); return 2; }
-  console.error('Usage: pm-claude-skills muse card <skill> [--full] | muse pack <pack-id> | muse packs\nFor Muse Code: pm-claude-skills add --agent muse');
+  console.error('Usage: pm-claude-skills muse card <skill> [--full] [--chat] | muse pack <pack-id> | muse packs | muse space <id> | muse spaces\nFor Muse Code: pm-claude-skills add --agent muse');
   return sub === 'help' ? 0 : 2;
 }
