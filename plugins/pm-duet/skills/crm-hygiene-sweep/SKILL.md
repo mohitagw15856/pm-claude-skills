@@ -7,6 +7,7 @@ duet:
   default_action: draft
   requires_approval: send, post, pay, sign, delete, book
   cadence: daily
+  action_class: act
 ---
 
 # CRM Hygiene Sweep Skill

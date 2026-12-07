@@ -25,7 +25,7 @@ import { lint } from './doclint.mjs';
 
 const NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 // The agents the CLI can install for. Kept equal to cli.mjs by a self-test, which reads that file.
-const AGENTS = new Set(['claude', 'hermes', 'codex', 'openclaw', 'copilot', 'gemini', 'qwen', 'iflow', 'kimi', 'cursor', 'windsurf', 'aider', 'kilocode', 'trae', 'qoder', 'lingma', 'codebuddy']);
+const AGENTS = new Set(['claude', 'hermes', 'codex', 'openclaw', 'copilot', 'gemini', 'qwen', 'iflow', 'kimi', 'muse', 'cursor', 'windsurf', 'aider', 'kilocode', 'trae', 'qoder', 'lingma', 'codebuddy']);
 const VERSION = (() => { try { return createRequire(import.meta.url)('../package.json').version; } catch { return '0.0.0'; } })();
 
 const list = (value, fallback) => (value === undefined ? fallback : String(value).split(',').map((s) => s.trim()).filter(Boolean));

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Skills for Meta Muse and agents that act and buy | PM Skills</title>
+<meta name="description" content="Use PM Skills with Meta Muse: paste cards for the Muse app, an install for Muse Code, a read-only connector kit, and eight skills for agents that act and buy. Stated honestly: built from Meta's documentation, not yet run on Muse." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/muse.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .mu-wrap { max-width: 900px; margin: 0 auto; padding: 22px 22px 70px; }
+  .mu-wrap h1 { font-size: 30px; margin-bottom: 6px; }
+  .mu-wrap h2 { font-size: 20px; margin: 28px 0 8px; }
+  .lead, .muted { color: var(--muted); line-height: 1.6; }
+  .note { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 10px; padding: 10px 14px; background: var(--panel); margin: 14px 0; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }
+  .card { border: 1px solid var(--border); border-radius: 12px; background: var(--panel); padding: 12px 14px; overflow-wrap: anywhere; }
+  .card h3 { font-size: 15px; margin: 0 0 4px; }
+  .card .s { font-size: 13px; color: var(--muted); margin: 4px 0 8px; line-height: 1.5; }
+  .links { margin-top: 8px; font-size: 13px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .cmd { display: block; font-family: ui-monospace, monospace; font-size: 12px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px; margin-top: 8px; overflow-x: auto; white-space: nowrap; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="mu-wrap">
+  <h1>Skills for Meta Muse</h1>
+  <p class="lead">Muse is Meta's personal agent. It browses, sends mail, fills forms, runs scheduled tasks and can check out. An agent that acts needs different habits from one that only answers: a yes before every charge, a receipt after every action, and a memory you have read. This page is how the library works with Muse, and the skills written for agents of its kind.</p>
+  <div class="note"><b>Honest status:</b> nothing here has been run on Muse by the maintainer. Paths and model names come from Meta's developer documentation, read on 7 December 2026. If you try any of it, <a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=tested-on-duet.yml">tell us what happened</a> (say "Muse" in the report).</div>
+
+  <h2>Three ways in</h2>
+  <div class="grid">
+    <div class="card"><h3>The Muse app: paste a card</h3><p class="s">The app has no skill upload, so paste a condensed skill and ask Muse to remember it. The card tells Muse to ask for it again if it loses it.</p><code class="cmd" tabindex="0" aria-label="Command to print a paste card">npx pm-claude-skills muse card purchase-approval-check</code></div>
+    <div class="card"><h3>Muse Code: install the folders</h3><p class="s">Meta's coding agent reads standard skill folders. Its documentation says it also finds skills already installed for Claude Code.</p><code class="cmd" tabindex="0" aria-label="Command to install for Muse Code">npx pm-claude-skills add --agent muse</code></div>
+    <div class="card"><h3>A connector: the whole library</h3><p class="s">The hosted server offers search and read tools only. The submission kit is ready; it has not been submitted.</p><div class="links"><a href="https://github.com/mohitagw15856/pm-claude-skills/tree/main/integrations/muse-connector">Connector kit</a></div></div>
+  </div>
+
+  <h2>If you use an agent that acts and buys</h2>
+  <div class="grid">
+    <div class="card"><h3>Prepare for Muse</h3><p class="s">Before you connect accounts: read or act for each one, what is linked without your asking, where it can spend, what it will remember.</p><div class="links"><a href="skill/prepare-for-muse.html">Read it</a><a href="index.html?skill=prepare-for-muse">Try it free</a></div></div>
+    <div class="card"><h3>Purchase approval check</h3><p class="s">One card before any charge: merchant, total with every fee, whether it repeats, refund terms. Choosing the item is not agreeing to pay.</p><div class="links"><a href="skill/purchase-approval-check.html">Read it</a><a href="index.html?skill=purchase-approval-check">Try it free</a></div></div>
+    <div class="card"><h3>Action receipt</h3><p class="s">What the agent did, as whom, what it cost, what changed, and the steps to undo it with the deadline.</p><div class="links"><a href="skill/action-receipt.html">Read it</a><a href="index.html?skill=action-receipt">Try it free</a></div></div>
+    <div class="card"><h3>Agent memory audit</h3><p class="s">What the agent has stored about you and about the people you mention, sorted into keep, correct, delete and never store.</p><div class="links"><a href="skill/agent-memory-audit.html">Read it</a><a href="index.html?skill=agent-memory-audit">Try it free</a></div></div>
+    <div class="card"><h3>Scheduled task spec</h3><p class="s">A recurring task with one job, a rule for staying silent, a budget, a stop condition and an end date.</p><div class="links"><a href="skill/agent-scheduled-task-spec.html">Read it</a><a href="index.html?skill=agent-scheduled-task-spec">Try it free</a></div></div>
+    <div class="card"><h3>Spoken brief</h3><p class="s">A written brief rewritten for the ear: 30 seconds, three points at most, numbers rounded. For earbuds, glasses and voice devices.</p><div class="links"><a href="skill/spoken-brief.html">Read it</a><a href="index.html?skill=spoken-brief">Try it free</a></div></div>
+  </div>
+
+  <h2>If your product should work with agents</h2>
+  <div class="grid">
+    <div class="card"><h3>Muse connector brief</h3><p class="s">For product teams asked to get inside Muse: the three jobs, every tool classed read, act or never, and the submission pack.</p><div class="links"><a href="skill/muse-connector-brief.html">Read it</a><a href="index.html?skill=muse-connector-brief">Try it free</a></div></div>
+    <div class="card"><h3>Agent checkout readiness</h3><p class="s">For shops: can a buying agent see the real total, the stock and the refund terms, and finish an honest purchase?</p><div class="links"><a href="skill/agent-checkout-readiness.html">Read it</a><a href="index.html?skill=agent-checkout-readiness">Try it free</a></div></div>
+  </div>
+
+  <h2>Local tools with the same ideas</h2>
+  <div class="grid">
+    <div class="card"><h3>Goals with check-ins</h3><p class="s">A long-term goal, a rhythm, and a prompt for each review. A local file; no model is called.</p><code class="cmd" tabindex="0" aria-label="Command to add a goal">npx pm-claude-skills goal add "..." --every 14</code></div>
+    <div class="card"><h3>Spend ledger</h3><p class="s">Per-purchase and monthly limits, a merchant list and a record of charges. It checks; it cannot pay.</p><code class="cmd" tabindex="0" aria-label="Command to check a purchase against the ledger">npx pm-claude-skills spend check --amount 42.50 --merchant "Acme"</code></div>
+    <div class="card"><h3>Scheduled task recipes</h3><p class="s">Six recurring tasks to paste into an agent's scheduler, each with a silence rule and an end date.</p><div class="links"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/cookbooks/muse-scheduled-tasks.md">Recipes</a></div></div>
+  </div>
+
+  <h2>More</h2>
+  <p class="muted">The full account, with sources: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/MUSE.md">docs/MUSE.md</a>. How Muse compares with Claude Duet and OpenAI Dots: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/duet/proactive-agents.md">the comparison</a>. Skills for proactive agents in general: <a href="duet.html">the Duet page</a>. PM Skills is an independent open-source project and is not affiliated with Meta.</p>
+</main>
+<script src="nav.js" defer></script>
+</body>
+</html>

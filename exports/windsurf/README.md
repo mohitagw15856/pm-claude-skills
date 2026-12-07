@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1431 skills exported. Copy a `.md rule` into the tool to use it.
+1439 skills exported. Copy a `.md rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -22,21 +22,25 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Account Plan | `pm-sales` | `pm-sales/account-plan/account-plan.md` |
 | Account Recovery Plan | `pm-digital-safety` | `pm-digital-safety/account-recovery-plan/account-recovery-plan.md` |
 | Acquirer Red Team | `pm-simulators` | `pm-simulators/acquirer-red-team/acquirer-red-team.md` |
+| Action Receipt | `pm-muse` | `pm-muse/action-receipt/action-receipt.md` |
 | Action Runner | `pm-cross` | `pm-cross/action-runner/action-runner.md` |
 | Ad Copy | `pm-copy` | `pm-copy/ad-copy/ad-copy.md` |
 | AEO Optimizer | `pm-writers` | `pm-writers/aeo-optimizer/aeo-optimizer.md` |
 | After The Disaster | `pm-emergency` | `pm-emergency/after-the-disaster/after-the-disaster.md` |
 | Agenda Or Cancel | `pm-cowork` | `pm-cowork/agenda-or-cancel/agenda-or-cancel.md` |
+| Agent Checkout Readiness | `pm-muse` | `pm-muse/agent-checkout-readiness/agent-checkout-readiness.md` |
 | Agent Design Review | `pm-ai` | `pm-ai/agent-design-review/agent-design-review.md` |
 | Agent Era Pricing | `pm-agentnative` | `pm-agentnative/agent-era-pricing/agent-era-pricing.md` |
 | Agent Hiring Panel | `pm-2027` | `pm-2027/agent-hiring-panel/agent-hiring-panel.md` |
 | Agent Incident Postmortem | `pm-agentops` | `pm-agentops/agent-incident-postmortem/agent-incident-postmortem.md` |
 | Agent Kill Switch Plan | `pm-duet` | `pm-duet/agent-kill-switch-plan/agent-kill-switch-plan.md` |
+| Agent Memory Audit | `pm-muse` | `pm-muse/agent-memory-audit/agent-memory-audit.md` |
 | Agent Negotiation Brief | `pm-agentnative` | `pm-agentnative/agent-negotiation-brief/agent-negotiation-brief.md` |
 | Agent Observability Spec | `pm-agentops` | `pm-agentops/agent-observability-spec/agent-observability-spec.md` |
 | Agent Output Review | `pm-method` | `pm-method/agent-output-review/agent-output-review.md` |
 | Agent Project File | `pm-agentnative` | `pm-agentnative/agent-project-file/agent-project-file.md` |
 | Agent Readiness Audit | `pm-agentnative` | `pm-agentnative/agent-readiness-audit/agent-readiness-audit.md` |
+| Agent Scheduled Task Spec | `pm-muse` | `pm-muse/agent-scheduled-task-spec/agent-scheduled-task-spec.md` |
 | Agent Severance | `pm-2027` | `pm-2027/agent-severance/agent-severance.md` |
 | Agent Spec | `pm-ai` | `pm-ai/agent-spec/agent-spec.md` |
 | Agent Spending Mandate | `pm-agentnative` | `pm-agentnative/agent-spending-mandate/agent-spending-mandate.md` |
@@ -866,6 +870,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Moving House Checklist | `pm-lifeadmin` | `pm-lifeadmin/moving-house-checklist/moving-house-checklist.md` |
 | Moving-Quote Decoder | `pm-lifeadmin` | `pm-lifeadmin/moving-quote-decoder/moving-quote-decoder.md` |
 | Multi-Source Signal Synthesiser | `pm-advanced` | `pm-advanced/multi-source-signal-synthesiser/multi-source-signal-synthesiser.md` |
+| Muse Connector Brief | `pm-muse` | `pm-muse/muse-connector-brief/muse-connector-brief.md` |
 | Declaración Anual Prep (Mexico) | `pm-latam` | `pm-latam/mx-declaracion-anual-prep/mx-declaracion-anual-prep.md` |
 | Finiquito y Liquidación (Mexico) | `pm-latam` | `pm-latam/mx-finiquito-liquidacion/mx-finiquito-liquidacion.md` |
 | My Energy Map | `pm-focus` | `pm-focus/my-energy-map/my-energy-map.md` |
@@ -985,6 +990,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Pre-Mortem Panel | `pm-thinking` | `pm-thinking/pre-mortem-panel/pre-mortem-panel.md` |
 | Premortem Assassin | `pm-warroom` | `pm-warroom/premortem-assassin/premortem-assassin.md` |
 | Prepare For Duet | `pm-duet` | `pm-duet/prepare-for-duet/prepare-for-duet.md` |
+| Prepare For Muse | `pm-muse` | `pm-muse/prepare-for-muse/prepare-for-muse.md` |
 | Prescription Cost Navigator | `pm-lifeadmin` | `pm-lifeadmin/prescription-cost-navigator/prescription-cost-navigator.md` |
 | Declining to Dispense | `pm-pharmacy` | `pm-pharmacy/prescription-refusal-to-fill/prescription-refusal-to-fill.md` |
 | Presenter Notes | `pm-cowork` | `pm-cowork/presenter-notes/presenter-notes.md` |
@@ -1032,6 +1038,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Public Holidays | `pm-live` | `pm-live/public-holidays/public-holidays.md` |
 | Public-Speaking Prep | `pm-comms` | `pm-comms/public-speaking-prep/public-speaking-prep.md` |
 | Punch List Builder | `pm-construction` | `pm-construction/punch-list-builder/punch-list-builder.md` |
+| Purchase Approval Check | `pm-muse` | `pm-muse/purchase-approval-check/purchase-approval-check.md` |
 | Purchase Justification | `pm-cowork` | `pm-cowork/purchase-justification/purchase-justification.md` |
 | QA Handoff Package | `pm-qa` | `pm-qa/qa-handoff-package/qa-handoff-package.md` |
 | QA Release Sign-off | `pm-qa` | `pm-qa/qa-release-signoff/qa-release-signoff.md` |
@@ -1215,6 +1222,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Spaced Review Schedule Spec | `pm-learning-product` | `pm-learning-product/spaced-review-schedule-spec/spaced-review-schedule-spec.md` |
 | Speak At The Council | `pm-committee` | `pm-committee/speak-at-the-council/speak-at-the-council.md` |
 | Speaking Practice Coach | `pm-students` | `pm-students/speaking-practice-coach/speaking-practice-coach.md` |
+| Spoken Brief | `pm-muse` | `pm-muse/spoken-brief/spoken-brief.md` |
 | Sponsor Read Script | `pm-video` | `pm-video/sponsor-read-script/sponsor-read-script.md` |
 | Spoon Planner | `pm-invisible-illness` | `pm-invisible-illness/spoon-planner/spoon-planner.md` |
 | Sports Parent Comms | `pm-sports-coaching` | `pm-sports-coaching/sports-parent-comms/sports-parent-comms.md` |

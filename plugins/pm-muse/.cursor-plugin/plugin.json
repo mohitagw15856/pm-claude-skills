@@ -1,0 +1,21 @@
+{
+  "name": "pm-muse",
+  "displayName": "PM Skills: Muse",
+  "version": "1.0.0",
+  "description": "Skills for personal agents that act and buy on your behalf, written with Meta Muse in mind and usable with any agent of that kind: a readiness audit, a purchase approval gate, an action receipt, a scheduled task spec, a memory audit, a spoken brief, a connector submission brief and a checkout readiness review for the selling side.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "muse",
+    "agent",
+    "purchase",
+    "connector"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

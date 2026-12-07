@@ -99,5 +99,5 @@ Chapters
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/youtube-title-and-description.html
 
-<!-- pm-claude-skills v84.2.0 | skill: youtube-title-and-description | source: skills/youtube-title-and-description/SKILL.md | sha256: 3286d5a1ded71b4534d123ebe6ef6d4d8d6fc8e140262c2597e3656e80763fed | licence: MIT
+<!-- pm-claude-skills v85.0.0 | skill: youtube-title-and-description | source: skills/youtube-title-and-description/SKILL.md | sha256: 3286d5a1ded71b4534d123ebe6ef6d4d8d6fc8e140262c2597e3656e80763fed | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

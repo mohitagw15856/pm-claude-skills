@@ -7,6 +7,7 @@ duet:
   default_action: draft
   requires_approval: send, post, pay, sign, delete, book
   cadence: on-demand
+  action_class: read
 ---
 
 # Agent Kill Switch Plan Skill

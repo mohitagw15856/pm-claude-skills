@@ -1,0 +1,30 @@
+{
+  "$comment": "Facts for a Meta Muse connector submission (integrations/muse-connector/README.md). Not submitted. tests/checks/muse-connector.mjs checks the tool names against mcp-remote/src and that every tool is classed read.",
+  "name": "PM Skills",
+  "summary": "Find and apply a professional skill for the task in hand: PRDs, stakeholder updates, renewals, approvals for agent actions and more, from an open library.",
+  "connection": { "type": "mcp", "transport": "streamable_http", "endpoint": "https://pm-skills-mcp.pm-claude-skills.workers.dev/", "auth": "none" },
+  "links": {
+    "documentation": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/mcp-remote/README.md",
+    "privacy": "https://mohitagw15856.github.io/pm-claude-skills/privacy.html",
+    "terms": "https://mohitagw15856.github.io/pm-claude-skills/terms.html",
+    "source": "https://github.com/mohitagw15856/pm-claude-skills"
+  },
+  "icon": "web/assets/icon-512.png",
+  "tools": [
+    { "name": "search_skills", "class": "read" },
+    { "name": "list_skills", "class": "read" },
+    { "name": "get_skill", "class": "read" },
+    { "name": "get_skill_contract", "class": "read" },
+    { "name": "render_health_scorecard", "class": "read" },
+    { "name": "render_rice_matrix", "class": "read" },
+    { "name": "render_roadmap", "class": "read" }
+  ],
+  "example_prompts": [
+    "Use PM Skills to find the right skill for prepping a renewal call with an at-risk customer, then apply it to these notes.",
+    "Search PM Skills for a PRD template and draft one for a referral programme.",
+    "Which PM Skills bundle covers small-business bookkeeping? List what is in it.",
+    "Get the purchase-approval-check skill from PM Skills and use it on this basket before you buy anything.",
+    "I have six interview transcripts. Find a synthesis skill in PM Skills and tell me what inputs it needs first."
+  ],
+  "status": "not submitted"
+}

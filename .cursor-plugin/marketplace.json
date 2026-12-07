@@ -9,6 +9,11 @@
   },
   "plugins": [
     {
+      "name": "pm-muse",
+      "source": "plugins/pm-muse",
+      "description": "Skills for personal agents that act and buy on your behalf, written with Meta Muse in mind and usable with any agent of that kind: a readiness audit, a purchase approval gate, an action receipt, a scheduled task spec, a memory audit, a spoken brief, a connector submission brief and a checkout readiness review for the selling side."
+    },
+    {
       "name": "pm-learning-growth",
       "source": "plugins/pm-learning-growth",
       "description": "Growth for learning and habit products, measured by whether people keep learning: streak design, onboarding experiments, guardrail metrics and a welcome back for learners who have been away"

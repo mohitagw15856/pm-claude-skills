@@ -2,6 +2,22 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Agents that act and buy (v85.0.0)
+
+Eight new skills for personal agents that send, book and check out, three ways to use the library with Meta Muse, and two small local tools.
+
+**Before, during and after an agent acts.** The [pm-muse](../plugins/pm-muse/) bundle: `prepare-for-muse` decides read or act for each account before you connect it; `purchase-approval-check` shows merchant, total with every fee, renewal and refund terms, and asks the charge question separately from the choice of item; `action-receipt` records what was done and how to undo it; `agent-memory-audit` reviews what the agent has stored about you and about other people; `agent-scheduled-task-spec` gives a recurring task a silence rule and an end date; `spoken-brief` rewrites a brief for the ear.
+
+**For teams on the other side.** `muse-connector-brief` plans a product's connector with every tool classed read, act or never. `agent-checkout-readiness` reviews whether a buying agent can complete an honest purchase in your shop.
+
+**Using the library with Muse.** The Muse app has no skill upload, so `npx pm-claude-skills muse card <skill>` prints a condensed card to paste. `add --agent muse` installs for Muse Code. A [connector kit](../integrations/muse-connector/) is ready for the hosted read-only server. Details and sources in [MUSE.md](MUSE.md).
+
+**Local tools.** `npx pm-claude-skills goal` keeps a goal, a check-in rhythm and a review prompt ([GOALS.md](GOALS.md)). `npx pm-claude-skills spend` keeps limits and a ledger and checks a purchase against them ([SPEND-LEDGER.md](SPEND-LEDGER.md)).
+
+**Also in this release.** A `pm-learning-growth` bundle, `prove --local` for free measurements on your own machine, the first rows in the uplift ledger, slim versions of three skills, signed skill packs, a contributors page and a press kit. The injection drill gained three items for agents that browse and buy, and every skill with a duet block now declares whether it reads or acts.
+
+**What is honest to say.** Nothing here has been run on Muse, Muse Code or the Meta Model API. Paths and model names come from Meta's developer documentation; facts about the connector review come from press coverage. The connector has not been submitted. The eight skills are designed for agents of this kind and untested on them.
+
 ## Learning, teams and evidence (v84.2.0)
 
 Twenty-four new skills, a way to set a whole team up, and public records of what has and has not been measured.

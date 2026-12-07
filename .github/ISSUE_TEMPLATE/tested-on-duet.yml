@@ -1,5 +1,5 @@
 name: "🧪 Tested on Duet"
-description: "You ran a skill on Claude Duet: tell us what the brief surfaced, what it missed, and what it tried without asking."
+description: "You ran a skill on Claude Duet, OpenAI Dots or Meta Muse: tell us what it surfaced, what it missed, and what it tried without asking. Say which agent."
 title: "Tested on Duet: "
 labels: ["tested-on-duet"]
 body:

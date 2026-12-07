@@ -5,6 +5,8 @@
     { "id": "freelancer", "title": "Freelancer", "for": "Clients, invoices and follow-ups across one inbox, with nothing sent to a client without you.", "skills": ["standing-orders", "approval-policy-designer", "followup-sweep", "late-invoice-chaser"] },
     { "id": "shop-owner", "title": "Shop owner", "for": "An online shop: stock, refunds, reviews and cash, with interruptions only when money is at stake.", "skills": ["store-watch", "cash-watch", "interrupt-rules", "send-approval-check"] },
     { "id": "team-lead", "title": "Team lead", "for": "A shared agent and honest reporting: what shipped, what is waiting, and the weekly picture for your manager.", "skills": ["shared-agent-charter", "end-of-day-report", "weekly-rollup", "stakeholder-update"] },
-    { "id": "business-ops", "title": "Business operations", "for": "The back office: payroll, contracts awaiting signature and cash, under a clear approval policy.", "skills": ["payroll-eve-check", "signature-pipeline-watch", "cash-watch", "approval-policy-designer"] }
+    { "id": "business-ops", "title": "Business operations", "for": "The back office: payroll, contracts awaiting signature and cash, under a clear approval policy.", "skills": ["payroll-eve-check", "signature-pipeline-watch", "cash-watch", "approval-policy-designer"] },
+    { "id": "muse-first-week", "title": "First week with an agent that buys", "for": "You have just connected an agent that can act and check out, such as Meta Muse: set the access, gate every charge, keep receipts and review what it remembers.", "skills": ["prepare-for-muse", "purchase-approval-check", "action-receipt", "agent-memory-audit"] },
+    { "id": "muse-small-business", "title": "Small business with an acting agent", "for": "A small shop or practice letting an agent chase invoices and place supplier orders, with a yes from you before any money moves.", "skills": ["store-watch", "late-invoice-chaser", "purchase-approval-check", "action-receipt"] }
   ]
 }

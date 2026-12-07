@@ -1,6 +1,22 @@
 {
- "count": 21,
+ "count": 27,
  "skills": [
+  {
+   "name": "action-receipt",
+   "title": "Action Receipt",
+   "summary": "Write the receipt an agent owes you after it acts: what was done, where, as whom, what it cost, what it changed, and exactly how to undo it.",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "6 lines",
+    "cite_sources": "true",
+    "default_action": "summarise",
+    "requires_approval": "send, post, pay, sign, delete, book",
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
   {
    "name": "agent-kill-switch-plan",
    "title": "Agent Kill Switch Plan",
@@ -13,7 +29,40 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "agent-memory-audit",
+   "title": "Agent Memory Audit",
+   "summary": "Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "summarise",
+    "requires_approval": "send, post, pay, sign, delete, book",
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "agent-scheduled-task-spec",
+   "title": "Agent Scheduled Task Spec",
+   "summary": "Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "draft",
+    "requires_approval": "send, post, pay, sign, delete, book",
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   },
   {
@@ -28,7 +77,8 @@
     "cite_sources": "false",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   },
   {
@@ -43,7 +93,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -58,7 +109,8 @@
     "cite_sources": "true",
     "default_action": "summarise",
     "requires_approval": "send, post",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -73,7 +125,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "act"
    }
   },
   {
@@ -88,7 +141,8 @@
     "cite_sources": "true",
     "default_action": "summarise",
     "requires_approval": "send, post",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -103,7 +157,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -118,7 +173,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "act"
    }
   },
   {
@@ -133,7 +189,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, delete",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "act"
    }
   },
   {
@@ -148,7 +205,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "few-hours"
+    "cadence": "few-hours",
+    "action_class": "read"
    }
   },
   {
@@ -163,7 +221,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -178,7 +237,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -193,7 +253,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -208,7 +269,40 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "prepare-for-muse",
+   "title": "Prepare For Muse",
+   "summary": "A readiness audit before you hand accounts to an agent that acts and buys, written for Meta Muse: which connectors get read only and which may…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "12 lines",
+    "cite_sources": "true",
+    "default_action": "summarise",
+    "requires_approval": "send, post, pay, sign, delete, book",
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "purchase-approval-check",
+   "title": "Purchase Approval Check",
+   "summary": "The gate before an agent pays for anything on your behalf: one card showing merchant, item, total with every fee, payment method, whether it…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "10 lines",
+    "cite_sources": "true",
+    "default_action": "ask",
+    "requires_approval": "pay",
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -223,7 +317,8 @@
     "cite_sources": "true",
     "default_action": "ask",
     "requires_approval": "send",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -238,7 +333,8 @@
     "cite_sources": "false",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   },
   {
@@ -253,7 +349,24 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "spoken-brief",
+   "title": "Spoken Brief",
+   "summary": "Rewrite a written brief, report or update so it works when heard and not read: a 30-second spoken version for a voice assistant or wearable, and…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "draft",
+    "requires_approval": "send, post",
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   },
   {
@@ -283,7 +396,8 @@
     "cite_sources": "false",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   },
   {
@@ -298,7 +412,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -313,7 +428,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   }
  ],
@@ -371,6 +487,28 @@
     "signature-pipeline-watch",
     "cash-watch",
     "approval-policy-designer"
+   ]
+  },
+  {
+   "id": "muse-first-week",
+   "title": "First week with an agent that buys",
+   "for": "You have just connected an agent that can act and check out, such as Meta Muse: set the access, gate every charge, keep receipts and review what it remembers.",
+   "skills": [
+    "prepare-for-muse",
+    "purchase-approval-check",
+    "action-receipt",
+    "agent-memory-audit"
+   ]
+  },
+  {
+   "id": "muse-small-business",
+   "title": "Small business with an acting agent",
+   "for": "A small shop or practice letting an agent chase invoices and place supplier orders, with a yes from you before any money moves.",
+   "skills": [
+    "store-watch",
+    "late-invoice-chaser",
+    "purchase-approval-check",
+    "action-receipt"
    ]
   }
  ]

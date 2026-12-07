@@ -33,7 +33,8 @@ const VERSION = (() => {
 })();
 
 // qwen, iflow and kimi read native SKILL.md folders (paths checked against each tool's docs, 2026-11-10).
-const NATIVE = new Set(['claude', 'hermes', 'codex', 'openclaw', 'copilot', 'gemini', 'qwen', 'iflow', 'kimi']);
+// muse is Muse Code, Meta's coding agent (path from dev.meta.ai/docs/muse-code/extending, read 2026-12-07; not run here).
+const NATIVE = new Set(['claude', 'hermes', 'codex', 'openclaw', 'copilot', 'gemini', 'qwen', 'iflow', 'kimi', 'muse']);
 // Rule-file agents install generated files from exports/<agent> (ext per agent).
 const RULEFILE = { cursor: '.mdc', windsurf: '.md', aider: '.md', kilocode: '.md' };
 // Generated rule-file agents: rule files are written at install time from skills/,
@@ -81,6 +82,7 @@ const defaultTarget = (agent) => ({
   qwen: join(homedir(), '.qwen', 'skills'),            // Qwen Code: ~/.qwen/skills (or .qwen/skills in a project)
   iflow: join(homedir(), '.iflow', 'skills'),          // iFlow CLI: ~/.iflow/skills (or .iflow/skills in a project)
   kimi: kimiSkillsDir(),                               // Kimi Code CLI: ~/.kimi-code/skills; older Kimi CLI: ~/.kimi/skills
+  muse: join(homedir(), '.agents', 'skills'),          // Muse Code: ~/.agents/skills (or <repo>/.agents/skills with --target)
   cursor: join(process.cwd(), '.cursor', 'rules'),
   windsurf: join(process.cwd(), '.windsurf', 'rules'),
   aider: join(process.cwd(), '.aider', 'skills'),
@@ -604,6 +606,7 @@ function detectAgents() {
     lingma: [join(home, '.lingma'), join(cwd, '.lingma')], codebuddy: [join(home, '.codebuddy'), join(cwd, '.codebuddy')],
     qwen: [join(home, '.qwen'), join(cwd, '.qwen')], iflow: [join(home, '.iflow'), join(cwd, '.iflow')],
     kimi: [join(home, '.kimi-code'), join(home, '.kimi'), join(cwd, '.kimi-code')],
+    muse: [join(process.env.XDG_CONFIG_HOME || join(home, '.config'), 'muse')],
   };
   return AGENTS.map((a) => {
     const hit = (marks[a] || []).find((p) => existsSync(p));
@@ -975,6 +978,9 @@ Usage:
   npx pm-claude-skills changelog <skill>      # what changed in a skill, and when (per-skill git history)
   npx pm-claude-skills lock [--check]         # pin the exact skill contents this project uses (pm-skills.lock); --check for CI
   npx pm-claude-skills memory show|set|clear  # the one shared memory file every skill reads first (docs/MEMORY-CONVENTION.md)
+  npx pm-claude-skills goal add|list|due|checkin|done   # a long-term goal with a check-in rhythm, as a local file (docs/GOALS.md)
+  npx pm-claude-skills spend init|check|log|status      # limits and a ledger for an agent that can buy (docs/SPEND-LEDGER.md)
+  npx pm-claude-skills muse card <skill> | muse pack <id>   # paste cards for the Muse app, which has no skill upload (docs/MUSE.md)
   npx pm-claude-skills githook install|remove # pre-commit hook: SkillCheck and the audits on the staged skill files only (docs/GIT-HOOK.md)
   npx pm-claude-skills serve [--bundle <file>] # your library on your laptop: playground + /v1 API; --bundle serves an offline bundle
   npx pm-claude-skills list
@@ -991,6 +997,7 @@ Examples:
   npx pm-claude-skills sync [--check]                                  # install the team set in .pm-skills.json (--check for CI)
   npx pm-claude-skills add --agent qoder      # Qoder / Lingma: --agent lingma
   npx pm-claude-skills add --agent qwen --bundle pm-china-work           # Qwen Code (~/.qwen/skills); also --agent iflow, --agent kimi
+  npx pm-claude-skills add --agent muse --bundle pm-muse                 # Muse Code (~/.agents/skills)
 
   npx pm-claude-skills find "prep a QBR for an at-risk account"   # describe the task, get ranked skills + a measured/unmeasured badge
   npx pm-claude-skills search board            # exact keyword filter by name/description
@@ -1037,6 +1044,11 @@ else if (cmd === 'mission') {
 }
 else if (cmd === 'memory') {
   const { run } = await import('./memory.mjs');
+  try { process.exit(await run(process.argv.slice(3))); }
+  catch (e) { console.error(`Error: ${e.message}`); process.exit(1); }
+}
+else if (cmd === 'goal' || cmd === 'spend' || cmd === 'muse') {
+  const { run } = await import(`./${cmd}.mjs`);
   try { process.exit(await run(process.argv.slice(3))); }
   catch (e) { console.error(`Error: ${e.message}`); process.exit(1); }
 }
