@@ -981,6 +981,7 @@ Usage:
   npx pm-claude-skills goal add|list|due|checkin|done   # a long-term goal with a check-in rhythm, as a local file (docs/GOALS.md)
   npx pm-claude-skills spend init|check|log|status      # limits and a ledger for an agent that can buy (docs/SPEND-LEDGER.md)
   npx pm-claude-skills muse card <skill> | muse pack <id>   # paste cards for the Muse app, which has no skill upload (docs/MUSE.md)
+  npx pm-claude-skills agents | agents card <skill> --for <agent>   # every agent app: routes, paste cards, chat, glance and drive styles (docs/AGENT-APPS.md)
   npx pm-claude-skills githook install|remove # pre-commit hook: SkillCheck and the audits on the staged skill files only (docs/GIT-HOOK.md)
   npx pm-claude-skills serve [--bundle <file>] # your library on your laptop: playground + /v1 API; --bundle serves an offline bundle
   npx pm-claude-skills list
@@ -1047,7 +1048,7 @@ else if (cmd === 'memory') {
   try { process.exit(await run(process.argv.slice(3))); }
   catch (e) { console.error(`Error: ${e.message}`); process.exit(1); }
 }
-else if (cmd === 'goal' || cmd === 'spend' || cmd === 'muse') {
+else if (cmd === 'goal' || cmd === 'spend' || cmd === 'muse' || cmd === 'agents') {
   const { run } = await import(`./${cmd}.mjs`);
   try { process.exit(await run(process.argv.slice(3))); }
   catch (e) { console.error(`Error: ${e.message}`); process.exit(1); }

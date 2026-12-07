@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 助理怎么装技能：豆包、元宝、千问、Kimi 与海外智能体对照 | PM Skills</title>
+<meta name="description" content="把专业技能交给会办事的 AI 助理：豆包小豆、元宝小元、千问、Kimi Work，以及 Meta Muse、ChatGPT Dots、Gemini 等。每条信息都标注来源、日期和可信程度。" />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/agents-zh.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .ag-wrap { max-width: 980px; margin: 0 auto; padding: 22px 22px 70px; }
+  .ag-wrap h1 { font-size: 30px; margin-bottom: 6px; }
+  .ag-wrap h2 { font-size: 20px; margin: 28px 0 8px; }
+  .lead, .muted { color: var(--muted); line-height: 1.6; }
+  .note { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 10px; padding: 10px 14px; background: var(--panel); margin: 14px 0; line-height: 1.6; }
+  .tw { overflow-x: auto; }
+  table.ag { border-collapse: collapse; width: 100%; font-size: 14px; }
+  table.ag th, table.ag td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; line-height: 1.5; }
+  table.ag thead th { background: var(--panel); }
+  .mk, .src { color: var(--muted); font-weight: normal; font-size: 12px; }
+  tr.fx td { background: var(--panel); font-size: 13px; }
+  tr.fx ul { margin: 4px 0 0; padding-left: 18px; }
+  code { font-family: ui-monospace, monospace; font-size: 12px; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="ag-wrap">
+  <h1>AI 助理与技能的接入方式</h1>
+  <p class="lead">会替你办事的 AI 助理，需要聊天助手用不到的习惯：付款前先问、办完给回执、不乱给别人你的信息。这一页列出本技能库支持的 AI 助理，以及技能进入每一款助理的方式。 <a href="agents.html">English</a></p>
+  <div class="note"><b>如实说明：</b>维护者没有在下面任何一款助理里实测过。大部分信息只来自一个第三方来源，并已标明；一切以厂商官方页面为准。如果你试用了，<a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=tested-on-agent.yml">欢迎告诉我们结果</a>。</div>
+  <h2>三种接入方式</h2>
+  <p class="lead"><b>技能卡：</b>把技能变成一段文字粘贴到对话里，开头写明“请记住”，并规定技能不授权助理自行发送、付款或预约，也不索取验证码。任何助理都能用。<b>技能文件夹：</b>用一条命令把技能装到厂商编程工具读取的目录。<b>连接器：</b>托管的 MCP 服务 <code>https://pm-skills-mcp.pm-claude-skills.workers.dev/</code>，适用于支持自定义连接器的助理（国内访问可能不稳定，见 <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/CHINA.md">国内使用说明</a>）。</p>
+  <div class="tw" tabindex="0" role="region" aria-label="AI 助理与技能的接入方式">
+  <table class="ag">
+    <thead><tr><th scope="col">助理</th><th scope="col">类型</th><th scope="col">能否代办</th><th scope="col">技能怎么装进去</th></tr></thead>
+    <tbody>
+    <tr id="xiaodou"><th scope="row"><a href="agent/xiaodou.html">豆包 小豆 (Doubao Xiaodou)</a><br><span class="mk">ByteDance</span></th><td>personal agent</td><td>reported</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for xiaodou</code><br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/zh/agent-apps.md">docs/zh/agent-apps.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>A personal AI assistant from Doubao opened an invite-only public test on 24 November 2026. <span class="src">(多方报道, 查阅于 2026-12-07: <a href="https://juejin.cn/post/7715394391154114600" rel="noopener">juejin.cn</a>)</span></li></ul></td></tr>
+    <tr id="xiaoyuan"><th scope="row"><a href="agent/xiaoyuan.html">元宝 小元 (Yuanbao Xiaoyuan)</a><br><span class="mk">Tencent</span></th><td>personal agent</td><td>unknown</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for xiaoyuan</code><br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/zh/agent-apps.md">docs/zh/agent-apps.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>The Yuanbao team began recruiting first testers for a personal AI assistant on 27 November 2026. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://juejin.cn/post/7715394391154114600" rel="noopener">juejin.cn</a>)</span></li></ul></td></tr>
+    <tr id="qianwen"><th scope="row"><a href="agent/qianwen.html">千问 (Qwen)</a><br><span class="mk">Alibaba</span></th><td>personal agent</td><td>reported</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for qianwen</code><br>技能文件夹: <code>npx pm-claude-skills add --agent qwen (Qwen Code only)</code><br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/zh/agent-apps.md">docs/zh/agent-apps.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Reported to have grown on features that get errands done; QwenWork is described as a work agent for documents, websites and computer tasks. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://www.secondtalent.com/resources/chinese-ai-agents/" rel="noopener">secondtalent.com</a>)</span></li></ul></td></tr>
+    <tr id="kimi-work"><th scope="row"><a href="agent/kimi-work.html">Kimi Work</a><br><span class="mk">Moonshot AI</span></th><td>work agent</td><td>unknown</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for kimi-work</code><br>技能文件夹: <code>npx pm-claude-skills add --agent kimi (Kimi CLI only)</code><br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/zh/agent-apps.md">docs/zh/agent-apps.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Described as offering plugins and custom skills, scheduled tasks, a daily research briefing, local folders and a browser agent; the skill file format was not confirmed. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://blog.sandbase.ai/china-personal-ai-assistants-2026-xiaodou/" rel="noopener">blog.sandbase.ai</a>)</span></li></ul></td></tr>
+    <tr id="claude-duet"><th scope="row"><a href="agent/claude-duet.html">Claude Duet</a><br><span class="mk">Anthropic</span></th><td>personal agent</td><td>yes, with approval</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for claude-duet</code><br>技能文件夹: <code>npx pm-claude-skills add --agent claude</code><br>连接器：支持<br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/duet/README.md">docs/duet/README.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Launched 21 October 2026 as a US research preview; skills are uploaded to the Claude account. <span class="src">(来自本仓库文档, 查阅于 2026-12-07: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/duet/proactive-agents.md">docs/duet/proactive-agents.md</a>)</span></li></ul></td></tr>
+    <tr id="muse"><th scope="row"><a href="agent/muse.html">Meta Muse</a><br><span class="mk">Meta</span></th><td>personal agent</td><td>yes, including purchases</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for muse</code><br>技能文件夹: <code>npx pm-claude-skills add --agent muse (Muse Code only)</code><br>连接器：有报道，未证实<br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/MUSE.md">docs/MUSE.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Launched 8 September 2026; no skill upload in the consumer app; Muse Code reads skill folders. <span class="src">(来自本仓库文档, 查阅于 2026-12-07: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/MUSE.md">docs/MUSE.md</a>)</span></li></ul></td></tr>
+    <tr id="dots"><th scope="row"><a href="agent/dots.html">ChatGPT Dots</a><br><span class="mk">OpenAI</span></th><td>personal agent</td><td>reported as read-only research</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for dots</code><br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/DOTS.md">docs/DOTS.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Announced 29 September 2026; always-on agents inside ChatGPT with read-only tools. <span class="src">(来自本仓库文档, 查阅于 2026-12-07: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/duet/proactive-agents.md">docs/duet/proactive-agents.md</a>)</span></li><li>Opened worldwide at the start of December 2026. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://ashutoshai.com/ai-compass/2026/12/02/" rel="noopener">ashutoshai.com</a>)</span></li><li>A ChatGPT Wallet lets agents complete purchases with card tokens. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://dev.to/byteforgehq/the-latest-ai-tools-of-late-2026-explained-what-just-launched-what-it-actually-does-and-which-10j5" rel="noopener">dev.to</a>)</span></li></ul></td></tr>
+    <tr id="gemini-tasks"><th scope="row"><a href="agent/gemini-tasks.html">Tasks in Gemini</a><br><span class="mk">Google</span></th><td>personal agent</td><td>reported: calls and payments in the US</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for gemini-tasks</code><br>技能文件夹: <code>npx pm-claude-skills add --agent gemini (Gemini CLI only)</code><br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/GEMINI-TASKS.md">docs/GEMINI-TASKS.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Rolling out free in several countries, with US features that make calls and payments for the user. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://ashutoshai.com/ai-compass/2026/12/02/" rel="noopener">ashutoshai.com</a>)</span></li><li>Gemini 4 Live and Live Translate, real-time audio models, were released on 2 December 2026. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://ashutoshai.com/ai-compass/2026/12/02/" rel="noopener">ashutoshai.com</a>)</span></li></ul></td></tr>
+    <tr id="perplexity-computer"><th scope="row"><a href="agent/perplexity-computer.html">Perplexity Computer</a><br><span class="mk">Perplexity</span></th><td>computer agent</td><td>reported</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for perplexity-computer</code><br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/cookbooks/parallel-agents-and-scripts.md">docs/cookbooks/parallel-agents-and-scripts.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Runs up to 16 agents on different models at once, works inside Chrome through an extension, and takes voice calls on iOS, Android and CarPlay (24 November 2026). <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://en.wikipedia.org/wiki/Perplexity_AI" rel="noopener">en.wikipedia.org</a>)</span></li><li>The Agent API gained a Code Mode on 2 December 2026: one script that runs tool calls in parallel. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://en.wikipedia.org/wiki/Perplexity_AI" rel="noopener">en.wikipedia.org</a>)</span></li></ul></td></tr>
+    <tr id="grok-bot"><th scope="row"><a href="agent/grok-bot.html">Grok Bot</a><br><span class="mk">xAI</span></th><td>personal agent</td><td>unknown</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for grok-bot</code></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Reported to have arrived around 20 November 2026 with Google Ads and Analytics access. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://hellogrowth.ai/en/blog/ai-news-november-2026" rel="noopener">hellogrowth.ai</a>)</span></li></ul></td></tr>
+    <tr id="siri-ai"><th scope="row"><a href="agent/siri-ai.html">Siri AI</a><br><span class="mk">Apple</span></th><td>assistant</td><td>unknown</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for siri-ai</code></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>A rebuilt Siri entered beta on 14 September 2026 in English and added five languages on 26 October. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://note.com/chotto_bit/n/n5c717867e9f7?hl=en" rel="noopener">note.com</a>)</span></li><li>Apple is reported to be weighing an App Store for AI agents; nothing is confirmed. <span class="src">(多方报道, 查阅于 2026-12-07: <a href="https://dataconomy.com/2026/12/07/apple-weighs-dedicated-app-store-for-ai-agents/" rel="noopener">dataconomy.com</a>)</span></li></ul></td></tr>
+    <tr id="agent-365"><th scope="row"><a href="agent/agent-365.html">Microsoft Agent 365</a><br><span class="mk">Microsoft</span></th><td>enterprise agent management</td><td>not applicable</td><td>不适用粘贴</td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Cost Management and Business Analytics for Agent 365 were announced at Ignite 2026. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://tooldirectory.ai/blog/ai-tools-news-november-2026" rel="noopener">tooldirectory.ai</a>)</span></li></ul></td></tr>
+    <tr id="poke"><th scope="row"><a href="agent/poke.html">Poke</a><br><span class="mk">Poke</span></th><td>text-thread agent</td><td>unknown</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for poke</code><br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/TEXT-AGENTS.md">docs/TEXT-AGENTS.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Named among startup agents reporting hundreds of thousands of users. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://a16z.com/100-gen-ai-apps-7/" rel="noopener">a16z.com</a>)</span></li></ul></td></tr>
+    <tr id="instinct"><th scope="row"><a href="agent/instinct.html">Instinct</a><br><span class="mk">Instinct</span></th><td>text-thread agent</td><td>unknown</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for instinct</code><br>说明: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/TEXT-AGENTS.md">docs/TEXT-AGENTS.md</a></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Launched in August 2026 on iMessage. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://a16z.com/100-gen-ai-apps-7/" rel="noopener">a16z.com</a>)</span></li></ul></td></tr>
+    <tr id="lindy"><th scope="row"><a href="agent/lindy.html">Lindy</a><br><span class="mk">Lindy</span></th><td>personal agent</td><td>unknown</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for lindy</code></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Named among startup agents reporting hundreds of thousands of users. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://a16z.com/100-gen-ai-apps-7/" rel="noopener">a16z.com</a>)</span></li></ul></td></tr>
+    <tr id="manus"><th scope="row"><a href="agent/manus.html">Manus</a><br><span class="mk">Manus</span></th><td>autonomous task agent</td><td>unknown</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for manus</code></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Named as a 2026 breakout agent in one roundup. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://www.bolderapps.com/blog-posts/a16z-top-100-ai-consumer-apps-2026" rel="noopener">bolderapps.com</a>)</span></li></ul></td></tr>
+    <tr id="genspark"><th scope="row"><a href="agent/genspark.html">Genspark</a><br><span class="mk">Genspark</span></th><td>autonomous task agent</td><td>unknown</td><td>技能卡：<code>npx pm-claude-skills agents card &lt;技能名&gt; --for genspark</code></td></tr>
+    <tr class="fx"><td colspan="4"><b>已知信息:</b><ul><li>Named as a 2026 breakout agent in one roundup. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://www.bolderapps.com/blog-posts/a16z-top-100-ai-consumer-apps-2026" rel="noopener">bolderapps.com</a>)</span></li></ul></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h2>背景</h2>
+  <ul class="lead"><li>Rules on human-like AI interaction services took effect in mainland China on 15 July 2026; Yuanbao, Doubao and Qwen announced the removal of user-made agent features around that date. <span class="src">(多方报道, 查阅于 2026-12-07: <a href="https://finance.sina.com.cn/jjxw/2026-07-05/doc-iniftwia8955237.shtml" rel="noopener">finance.sina.com.cn</a>)</span></li></ul>
+  <h2>手机上用的技能卡</h2>
+  <p class="lead">十二张中文技能卡，每张不超过 1500 字符，带二维码：<a href="cards-zh.html">中文技能卡</a>。英文二十五张：<a href="cards.html">pocket cards</a>。</p>
+  <h2>用户实测</h2>
+  <p class="lead">还没有实测报告。第一份报告会连同议题链接列在这里。</p>
+  <p class="muted">本页数据来自 <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/data/agents.json">data/agents.json</a>，欢迎附上来源提交修正。中文说明：<a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/zh/agent-apps.md">docs/zh/agent-apps.md</a>。</p>
+</main>
+<script src="nav.js" defer></script>
+</body>
+</html>

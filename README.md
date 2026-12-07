@@ -1,6 +1,6 @@
 <sub>**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md)</sub>
 
-# 🧠 PM Skills: Professional Agent Skills for Claude, ChatGPT, Gemini, Cursor, Codex & Hermes
+# 🧠 PM Skills: 1470 Agent Skills for Claude, ChatGPT, Gemini, Cursor, Codex and AI agents
 
 <p align="center"><sub>Sponsored by</sub></p>
 <p align="center">
@@ -13,9 +13,29 @@
 </p>
 <p align="center"><sub><a href="#-sponsor-this-project">Sponsor this project</a>: who you reach, what you can book and the terms</sub></p>
 
-> **One request to your AI, one finished deliverable back: the PRD, the stakeholder update and the decision call, at a senior product manager's standard.**
+> **Your landlord kept your deposit. You got laid off on a Tuesday. Your boss wants the PRD by Friday.**
+> Generic AI is a very confident intern. **PM Skills** is the senior colleague's notes: 1470 of them, one markdown file each. *(PM stands for Professional. Yes, we get asked.)*
 
-Try it right now. Install below, then paste this into your assistant:
+<!-- AEO Answer Capsule -->
+**PM Skills is a free, open-source library of 1470 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file that teaches an AI assistant to do one professional task to a senior standard: write a PRD, decode a lease, run a postmortem, or set limits before an AI agent pays for anything. A skill carries the framework, an output template, quality checks and anti-patterns. MIT-licensed. Works with Claude, ChatGPT, Gemini, Cursor and Codex, and as paste cards for agent apps such as Meta Muse, ChatGPT Dots and Tasks in Gemini.
+<!-- End AEO Capsule -->
+
+## ⚡ Install in 30 seconds
+
+```bash
+npx pm-claude-skills add                                            # any tool: Cursor, Codex, Windsurf, Cline, Zed…
+# In Claude Code:  /plugin → search pm-skills   (official Anthropic directory)
+npx --registry=https://registry.npmmirror.com pm-claude-skills add  # 中国大陆镜像
+npx skills add mohitagw15856/pm-claude-skills                        # the skills CLI (skills.sh), 35+ agents
+```
+
+[![skills.sh installs](https://skills.sh/b/mohitagw15856/pm-claude-skills)](https://skills.sh/mohitagw15856/pm-claude-skills)
+
+Then just say what you need: *"Decode this job ad and tell me where I am weak."* Nothing here can break your setup: a skill is a markdown file your AI reads; installing copies text files, uninstalling deletes them. [Read one first](skills/lease-decoder/SKILL.md). Per-tool instructions: [docs/installation.md](docs/installation.md) · ChatGPT and Gemini: copy from [`exports/`](https://github.com/mohitagw15856/pm-claude-skills/tree/exports) · MCP: `claude mcp add pm-skills -- npx -y -p pm-claude-skills pm-claude-skills-mcp` · **No install at all:** point any MCP client at the hosted broker `https://pm-skills-mcp.pm-claude-skills.workers.dev/mcp` ([how it works](docs/BROKER.md)) · **Starting a team?** clone a [starter template](docs/STARTERS.md) for your role · **No network?** every release ships an [offline bundle](docs/OFFLINE-BUNDLE.md) you can serve on a laptop
+
+## ▶ Try it right now
+
+Install, then paste this into your assistant:
 
 ```text
 Here are my discovery notes from six customer calls: [paste your notes].
@@ -24,6 +44,8 @@ stakeholder update I can send to leadership today.
 ```
 
 Your assistant loads [user-interview-synthesis](skills/user-interview-synthesis/SKILL.md), [prd-template](skills/prd-template/SKILL.md) and [stakeholder-update](skills/stakeholder-update/SKILL.md) and returns the three documents, not advice about writing them. Not a PM? The same library covers engineers, job seekers, students, founders and 中文用户, below.
+
+> **One request to your AI, one finished deliverable back: the PRD, the stakeholder update and the decision call, at a senior product manager's standard.**
 
 <p align="center">
   <a href="https://mohitagw15856.github.io/pm-claude-skills/">
@@ -70,26 +92,6 @@ Your assistant loads [user-interview-synthesis](skills/user-interview-synthesis/
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="License"></a>
 </p>
 
-> **Your landlord kept your deposit. You got laid off on a Tuesday. Your boss wants the PRD by Friday.**
-> Generic AI is a very confident intern. **PM Skills** is the senior colleague's notes: 1444 of them, one markdown file each. *(PM stands for Professional. Yes, we get asked.)*
-
-<!-- AEO Answer Capsule — 68 words -->
-PM Skills is an open-source library of 1444 Agent Skills — plain-markdown SKILL.md files that teach an AI assistant to do one professional task to a senior professional's standard, from writing a PRD to decoding a lease or running a blameless postmortem. Each skill bundles the framework, an output template, quality checks, and anti-patterns. It is MIT-licensed and works with Claude, ChatGPT, Gemini, Cursor, and Codex.
-<!-- End AEO Capsule -->
-
-## ⚡ Install in 30 seconds
-
-```bash
-npx pm-claude-skills add                                            # any tool: Cursor, Codex, Windsurf, Cline, Zed…
-# In Claude Code:  /plugin → search pm-skills   (official Anthropic directory)
-npx --registry=https://registry.npmmirror.com pm-claude-skills add  # 中国大陆镜像
-npx skills add mohitagw15856/pm-claude-skills                        # the skills CLI (skills.sh), 35+ agents
-```
-
-[![skills.sh installs](https://skills.sh/b/mohitagw15856/pm-claude-skills)](https://skills.sh/mohitagw15856/pm-claude-skills)
-
-Then just say what you need: *"Decode this job ad and tell me where I am weak."* Nothing here can break your setup: a skill is a markdown file your AI reads; installing copies text files, uninstalling deletes them. [Read one first](skills/lease-decoder/SKILL.md). Per-tool instructions: [docs/installation.md](docs/installation.md) · ChatGPT and Gemini: copy from [`exports/`](https://github.com/mohitagw15856/pm-claude-skills/tree/exports) · MCP: `claude mcp add pm-skills -- npx -y -p pm-claude-skills pm-claude-skills-mcp` · **No install at all:** point any MCP client at the hosted broker `https://pm-skills-mcp.pm-claude-skills.workers.dev/mcp` ([how it works](docs/BROKER.md)) · **Starting a team?** clone a [starter template](docs/STARTERS.md) for your role · **No network?** every release ships an [offline bundle](docs/OFFLINE-BUNDLE.md) you can serve on a laptop
-
 ## 🔄 Keep it updated
 
 Skills improve every week. Whichever way you installed, updating is one step.
@@ -104,11 +106,34 @@ Skills improve every week. Whichever way you installed, updating is one step.
 
 Stuck? The **[FAQ](docs/faq/README.md)** answers the common questions in English, [简体中文](docs/faq/zh-CN.md), [繁體中文](docs/faq/zh-TW.md), [日本語](docs/faq/ja.md), [한국어](docs/faq/ko.md), [Español](docs/faq/es.md) and [Português](docs/faq/pt-BR.md).
 
-## 🌅 Claude Duet, OpenAI Dots and other proactive agents
+## 🤖 AI agents: Claude Duet, Meta Muse, Gemini, ChatGPT Dots and more
 
-**PM Skills works with [Claude Duet](https://claude.com/)**, Anthropic's proactive agent. Duet uses the skills in your Claude account, so every skill here can run inside it. Agents that work while you're away fail in new ways: briefs that pad, uncited claims, acting instead of drafting, saying "done" about a draft. So **21 Duet-ready skills are built for unattended use**. They keep briefs short and cited, draft instead of sending, and always ask before anything is sent, posted, paid, signed or deleted.
+An agent that acts for you needs habits a chat assistant does not: a yes before every charge, a receipt after every action, limits on what it may share. The library is set up for the agent apps people are using now, and every skill reaches them one of three ways.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/agents-routes.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/agents-routes-light.svg"><img src="docs/readme-assets/agents-routes.svg" width="100%" alt="Three routes for a skill into an AI agent: a paste card for any agent with a chat box such as Meta Muse, ChatGPT Dots, Tasks in Gemini and agents you text; a skills folder for coding agents and Claude; and a read-only connector. Every card says the skill never authorises sending, paying or booking." /></picture></p>
+
+<details><summary>The table: which route for which agent, with the command</summary>
+
+| Your agent | How a skill gets in |
+|---|---|
+| **Claude and Claude Duet** | Press **⬇ Add to Claude** on any skill's page and upload the ZIP in claude.ai (Settings, Skills). [Duet guide](docs/duet/README.md) |
+| **Meta Muse, ChatGPT Dots, Tasks in Gemini, Perplexity, Grok** | Paste a card: `npx pm-claude-skills agents card <skill> --for muse`. [Muse](docs/MUSE.md) · [Dots](docs/DOTS.md) · [Gemini](docs/GEMINI-TASKS.md) |
+| **An agent you text** (iMessage, SMS, WhatsApp) | A pocket card under 1,500 characters: `agents card <skill> --pocket`, or copy one from the [pocket cards page](https://mohitagw15856.github.io/pm-claude-skills/cards.html). [Guide](docs/TEXT-AGENTS.md) |
+| **豆包小豆, 元宝小元, 千问, Kimi** | 中文技能卡：`agents card <技能名> --zh`，或打开[中文技能卡](https://mohitagw15856.github.io/pm-claude-skills/cards-zh.html)扫码复制。[中文说明](docs/zh/agent-apps.md) |
+| **Coding agents** (Claude Code, Muse Code, Gemini CLI, Qwen Code, Kimi CLI) | `npx pm-claude-skills add --agent <name>` installs skill folders |
+| **Any agent with custom connectors** | The hosted MCP server: `https://pm-skills-mcp.pm-claude-skills.workers.dev/` (read-only) |
+
+</details>
+
+Every card opens with the same rule: the skill never authorises the agent to send, pay, book or delete on its own. All seventeen agents, with a source and date on every fact: **[agents compared](https://mohitagw15856.github.io/pm-claude-skills/agents.html)** · the guide: **[docs/AGENT-APPS.md](docs/AGENT-APPS.md)**.
+
+**Start with a pack:** `npx pm-claude-skills agents packs` lists eight by situation, such as first week, staying safe, family, small business and 中国大陆. Three bundles hold the skills: [pm-duet](plugins/pm-duet/) (Duet-ready skills for unattended agents), [pm-muse](plugins/pm-muse/) (agents that act and buy) and [pm-agent-apps](plugins/pm-agent-apps/) (choosing, switching, paying, families, long tasks). Teams that build or serve agents get [pm-agent-product](plugins/pm-agent-product/).
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/duet-flow.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/duet-flow-light.svg"><img src="docs/readme-assets/duet-flow.svg" width="100%" alt="How PM Skills works inside Claude Duet: your apps are checked every few hours, a Duet-ready skill turns what it finds into a short cited brief and drafts, and anything outward waits at an approval gate for your yes." /></picture></p>
+
+<details><summary>Claude Duet in detail: the five-step setup, small-business watchers and a safe test</summary>
+
+**PM Skills works with [Claude Duet](https://claude.com/)**, Anthropic's proactive agent. Duet uses the skills in your Claude account, so every skill here can run inside it. Agents that work while you're away fail in new ways: briefs that pad, uncited claims, acting instead of drafting, saying "done" about a draft. So **21 Duet-ready skills are built for unattended use**. They keep briefs short and cited, draft instead of sending, and always ask before anything is sent, posted, paid, signed or deleted.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/duet-setup.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/duet-setup-light.svg"><img src="docs/readme-assets/duet-setup.svg" width="100%" alt="Set up your always-on agent in five steps: audit, standing orders, approval policy, brief and alerts, kill switch; then install with Add to Claude, a starter pack or the whole bundle." /></picture></p>
 
@@ -127,7 +152,9 @@ Stuck? The **[FAQ](docs/faq/README.md)** answers the common questions in English
 
 **Honest status:** every one of these skills is *designed for Duet*. None has been tested on Duet yet, because it's a waitlisted research preview. [File a Tested on Duet report](.github/ISSUE_TEMPLATE/tested-on-duet.yml) and a skill moves up a tier, with your name on it. They're written to work with Dots and Muse too: see [how the three compare](docs/duet/proactive-agents.md).
 
-## 🛒 Meta Muse and agents that act and buy
+</details>
+
+<details><summary>Meta Muse in detail: paste cards, Muse Code, Spaces and local tools</summary>
 
 Muse sends mail, fills forms, runs scheduled tasks and checks out. The [pm-muse](plugins/pm-muse/) bundle holds fourteen skills for that kind of agent, among them a readiness audit before you connect accounts, a card before any charge, a receipt after every action, a memory audit, rules for an inbox the agent answers, a brief for phone calls it makes, and a check before it shares someone else's details. Teams building or serving agents get [pm-agent-product](plugins/pm-agent-product/): an access policy for visiting agents, an approval prompt teardown, a launch gate for features that act, and a per-country rollout gate.
 
@@ -137,6 +164,10 @@ Muse sends mail, fills forms, runs scheduled tasks and checks out. The [pm-muse]
 - **Local tools with the same ideas:** `npx pm-claude-skills goal` for goals with check-ins and `npx pm-claude-skills spend` for a spend ledger.
 
 **Honest status:** built from Meta's developer documentation and not yet run on Muse. The connector kit is ready and has not been submitted. Full account with sources: [docs/MUSE.md](docs/MUSE.md), or the [Muse page](https://mohitagw15856.github.io/pm-claude-skills/muse.html).
+
+</details>
+
+**Honest status:** nothing here has been run on these agents by the maintainer. Product facts are dated and mostly rest on one third-party source. [Tell us what happened when you tried one](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=tested-on-agent.yml).
 
 ## 🥊 The demo
 
@@ -222,30 +253,34 @@ The product-management core first, then the bundles everyone borrows. Each one i
 
 </details>
 
-Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-claude-skills add --bundle pm-decoders`. All 177 bundles with every skill and install command: **[docs/catalogue.md](docs/catalogue.md)** · every skill in one page: [SKILLS.md](SKILLS.md) · chain them: [WORKFLOWS.md](WORKFLOWS.md)
+Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-claude-skills add --bundle pm-decoders`. All 179 bundles with every skill and install command: **[docs/catalogue.md](docs/catalogue.md)** · every skill in one page: [SKILLS.md](SKILLS.md) · chain them: [WORKFLOWS.md](WORKFLOWS.md)
 
 ## 🇨🇳 中文用户
 
-**用中文提问即可。** 十六个面向中文用户的技能包：周报述职（[pm-china-work](plugins/pm-china-work/)）、考公考研（[pm-china-exams](plugins/pm-china-exams/)）、劳动合同与补偿（[pm-china-life](plugins/pm-china-life/)）、外贸、制造业、合规、出海等，73 个技能有简体中文版、27 个有繁体中文版。
+**用中文提问即可。** 十七个面向中文用户的技能包：周报述职（[pm-china-work](plugins/pm-china-work/)）、考公考研（[pm-china-exams](plugins/pm-china-exams/)）、劳动合同与补偿（[pm-china-life](plugins/pm-china-life/)）、外贸、制造业、合规、出海等，73 个技能有简体中文版、27 个有繁体中文版。
 国内安装：`npx --registry=https://registry.npmmirror.com pm-claude-skills add`，镜像与离线包见 [docs/CHINA.md](docs/CHINA.md)。
 新增：电商运营（[pm-china-ecommerce](plugins/pm-china-ecommerce/)）、创业与政策申报（[pm-china-startup](plugins/pm-china-startup/)）、留学与海归（[pm-china-study-abroad](plugins/pm-china-study-abroad/)）；[微信小程序技能查找器](integrations/wechat-miniprogram/README.md)、[uTools](integrations/utools/README.md) 与 [Quicker](integrations/quicker/README.md) 插件；结果一键写回[飞书文档、语雀、钉钉文档](integrations/writeback-cn/README.md)；Qwen Code、iFlow、Kimi 可直接安装：`npx pm-claude-skills add --agent qwen`。
+会办事的 AI 助理（豆包小豆、元宝小元、千问、Kimi）：[pm-china-agents](plugins/pm-china-agents/) 五个技能，先立规矩再授权、验证码不给、限额设在支付应用里；[中文技能卡](https://mohitagw15856.github.io/pm-claude-skills/cards-zh.html)扫码即用，说明见 [docs/zh/agent-apps.md](docs/zh/agent-apps.md)。
 试着说："帮我写周报" · "公司要裁我，能拿多少补偿？" · "下个月公务员面试，帮我模拟一轮。"
 完整中文说明（技能包全表、常见问题、国内工具与本地模型、海报与分享卡）：**[简体中文 README](README.zh-CN.md)** · 港台用户：[繁體中文 README](README.zh-TW.md)
 
 ## 🆕 What's new
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/releases.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/releases-light.svg"><img src="docs/readme-assets/releases.svg" width="100%" alt="What's new, release by release: v84.0.0 Regions and new models, v84.1.0 Fieldwork and sponsors, v84.2.0 Learning, teams and evidence and v85.0.0 Agents that act and buy, the latest." /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/releases.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/releases-light.svg"><img src="docs/readme-assets/releases.svg" width="100%" alt="What's new, release by release: v84.1.0 Fieldwork and sponsors, v84.2.0 Learning, teams and evidence, v85.0.0 Agents that act and buy and v86.0.0 Every agent app, the latest." /></picture></p>
 
 <details><summary>What each release adds, and what to try saying</summary>
 
 | Release | What it adds | Try saying |
 |---|---|---|
-| **[v85.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/latest)** Agents that act and buy | Eight skills for agents that act and buy, written with Meta Muse in mind: a readiness audit, a card before any charge, a receipt after every action, a memory audit, a scheduled task spec, a spoken brief, and a connector brief and checkout review for product teams. Paste cards for the Muse app and an install for Muse Code; `goal` and `spend` commands; a learning-growth pack, `prove --local` and the first rows in the uplift ledger | *"Check this basket before my agent pays: total, renewal and refund terms."* |
+| **[v86.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/latest)** Every agent app | One `agents` command for seventeen agent apps, paste cards in pocket, chat, glance, drive and Chinese sizes, a card at a URL for every skill, forty-three new skills (wallet limits, switching agents, long tasks, families, prompt-built apps), five of them for personal AI assistants in China | "Set up the card my agent pays with, with limits at the bank." |
+| **[v85.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v85.0.0)** Agents that act and buy | Eight skills for agents that act and buy, written with Meta Muse in mind: a readiness audit, a card before any charge, a receipt after every action, a memory audit, a scheduled task spec, a spoken brief, and a connector brief and checkout review for product teams. Paste cards for the Muse app and an install for Muse Code; `goal` and `spend` commands; a learning-growth pack, `prove --local` and the first rows in the uplift ledger | *"Check this basket before my agent pays: total, renewal and refund terms."* |
 | **[v84.2.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v84.2.0)** Learning, teams and evidence | Twenty-four new skills and three bundles (video, team setup, learning products), plus skills for students, long agent runs, reviewing an agent's work and voice notes; `team init` and `team check`; a Claude Desktop bundle; Jira and Confluence write-back; an uplift ledger, an experiment log and an evidence pack; a much smaller npm package | *"Write learning outcomes for this unit that product, content and data can all use."* |
 | **[v84.1.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v84.1.0)** Fieldwork and sponsors | Sixteen new skills in four bundles (evidence-first fieldwork, SEO, investing, a ten-skill starter), a document linter with no model call, calculators as MCP tools, Cursor plugin manifests, n8n templates and a sponsor kit | *"Audit this codebase and verify every finding before you report it."* |
 | **[v84.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v84.0.0)** Regions and new models | Regional packs for the Gulf, Brazil and Mexico, Germany, and Nigeria, Kenya and South Africa; packs for nurses, farmers, shop-floor retail, sports coaches, procurement and PhD students; three more China packs with a WeChat Mini Program finder, uTools and Quicker plugins, write-back to 飞书, 语雀 and 钉钉, and installs for Qwen Code, iFlow and Kimi; one model registry on the current Claude line-up, per-skill model and effort guidance, and missions that chain typed pipelines with checkpoints and resume | *"I worked in Dubai for seven years on a basic of 8,000. What is my gratuity?"* · *"Was bedeutet mein Arbeitszeugnis?"* · *"帮我写双11活动方案"* |
 | **[v83.2.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v83.2.0)** Duet support | 21 Duet-ready skills for Claude Duet and other proactive agents: standing orders, approval policies, a kill switch, small-business watchers (cash, payroll, signatures, CRM, store), team charters, an injection drill, a fake-apps sandbox, starter packs and an Add to Claude ZIP for every skill | *"Write standing orders for my Duet"* · *"Watch my Stripe and Xero every morning"* |
 | **[v83.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v83.0.0)** For everyone, everywhere | Easy Read, Teach me, voice and mixed-language questions, local rules for your place, a skill for every form, newcomer, informal-economy, disability and after-a-disaster skills, the library offline on a Raspberry Pi, a USSD menu for any phone, right-click any file, skill apps, partner checks and an expert-graded jobs exam | *"Explain this P60 to me"* · *"मेरा landlord deposit नहीं दे रहा"* |
+
+**New in v86.0:** one command for every agent app: `npx pm-claude-skills agents` lists seventeen and prints a paste card for any of them, in sizes for a chat thread, a watch, a car or a Chinese assistant. New skills in [pm-agent-apps](plugins/pm-agent-apps/): [agent-wallet-setup](skills/agent-wallet-setup/SKILL.md), [agent-switch-plan](skills/agent-switch-plan/SKILL.md), [agent-impersonation-check](skills/agent-impersonation-check/SKILL.md) and [agent-mistake-recovery](skills/agent-mistake-recovery/SKILL.md). For China: [pm-china-agents](plugins/pm-china-agents/). Every skill page has a "Copy as paste card" button. Details: [docs/AGENT-APPS.md](docs/AGENT-APPS.md).
 
 **New in v85.0:** skills for agents that act and buy in [pm-muse](plugins/pm-muse/): [purchase-approval-check](skills/purchase-approval-check/SKILL.md) before any charge, [action-receipt](skills/action-receipt/SKILL.md) after every action, [agent-memory-audit](skills/agent-memory-audit/SKILL.md) for what your agent has stored. `npx pm-claude-skills muse card <skill>` prints a card to paste into Meta Muse, `add --agent muse` installs for Muse Code, and `goal` and `spend` keep a goal and a spending limit as local files. None of it has been run on Muse yet; [docs/MUSE.md](docs/MUSE.md) says what is and is not verified.
 
@@ -270,8 +305,8 @@ An honest summary of what is checked, measured and still unreviewed, computed fr
 <details><summary>The numbers in full, with links, and how the library checks itself</summary>
 
 <!-- TRUST-NUMBERS:START (generated by scripts/build-trust-numbers.mjs; do not edit by hand) -->
-- **Checked on every change, in CI:** structure ([SkillCheck](SKILLSPEC.md), all 1,444 skills at the L3 gate), a security audit, a near-duplicate check, a count-drift check, translation parity (217 translations in 12 languages), and a prompt-injection suite of 15 hostile documents. A change that fails any of them does not merge.
-- **Eval cases:** 593 of the 1,444 skills carry eval cases ([`evals/cases.json`](evals/cases.json)), and 163 have a worked example in [`examples/`](examples/).
+- **Checked on every change, in CI:** structure ([SkillCheck](SKILLSPEC.md), all 1,470 skills at the L3 gate), a security audit, a near-duplicate check, a count-drift check, translation parity (217 translations in 12 languages), and a prompt-injection suite of 15 hostile documents. A change that fails any of them does not merge.
+- **Eval cases:** 619 of the 1,470 skills carry eval cases ([`evals/cases.json`](evals/cases.json)), and 163 have a worked example in [`examples/`](examples/).
 - **Measured scores:** 399 skills have blind-judged scores on the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html) (average 4.6/5 across the models tested); the [benchmark report](skillbench/REPORT.md) publishes the negative findings too. Everything unscored is unscored, not assumed good.
 - **Human review:** of the 183 skills rated high-stakes in [risk tiers](docs/RISK-TIERS.md), **0 have a current review by a qualified professional**. The [expert-review programme](docs/EXPERT-REVIEW-PROGRAM.md) and its [ranked queue](docs/HUMAN-REVIEW-QUEUE.md) exist for exactly this; if you hold a relevant credential, reviewing one skill is the most valuable contribution available, and it earns [co-authorship, a signed certificate and the badge](docs/EXPERT-REVIEW-PROGRAM.md#what-reviewers-get).
 - **Reported savings:** none recorded yet. [Tell us what a skill saved you](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=roi-story.yml): hours and money only, added up in public on the [Wall of Wins](https://mohitagw15856.github.io/pm-claude-skills/wins.html).
@@ -283,6 +318,29 @@ An honest summary of what is checked, measured and still unreviewed, computed fr
 </details>
 
 **Privacy, stated plainly:** everything installable runs locally. Skills are inert markdown on your machine; the CLI, the exports and the local MCP server send nothing anywhere, and telemetry is off unless you set `PM_SKILLS_TELEMETRY=1` (skill name only, never content). The two things that do leave your machine are your prompts to whichever model provider you chose, and requests to the hosted playground or hosted MCP if you opt to use them. Full statements: [docs/TELEMETRY.md](docs/TELEMETRY.md) · report a vulnerability: [SECURITY.md](SECURITY.md) · licence: [MIT](LICENSE). Verify a release: `npx pm-claude-skills verify --release` (signed SBOM, Sigstore provenance). Verify one skill: its SHA-256 is published in [`/.well-known/agent-skills.json`](https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json), so running `shasum -a 256` on your copy of the file should match; every exported file carries the same hash in a provenance footer. Agent-native skills are red-teamed on every change ([evals/adversarial](evals/adversarial/cases.json)).
+
+## ❓ Questions people ask
+
+### What is an Agent Skill?
+An Agent Skill is a folder with a `SKILL.md` file: a short description that tells an AI assistant when to load it, then the method, output template and quality checks for one task. The assistant reads it only when your request matches, so a thousand skills cost nothing until one is needed.
+
+### How do I add skills to Claude, ChatGPT or Gemini?
+Run `npx pm-claude-skills add` and pick your tool; it copies the files into that tool's skills folder. In Claude Code, open `/plugin` and search pm-skills. For ChatGPT and Gemini, copy a ready-made export from [`exports/`](exports/) into a custom GPT or Gem. Per-tool steps: [docs/installation.md](docs/installation.md).
+
+### How do I use a skill with Meta Muse, Tasks in Gemini, ChatGPT Dots or an agent I text?
+Most agent apps have no skill upload. Print a paste card with `npx pm-claude-skills agents card <skill> --for <agent>`, paste it into a chat and the agent keeps it. Add `--pocket` for a card under 1,500 characters. Every skill page also has a "Copy as paste card" button. Guide: [docs/AGENT-APPS.md](docs/AGENT-APPS.md).
+
+### Is PM Skills free?
+Yes. The library is MIT-licensed and free to use, change and share. There is no account, and the skills run in the AI tool you already have.
+
+### Is it only for product managers?
+No. PM stands for Professional. Product management is the core, and the same library covers engineers, job seekers, students, founders, nurses, teachers and more, in 179 bundles, with packs for China, Japan, Korea, India, the Gulf, Latin America, Germany and Africa.
+
+### How is a skill different from a prompt?
+A prompt is one request. A skill is the reusable method behind a kind of request: what to ask you for, the structure to produce, the checks to run and the mistakes to avoid. You say what you need in plain words and the assistant loads the right skill itself.
+
+### Does it send my data anywhere?
+No. Skills are text files on your machine, and the CLI and the local MCP server send nothing. Telemetry is off unless you turn it on. See the privacy note under [Trust and quality](#-trust-and-quality).
 
 ## 💛 Sponsor this project
 
@@ -399,4 +457,4 @@ If a skill saved you real money or a real mistake, **[star the repo](https://git
 
 ---
 
-*Built by [Mohit](https://github.com/mohitagw15856) with Claude. 1444 skills · 177 bundles · 35 professions · every commit gated. The long version lives in the **[Showcase](docs/SHOWCASE.md)**.*
+*Built by [Mohit](https://github.com/mohitagw15856) with Claude. 1470 skills · 179 bundles · 35 professions · every commit gated. The long version lives in the **[Showcase](docs/SHOWCASE.md)**.*

@@ -7,7 +7,7 @@ description: "Review work that another AI agent produced, the way a careful supe
 
 An agent's report reads the same whether the work was done or only described. It arrives fluent, confident and summarised, and a second agent asked to review it tends to agree with it. Supervising well means reading the report as a set of claims, and checking the ones that matter against the files, the output or the source. This skill does that review. It is for one agent checking another, or a person checking an agent. To design how work is split in the first place, use `subagent-orchestration`.
 
-> **Not quite this?** Use `agent-design-review` to review how an agent is set up (its tools, permissions and autonomy) before it runs. This skill checks the work an agent has already produced.
+> **Not quite this?** Use `agent-design-review` to review how an agent is set up (its tools, permissions and autonomy) before it runs. This skill checks the work an agent has already produced. Use `agent-fleet-cost-review` to judge what a company's agents cost and return.
 
 ## What This Skill Produces
 
@@ -94,5 +94,5 @@ If the evidence is not available, say that the review covered the report only, a
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/agent-output-review.html
 
-<!-- pm-claude-skills v85.0.0 | skill: agent-output-review | source: skills/agent-output-review/SKILL.md | sha256: ecde9e8fa01ccb1599a31429b44a2261082df73c7cc6b2cdea87ded502671213 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: agent-output-review | source: skills/agent-output-review/SKILL.md | sha256: 5bc37ea2de58fbea917d63345d1dda16bddc03623595d6848cfa4837f9a1faca | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

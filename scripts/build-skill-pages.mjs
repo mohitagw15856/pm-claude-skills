@@ -9,6 +9,7 @@
 import { readdirSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { pocketFrom } from '../bin/lib/card.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://mohitagw15856.github.io/pm-claude-skills';
@@ -386,6 +387,7 @@ ${existsSync(join(root, 'skills-i18n', 'zh', s.name, 'SKILL.md')) ? `<link rel="
     <a class="btn btn-primary" href="${playUrl}">▶ Run it free — no key needed</a>
     <a class="btn btn-ghost" href="${BASE}/grade.html?skill=${s.name}">📝 Grade your existing draft</a>
     <a class="btn btn-ghost" href="${BASE}/skill-zip/${s.name}.zip" download title="Upload in claude.ai: Settings, Skills, Upload skill. It then works in Claude and in Claude Duet.">⬇ Add to Claude (works in Duet)</a>
+    <button type="button" class="btn btn-ghost" id="copy-card" data-card="../card/${s.name}.txt" title="A short version of this skill to paste into an agent with no skill upload, such as Meta Muse, ChatGPT Dots, Gemini or an assistant you text.">📋 Copy as paste card</button>
     <a class="btn btn-ghost" href="${BASE}/use.html?skill=${s.name}">📱 Use as an app</a>
     <a class="btn btn-ghost" href="${REPO}/blob/main/skills/${s.name}/SKILL.md">View SKILL.md ↗</a>
     <a class="btn btn-ghost" href="../changes.html?skill=${s.name}">What changed</a>
@@ -417,6 +419,17 @@ claude mcp add pm-skills -- npx -y -p pm-claude-skills pm-claude-skills-mcp</cod
     <a href="../index.html">Try them all in the browser</a> · <a href="${REPO}">⭐ Star on GitHub</a> · <a href="../catalog.html">Browse the full catalog</a>
   </div>
 </main>
+<script>
+  (function () {
+    var b = document.getElementById('copy-card');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      fetch(b.getAttribute('data-card')).then(function (r) { if (!r.ok) throw new Error('missing'); return r.text(); })
+        .then(function (t) { return navigator.clipboard.writeText(t.trim()); })
+        .then(function () { b.textContent = 'Copied. Paste it into your agent'; }, function () { window.location.href = b.getAttribute('data-card'); });
+    });
+  })();
+</script>
 ${sampleScript}
 </body>
 </html>
@@ -428,12 +441,23 @@ const outDir = join(root, 'web', 'skill');
 if (!existsSync(outDir)) mkdirSync(outDir, { recursive: true });
 for (const s of skills) writeFileSync(join(outDir, `${s.name}.html`), page(s));
 
+// A paste card at a URL for every skill (web/card/<name>.txt, under 1,500 characters):
+// the "Copy as paste card" button reads it, and a person can tell an agent with
+// web access to fetch the address and remember it.
+const cardDir = join(root, 'web', 'card');
+if (!existsSync(cardDir)) mkdirSync(cardDir, { recursive: true });
+for (const s of skills) writeFileSync(join(cardDir, `${s.name}.txt`), pocketFrom(s.name, s.description || '', s.instructions || '') + '\n');
+
 // Sitemap (top-level pages + every skill page)
 const today = new Date().toISOString().slice(0, 10);
 const urls = [
   `${BASE}/`, `${BASE}/find.html`, `${BASE}/catalog.html`, `${BASE}/examples.html`, `${BASE}/leaderboard.html`,
   `${BASE}/coverage.html`, `${BASE}/firm.html`, `${BASE}/boardroom.html`, `${BASE}/verify.html`, `${BASE}/gym.html`, `${BASE}/gauntlet.html`, `${BASE}/xray.html`, `${BASE}/grade.html`, `${BASE}/hiring.html`, `${BASE}/academy.html`, `${BASE}/campaign.html`, `${BASE}/reckoning.html`, `${BASE}/handbook.html`, `${BASE}/status.html`,
   ...skills.map((s) => `${BASE}/skill/${s.name}.html`),
+  `${BASE}/agents.html`, `${BASE}/agents-zh.html`, `${BASE}/cards.html`, `${BASE}/cards-zh.html`,
+  ...(existsSync(join(root, 'web', 'agent'))
+    ? readdirSync(join(root, 'web', 'agent')).filter((f) => f.endsWith('.html')).map((f) => `${BASE}/agent/${f}`)
+    : []),
   `${BASE}/growth.html`,
   ...(existsSync(join(root, 'web', 'compare'))
     ? readdirSync(join(root, 'web', 'compare')).filter((f) => f.endsWith('.html')).map((f) => `${BASE}/compare/${f}`)

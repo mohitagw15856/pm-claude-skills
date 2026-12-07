@@ -250,6 +250,36 @@
       "a": "agent-design-review",
       "b": "agent-output-review",
       "reason": "Reviewing how an agent is designed (tools, permissions, autonomy) before it runs, vs checking the work one agent actually produced after it ran."
+    },
+    {
+      "a": "agent-negotiation-brief",
+      "b": "agent-to-agent-brief",
+      "reason": "A brief for bargaining over price or terms with another party's agent, vs a brief for a routine exchange (booking, rescheduling, a support request) where nothing is negotiated and the risk is oversharing."
+    },
+    {
+      "a": "agent-subscription-audit",
+      "b": "subscription-audit",
+      "reason": "An audit of AI assistant and agent plans only, judged by what each was used for last month and where two plans do the same job, vs an audit of every recurring payment a person has."
+    },
+    {
+      "a": "agent-kill-switch-plan",
+      "b": "agent-switch-plan",
+      "reason": "Name overlap only: a runbook for stopping an agent quickly when it misbehaves, vs a plan for moving from one agent app to another."
+    },
+    {
+      "a": "agent-to-agent-brief",
+      "b": "parallel-agent-brief",
+      "reason": "A brief for one's own agent dealing with someone else's agent, vs a brief for running one job across several of one's own agents at once."
+    },
+    {
+      "a": "agent-fleet-cost-review",
+      "b": "agent-output-review",
+      "reason": "A company-level review of what each agent costs and returns, vs checking the correctness of one piece of work an agent produced."
+    },
+    {
+      "a": "agent-to-agent-brief",
+      "b": "cn-agent-errand-brief",
+      "reason": "A brief for an exchange with another party's agent, vs a brief for errands on mainland China platforms where verification codes, real-name checks and payment stay with the person."
     }
   ]
 }

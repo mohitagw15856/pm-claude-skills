@@ -68,5 +68,5 @@ Whether the planned decision still stands on the verified numbers alone.
 - "Can I trust this performance summary before I change my content plan?"
 - "Reconcile these stats with what the app shows"
 
-<!-- pm-claude-skills v85.0.0 | skill: instagram-insights-verifier | source: skills/instagram-insights-verifier/SKILL.md | sha256: 5a7878863a85f44c9c8313efe16937a645d3ca8d274a5da5ce7f9e291d62bd21 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: instagram-insights-verifier | source: skills/instagram-insights-verifier/SKILL.md | sha256: 5a7878863a85f44c9c8313efe16937a645d3ca8d274a5da5ce7f9e291d62bd21 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

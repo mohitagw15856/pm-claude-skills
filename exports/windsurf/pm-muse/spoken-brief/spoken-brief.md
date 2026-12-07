@@ -68,5 +68,5 @@ Two speakers, A and B, 300 to 450 words. A states, B asks what a listener would 
 - "Write a two-host audio script from this document"
 - "Rewrite my morning brief for a voice assistant"
 
-<!-- pm-claude-skills v85.0.0 | skill: spoken-brief | source: skills/spoken-brief/SKILL.md | sha256: 9a9982db587e8f54222a0de1c7206aad37edcb103977bf431d425c514a527002 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: spoken-brief | source: skills/spoken-brief/SKILL.md | sha256: 9a9982db587e8f54222a0de1c7206aad37edcb103977bf431d425c514a527002 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

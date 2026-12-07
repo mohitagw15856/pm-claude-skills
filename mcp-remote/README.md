@@ -8,6 +8,8 @@ It exposes the same surface as the local server — `list_skills` / `search_skil
 tools, every skill as an MCP **prompt** and **resource** — and fetches the live catalog from the
 public site (cached at the edge), so it stays current automatically.
 
+`get_card` returns a skill as a paste card (pocket or full, with optional chat, glance or drive rules) for agent apps that have no skill upload. It is read-only.
+
 ## Deploy (2 minutes, free)
 
 ```bash

@@ -2,6 +2,8 @@
 
 Muse is Meta's personal agent, launched on 8 September 2026. It browses, sends mail, fills forms, runs scheduled tasks, tracks goals and can check out. This page lists the ways this library works with it, and says plainly which of them have been run.
 
+**Other agent apps.** Tasks in Gemini, ChatGPT Dots, agents you text and assistants in China are covered in [AGENT-APPS.md](AGENT-APPS.md); `npx pm-claude-skills agents` lists them all.
+
 **Honest status.** Nothing on this page has been run on Muse, Muse Code or the Meta Model API by the maintainer. Paths and model names come from Meta's developer documentation at dev.meta.ai, read on 7 December 2026. Facts about the consumer app's connector review come from press coverage and third-party write-ups, because no official requirements page was found; they are marked as such. If you run any of this, a [Tested on Duet](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=tested-on-duet.yml) report (say "Muse") is how a claim here gets promoted.
 
 ## Four routes

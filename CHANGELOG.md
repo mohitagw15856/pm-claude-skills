@@ -9,7 +9,21 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [86.0.0] - Every agent app - 2026-12-07
+
+**1,470 skills across 179 bundles** (from 1,427 across 176 in v85.0.0).
+
 ### Added
+- **One command for every agent app.** `pm-claude-skills agents` lists seventeen agent apps and how a skill reaches each; `agents show <id>` prints what is known with its source and date; `agents card <skill> --for <agent>` prints a paste card. The registry is `data/agents.json` (schema in `schemas/agents.schema.json`); most facts rest on one third-party source and are labelled that way.
+- **Card sizes and styles:** `--pocket` (under 1,500 characters), `--chat`, `--glance` (glasses, watch), `--drive` (heard in a car, no approvals until parked) and `--zh` (a Chinese opening and the 微信长度 rules). New output styles: `glance-sized`, `drive-safe`, `weixin-sized`.
+- **A paste card for every skill:** each skill page has a "Copy as paste card" button, and every skill has a card at `/card/<skill>.txt` on the site. 25 prebuilt pocket cards ship in `cards/` (12 more in Chinese in `cards/zh/`), with pages that add a QR code and a save-as-image button: `cards.html` and `cards-zh.html`.
+- **Starter packs by situation:** `agents packs` and `agents pack <id>` (first week, an agent you text, staying safe, family, small business, research, builder, 中国大陆).
+- **`get_card` on the hosted MCP server:** returns a pocket or full paste card, with optional chat, glance or drive rules. Read-only.
+- **Twenty-one skills for agent apps.** New `pm-agent-apps` bundle: `agent-chooser`, `text-agent-setup`, `agent-wallet-setup`, `agent-switch-plan`, `agent-subscription-audit`, `long-task-handoff`, `parallel-agent-brief`, `agent-metrics-verifier`, `agent-to-agent-brief`, `live-translate-brief`, `shared-household-agent-rules`, `family-agent-rules`, `agent-impersonation-check`, `agent-mistake-recovery`, `vibe-app-prd` and `vibe-app-launch-audit`. In `pm-agent-product`: `agent-fleet-cost-review`, `agent-store-listing`, `agent-ads-guardrails`, `byo-agent-policy` and `agent-ready-business-page`.
+- **Personal AI assistants in China.** New `pm-china-agents` bundle: `cn-ai-assistant-setup`, `cn-agent-errand-brief`, `cn-agent-payment-limits`, `cn-parents-ai-assistant-guide` and `cn-anthropomorphic-ai-selfcheck` (works only from the official text the user supplies; states no provisions and is not legal advice). 豆包小豆, 元宝小元, 千问 and Kimi Work are in the registry. Chinese guide: `docs/zh/agent-apps.md`; launch drafts: `docs/china-launch/v86-agents.md`.
+- **Pages:** `agents.html` and `agents-zh.html` (built from the registry), a landing page per agent in `web/agent/`, and guides in `docs/AGENT-APPS.md`, `docs/GEMINI-TASKS.md`, `docs/DOTS.md`, `docs/TEXT-AGENTS.md` and `docs/cookbooks/parallel-agents-and-scripts.md` (with a tested script, `integrations/mcp-parallel/parallel.mjs`).
+- **Watch list and tester reports:** `agents watch --due` lists launches and rumours due for another look (no scheduled workflow); a "Tested on an agent" issue template feeds `data/tested-on.json`, and an "Add or correct an agent" template keeps the registry current.
+- **Card coverage score** (`scripts/card-coverage.mjs`): how many of a skill's parts survive the cut to a pocket card.
 - **Seventeen skills for agents that act, and for teams that build or serve them.** In `pm-muse`: `agent-inbox-rules`, `business-call-brief`, `third-party-consent-check`, `desktop-access-scope`, `agent-usage-budgeter` and `live-page-teardown`. In `pm-creator`: `creator-weekly-review`, `content-pillar-audit`, `instagram-insights-verifier` and `save-worthiness-scorer`. In a new `pm-agent-product` bundle: `agent-access-policy-writer`, `approval-ux-teardown`, `human-in-loop-disclosure-check`, `agent-traffic-metrics`, `usage-meter-design`, `action-feature-launch-gate` and `market-rollout-gate`.
 - **Space templates:** `pm-claude-skills muse spaces` and `muse space <id>` print ready-made specs (competitor watch, idea bank, interview tracker) as a setup prompt that asks for a yes before it starts.
 - **Chat-sized output:** `muse card <skill> --chat` and `output-styles/chat-sized.md`, for answers in a messaging app: no tables, 120 words a message, approvals in a message of their own.
@@ -17,7 +31,15 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 - **Ten creator flows** (`docs/cookbooks/muse-creator-flows.md`).
 
 ### Changed
+- **README:** a sharper title and opening, install before the fold, one section for all agent apps with a routes image, and a questions section.
 - `agent-incident-postmortem` now asks, when the agent acted, what changed in the world, who outside was affected and what cannot be undone.
+- Card building moved to `bin/lib/card.mjs`, shared by the CLI and the hosted MCP server.
+
+### Removed
+- **The Vercel deployment.** `vercel.json`, `site/vercel.json`, the serverless subscribe function and the duplicate Vercel-hosted site are gone; GitHub Pages serves everything. `site/` keeps only the tech tree. If a Vercel project is still connected to the repository, disconnect it in the Vercel dashboard.
+
+### Not included
+- No export for Microsoft Agent 365: no documented file format was found. Nothing in this release has been run on a named agent by the maintainer.
 
 ## [85.0.0] - Agents that act and buy - 2026-12-07
 

@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1456 skills exported. Copy a `.mdc rule` into the tool to use it.
+1482 skills exported. Copy a `.mdc rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -30,25 +30,37 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | After The Disaster | `pm-emergency` | `pm-emergency/after-the-disaster/after-the-disaster.mdc` |
 | Agenda Or Cancel | `pm-cowork` | `pm-cowork/agenda-or-cancel/agenda-or-cancel.mdc` |
 | Agent Access Policy Writer | `pm-agent-product` | `pm-agent-product/agent-access-policy-writer/agent-access-policy-writer.mdc` |
+| Agent Ads Guardrails | `pm-agent-product` | `pm-agent-product/agent-ads-guardrails/agent-ads-guardrails.mdc` |
 | Agent Checkout Readiness | `pm-muse` | `pm-muse/agent-checkout-readiness/agent-checkout-readiness.mdc` |
+| Agent Chooser | `pm-agent-apps` | `pm-agent-apps/agent-chooser/agent-chooser.mdc` |
 | Agent Design Review | `pm-ai` | `pm-ai/agent-design-review/agent-design-review.mdc` |
 | Agent Era Pricing | `pm-agentnative` | `pm-agentnative/agent-era-pricing/agent-era-pricing.mdc` |
+| Agent Fleet Cost Review | `pm-agent-product` | `pm-agent-product/agent-fleet-cost-review/agent-fleet-cost-review.mdc` |
 | Agent Hiring Panel | `pm-2027` | `pm-2027/agent-hiring-panel/agent-hiring-panel.mdc` |
+| Agent Impersonation Check | `pm-agent-apps` | `pm-agent-apps/agent-impersonation-check/agent-impersonation-check.mdc` |
 | Agent Inbox Rules | `pm-muse` | `pm-muse/agent-inbox-rules/agent-inbox-rules.mdc` |
 | Agent Incident Postmortem | `pm-agentops` | `pm-agentops/agent-incident-postmortem/agent-incident-postmortem.mdc` |
 | Agent Kill Switch Plan | `pm-duet` | `pm-duet/agent-kill-switch-plan/agent-kill-switch-plan.mdc` |
 | Agent Memory Audit | `pm-muse` | `pm-muse/agent-memory-audit/agent-memory-audit.mdc` |
+| Agent Metrics Verifier | `pm-agent-apps` | `pm-agent-apps/agent-metrics-verifier/agent-metrics-verifier.mdc` |
+| Agent Mistake Recovery | `pm-agent-apps` | `pm-agent-apps/agent-mistake-recovery/agent-mistake-recovery.mdc` |
 | Agent Negotiation Brief | `pm-agentnative` | `pm-agentnative/agent-negotiation-brief/agent-negotiation-brief.mdc` |
 | Agent Observability Spec | `pm-agentops` | `pm-agentops/agent-observability-spec/agent-observability-spec.mdc` |
 | Agent Output Review | `pm-method` | `pm-method/agent-output-review/agent-output-review.mdc` |
 | Agent Project File | `pm-agentnative` | `pm-agentnative/agent-project-file/agent-project-file.mdc` |
 | Agent Readiness Audit | `pm-agentnative` | `pm-agentnative/agent-readiness-audit/agent-readiness-audit.mdc` |
+| Agent Ready Business Page | `pm-agent-product` | `pm-agent-product/agent-ready-business-page/agent-ready-business-page.mdc` |
 | Agent Scheduled Task Spec | `pm-muse` | `pm-muse/agent-scheduled-task-spec/agent-scheduled-task-spec.mdc` |
 | Agent Severance | `pm-2027` | `pm-2027/agent-severance/agent-severance.mdc` |
 | Agent Spec | `pm-ai` | `pm-ai/agent-spec/agent-spec.mdc` |
 | Agent Spending Mandate | `pm-agentnative` | `pm-agentnative/agent-spending-mandate/agent-spending-mandate.mdc` |
+| Agent Store Listing | `pm-agent-product` | `pm-agent-product/agent-store-listing/agent-store-listing.mdc` |
+| Agent Subscription Audit | `pm-agent-apps` | `pm-agent-apps/agent-subscription-audit/agent-subscription-audit.mdc` |
+| Agent Switch Plan | `pm-agent-apps` | `pm-agent-apps/agent-switch-plan/agent-switch-plan.mdc` |
+| Agent To Agent Brief | `pm-agent-apps` | `pm-agent-apps/agent-to-agent-brief/agent-to-agent-brief.mdc` |
 | Agent Traffic Metrics | `pm-agent-product` | `pm-agent-product/agent-traffic-metrics/agent-traffic-metrics.mdc` |
 | Agent Usage Budgeter | `pm-muse` | `pm-muse/agent-usage-budgeter/agent-usage-budgeter.mdc` |
+| Agent Wallet Setup | `pm-agent-apps` | `pm-agent-apps/agent-wallet-setup/agent-wallet-setup.mdc` |
 | Aging-in-Place Assessment | `pm-caregiving` | `pm-caregiving/aging-in-place-assessment/aging-in-place-assessment.mdc` |
 | Aging Parent Talks | `pm-aging-parents` | `pm-aging-parents/aging-parent-talks/aging-parent-talks.mdc` |
 | AGM In A Box | `pm-committee` | `pm-committee/agm-in-a-box/agm-in-a-box.mdc` |
@@ -155,6 +167,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Burnout Recovery Plan | `pm-career` | `pm-career/burnout-recovery-plan/burnout-recovery-plan.mdc` |
 | Business Call Brief | `pm-muse` | `pm-muse/business-call-brief/business-call-brief.mdc` |
 | Business-Idea Validator | `pm-freelance` | `pm-freelance/business-idea-validator/business-idea-validator.mdc` |
+| Byo Agent Policy | `pm-agent-product` | `pm-agent-product/byo-agent-policy/byo-agent-policy.mdc` |
 | Calendar Defrag | `pm-operator` | `pm-operator/calendar-defrag/calendar-defrag.mdc` |
 | Candidate Scorecard | `pm-recruiting` | `pm-recruiting/candidate-scorecard/candidate-scorecard.mdc` |
 | Cap Table Explainer | `pm-founders` | `pm-founders/cap-table-explainer/cap-table-explainer.mdc` |
@@ -217,6 +230,10 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | 1688 批发 Listing | `pm-china-ecommerce` | `pm-china-ecommerce/cn-1688-wholesale-listing/cn-1688-wholesale-listing.mdc` |
 | 5S / 6S Audit (5S / 6S 检查表) | `pm-china-manufacturing` | `pm-china-manufacturing/cn-5s-audit/cn-5s-audit.mdc` |
 | 8D Report (8D 报告) | `pm-china-manufacturing` | `pm-china-manufacturing/cn-8d-report/cn-8d-report.mdc` |
+| Briefing an AI Assistant for an Errand (让 AI 助理办事的交代清单) | `pm-china-agents` | `pm-china-agents/cn-agent-errand-brief/cn-agent-errand-brief.mdc` |
+| Payment Limits for an AI Assistant (AI 助理的支付限额) | `pm-china-agents` | `pm-china-agents/cn-agent-payment-limits/cn-agent-payment-limits.mdc` |
+| Setting Up a Personal AI Assistant (个人 AI 助理上手) | `pm-china-agents` | `pm-china-agents/cn-ai-assistant-setup/cn-ai-assistant-setup.mdc` |
+| Self-Check for Human-Like AI Interaction Services (AI 拟人化互动服务自查) | `pm-china-agents` | `pm-china-agents/cn-anthropomorphic-ai-selfcheck/cn-anthropomorphic-ai-selfcheck.mdc` |
 | Campus Recruitment (校招) | `pm-china-exams` | `pm-china-exams/cn-campus-recruitment/cn-campus-recruitment.mdc` |
 | GB/T 7714 References (参考文献著录) | `pm-china-exams` | `pm-china-exams/cn-citation-gbt7714/cn-citation-gbt7714.mdc` |
 | Civil Service Essay (申论) | `pm-china-exams` | `pm-china-exams/cn-civil-exam-essay/cn-civil-exam-essay.mdc` |
@@ -254,6 +271,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Official Document (公文) | `pm-china-work` | `pm-china-work/cn-official-document/cn-official-document.mdc` |
 | Open Class and Lesson Talk (公开课准备与说课稿) | `pm-china-teachers` | `pm-china-teachers/cn-open-class/cn-open-class.mdc` |
 | Parent Meeting Pack (家长会发言稿与材料) | `pm-china-teachers` | `pm-china-teachers/cn-parent-meeting/cn-parent-meeting.mdc` |
+| Helping Parents Use an AI Assistant Safely (帮爸妈用好 AI 助理) | `pm-china-agents` | `pm-china-agents/cn-parents-ai-assistant-guide/cn-parents-ai-assistant-guide.mdc` |
 | PIPL Impact Assessment (个人信息保护影响评估) | `pm-china-compliance` | `pm-china-compliance/cn-pipl-pia/cn-pipl-pia.mdc` |
 | PRD Review (需求评审) | `pm-china-work` | `pm-china-work/cn-prd-review/cn-prd-review.mdc` |
 | Promotion Defence (晋升答辩) | `pm-china-work` | `pm-china-work/cn-promotion-defence/cn-promotion-defence.mdc` |
@@ -558,6 +576,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Failure Pattern Library | `pm-fieldwork` | `pm-fieldwork/failure-pattern-library/failure-pattern-library.mdc` |
 | Fair Split | `pm-calculators` | `pm-calculators/fair-split/fair-split.mdc` |
 | Faith Transition Companion | `pm-identity` | `pm-identity/faith-transition-companion/faith-transition-companion.mdc` |
+| Family Agent Rules | `pm-agent-apps` | `pm-agent-apps/family-agent-rules/family-agent-rules.mdc` |
 | Family Cookbook Archivist | `pm-family` | `pm-family/family-cookbook-archivist/family-cookbook-archivist.mdc` |
 | Family Emergency Plan | `pm-family` | `pm-family/family-emergency-plan/family-emergency-plan.mdc` |
 | Fantasy League Drafter | `pm-hobbies` | `pm-hobbies/fantasy-league-drafter/fantasy-league-drafter.mdc` |
@@ -810,6 +829,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Literature Review Builder | `pm-students` | `pm-students/literature-review-builder/literature-review-builder.mdc` |
 | Live Competitor Capture | `pm-fieldwork` | `pm-fieldwork/live-competitor-capture/live-competitor-capture.mdc` |
 | Live Page Teardown | `pm-muse` | `pm-muse/live-page-teardown/live-page-teardown.mdc` |
+| Live Translate Brief | `pm-agent-apps` | `pm-agent-apps/live-translate-brief/live-translate-brief.mdc` |
 | Livestream Sales Script (直播带货) | `pm-zh-content` | `pm-zh-content/livestream-sales-script/livestream-sales-script.mdc` |
 | LLM Cost & Latency Budget | `pm-ai` | `pm-ai/llm-cost-latency-budget/llm-cost-latency-budget.mdc` |
 | LLM Guardrails Spec | `pm-ai` | `pm-ai/llm-guardrails-spec/llm-guardrails-spec.mdc` |
@@ -821,6 +841,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Logistics Incident Report | `pm-supplychain` | `pm-supplychain/logistics-incident-report/logistics-incident-report.mdc` |
 | Long-Distance Relationship Plan | `pm-family` | `pm-family/long-distance-relationship-plan/long-distance-relationship-plan.mdc` |
 | Long-Running Task Plan | `pm-method` | `pm-method/long-running-task-plan/long-running-task-plan.mdc` |
+| Long Task Handoff | `pm-agent-apps` | `pm-agent-apps/long-task-handoff/long-task-handoff.mdc` |
 | Long-Term Care Options | `pm-caregiving` | `pm-caregiving/long-term-care-options/long-term-care-options.mdc` |
 | Lost Documents Replacement | `pm-emergency` | `pm-emergency/lost-documents-replacement/lost-documents-replacement.mdc` |
 | Love-Letter Helper | `pm-family` | `pm-family/love-letter-helper/love-letter-helper.mdc` |
@@ -942,6 +963,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Package Health | `pm-live` | `pm-live/package-health/package-health.mdc` |
 | Paid Acquisition Plan | `pm-growth` | `pm-growth/paid-acquisition-plan/paid-acquisition-plan.mdc` |
 | Panel of Experts | `pm-thinking` | `pm-thinking/panel-of-experts/panel-of-experts.mdc` |
+| Parallel Agent Brief | `pm-agent-apps` | `pm-agent-apps/parallel-agent-brief/parallel-agent-brief.mdc` |
 | Parent Communication | `pm-education` | `pm-education/parent-communication/parent-communication.mdc` |
 | Parent Conference Prep | `pm-teaching` | `pm-teaching/parent-conference-prep/parent-conference-prep.mdc` |
 | Parent Teacher Conference Prep | `pm-parents` | `pm-parents/parent-teacher-conference-prep/parent-teacher-conference-prep.mdc` |
@@ -1194,6 +1216,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Severance Agreement Decoder | `pm-layoff` | `pm-layoff/severance-agreement-decoder/severance-agreement-decoder.mdc` |
 | Shared Agent Charter | `pm-duet` | `pm-duet/shared-agent-charter/shared-agent-charter.mdc` |
 | Shared Drive Cleanup | `pm-cowork` | `pm-cowork/shared-drive-cleanup/shared-drive-cleanup.mdc` |
+| Shared Household Agent Rules | `pm-agent-apps` | `pm-agent-apps/shared-household-agent-rules/shared-household-agent-rules.mdc` |
 | Shift Schedule Builder | `pm-retail-shopfloor` | `pm-retail-shopfloor/shift-schedule-builder/shift-schedule-builder.mdc` |
 | Ship or Slip | `pm-decisions` | `pm-decisions/ship-or-slip/ship-or-slip.mdc` |
 | 视频号脚本 | `pm-zh-content` | `pm-zh-content/shipinhao-script/shipinhao-script.mdc` |
@@ -1326,6 +1349,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Test Case Writer | `pm-qa` | `pm-qa/test-case-writer/test-case-writer.mdc` |
 | Test Strategy Document | `pm-engineering` | `pm-engineering/test-strategy-doc/test-strategy-doc.mdc` |
 | Testimonial Request | `pm-freelance` | `pm-freelance/testimonial-request/testimonial-request.mdc` |
+| Text Agent Setup | `pm-agent-apps` | `pm-agent-apps/text-agent-setup/text-agent-setup.mdc` |
 | The 2-Minute Launch | `pm-focus` | `pm-focus/the-2-minute-launch/the-2-minute-launch.mdc` |
 | The Boring Answer Detector | `pm-thinking` | `pm-thinking/the-boring-answer-detector/the-boring-answer-detector.mdc` |
 | The Car Dealership | `pm-simulators` | `pm-simulators/the-car-dealership/the-car-dealership.mdc` |
@@ -1415,6 +1439,8 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Verified Security Audit | `pm-fieldwork` | `pm-fieldwork/verified-security-audit/verified-security-audit.mdc` |
 | Version Chaos Untangler | `pm-cowork` | `pm-cowork/version-chaos-untangler/version-chaos-untangler.mdc` |
 | Vet Estimate Decoder | `pm-decoders` | `pm-decoders/vet-estimate-decoder/vet-estimate-decoder.mdc` |
+| Vibe App Launch Audit | `pm-agent-apps` | `pm-agent-apps/vibe-app-launch-audit/vibe-app-launch-audit.mdc` |
+| Vibe App Prd | `pm-agent-apps` | `pm-agent-apps/vibe-app-prd/vibe-app-prd.mdc` |
 | Video Release Plan | `pm-video` | `pm-video/video-release-plan/video-release-plan.mdc` |
 | Viral Content Framework | `pm-social` | `pm-social/viral-content-framework/viral-content-framework.mdc` |
 | Viva Prep Pack | `pm-phd` | `pm-phd/viva-prep-pack/viva-prep-pack.mdc` |

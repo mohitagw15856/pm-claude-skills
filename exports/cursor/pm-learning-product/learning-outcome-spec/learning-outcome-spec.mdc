@@ -93,5 +93,5 @@ Do not invent a pass threshold, a completion rate or an efficacy claim. Where a 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/learning-outcome-spec.html
 
-<!-- pm-claude-skills v85.0.0 | skill: learning-outcome-spec | source: skills/learning-outcome-spec/SKILL.md | sha256: 180b5c4f90153e37f80d22960543d4d373d2b012688e4d1d3d3b9eb320d0ddaf | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: learning-outcome-spec | source: skills/learning-outcome-spec/SKILL.md | sha256: 180b5c4f90153e37f80d22960543d4d373d2b012688e4d1d3d3b9eb320d0ddaf | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

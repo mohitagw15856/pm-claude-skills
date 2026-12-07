@@ -105,5 +105,5 @@ Open questions:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/long-running-task-plan.html
 
-<!-- pm-claude-skills v85.0.0 | skill: long-running-task-plan | source: skills/long-running-task-plan/SKILL.md | sha256: e31ee5e0b8c454303249629d49da046625fd77807c19f187008ced5621e38268 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: long-running-task-plan | source: skills/long-running-task-plan/SKILL.md | sha256: e31ee5e0b8c454303249629d49da046625fd77807c19f187008ced5621e38268 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

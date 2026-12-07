@@ -31,6 +31,9 @@
     "creator-weekly-review": { "tier": "designed-for-duet", "since": "2026-12-07" },
     "agent-inbox-rules": { "tier": "designed-for-duet", "since": "2026-12-07" },
     "business-call-brief": { "tier": "designed-for-duet", "since": "2026-12-07" },
-    "third-party-consent-check": { "tier": "designed-for-duet", "since": "2026-12-07" }
+    "third-party-consent-check": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "agent-ads-guardrails": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "agent-metrics-verifier": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "agent-to-agent-brief": { "tier": "designed-for-duet", "since": "2026-12-07" }
   }
 }

@@ -7,6 +7,8 @@ description: "Find and rank the recurring-payment leak — every subscription an
 
 Subscriptions are priced monthly precisely so nobody computes them yearly — $15.99 is a sandwich; $191.88 is a decision. The audit is two passes: *find them all* (the hunt is the hard part — they hide across cards, app stores, PayPal, and annual charges that only surface one month a year) and *annualize and rank them*, at which point most of the leak turns out to live in the top three lines. This skill runs both passes and then the honest keep/cancel/downgrade sort — including the note that canceling is sometimes deliberately harder than subscribing, and how to do it anyway.
 
+> **Not quite this?** Use `agent-subscription-audit` when the question is only which AI assistant and agent plans to keep.
+
 ## What This Skill Produces
 
 - **The annualized ranking** — every recurring charge at its true yearly cost, from the script, with per-month and per-day totals
@@ -85,5 +87,5 @@ Deterministic. Cadences: weekly/monthly/quarterly/yearly; output ranks by annual
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/subscription-audit.html
 
-<!-- pm-claude-skills v85.0.0 | skill: subscription-audit | source: skills/subscription-audit/SKILL.md | sha256: da1dc11b1a3ca416cb1346b57b496feee618af3a587c8c4b3591fc4f156b0d1c | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: subscription-audit | source: skills/subscription-audit/SKILL.md | sha256: f0610c374baa3c6e770181d800bda683bbd65d295995f724ad7059bee8e27633 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

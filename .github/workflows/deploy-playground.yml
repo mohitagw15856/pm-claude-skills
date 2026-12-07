@@ -39,6 +39,7 @@ on:
       - 'scripts/build-readme-live.mjs'
       - 'scripts/build-live-png.mjs'
       - 'bin/today.mjs'
+      - 'bin/lib/card.mjs'
       - 'scripts/build-zhoukan.mjs'
       - 'scripts/build-lobehub-agents.mjs'
       - 'scripts/build-used-by.mjs'
