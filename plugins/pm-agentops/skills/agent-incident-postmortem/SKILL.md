@@ -50,6 +50,8 @@ Walk the layers in order; the root cause is usually the *earliest* layer that co
 
 **Impact:** [users/requests affected, window, cost, trust/regulatory dimension]
 
+**If the agent acted (sent, paid, booked, deleted, posted, called):** [what changed in the world; who outside the organisation was contacted or charged; what the user approved and what the approval prompt showed; what has been reversed, what cannot be, and who has been told]
+
 **Timeline:** [first bad output → detection → mitigation → resolution, with the detection gap called out]
 
 **Trace reconstruction:** [what was in the window; which tool calls ran; where the path diverged from intended behaviour]
@@ -80,6 +82,7 @@ Walk the layers in order; the root cause is usually the *earliest* layer that co
 - [ ] The trace (or its absence) is in the document; findings cite it
 - [ ] Failure frequency was measured or explicitly marked unknown
 - [ ] Corrective actions include the permanent regression case and at least one detection improvement
+- [ ] For an incident where the agent acted, the write-up states what cannot be undone and who outside was affected
 
 ## Anti-Patterns
 

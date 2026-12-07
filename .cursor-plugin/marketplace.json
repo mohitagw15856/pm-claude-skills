@@ -9,9 +9,14 @@
   },
   "plugins": [
     {
+      "name": "pm-agent-product",
+      "source": "plugins/pm-agent-product",
+      "description": "For teams building or serving AI agents that act: an access policy for visiting agents, an approval prompt teardown, a human-in-the-loop disclosure check, agent traffic metrics, usage meter design, a launch gate for features that take real-world actions, and a per-country rollout gate."
+    },
+    {
       "name": "pm-muse",
       "source": "plugins/pm-muse",
-      "description": "Skills for personal agents that act and buy on your behalf, written with Meta Muse in mind and usable with any agent of that kind: a readiness audit, a purchase approval gate, an action receipt, a scheduled task spec, a memory audit, a spoken brief, a connector submission brief and a checkout readiness review for the selling side."
+      "description": "Skills for personal agents that act and buy on your behalf, written with Meta Muse in mind and usable with any agent of that kind: a readiness audit, a purchase approval gate, an action receipt, a scheduled task spec, a memory audit, a spoken brief, a connector submission brief and a checkout readiness review for the selling side. Also rules for an inbox the agent answers, a brief for phone calls it makes, a consent check before it shares other people's details, a desktop access plan, a usage budget and a live page teardown."
     },
     {
       "name": "pm-learning-growth",

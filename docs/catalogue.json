@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 176,
-  "skills": 1405,
+  "bundles": 177,
+  "skills": 1422,
   "items": [
     {
       "bundle": "pm-2027",
@@ -218,6 +218,45 @@
         {
           "name": "za-uif-claim-guide",
           "description": "Guide a worker in South Africa through an unemployment insurance claim: which benefit applies, eligibility, how credits and the benefit amount work, the documents, the application steps online or at a labour centre, the time limit, and what to do when a claim is delayed or rejected."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-agent-product",
+      "description": "For teams building or serving AI agents that act: an access policy for visiting agents, an approval prompt teardown, a human-in-the-loop disclosure check, agent traffic metrics, usage meter design, a launch gate for features that take real-world actions, and a per-country rollout gate.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-agent-product@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-agent-product"
+      },
+      "skills": [
+        {
+          "name": "action-feature-launch-gate",
+          "description": "The pre-ship gate for any feature where software takes a real-world action for a user: sends, pays, books, deletes, posts or calls."
+        },
+        {
+          "name": "agent-access-policy-writer",
+          "description": "Draft the policy a business publishes for AI agents that visit its site or API on behalf of customers: what agents may read, what they may do, the checkout and account rules, rate limits, how an agent should identify itself, and where to ask."
+        },
+        {
+          "name": "agent-traffic-metrics",
+          "description": "Write the measurement plan for AI agents that visit your product on behalf of customers: how to tell them from people and from crawlers, the funnel an agent goes through, the success and harm metrics, and what to log."
+        },
+        {
+          "name": "approval-ux-teardown",
+          "description": "Analyse how an AI agent product asks its user for approval before acting: when the prompt appears, what it shows, what the default is, how easy it is to say no, and what happens after."
+        },
+        {
+          "name": "human-in-loop-disclosure-check",
+          "description": "Check whether users are told when a person, not the AI, reads, reviews or completes part of their task: human reviewers, contractors finishing what the agent could not, support staff reading transcripts, people labelling data."
+        },
+        {
+          "name": "market-rollout-gate",
+          "description": "A per-country readiness check before expanding an AI agent product to a new market: regulation and who must be asked, partners, language, payments, support, and what to switch off at launch."
+        },
+        {
+          "name": "usage-meter-design",
+          "description": "Design the usage meter and limits for a consumer AI agent product: what a unit is in words a user understands, the free allowance, what happens at the limit, whether a card is asked for up front, the wording of the meter, and the moments an upgrade is offered."
         }
       ]
     },
@@ -2172,6 +2211,10 @@
       },
       "skills": [
         {
+          "name": "content-pillar-audit",
+          "description": "Audit a creator's or brand's content pillars against what was actually posted and what performed: which pillars are fed, starved, or dead, which posts belong to no pillar, and whether to merge, cut or add one."
+        },
+        {
           "name": "content-repurposer",
           "description": "Turn one piece of content into a full multi-platform pack — X/Twitter thread, LinkedIn post, newsletter section, Instagram carousel, and a short-form video script — each rewritten natively for its platform, not copy-pasted."
         },
@@ -2184,12 +2227,25 @@
           "description": "Build a creator's sponsorship media kit and brand-deal outreach — the one-pager brands ask for, plus a pitch email and a rate card."
         },
         {
+          "name": "creator-weekly-review",
+          "description": "Run a creator's weekly review from the past seven days of posts: what earned saves and shares, which hook and format carried it, what to repeat, what to stop, and three posts to make next week.",
+          "duet_ready": "designed-for-duet"
+        },
+        {
           "name": "hook-writer",
           "description": "Generate scroll-stopping hooks — the first line of a post, thread, video, or email that decides whether anyone keeps reading."
         },
         {
+          "name": "instagram-insights-verifier",
+          "description": "Check the numbers an agent or assistant reports about your Instagram account against what Insights itself shows, before you act on them: same date range, same metric definition, same set of posts."
+        },
+        {
           "name": "newsletter-writer",
           "description": "Write a full creator newsletter issue — subject line, preview text, hook, body with a clear takeaway, and a CTA — in the writer's voice, for Substack, beehiiv, ConvertKit, or email."
+        },
+        {
+          "name": "save-worthiness-scorer",
+          "description": "Score a post, caption or article on whether a reader, or a reader's AI agent, could act on it: explicit steps, quantities, names, links, and a clear result."
         },
         {
           "name": "short-form-script",
@@ -5491,7 +5547,7 @@
     },
     {
       "bundle": "pm-muse",
-      "description": "Skills for personal agents that act and buy on your behalf, written with Meta Muse in mind and usable with any agent of that kind: a readiness audit, a purchase approval gate, an action receipt, a scheduled task spec, a memory audit, a spoken brief, a connector submission brief and a checkout readiness review for the selling side.",
+      "description": "Skills for personal agents that act and buy on your behalf, written with Meta Muse in mind and usable with any agent of that kind: a readiness audit, a purchase approval gate, an action receipt, a scheduled task spec, a memory audit, a spoken brief, a connector submission brief and a checkout readiness review for the selling side. Also rules for an inbox the agent answers, a brief for phone calls it makes, a consent check before it shares other people's details, a desktop access plan, a usage budget and a live page teardown.",
       "category": "productivity",
       "install": {
         "claude_code": "/plugin install pm-muse@pm-claude-skills",
@@ -5508,6 +5564,11 @@
           "description": "Review whether an AI agent buying for a customer can complete a purchase in your shop and report it truthfully: total and fees readable before payment, stock and delivery in text, refund terms findable, no pre-ticked extras, and a confirmation it can quote."
         },
         {
+          "name": "agent-inbox-rules",
+          "description": "Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a holding line, and what it must never agree to.",
+          "duet_ready": "designed-for-duet"
+        },
+        {
           "name": "agent-memory-audit",
           "description": "Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never store, and write the exact requests that make the agent do it.",
           "duet_ready": "designed-for-duet"
@@ -5516,6 +5577,23 @@
           "name": "agent-scheduled-task-spec",
           "description": "Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts as nothing to report, the budget, the stop condition and the review date.",
           "duet_ready": "designed-for-duet"
+        },
+        {
+          "name": "agent-usage-budgeter",
+          "description": "Rank the recurring jobs you have given an AI agent by how much of your plan each one uses and what it gives back, then say what to cut, slow down or merge first."
+        },
+        {
+          "name": "business-call-brief",
+          "description": "Write the brief an AI agent follows when it phones a business for you: the one objective, the line that says it is an AI calling on your behalf, the facts it may give, what it must not agree to, and what to do if the call goes off script.",
+          "duet_ready": "designed-for-duet"
+        },
+        {
+          "name": "desktop-access-scope",
+          "description": "Write the folder-by-folder plan before you let an AI agent work on your computer: which folders it may read, which it may change, which stay closed, what it may do in each app, and how to check and undo."
+        },
+        {
+          "name": "live-page-teardown",
+          "description": "Tear down the web page you are looking at, for an assistant running in a browser side panel or with the page pasted in: a pricing page, an onboarding screen, a signup form or a landing page, judged on what is actually on it."
         },
         {
           "name": "muse-connector-brief",
@@ -5534,6 +5612,11 @@
         {
           "name": "spoken-brief",
           "description": "Rewrite a written brief, report or update so it works when heard and not read: a 30-second spoken version for a voice assistant or wearable, and an optional two-voice audio script for a longer listen.",
+          "duet_ready": "designed-for-duet"
+        },
+        {
+          "name": "third-party-consent-check",
+          "description": "The check before an agent shares someone else's details: an address, phone number, email, date of birth, photo or diary entry belonging to a person who is not you.",
           "duet_ready": "designed-for-duet"
         }
       ]

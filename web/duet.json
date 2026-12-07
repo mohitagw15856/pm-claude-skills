@@ -1,5 +1,5 @@
 {
- "count": 27,
+ "count": 31,
  "skills": [
   {
    "name": "action-receipt",
@@ -15,6 +15,22 @@
     "requires_approval": "send, post, pay, sign, delete, book",
     "cadence": "on-demand",
     "action_class": "read"
+   }
+  },
+  {
+   "name": "agent-inbox-rules",
+   "title": "Agent Inbox Rules",
+   "summary": "Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "draft",
+    "requires_approval": "send, post, pay, sign, delete, book",
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -82,6 +98,22 @@
    }
   },
   {
+   "name": "business-call-brief",
+   "title": "Business Call Brief",
+   "summary": "Write the brief an AI agent follows when it phones a business for you: the one objective, the line that says it is an AI calling on your behalf…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "ask",
+    "requires_approval": "pay, book, sign",
+    "cadence": "on-demand",
+    "action_class": "act"
+   }
+  },
+  {
    "name": "cash-watch",
    "title": "Cash Watch",
    "summary": "Set up a proactive agent to watch a small business's cash every day across Stripe, QuickBooks or Xero and the bank feed: today's cash position…",
@@ -110,6 +142,22 @@
     "default_action": "summarise",
     "requires_approval": "send, post",
     "cadence": "daily",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "creator-weekly-review",
+   "title": "Creator Weekly Review",
+   "summary": "Run a creator's weekly review from the past seven days of posts: what earned saves and shares, which hook and format carried it, what to repeat…",
+   "plugin": "pm-creator",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "12 lines",
+    "cite_sources": "true",
+    "default_action": "draft",
+    "requires_approval": "send, post",
+    "cadence": "on-demand",
     "action_class": "read"
    }
   },
@@ -414,6 +462,22 @@
     "requires_approval": "send, post, pay, sign, delete, book",
     "cadence": "daily",
     "action_class": "read"
+   }
+  },
+  {
+   "name": "third-party-consent-check",
+   "title": "Third Party Consent Check",
+   "summary": "The check before an agent shares someone else's details: an address, phone number, email, date of birth, photo or diary entry belonging to a…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "ask",
+    "requires_approval": "send, post, book",
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {

@@ -51,6 +51,8 @@ Walk the layers in order; the root cause is usually the *earliest* layer that co
 
 **Impact:** [users/requests affected, window, cost, trust/regulatory dimension]
 
+**If the agent acted (sent, paid, booked, deleted, posted, called):** [what changed in the world; who outside the organisation was contacted or charged; what the user approved and what the approval prompt showed; what has been reversed, what cannot be, and who has been told]
+
 **Timeline:** [first bad output → detection → mitigation → resolution, with the detection gap called out]
 
 **Trace reconstruction:** [what was in the window; which tool calls ran; where the path diverged from intended behaviour]
@@ -81,6 +83,7 @@ Walk the layers in order; the root cause is usually the *earliest* layer that co
 - [ ] The trace (or its absence) is in the document; findings cite it
 - [ ] Failure frequency was measured or explicitly marked unknown
 - [ ] Corrective actions include the permanent regression case and at least one detection improvement
+- [ ] For an incident where the agent acted, the write-up states what cannot be undone and who outside was affected
 
 ## Anti-Patterns
 
@@ -98,5 +101,5 @@ Walk the layers in order; the root cause is usually the *earliest* layer that co
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/agent-incident-postmortem.html
 
-<!-- pm-claude-skills v85.0.0 | skill: agent-incident-postmortem | source: skills/agent-incident-postmortem/SKILL.md | sha256: 13a3965184c79deda3aa27f98c2ce58dd697b1cd040ae9cc366cacd95909e442 | licence: MIT
+<!-- pm-claude-skills v85.0.0 | skill: agent-incident-postmortem | source: skills/agent-incident-postmortem/SKILL.md | sha256: 3849d5c55d34c67361aa4129a580700c14d8475f9c58bc3bad8bf499a33b722c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -27,6 +27,10 @@
     "prepare-for-muse": { "tier": "designed-for-duet", "since": "2026-12-07" },
     "agent-scheduled-task-spec": { "tier": "designed-for-duet", "since": "2026-12-07" },
     "agent-memory-audit": { "tier": "designed-for-duet", "since": "2026-12-07" },
-    "spoken-brief": { "tier": "designed-for-duet", "since": "2026-12-07" }
+    "spoken-brief": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "creator-weekly-review": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "agent-inbox-rules": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "business-call-brief": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "third-party-consent-check": { "tier": "designed-for-duet", "since": "2026-12-07" }
   }
 }

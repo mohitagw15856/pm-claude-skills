@@ -1,4 +1,4 @@
-# 🗂️ All 1427 Skills — full catalog
+# 🗂️ All 1444 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -96,7 +96,7 @@
 | **Stakeholder Influence Mapper** (`stakeholder-influence-mapper`) | Map stakeholders for a product decision and produce a tailored influence strategy with talking points. | — |
 | **Strategic Narrative Generator** (`strategic-narrative-generator`) | Generate the strategic story connecting a product roadmap to company goals in a form non-technical stakeholders can repeat. | — |
 
-## 📣 Marketing & Growth (49 skills)
+## 📣 Marketing & Growth (53 skills)
 
 ### `pm-copy` — 7 skills
 
@@ -110,15 +110,19 @@
 | **Sales Page** (`sales-page`) | Write a long-form sales page that takes a cold reader to a purchase. | — |
 | **Value Proposition** (`value-proposition`) | Craft a sharp value proposition that says who it's for, the outcome, and why you over the alternative. | — |
 
-### `pm-creator` — 6 skills
+### `pm-creator` — 10 skills
 
 | Skill | What it does | Eval |
 |---|---|---|
+| **Content Pillar Audit** (`content-pillar-audit`) | Audit a creator's or brand's content pillars against what was actually posted and what performed: which pillars are fed, starved, or dead, which… | — |
 | **Content Repurposer** (`content-repurposer`) | Turn one piece of content into a full multi-platform pack — X/Twitter thread, LinkedIn post, newsletter section, Instagram carousel, and a… | — |
 | **Creator Brand Kit** (`creator-brand-kit`) | Define a creator's brand foundation — niche, audience, positioning, content pillars, voice/tone, and bio — so every post is consistent and on-brand. | — |
 | **Creator Media Kit** (`creator-media-kit`) | Build a creator's sponsorship media kit and brand-deal outreach — the one-pager brands ask for, plus a pitch email and a rate card. | — |
+| **Creator Weekly Review** (`creator-weekly-review`) | Run a creator's weekly review from the past seven days of posts: what earned saves and shares, which hook and format carried it, what to repeat… | — |
 | **Hook Writer** (`hook-writer`) | Generate scroll-stopping hooks — the first line of a post, thread, video, or email that decides whether anyone keeps reading. | — |
+| **Instagram Insights Verifier** (`instagram-insights-verifier`) | Check the numbers an agent or assistant reports about your Instagram account against what Insights itself shows, before you act on them: same date… | — |
 | **Newsletter Writer** (`newsletter-writer`) | Write a full creator newsletter issue — subject line, preview text, hook, body with a clear takeaway, and a CTA — in the writer's voice, for… | — |
+| **Save Worthiness Scorer** (`save-worthiness-scorer`) | Score a post, caption or article on whether a reader, or a reader's AI agent, could act on it: explicit steps, quantities, names, links, and a… | — |
 | **Short-Form Script** (`short-form-script`) | Write a short-form video script for TikTok, Instagram Reels, or YouTube Shorts — built on the hook→retention→payoff structure that drives watch-time. | — |
 
 ### `pm-growth` — 13 skills
@@ -730,7 +734,7 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (958 skills)
+## 🌍 Industries & Public Sector (971 skills)
 
 ### `other` — 22 skills · 12 eval-scored
 
@@ -804,6 +808,18 @@
 | **Nigerian Pension RSA Guide** (`ng-pension-rsa-guide`) | Guide a Nigerian worker through their Retirement Savings Account: checking that contributions are remitted, choosing or changing a pension fund… | — |
 | **Retrenchment Package Check (South Africa)** (`za-retrenchment-package-check`) | Check a retrenchment process and package for an employee in South Africa: whether consultation was done properly, the statutory minimum severance… | — |
 | **UIF Claim Guide (South Africa)** (`za-uif-claim-guide`) | Guide a worker in South Africa through an unemployment insurance claim: which benefit applies, eligibility, how credits and the benefit amount… | — |
+
+### `pm-agent-product` — 7 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Action Feature Launch Gate** (`action-feature-launch-gate`) | The pre-ship gate for any feature where software takes a real-world action for a user: sends, pays, books, deletes, posts or calls. | — |
+| **Agent Access Policy Writer** (`agent-access-policy-writer`) | Draft the policy a business publishes for AI agents that visit its site or API on behalf of customers: what agents may read, what they may do, the… | — |
+| **Agent Traffic Metrics** (`agent-traffic-metrics`) | Write the measurement plan for AI agents that visit your product on behalf of customers: how to tell them from people and from crawlers, the… | — |
+| **Approval Ux Teardown** (`approval-ux-teardown`) | Analyse how an AI agent product asks its user for approval before acting: when the prompt appears, what it shows, what the default is, how easy it… | — |
+| **Human In Loop Disclosure Check** (`human-in-loop-disclosure-check`) | Check whether users are told when a person, not the AI, reads, reviews or completes part of their task: human reviewers, contractors finishing… | — |
+| **Market Rollout Gate** (`market-rollout-gate`) | A per-country readiness check before expanding an AI agent product to a new market: regulation and who must be asked, partners, language… | — |
+| **Usage Meter Design** (`usage-meter-design`) | Design the usage meter and limits for a consumer AI agent product: what a unit is in words a user understands, the free allowance, what happens at… | — |
 
 ### `pm-agentnative` — 9 skills · 5 eval-scored
 
@@ -1845,18 +1861,24 @@
 | **Verification Before Completion** (`verification-before-completion`) | Verify work actually meets its brief BEFORE declaring it done — a structured self-review pass that catches the gaps, unmet requirements, and… | ✅ 4.8/5 |
 | **Writing Plans** (`writing-plans`) | Write an executable work plan BEFORE starting a complex task — decomposed steps with verification points, risks pre-named, and explicit stop… | ✅ 5/5 |
 
-### `pm-muse` — 8 skills
+### `pm-muse` — 14 skills
 
 | Skill | What it does | Eval |
 |---|---|---|
 | **Action Receipt** (`action-receipt`) | Write the receipt an agent owes you after it acts: what was done, where, as whom, what it cost, what it changed, and exactly how to undo it. | — |
 | **Agent Checkout Readiness** (`agent-checkout-readiness`) | Review whether an AI agent buying for a customer can complete a purchase in your shop and report it truthfully: total and fees readable before… | — |
+| **Agent Inbox Rules** (`agent-inbox-rules`) | Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a… | — |
 | **Agent Memory Audit** (`agent-memory-audit`) | Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never… | — |
 | **Agent Scheduled Task Spec** (`agent-scheduled-task-spec`) | Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts… | — |
+| **Agent Usage Budgeter** (`agent-usage-budgeter`) | Rank the recurring jobs you have given an AI agent by how much of your plan each one uses and what it gives back, then say what to cut, slow down… | — |
+| **Business Call Brief** (`business-call-brief`) | Write the brief an AI agent follows when it phones a business for you: the one objective, the line that says it is an AI calling on your behalf… | — |
+| **Desktop Access Scope** (`desktop-access-scope`) | Write the folder-by-folder plan before you let an AI agent work on your computer: which folders it may read, which it may change, which stay… | — |
+| **Live Page Teardown** (`live-page-teardown`) | Tear down the web page you are looking at, for an assistant running in a browser side panel or with the page pasted in: a pricing page, an… | — |
 | **Muse Connector Brief** (`muse-connector-brief`) | Plan your product's connector for a consumer agent platform, written for Meta Muse connectors: the three jobs users will ask for, every tool… | — |
 | **Prepare For Muse** (`prepare-for-muse`) | A readiness audit before you hand accounts to an agent that acts and buys, written for Meta Muse: which connectors get read only and which may… | — |
 | **Purchase Approval Check** (`purchase-approval-check`) | The gate before an agent pays for anything on your behalf: one card showing merchant, item, total with every fee, payment method, whether it… | — |
 | **Spoken Brief** (`spoken-brief`) | Rewrite a written brief, report or update so it works when heard and not read: a 30-second spoken version for a voice assistant or wearable, and… | — |
+| **Third Party Consent Check** (`third-party-consent-check`) | The check before an agent shares someone else's details: an address, phone number, email, date of birth, photo or diary entry belonging to a… | — |
 
 ### `pm-musician` — 3 skills · 3 eval-scored
 
@@ -2337,4 +2359,4 @@
 
 ---
 
-_1427 skills across 176 bundles · 399 eval-scored (28%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1444 skills across 177 bundles · 399 eval-scored (28%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

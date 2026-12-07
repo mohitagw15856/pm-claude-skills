@@ -2,7 +2,7 @@
   "name": "pm-muse",
   "displayName": "PM Skills: Muse",
   "version": "1.0.0",
-  "description": "Skills for personal agents that act and buy on your behalf, written with Meta Muse in mind and usable with any agent of that kind: a readiness audit, a purchase approval gate, an action receipt, a scheduled task spec, a memory audit, a spoken brief, a connector submission brief and a checkout readiness review for the selling side.",
+  "description": "Skills for personal agents that act and buy on your behalf, written with Meta Muse in mind and usable with any agent of that kind: a readiness audit, a purchase approval gate, an action receipt, a scheduled task spec, a memory audit, a spoken brief, a connector submission brief and a checkout readiness review for the selling side. Also rules for an inbox the agent answers, a brief for phone calls it makes, a consent check before it shares other people's details, a desktop access plan, a usage budget and a live page teardown.",
   "author": {
     "name": "Mohit Aggarwal",
     "email": "mohit15856@gmail.com"

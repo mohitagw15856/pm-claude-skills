@@ -9,6 +9,16 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+### Added
+- **Seventeen skills for agents that act, and for teams that build or serve them.** In `pm-muse`: `agent-inbox-rules`, `business-call-brief`, `third-party-consent-check`, `desktop-access-scope`, `agent-usage-budgeter` and `live-page-teardown`. In `pm-creator`: `creator-weekly-review`, `content-pillar-audit`, `instagram-insights-verifier` and `save-worthiness-scorer`. In a new `pm-agent-product` bundle: `agent-access-policy-writer`, `approval-ux-teardown`, `human-in-loop-disclosure-check`, `agent-traffic-metrics`, `usage-meter-design`, `action-feature-launch-gate` and `market-rollout-gate`.
+- **Space templates:** `pm-claude-skills muse spaces` and `muse space <id>` print ready-made specs (competitor watch, idea bank, interview tracker) as a setup prompt that asks for a yes before it starts.
+- **Chat-sized output:** `muse card <skill> --chat` and `output-styles/chat-sized.md`, for answers in a messaging app: no tables, 120 words a message, approvals in a message of their own.
+- **Muse availability** (`data/muse-availability.json`, `scripts/muse-availability.mjs`): countries, surfaces and features, each cell with a source, a date and how sure it is. `--due` lists cells older than 30 days.
+- **Ten creator flows** (`docs/cookbooks/muse-creator-flows.md`).
+
+### Changed
+- `agent-incident-postmortem` now asks, when the agent acted, what changed in the world, who outside was affected and what cannot be undone.
+
 ## [85.0.0] - Agents that act and buy - 2026-12-07
 
 ### Added

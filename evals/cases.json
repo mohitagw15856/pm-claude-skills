@@ -2312,6 +2312,74 @@
     {
       "skill": "agent-checkout-readiness",
       "input": "Review our shop for buying agents. We sell refurbished laptops. Product pages show the price as an image banner with \"from 399\"; the exact price depends on RAM and storage chosen from colour swatches without text labels. Stock is a green or red dot. Delivery cost appears after the card details are entered. A 2-year warranty at 49 is pre-ticked. Guest checkout exists but sits behind a CAPTCHA. Returns policy is a PDF linked in the footer. The confirmation page shows an order number and \"thanks\"."
+    },
+    {
+      "skill": "instagram-insights-verifier",
+      "input": "My agent told me: \"Reach is up 18% this week to 48,200, saves doubled, and your top post was the kitchen tour Reel with 1,940 saves.\" In Insights I see: accounts reached 41,350 for 1 to 7 December, the previous 7 days 38,900; the kitchen tour Reel shows 1,940 saves but it was posted on 28 November; total saves this week 2,310 against 1,880 the week before. I am about to switch to Reels only on the strength of this."
+    },
+    {
+      "skill": "creator-weekly-review",
+      "input": "Do my Sunday review. Six posts this week on my home cooking account (12,400 followers). Mon carousel \"5 dinners under 20 minutes\": reach 9,100, saves 612, shares 140. Tue Reel \"I tried the viral feta pasta\": reach 22,000, saves 180, shares 95, this one I boosted with 15 pounds. Wed photo of my new pans: reach 3,200, saves 12, shares 2. Thu carousel \"What I batch cook on Sunday, with amounts\": reach 7,800, saves 705, shares 210. Sat Reel \"knife skills in 30 seconds\": reach 11,500, saves 330, shares 160. Sun collaboration post with a bigger account: reach 31,000, saves 290, shares 80. I can make four posts next week. Pillars: quick dinners, batch cooking, kit."
+    },
+    {
+      "skill": "content-pillar-audit",
+      "input": "Audit my pillars. I am a freelance bookkeeper posting on Instagram and LinkedIn to get small-business clients. Stated pillars: tax deadlines, bookkeeping tips, behind the scenes, client wins. Last 40 posts: 19 bookkeeping tips (36% of saves and shares), 4 tax deadlines (31%), 11 behind the scenes (6%), 1 client win (2%), and 5 that fit nothing: all were \"what I would do with your first 1,000 of profit\" style money decisions for sole traders (25%). I can manage three posts a week. Enquiries mostly mention the tax deadline posts."
+    },
+    {
+      "skill": "save-worthiness-scorer",
+      "input": "Score this carousel caption and fix it, keep my voice: \"Honestly the best weekend bake I have made all year. So cosy, so easy, and the house smelled amazing. You just mix everything, pop it in the oven and wait. Trust me you need this one in your life. Recipe-ish in my stories!\" It is a banana loaf. I do have the actual amounts written down but did not include them. I want people to be able to make it."
+    },
+    {
+      "skill": "agent-inbox-rules",
+      "input": "Write the rules. I am a wedding photographer. My agent has its own address, hello-assistant@ my domain, which is on my website contact page. It can read and send from that address. Mail it gets: couples asking about dates and prices, venues confirming timings, a second shooter I work with, album supplier quotes and invoices, cold pitches from SEO agencies, and now and then something claiming to be from my bank. I want enquiries acknowledged quickly but I set prices myself and never want it to confirm a date. My second shooter Imogen should always reach me directly."
+    },
+    {
+      "skill": "business-call-brief",
+      "input": "Brief my agent to phone my dentist, Parkside Dental, to move my check-up. Current appointment Thursday 17 December 9:40. I can do any weekday after 3 pm in January, not the 5th. I am registered as Daniel Okafor, date of birth they will ask for. They sometimes charge a 25 pound late-change fee if it is under 48 hours, which this is not. Last time they tried to sell a hygienist package on the phone."
+    },
+    {
+      "skill": "agent-usage-budgeter",
+      "input": "I keep hitting my agent limit around the 20th. Recurring jobs: a morning news digest every day (I skim it maybe twice a week); price watch on a laptop every day (I bought the laptop in October); price watch on flights to Lisbon every day for a March trip; a Friday inbox rollup that I always read; a competitor pricing check on five sites twice a week that produced one useful alert in two months; a weekly \"deep research\" report on my industry that takes it about ten minutes and I read the first paragraph; and a nightly backup-style summary of my notes folder that I have never opened."
+    },
+    {
+      "skill": "live-page-teardown",
+      "input": "Tear down this pricing page (text pasted from the page I am on). \"Simple pricing for teams of any size. Starter, 0 dollars, up to 3 users, 1 project. Team, 12 dollars per user per month billed annually (15 monthly), MOST POPULAR, unlimited projects, 30-day history, integrations. Business, 24 dollars per user per month billed annually, SSO, audit log, priority support. Enterprise, contact sales. Toggle: Annual (save 20%) selected by default. All paid plans include a 14-day free trial, no credit card required. Trusted by 4,000 teams. FAQ: Can I change plans later? What counts as a user?\" We sell a similar tool at a flat 49 dollars a month per workspace and are deciding whether to move to per-seat."
+    },
+    {
+      "skill": "desktop-access-scope",
+      "input": "I want my agent to work on my Mac: tidy and rename my invoice PDFs, pull figures from client spreadsheets into a monthly summary, and draft replies in Mail. My folders: Desktop (a mess, includes a passwords.csv export from an old manager), Downloads, Documents/Clients (one folder per client, some under NDA), Documents/Tax (returns and my passport scan), Documents/Invoices, and iCloud Drive which syncs to my phone and my partner's iPad. Time Machine exists but I have not checked it in months. The app is asking for Full Disk Access."
+    },
+    {
+      "skill": "third-party-consent-check",
+      "input": "My agent is ordering a birthday hamper for my colleague Priyanka to be delivered to her home. The shop form wants recipient name, full home address, mobile number for the courier, and offers an optional \"recipient date of birth for a personalised card\". My agent has her address from a party invite she sent our team last year and her mobile from my contacts. It also wants to tell the shop she is away until the 14th so they deliver after that. She does not know about the hamper; it is a surprise."
+    },
+    {
+      "skill": "agent-access-policy-writer",
+      "input": "Write our policy. We are an online garden centre shipping plants in the UK. Customers browse, buy, and manage delivery slots in their account. Lately we see automated visitors that add scarce plants to baskets and some that seem to be shopping for one real customer. We rate-limit at 120 requests a minute per IP and use a bot challenge on checkout, which also blocks some real customers using assistants. Delivery cost only shows after the postcode is entered. Our terms of service ban \"automated access\" in one sentence written in 2019. Contact would be webteam@ our domain. Owner is the head of e-commerce."
+    },
+    {
+      "skill": "approval-ux-teardown",
+      "input": "Tear down our approval flow. Our agent books travel. Prompts today: (1) after it finds flights, a card: \"Book this trip?\" with route and total, buttons Confirm (blue, large) and Cancel (grey text), no mention that the fare is non-refundable or which card is charged. (2) Immediately after: \"Add travel insurance for 34 pounds?\" with Yes pre-selected. (3) Then: \"Share itinerary with your contacts?\" with a checkbox \"Do not ask again\". All three appear in a row at the end of a search that takes about four minutes. 96% of prompt 1 are confirmed within three seconds. Refund requests are 11% of bookings."
+    },
+    {
+      "skill": "human-in-loop-disclosure-check",
+      "input": "Check our disclosure. Our app is marketed as \"your fully automated AI booking assistant\". In practice: when the agent fails to complete a restaurant or salon booking (about 15% of the time) a contractor team in another country finishes it by phone, seeing the user's name, phone number and request. A QA team reads a sample of 2% of conversations weekly. Support staff can open any conversation when a user writes in. A vendor labels failed conversations for training. The only mention is a line in the privacy policy: \"we may use service providers to help deliver the service\". Users regularly tell the agent health details when booking appointments."
+    },
+    {
+      "skill": "agent-traffic-metrics",
+      "input": "Write the measurement plan. We run a hotel booking site. We think AI agents are searching and sometimes booking for customers but our analytics filters \"bots\" by user agent and behaviour and we have no idea how many. We have a public API used by a few partners with keys, and no published policy for agents. Leadership wants to decide whether to build a connector or to block automated booking. Our key conversion is search to paid booking; cancellations within 24 hours are free."
+    },
+    {
+      "skill": "usage-meter-design",
+      "input": "Design our usage limits. We are a consumer agent app: users ask it to research, book and fill forms. A simple question costs us almost nothing; a browsing task of ten minutes costs about fifty times more; scheduled daily jobs add up quietly. Today: free plan with \"100 credits a month\", nobody understands credits, tasks stop dead when credits run out even if half finished, and the upgrade screen appears at that moment. Paid plan is 20 dollars. We are considering asking for a card on the free plan because the agent can make purchases. Complaints are mostly \"it stopped in the middle\" and \"I do not know what used my credits\"."
+    },
+    {
+      "skill": "action-feature-launch-gate",
+      "input": "Go or no-go? We want to ship \"auto-reply\": our email assistant will send replies on its own to messages it classes as routine, starting Monday for all users. What exists: a per-user on and off toggle, a daily cap of 50 sends set in the client app, sent mail is labelled \"sent by assistant\", logs of sends without the model input. Undo is the mail provider's 10-second undo-send. We ran it internally with 30 staff for two weeks with no incidents. We have not tested planted instructions inside incoming mail. There is a feature flag but nobody has tried turning it off in production. Legal looked at it for the draft-only version last year."
+    },
+    {
+      "skill": "market-rollout-gate",
+      "input": "Are we ready to launch in Japan? Our agent app is live in the US and Canada: it summarises mail and calendar, books restaurants through two US booking partners, makes purchases with a saved card, and can phone businesses. In Japan we have 8,000 waitlist sign-ups, no legal entity, no local partners yet, interface translated by a vendor, model quality in Japanese tested only on chat. Payments are card only. Support is English, US hours. Someone on the team says the rules are \"basically like the US\". We would like to launch in eight weeks."
     }
   ]
 }
