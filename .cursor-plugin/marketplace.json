@@ -9,6 +9,16 @@
   },
   "plugins": [
     {
+      "name": "pm-china-agents",
+      "source": "plugins/pm-china-agents",
+      "description": "个人 AI 助理（会办事的 AI）在中国大陆的用法：上手与授权顺序、让 AI 办事的交代清单（验证码、实名、付款必须本人）、支付限额与免密设置、帮爸妈安全使用并防 AI 拟声换脸诈骗，以及拟人化互动服务新规的逐条自查（只依据用户提供的官方文本，不是法律意见）。Personal AI assistants that act, for mainland China: setup and authorisation order, an errand brief, payment limits, a guide for ageing parents, and a clause-by-clause self-check against the human-like interaction rules."
+    },
+    {
+      "name": "pm-agent-apps",
+      "source": "plugins/pm-agent-apps",
+      "description": "Skills for the agent apps people are using now, whichever one you picked: set up an agent you text, choose between agent apps, switch from one to another, give it a wallet with limits enforced at the bank, audit the AI plans you pay for, hand over a long task, run a job on several agents at once, check the numbers it reports, brief it for a translated call or for dealing with another party's agent, and agree rules at home and for children. Also a brief and a launch audit for apps built with prompt-to-app tools. Vendor-neutral; nothing here asserts how a named product works."
+    },
+    {
       "name": "pm-agent-product",
       "source": "plugins/pm-agent-product",
       "description": "For teams building or serving AI agents that act: an access policy for visiting agents, an approval prompt teardown, a human-in-the-loop disclosure check, agent traffic metrics, usage meter design, a launch gate for features that take real-world actions, and a per-country rollout gate."

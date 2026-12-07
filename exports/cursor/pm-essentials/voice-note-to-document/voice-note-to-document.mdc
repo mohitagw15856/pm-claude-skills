@@ -83,5 +83,5 @@ When voice input is live, confirm figures and names back to the speaker before u
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/voice-note-to-document.html
 
-<!-- pm-claude-skills v85.0.0 | skill: voice-note-to-document | source: skills/voice-note-to-document/SKILL.md | sha256: 58438b5b3e1d92af53fb172ea68c33e8dadcf81a255e981a9608d3ab041ff598 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: voice-note-to-document | source: skills/voice-note-to-document/SKILL.md | sha256: 58438b5b3e1d92af53fb172ea68c33e8dadcf81a255e981a9608d3ab041ff598 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

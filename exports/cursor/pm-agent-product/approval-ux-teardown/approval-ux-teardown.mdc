@@ -71,5 +71,5 @@ Two numbers to watch: time from prompt to approval, and the share of approvals l
 - "Review the confirm dialog for our agent's actions"
 - "Compare these approval prompts and redesign the worst"
 
-<!-- pm-claude-skills v85.0.0 | skill: approval-ux-teardown | source: skills/approval-ux-teardown/SKILL.md | sha256: f6c3439d03a3632eb090392767d1307bb5218810a5e959b5a89d1e1f49b8f011 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: approval-ux-teardown | source: skills/approval-ux-teardown/SKILL.md | sha256: f6c3439d03a3632eb090392767d1307bb5218810a5e959b5a89d1e1f49b8f011 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -128,10 +128,20 @@
    "effort": "medium",
    "rule": "base"
   },
+  "agent-ads-guardrails": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "agent-checkout-readiness": {
    "role": "default",
    "effort": "medium",
    "rule": "vision"
+  },
+  "agent-chooser": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "agent-design-review": {
    "role": "default",
@@ -143,7 +153,17 @@
    "effort": "medium",
    "rule": "base"
   },
+  "agent-fleet-cost-review": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "agent-hiring-panel": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "agent-impersonation-check": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
@@ -164,6 +184,16 @@
    "rule": "vision"
   },
   "agent-memory-audit": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "agent-metrics-verifier": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "agent-mistake-recovery": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
@@ -193,6 +223,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "agent-ready-business-page": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "agent-scheduled-task-spec": {
    "role": "default",
    "effort": "medium",
@@ -213,6 +248,26 @@
    "effort": "low",
    "rule": "short"
   },
+  "agent-store-listing": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
+  },
+  "agent-subscription-audit": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "agent-switch-plan": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "agent-to-agent-brief": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "agent-traffic-metrics": {
    "role": "default",
    "effort": "medium",
@@ -222,6 +277,11 @@
    "role": "fast",
    "effort": "low",
    "rule": "short"
+  },
+  "agent-wallet-setup": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "aging-in-place-assessment": {
    "role": "deep",
@@ -753,6 +813,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "byo-agent-policy": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "calendar-defrag": {
    "role": "default",
    "effort": "medium",
@@ -1064,6 +1129,26 @@
    "effort": "medium",
    "rule": "base"
   },
+  "cn-agent-errand-brief": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
+  },
+  "cn-agent-payment-limits": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "cn-ai-assistant-setup": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "cn-anthropomorphic-ai-selfcheck": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
+  },
   "cn-campus-recruitment": {
    "role": "default",
    "effort": "medium",
@@ -1248,6 +1333,11 @@
    "role": "fast",
    "effort": "low",
    "rule": "short"
+  },
+  "cn-parents-ai-assistant-guide": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
   },
   "cn-pipl-pia": {
    "role": "default",
@@ -2770,6 +2860,11 @@
    "effort": "high",
    "rule": "high-stakes"
   },
+  "family-agent-rules": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "family-cookbook-archivist": {
    "role": "default",
    "effort": "high",
@@ -4030,6 +4125,11 @@
    "effort": "medium",
    "rule": "vision"
   },
+  "live-translate-brief": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "livestream-sales-script": {
    "role": "fast",
    "effort": "low",
@@ -4081,6 +4181,11 @@
    "rule": "consequential"
   },
   "long-running-task-plan": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "long-task-handoff": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
@@ -4689,6 +4794,11 @@
    "role": "fast",
    "effort": "low",
    "rule": "short"
+  },
+  "parallel-agent-brief": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "parent-communication": {
    "role": "fast",
@@ -5951,6 +6061,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "shared-household-agent-rules": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "shift-schedule-builder": {
    "role": "fast",
    "effort": "low",
@@ -6611,6 +6726,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "text-agent-setup": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "the-2-minute-launch": {
    "role": "fast",
    "effort": "low",
@@ -7055,6 +7175,16 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "vibe-app-launch-audit": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
+  },
+  "vibe-app-prd": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "video-release-plan": {
    "role": "default",

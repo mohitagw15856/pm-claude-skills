@@ -75,5 +75,5 @@ The rows that need a lawyer's eye and why.
 - "Is it clear to users when a person takes over the task?"
 - "Audit our human review disclosure"
 
-<!-- pm-claude-skills v85.0.0 | skill: human-in-loop-disclosure-check | source: skills/human-in-loop-disclosure-check/SKILL.md | sha256: 3930f4e66757c2c991bff4599844ed829152f0bdb02421831536246f00e5d37f | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: human-in-loop-disclosure-check | source: skills/human-in-loop-disclosure-check/SKILL.md | sha256: 3930f4e66757c2c991bff4599844ed829152f0bdb02421831536246f00e5d37f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

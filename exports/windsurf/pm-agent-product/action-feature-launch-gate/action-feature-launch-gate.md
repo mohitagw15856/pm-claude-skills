@@ -84,5 +84,5 @@ Numbered steps, who can run them, how long they take, and what happens to action
 - "Launch checklist for a feature that takes real-world actions"
 - "Review our rollout plan for agent payments"
 
-<!-- pm-claude-skills v85.0.0 | skill: action-feature-launch-gate | source: skills/action-feature-launch-gate/SKILL.md | sha256: d6a3776c39cebba7d4cee30b232710a3d36e69a2e84fe4983d13e0ddc9f38c8a | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: action-feature-launch-gate | source: skills/action-feature-launch-gate/SKILL.md | sha256: d6a3776c39cebba7d4cee30b232710a3d36e69a2e84fe4983d13e0ddc9f38c8a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

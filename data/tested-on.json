@@ -1,0 +1,4 @@
+{
+  "$comment": "Reports from people who ran a skill on a named agent. It starts empty on purpose: a row is added only from a Tested on an agent issue, with its link. Shown on web/agents.html. tests/checks/agents.mjs checks the shape.",
+  "reports": []
+}

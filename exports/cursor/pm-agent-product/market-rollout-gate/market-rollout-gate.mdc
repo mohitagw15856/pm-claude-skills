@@ -79,5 +79,5 @@ The numbers to watch in the first 30 days and the date this table is re-verified
 - "Which features should we hold back in a new market?"
 - "Plan a staged country rollout for our agent product"
 
-<!-- pm-claude-skills v85.0.0 | skill: market-rollout-gate | source: skills/market-rollout-gate/SKILL.md | sha256: 4357291a5ff66d4a3d39b54092af2a801f592e68ad8ca35d19ec7cd033687c27 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: market-rollout-gate | source: skills/market-rollout-gate/SKILL.md | sha256: 4357291a5ff66d4a3d39b54092af2a801f592e68ad8ca35d19ec7cd033687c27 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

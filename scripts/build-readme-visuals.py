@@ -164,14 +164,39 @@ def how(c):
     o.append('</svg>')
     return '\n'.join(o)
 
+def agents(c):
+    W,H=920,400
+    cols=[(20,"Paste card","any agent with a chat box",["Meta Muse · ChatGPT Dots","Tasks in Gemini · Grok","agents you text · 豆包 · 元宝"],"agents card <skill>",c['purple'],"📋"),
+          (320,"Skills folder","coding agents and Claude",["Claude and Claude Duet","Muse Code · Gemini CLI","Qwen Code · Kimi CLI"],"add --agent <name>",c['blue'],"📁"),
+          (620,"Connector","agents that take MCP servers",["read-only hosted server","search, get a skill","get a paste card"],"get_card",c['green'],"🔌")]
+    o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
+       '<title>Three routes for a skill into an AI agent. Paste card: for any agent with a chat box, such as Meta Muse, ChatGPT Dots, Tasks in Gemini and agents you text. Skills folder: for coding agents and Claude. Connector: a read-only hosted MCP server. Every card says the skill never authorises sending, paying or booking.</title>',
+       f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
+       f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">Three routes into an AI agent</text>',
+       f'<text x="{W//2}" y="64" text-anchor="middle" font-size="13" fill="{c["muted"]}">Whichever agent you use, a skill reaches it one of these ways.</text>']
+    for x,t,sub,lines,cmd,col,ic in cols:
+        o.append(f'<g><rect x="{x}" y="92" width="280" height="222" rx="14" fill="{c["panel"]}" stroke="{col}" stroke-width="2"/>'
+                 f'<rect x="{x}" y="92" width="280" height="6" rx="3" fill="{col}"/>'
+                 f'<text x="{x+26}" y="140" font-size="26">{ic}</text>'
+                 f'<text x="{x+66}" y="134" font-size="17" font-weight="700" fill="{c["text"]}">{esc(t)}</text>'
+                 f'<text x="{x+66}" y="153" font-size="11.5" fill="{c["muted"]}">{esc(sub)}</text>')
+        for i,l in enumerate(lines):
+            o.append(f'<text x="{x+26}" y="{190+i*24}" font-size="13" fill="{c["text"]}">{esc(l)}</text>')
+        o.append(f'<rect x="{x+20}" y="262" width="240" height="34" rx="8" fill="{c["soft"]}"/>'
+                 f'<text x="{x+140}" y="284" text-anchor="middle" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="{col}">{esc(cmd)}</text></g>')
+    o.append(f'<rect x="20" y="334" width="880" height="46" rx="12" fill="{c["panel2"]}"/>')
+    o.append(f'<text x="{W//2}" y="362" text-anchor="middle" font-size="13.5" font-weight="600" fill="{c["green"]}">{esc("Every card opens with one rule: the skill never authorises sending, paying, booking or deleting. Ask first, every time.")}</text>')
+    o.append('</svg>')
+    return '\n'.join(o)
+
 def releases(c):
     W,H=920,340
-    rel=[("v84.0.0","11 Nov","Regions and new models",["Four regional packs","WeChat finder, write-back","Model registry, missions"],c['muted']),
-         ("v84.1.0","27 Nov","Fieldwork and sponsors",["Fieldwork, SEO, investing","Document linter, calculators","Cursor plugins, sponsor kit"],c['blue']),
-         ("v84.2.0","29 Nov","Learning, teams and evidence",["Video, team, learning packs","Team init, Desktop bundle","Uplift ledger, evidence pack"],c['purple']),
-         ("v85.0.0","7 Dec","Agents that act and buy",["Muse cards, Muse Code","Purchase gate, receipts","Goals and a spend ledger"],c['green'])]
+    rel=[("v84.1.0","27 Nov","Fieldwork and sponsors",["Fieldwork, SEO, investing","Document linter, calculators","Cursor plugins, sponsor kit"],c['muted']),
+         ("v84.2.0","29 Nov","Learning, teams and evidence",["Video, team, learning packs","Team init, Desktop bundle","Uplift ledger, evidence pack"],c['blue']),
+         ("v85.0.0","7 Dec","Agents that act and buy",["Muse cards, Muse Code","Purchase gate, receipts","Goals and a spend ledger"],c['purple']),
+         ("v86.0.0","7 Dec","Every agent app",["One agents command","Pocket and Chinese cards","Wallet, switching, families"],c['green'])]
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
-       '<title>Recent releases: v84.0.0 Regions and new models (11 November), v84.1.0 Fieldwork and sponsors (27 November), v84.2.0 Learning, teams and evidence (29 November) and v85.0.0 Agents that act and buy (7 December), the latest.</title>',
+       '<title>Recent releases: v84.1.0 Fieldwork and sponsors (27 November), v84.2.0 Learning, teams and evidence (29 November), v85.0.0 Agents that act and buy (7 December) and v86.0.0 Every agent app (7 December), the latest.</title>',
        f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
        f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What\'s new, release by release</text>',
        f'<line x1="70" y1="96" x2="850" y2="96" stroke="{c["border"]}" stroke-width="4" stroke-linecap="round"/>']
@@ -189,7 +214,7 @@ def releases(c):
     o.append('</svg>')
     return '\n'.join(o)
 
-for name,fn in (("skill-flow",how),("releases",releases),("duet-flow",flow),("duet-setup",setup),("duet-brief",brief)):
+for name,fn in (("skill-flow",how),("releases",releases),("agents-routes",agents),("duet-flow",flow),("duet-setup",setup),("duet-brief",brief)):
     for theme,pal,suf in (("dark",DARK,""),("light",LIGHT,"-light")):
         s=fn(pal)
         assert '—' not in s, name

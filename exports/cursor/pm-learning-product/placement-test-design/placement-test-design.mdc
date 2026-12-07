@@ -96,5 +96,5 @@ Do not invent drop-off rates, reliability figures or a required number of items.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/placement-test-design.html
 
-<!-- pm-claude-skills v85.0.0 | skill: placement-test-design | source: skills/placement-test-design/SKILL.md | sha256: a6118293a598f5e76db3d70851cd110c0c8cf3d28fb6fb2a88ad88e5de67b9f2 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: placement-test-design | source: skills/placement-test-design/SKILL.md | sha256: a6118293a598f5e76db3d70851cd110c0c8cf3d28fb6fb2a88ad88e5de67b9f2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

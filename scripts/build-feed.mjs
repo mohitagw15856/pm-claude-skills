@@ -107,7 +107,7 @@ const archive = `<!doctype html>
 ${rows}
   </ul>
   <a class="feed" href="${SITE}/feed.xml">🛰️ Prefer RSS? Follow new skills via the Atom feed — no email needed.</a>
-  <a class="cta" href="https://site-jet-seven-34.vercel.app/#subscribe">Subscribe by email</a>
+  <a class="cta" href="https://buttondown.com/pm-skills">Subscribe by email</a>
 </body></html>
 `;
 writeFileSync(join(nlOut, 'index.html'), archive);

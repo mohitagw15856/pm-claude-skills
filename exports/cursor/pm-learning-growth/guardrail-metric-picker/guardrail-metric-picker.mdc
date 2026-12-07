@@ -96,5 +96,5 @@ If normal variation of a measure is not known, say that a threshold cannot be se
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/guardrail-metric-picker.html
 
-<!-- pm-claude-skills v85.0.0 | skill: guardrail-metric-picker | source: skills/guardrail-metric-picker/SKILL.md | sha256: 75428446f3bfd8bbcd74f7dff5b52c3afd89dca363db9fa15c40025668efeae1 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: guardrail-metric-picker | source: skills/guardrail-metric-picker/SKILL.md | sha256: 75428446f3bfd8bbcd74f7dff5b52c3afd89dca363db9fa15c40025668efeae1 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

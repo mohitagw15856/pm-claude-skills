@@ -2380,6 +2380,110 @@
     {
       "skill": "market-rollout-gate",
       "input": "Are we ready to launch in Japan? Our agent app is live in the US and Canada: it summarises mail and calendar, books restaurants through two US booking partners, makes purchases with a saved card, and can phone businesses. In Japan we have 8,000 waitlist sign-ups, no legal entity, no local partners yet, interface translated by a vendor, model quality in Japanese tested only on chat. Payments are card only. Support is English, US hours. Someone on the team says the rules are \"basically like the US\". We would like to launch in eight weeks."
+    },
+    {
+      "skill": "parallel-agent-brief",
+      "input": "I can run up to eight agents at once on different models. I need a market scan of five competitors' pricing pages plus a recommendation on our own tiers. Budget is 20 dollars and one hour. Plan the run."
+    },
+    {
+      "skill": "text-agent-setup",
+      "input": "I just added an AI assistant I talk to over iMessage. I want it for reminders, finding times with friends and tracking parcels. I was about to connect Gmail, my calendar and my card. What do I send it first?"
+    },
+    {
+      "skill": "agent-fleet-cost-review",
+      "input": "We have 14 internal agents. Last month: support-triage 4,200 dollars and 9,100 runs, 7,300 tickets routed; invoice-matcher 1,900 dollars, 600 runs, completions not recorded, owner left in October; two different meeting-notes agents at 800 and 650 dollars. Finance wants a review."
+    },
+    {
+      "skill": "vibe-app-prd",
+      "input": "I want to build a booking app for my yoga studio with a prompt-to-app builder: students book classes, I see who is coming, 12 spots a class. No payments yet. Write what I should give the builder."
+    },
+    {
+      "skill": "vibe-app-launch-audit",
+      "input": "I built a client portal with an app builder where my freelance clients sign in and see their invoices and files. It uses a hosted database and an email service. I want to send the link to 20 clients tomorrow. Audit it."
+    },
+    {
+      "skill": "agent-store-listing",
+      "input": "We make a connector that lets an agent read a user's fitness class schedule and book or cancel classes. It needs read schedule, write bookings and read profile. Free up to 20 bookings a month. Write the directory listing."
+    },
+    {
+      "skill": "long-task-handoff",
+      "input": "I want an autonomous agent to spend tonight compiling every public pricing change from our six competitors over the last year into a table with sources. I will look at 8am. It can browse; it must not sign up for anything."
+    },
+    {
+      "skill": "agent-chooser",
+      "input": "I am in Canada with an iPhone and a Windows laptop. I want an agent to triage Gmail, book restaurants, track my flights, and reorder household items, for under 30 dollars a month. I am looking at three agent apps. Help me choose."
+    },
+    {
+      "skill": "agent-switch-plan",
+      "input": "I am moving from one agent app to another by the end of the month. The old one sends a Monday summary to two clients, has Gmail and Google Calendar connected with send access, remembers my preferences and holds a card."
+    },
+    {
+      "skill": "agent-wallet-setup",
+      "input": "My agent will order groceries weekly (about 120 pounds) and book train tickets occasionally. My bank offers virtual cards with merchant locks and monthly caps. Set up what it should pay with."
+    },
+    {
+      "skill": "agent-subscription-audit",
+      "input": "I pay for three AI plans: 20 dollars for one I use daily for writing, 30 for an agent app I used four times last month for bookings, and 200 for a premium plan I bought for deep research and used twice. The agent app runs a weekly digest."
+    },
+    {
+      "skill": "agent-ads-guardrails",
+      "input": "We spend 18,000 dollars a month across search and social ads. We want an AI agent to adjust budgets daily and pause poor ads. The founder owns the accounts. Brand campaigns must not be touched."
+    },
+    {
+      "skill": "agent-metrics-verifier",
+      "input": "My agent says website sessions were 48,200 last week, up 14 per cent, and conversion rate 2.9 per cent. The analytics dashboard for 30 Nov to 6 Dec shows 44,950 sessions and 3.1 per cent. I was going to move budget based on this."
+    },
+    {
+      "skill": "live-translate-brief",
+      "input": "On Thursday I have a call with a Japanese supplier through live AI translation. We need to agree 5,000 units at 8.40 dollars, delivery by 10 March, payment net 30. I speak only English."
+    },
+    {
+      "skill": "agent-to-agent-brief",
+      "input": "I want my agent to move my dentist appointment by dealing with the clinic's AI booking system. Any weekday after 4pm in the next three weeks works. It should not share my insurance details."
+    },
+    {
+      "skill": "shared-household-agent-rules",
+      "input": "My partner and I each have an agent. Both can see our shared calendar and the shared grocery account on a joint card. Last week both reordered coffee and one moved the other's dentist appointment."
+    },
+    {
+      "skill": "family-agent-rules",
+      "input": "My 14-year-old wants an AI agent that manages her calendar, helps with homework and messages her friends for her. It could be connected to her school account. What rules should we set?"
+    },
+    {
+      "skill": "byo-agent-policy",
+      "input": "We are a 60-person consultancy in the UK and Germany. Several consultants have connected personal AI agents to their work Gmail and calendars. We hold client confidential data. Write a policy."
+    },
+    {
+      "skill": "cn-ai-assistant-setup",
+      "input": "我刚拿到一个个人AI助理的内测资格，它在App里让我一次性授权通讯录、日历、位置和支付。我主要想让它帮我订餐厅、提醒日程、查快递。手机偶尔给孩子玩。我该怎么设置？"
+    },
+    {
+      "skill": "cn-agent-errand-brief",
+      "input": "我想让AI助理帮我妈挂下周三上午市人民医院心内科的号，普通号专家号都行，最好是本部不要去分院。就诊人是我妈，我的手机号收验证码。要交代什么？"
+    },
+    {
+      "skill": "cn-agent-payment-limits",
+      "input": "我打算让AI助理每周帮我在超市App下单买菜（两三百块），偶尔订高铁票。它提示我开通免密支付。我有微信零钱、一张工资卡和一张信用卡。怎么设限额？"
+    },
+    {
+      "skill": "cn-parents-ai-assistant-guide",
+      "input": "我在上海工作，我妈65岁在老家，眼睛不太好，平时用微信视频。我想在她手机上装个AI助理帮她读药品说明书、设吃药提醒。上个月她接到过一个声音很像我的电话说要借钱。怎么设置、怎么教她？"
+    },
+    {
+      "skill": "cn-anthropomorphic-ai-selfcheck",
+      "input": "我们是一个AI陪伴应用，用户可以自建角色并长期聊天，有未成年人模式但靠用户自己填年龄。请帮我们对照拟人化互动服务的管理办法做自查。官方全文我还没贴，先告诉我怎么做、需要准备什么。"
+    },
+    {
+      "skill": "agent-impersonation-check",
+      "input": "I got an SMS: 'Your assistant needs you to approve a purchase of 289.99 at ElectroHub. Tap to approve within 15 minutes or the order is cancelled.' with a short link. I did ask my agent to look for a monitor yesterday but did not ask it to buy one. I have not tapped anything."
+    },
+    {
+      "skill": "agent-mistake-recovery",
+      "input": "My agent was supposed to book a hotel in Lisbon for 14 to 17 March and booked 14 to 17 April instead, 540 euros on my credit card, confirmation HX-88213. It also emailed my colleague the wrong dates. This happened 40 minutes ago."
+    },
+    {
+      "skill": "agent-ready-business-page",
+      "input": "I run a two-chair barber shop in Bristol. Customers tell me AI assistants say we are open Sundays (we are not) and quote old prices. Open Tue to Sat 9 to 6, cut 22 pounds, beard trim 12, no walk-ins on Saturdays, booking by phone or our booking page. Write the page."
     }
   ]
 }

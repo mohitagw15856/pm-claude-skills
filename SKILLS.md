@@ -1,4 +1,4 @@
-# 🗂️ All 1444 Skills — full catalog
+# 🗂️ All 1470 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -734,7 +734,7 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (971 skills)
+## 🌍 Industries & Public Sector (997 skills)
 
 ### `other` — 22 skills · 12 eval-scored
 
@@ -809,14 +809,40 @@
 | **Retrenchment Package Check (South Africa)** (`za-retrenchment-package-check`) | Check a retrenchment process and package for an employee in South Africa: whether consultation was done properly, the statutory minimum severance… | — |
 | **UIF Claim Guide (South Africa)** (`za-uif-claim-guide`) | Guide a worker in South Africa through an unemployment insurance claim: which benefit applies, eligibility, how credits and the benefit amount… | — |
 
-### `pm-agent-product` — 7 skills
+### `pm-agent-apps` — 16 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Agent Chooser** (`agent-chooser`) | Choose which AI agent app to use for a set of jobs: list what you need done, score each agent on whether it can do the job, act or only read… | — |
+| **Agent Impersonation Check** (`agent-impersonation-check`) | Check whether a message, call or approval request that claims to come from your AI agent, or from a business's agent, is real before you act on… | — |
+| **Agent Metrics Verifier** (`agent-metrics-verifier`) | Check the numbers an AI agent reports from a dashboard, such as web analytics, an ads account or a shop, against the source before anyone acts on… | — |
+| **Agent Mistake Recovery** (`agent-mistake-recovery`) | Recover when your AI agent has done the wrong thing in the world: booked the wrong date, bought the wrong item, sent a message to the wrong… | — |
+| **Agent Subscription Audit** (`agent-subscription-audit`) | Audit the AI assistant and agent plans you pay for: list each with its price and what you used it for in the last month, find where two plans do… | — |
+| **Agent Switch Plan** (`agent-switch-plan`) | Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the scheduled tasks it runs, the… | — |
+| **Agent To Agent Brief** (`agent-to-agent-brief`) | Brief your AI agent for an exchange with another party's agent that is not a negotiation, such as booking, rescheduling or a support request: what… | — |
+| **Agent Wallet Setup** (`agent-wallet-setup`) | Set up the payment method an AI agent may use before it buys anything: which card or token to give it, a cap per purchase and per month, which… | — |
+| **Family Agent Rules** (`family-agent-rules`) | Set the rules for a child's or teenager's use of an AI agent that can act, not only chat: what it may do for them by age, what it may never do… | — |
+| **Live Translate Brief** (`live-translate-brief`) | Prepare a call or meeting that will run through live AI translation: the names, numbers and terms that must come through exactly, what must be… | — |
+| **Long Task Handoff** (`long-task-handoff`) | Hand a long task to an autonomous AI agent that will work for hours without you: the goal, what done looks like, the budget in time and money… | — |
+| **Parallel Agent Brief** (`parallel-agent-brief`) | Brief a job that will run on several AI agents at once, such as a product that runs many agents on different models side by side: decide whether… | — |
+| **Shared Household Agent Rules** (`shared-household-agent-rules`) | Agree the rules when two or more people in a household each have an AI agent, or share one, that touches the same calendar, inbox, shopping… | — |
+| **Text Agent Setup** (`text-agent-setup`) | Set up an AI agent that lives in a text thread, such as one you message over iMessage, SMS or WhatsApp, before you connect any account to it: the… | — |
+| **Vibe App Launch Audit** (`vibe-app-launch-audit`) | Audit an app built with a prompt-to-app tool before you share the link: who can read whose data, whether secret keys are in the page, sign-in and… | — |
+| **Vibe App Prd** (`vibe-app-prd`) | Write the brief you give a prompt-to-app builder, such as a tool that turns a description into a working web app, so the first prompt carries what… | — |
+
+### `pm-agent-product` — 12 skills
 
 | Skill | What it does | Eval |
 |---|---|---|
 | **Action Feature Launch Gate** (`action-feature-launch-gate`) | The pre-ship gate for any feature where software takes a real-world action for a user: sends, pays, books, deletes, posts or calls. | — |
 | **Agent Access Policy Writer** (`agent-access-policy-writer`) | Draft the policy a business publishes for AI agents that visit its site or API on behalf of customers: what agents may read, what they may do, the… | — |
+| **Agent Ads Guardrails** (`agent-ads-guardrails`) | Write the rules an AI agent must follow before it touches an advertising account: what it may read, what it may change within limits (bids… | — |
+| **Agent Fleet Cost Review** (`agent-fleet-cost-review`) | Review what a company's AI agents cost and what they return, agent by agent: spend, runs, tasks completed, human time saved or added, failure and… | — |
+| **Agent Ready Business Page** (`agent-ready-business-page`) | Write the facts page a small business publishes so AI agents and assistants give customers the right answers about it: opening hours with… | — |
+| **Agent Store Listing** (`agent-store-listing`) | Write the listing for an AI agent, connector or skill in an agent directory or app store: the one-line promise, what it does and does not do… | — |
 | **Agent Traffic Metrics** (`agent-traffic-metrics`) | Write the measurement plan for AI agents that visit your product on behalf of customers: how to tell them from people and from crawlers, the… | — |
 | **Approval Ux Teardown** (`approval-ux-teardown`) | Analyse how an AI agent product asks its user for approval before acting: when the prompt appears, what it shows, what the default is, how easy it… | — |
+| **Byo Agent Policy** (`byo-agent-policy`) | Write a workplace policy for employees who connect a personal AI agent to work accounts: which agents and plans are allowed, what work data they… | — |
 | **Human In Loop Disclosure Check** (`human-in-loop-disclosure-check`) | Check whether users are told when a person, not the AI, reads, reviews or completes part of their task: human reviewers, contractors finishing… | — |
 | **Market Rollout Gate** (`market-rollout-gate`) | A per-country readiness check before expanding an AI agent product to a new market: regulation and who must be asked, partners, language… | — |
 | **Usage Meter Design** (`usage-meter-design`) | Design the usage meter and limits for a consumer AI agent product: what a unit is in words a user understands, the free allowance, what happens at… | — |
@@ -932,6 +958,16 @@
 | **Medical-Appointment Advocate** (`medical-appointment-advocate`) | Prepare to get the most out of a medical appointment — for yourself or someone you care for — with the right questions, the information to bring… | — |
 | **Medication-Management System** (`medication-management-system`) | Set up a system to manage medications safely — for yourself or someone you care for — so doses aren't missed, doubled, or dangerously combined. | — |
 | **Respite-Care Plan** (`respite-care-plan`) | Plan a genuine break from caregiving — arrange the coverage, hand off the essentials, and actually rest — because respite is what lets you keep going. | — |
+
+### `pm-china-agents` — 5 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Briefing an AI Assistant for an Errand (让 AI 助理办事的交代清单)** (`cn-agent-errand-brief`) | Use when asked 让AI助理帮我挂号, 让AI帮我订票, 让AI助理帮我办事要交代什么, AI帮我点外卖订酒店要注意什么, 办事类任务怎么交代, or brief an AI assistant in mainland China to carry out an errand… | — |
+| **Payment Limits for an AI Assistant (AI 助理的支付限额)** (`cn-agent-payment-limits`) | Use when asked AI助理能自动付款安全吗, 给AI助理开免密支付要注意什么, 怎么限制AI助理花钱, AI帮我下单怎么设限额, 自动扣款怎么管, or set limits before an AI assistant in mainland China may pay… | — |
+| **Setting Up a Personal AI Assistant (个人 AI 助理上手)** (`cn-ai-assistant-setup`) | Use when asked 个人AI助理怎么设置, 刚开通AI助理先做什么, 要不要给AI助理授权微信和支付, AI助理能看我哪些信息, 帮我定一下AI助理的规矩, or set up a personal AI assistant in mainland China that can… | — |
+| **Self-Check for Human-Like AI Interaction Services (AI 拟人化互动服务自查)** (`cn-anthropomorphic-ai-selfcheck`) | Use when asked 拟人化互动新规自查, AI陪伴产品合规自查, 我们的智能体要不要下线, 拟人化互动服务管理办法怎么对照, AI角色扮演功能合规清单, or prepare a product team's self-check of an AI companion… | — |
+| **Helping Parents Use an AI Assistant Safely (帮爸妈用好 AI 助理)** (`cn-parents-ai-assistant-guide`) | Use when asked 教爸妈用AI助理, 给父母手机装AI助手要注意什么, 老人用AI会不会被骗, AI换脸拟声诈骗怎么防, 帮爸妈设置AI助理, or help an adult child set up and explain an AI assistant for ageing… | — |
 
 ### `pm-china-compliance` — 4 skills · 4 eval-scored
 
@@ -2359,4 +2395,4 @@
 
 ---
 
-_1444 skills across 177 bundles · 399 eval-scored (28%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1470 skills across 179 bundles · 399 eval-scored (27%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

@@ -7,6 +7,7 @@
 // Then add the printed https://…workers.dev/  URL as an MCP/connector endpoint.
 
 import { WIDGETS, UI_TOOLS, runUiTool } from './widgets.js';
+import { STYLE_RULES, pocketFrom, wrapCard } from '../../bin/lib/card.mjs';
 import { handleScan, handlePing, handleStats } from './scan.js';
 
 import { jevConfigured, jevMethod, jevLastProvider, jevProviders, routeSkill, guardInput } from './jev.js';
@@ -129,6 +130,27 @@ const TOOLS = [
     annotations: { title: 'Get a skill', ...READONLY },
   },
   {
+    name: 'get_card',
+    title: 'Get a paste card',
+    description: 'Get a skill as a paste card: text a person pastes into an agent that has no skill upload, opening with "remember this" and a rule that the skill never authorises sending, paying or booking. size "pocket" (default) is under 1,500 characters; "full" is the whole skill. style adds rules for where the answer is read: "chat" (messaging apps), "glance" (glasses, watch) or "drive" (heard while driving).',
+    inputSchema: {
+      type: 'object',
+      additionalProperties: false,
+      properties: {
+        name: { type: 'string', description: 'The exact skill id, e.g. "action-receipt".' },
+        size: { type: 'string', enum: ['pocket', 'full'], description: 'Optional. "pocket" (default) or "full".' },
+        style: { type: 'string', enum: ['chat', 'glance', 'drive'], description: 'Optional. Adds rules for a messaging thread, a glance display or driving.' },
+      },
+      required: ['name'],
+    },
+    outputSchema: {
+      type: 'object',
+      properties: { name: { type: 'string', description: 'The skill id.' }, size: { type: 'string', description: 'pocket or full.' }, style: { type: 'string', description: 'The style applied, or an empty string.' }, characters: { type: 'integer', description: 'Length of the card.' }, card: { type: 'string', description: 'The text to paste.' } },
+      required: ['name', 'card'],
+    },
+    annotations: { title: 'Get a paste card', ...READONLY },
+  },
+  {
     name: 'get_skill_contract',
     title: 'Get a skill\'s typed contract and permissions',
     description: 'Get the permission manifest (allowed tools, approval rule) and the JSON Schema contract (inputs, outputs) a skill declares, for deterministic chaining and safe unattended use.',
@@ -160,6 +182,15 @@ async function runTool(name, args) {
     const s = skills.find((x) => x.name === args.name);
     if (!s) return { text: `No skill named "${args.name}". Use search_skills to find one.`, structured: { name: String(args.name || ''), title: '', instructions: '' } };
     return { text: `# ${s.title}\n\n${s.body}`, structured: { name: s.name, title: s.title, instructions: s.body, ...(s.permissions ? { permissions: s.permissions } : {}), ...(s.contract ? { contract: s.contract } : {}) } };
+  }
+  if (name === 'get_card') {
+    const s = skills.find((x) => x.name === args.name);
+    if (!s) return { text: `No skill named "${args.name}". Use search_skills to find one.`, structured: { name: String(args.name || ''), card: '' } };
+    const size = args.size === 'full' ? 'full' : 'pocket';
+    const style = Object.prototype.hasOwnProperty.call(STYLE_RULES, args.style) ? args.style : '';
+    const rule = style ? STYLE_RULES[style] : '';
+    const card = size === 'full' ? wrapCard(s.name, s.description, String(s.body || '').trim(), rule) : pocketFrom(s.name, s.description, s.body) + (rule ? `\n${rule}` : '');
+    return { text: card, structured: { name: s.name, size, style, characters: card.length, card } };
   }
   if (name === 'get_skill_contract') {
     const s = skills.find((x) => x.name === args.name);

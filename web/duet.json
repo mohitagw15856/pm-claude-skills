@@ -1,5 +1,5 @@
 {
- "count": 31,
+ "count": 34,
  "skills": [
   {
    "name": "action-receipt",
@@ -15,6 +15,22 @@
     "requires_approval": "send, post, pay, sign, delete, book",
     "cadence": "on-demand",
     "action_class": "read"
+   }
+  },
+  {
+   "name": "agent-ads-guardrails",
+   "title": "Agent Ads Guardrails",
+   "summary": "Write the rules an AI agent must follow before it touches an advertising account: what it may read, what it may change within limits (bids…",
+   "plugin": "pm-agent-product",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "10 lines",
+    "cite_sources": "true",
+    "default_action": "ask",
+    "requires_approval": "change budget, change bid, pause, launch, edit audience, edit billing",
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -66,6 +82,22 @@
    }
   },
   {
+   "name": "agent-metrics-verifier",
+   "title": "Agent Metrics Verifier",
+   "summary": "Check the numbers an AI agent reports from a dashboard, such as web analytics, an ads account or a shop, against the source before anyone acts on…",
+   "plugin": "pm-agent-apps",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "10 lines",
+    "cite_sources": "true",
+    "default_action": "draft",
+    "requires_approval": "send, post, change",
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
    "name": "agent-scheduled-task-spec",
    "title": "Agent Scheduled Task Spec",
    "summary": "Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts…",
@@ -79,6 +111,22 @@
     "requires_approval": "send, post, pay, sign, delete, book",
     "cadence": "on-demand",
     "action_class": "read"
+   }
+  },
+  {
+   "name": "agent-to-agent-brief",
+   "title": "Agent To Agent Brief",
+   "summary": "Brief your AI agent for an exchange with another party's agent that is not a negotiation, such as booking, rescheduling or a support request: what…",
+   "plugin": "pm-agent-apps",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "10 lines",
+    "cite_sources": "true",
+    "default_action": "ask",
+    "requires_approval": "share, agree, book, pay",
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {

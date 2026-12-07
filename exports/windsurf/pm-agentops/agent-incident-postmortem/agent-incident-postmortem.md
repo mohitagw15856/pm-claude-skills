@@ -100,5 +100,5 @@ Walk the layers in order; the root cause is usually the *earliest* layer that co
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/agent-incident-postmortem.html
 
-<!-- pm-claude-skills v85.0.0 | skill: agent-incident-postmortem | source: skills/agent-incident-postmortem/SKILL.md | sha256: 3849d5c55d34c67361aa4129a580700c14d8475f9c58bc3bad8bf499a33b722c | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: agent-incident-postmortem | source: skills/agent-incident-postmortem/SKILL.md | sha256: 3849d5c55d34c67361aa4129a580700c14d8475f9c58bc3bad8bf499a33b722c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

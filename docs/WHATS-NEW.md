@@ -2,6 +2,19 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Every agent app (v86.0.0)
+
+One command for seventeen agent apps, a paste card for every skill, and forty-three new skills, most of them for agents that act and pay.
+
+- **`npx pm-claude-skills agents`** lists the agents and how a skill reaches each. `agents card <skill> --for <agent>` prints a paste card; `--pocket` keeps it under 1,500 characters, and `--chat`, `--glance`, `--drive` and `--zh` fit it to a messaging thread, a watch, a car or a Chinese assistant.
+- **Every skill page has a "Copy as paste card" button**, and 25 prebuilt cards have a QR code each on the [pocket cards page](https://mohitagw15856.github.io/pm-claude-skills/cards.html).
+- **[pm-agent-apps](../plugins/pm-agent-apps/):** a wallet with limits at the bank, switching agents, long unattended tasks, several agents at once, telling a real approval request from a fake one, the first hour after an agent gets it wrong, rules at home and for children, and two skills for prompt-built apps.
+- **[pm-china-agents](../plugins/pm-china-agents/):** five skills for personal AI assistants in mainland China, with twelve [Chinese cards](https://mohitagw15856.github.io/pm-claude-skills/cards-zh.html).
+- **Pages:** [agents compared](https://mohitagw15856.github.io/pm-claude-skills/agents.html), with a source and date on every fact, and a page per agent.
+- **Removed:** the Vercel deployment. GitHub Pages serves everything.
+
+Nothing here has been run on a named agent by the maintainer. The guide is [AGENT-APPS.md](AGENT-APPS.md); the full notes are in [RELEASE_NOTES.md](RELEASE_NOTES.md).
+
 ## Agents that act and buy (v85.0.0)
 
 Eight new skills for personal agents that send, book and check out, three ways to use the library with Meta Muse, and two small local tools.

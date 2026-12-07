@@ -91,5 +91,5 @@ Frequentist A/B analysis — two-proportion z-test, confidence intervals, guardr
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/experiment-readout.html
 
-<!-- pm-claude-skills v85.0.0 | skill: experiment-readout | source: skills/experiment-readout/SKILL.md | sha256: b84fa2ce29f46ac1cd4f0529e7f0003ecdead195caf4ab3eb9a209ed667c420f | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: experiment-readout | source: skills/experiment-readout/SKILL.md | sha256: b84fa2ce29f46ac1cd4f0529e7f0003ecdead195caf4ab3eb9a209ed667c420f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

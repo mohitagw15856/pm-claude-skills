@@ -69,5 +69,5 @@ The facts only the author has, as a short list.
 - "Could someone's AI agent act on this post?"
 - "Make this carousel something people will actually use"
 
-<!-- pm-claude-skills v85.0.0 | skill: save-worthiness-scorer | source: skills/save-worthiness-scorer/SKILL.md | sha256: 55107a527bb27fd7c955177e86f86b10e1a4b291950510049b18f4ead238184c | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: save-worthiness-scorer | source: skills/save-worthiness-scorer/SKILL.md | sha256: 55107a527bb27fd7c955177e86f86b10e1a4b291950510049b18f4ead238184c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -15,6 +15,7 @@
     { "name": "list_skills", "class": "read" },
     { "name": "get_skill", "class": "read" },
     { "name": "get_skill_contract", "class": "read" },
+    { "name": "get_card", "class": "read" },
     { "name": "render_health_scorecard", "class": "read" },
     { "name": "render_rice_matrix", "class": "read" },
     { "name": "render_roadmap", "class": "read" }

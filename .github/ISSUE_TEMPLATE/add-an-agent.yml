@@ -1,0 +1,50 @@
+name: "🤝 Add or correct an agent"
+description: "An agent app is missing from the registry, or a fact about one is wrong or out of date. A source is required."
+title: "Agent registry: "
+labels: ["agent-registry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The registry is [data/agents.json](https://github.com/mohitagw15856/pm-claude-skills/blob/main/data/agents.json); its shape is in [schemas/agents.schema.json](https://github.com/mohitagw15856/pm-claude-skills/blob/main/schemas/agents.schema.json). Every fact needs a source and the date you read it. A vendor's own page is best. A pull request is welcome in place of this form.
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and maker
+      placeholder: "Tasks in Gemini (Google)"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: New agent or a correction?
+      options:
+        - New agent
+        - Correction to a fact
+        - A fact is out of date
+    validations:
+      required: true
+  - type: textarea
+    id: fact
+    attributes:
+      label: The fact, in one or two sentences
+      description: "What it is, whether it acts for the user, and how a skill can reach it (paste, skills folder, connector)."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (an https link) and the date you read it
+      placeholder: "https://… read on 2026-12-10"
+    validations:
+      required: true
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: How sure is it?
+      options:
+        - official (the vendor's own page)
+        - reported (a news outlet, or more than one independent source)
+        - single (one third-party source)
+    validations:
+      required: true

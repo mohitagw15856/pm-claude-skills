@@ -30,6 +30,7 @@ Agent platforms sort connector tools into read, act and never. Every tool here i
 | `list_skills` | read | Lists skills, optionally for one bundle |
 | `get_skill` | read | Returns one skill's instructions |
 | `get_skill_contract` | read | Returns a skill's permission manifest and its typed inputs and outputs, where it has them |
+| `get_card` | read | Returns a skill as a paste card: pocket size (under 1,500 characters) or full, with optional rules for chat, glance or driving |
 | `render_health_scorecard`, `render_rice_matrix`, `render_roadmap` | read | Draw a result from numbers the user gave; nothing is stored |
 
 Never exposed: anything that writes. The write-back relay, the playground proxy and the chat bots are separate deployments and are not part of this endpoint.

@@ -80,5 +80,5 @@ Day 1 to 2 read only; day 3 to 5 one act connector with approvals; day 6 to 7 re
 - "Is it safe to let my agent buy things? Audit my setup"
 - "Get my accounts ready for a personal agent that can act"
 
-<!-- pm-claude-skills v85.0.0 | skill: prepare-for-muse | source: skills/prepare-for-muse/SKILL.md | sha256: e64a6c08fe8ab7924b018b000490f5aa0d00b8dd30a95eec142e2b631c333a32 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: prepare-for-muse | source: skills/prepare-for-muse/SKILL.md | sha256: e64a6c08fe8ab7924b018b000490f5aa0d00b8dd30a95eec142e2b631c333a32 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

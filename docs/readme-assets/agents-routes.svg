@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">
+<title>Three routes for a skill into an AI agent. Paste card: for any agent with a chat box, such as Meta Muse, ChatGPT Dots, Tasks in Gemini and agents you text. Skills folder: for coding agents and Claude. Connector: a read-only hosted MCP server. Every card says the skill never authorises sending, paying or booking.</title>
+<rect width="920" height="400" rx="16" fill="#0d1117"/>
+<text x="460" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#e6edf3">Three routes into an AI agent</text>
+<text x="460" y="64" text-anchor="middle" font-size="13" fill="#8b949e">Whichever agent you use, a skill reaches it one of these ways.</text>
+<g><rect x="20" y="92" width="280" height="222" rx="14" fill="#161b22" stroke="#d2a8ff" stroke-width="2"/><rect x="20" y="92" width="280" height="6" rx="3" fill="#d2a8ff"/><text x="46" y="140" font-size="26">📋</text><text x="86" y="134" font-size="17" font-weight="700" fill="#e6edf3">Paste card</text><text x="86" y="153" font-size="11.5" fill="#8b949e">any agent with a chat box</text>
+<text x="46" y="190" font-size="13" fill="#e6edf3">Meta Muse · ChatGPT Dots</text>
+<text x="46" y="214" font-size="13" fill="#e6edf3">Tasks in Gemini · Grok</text>
+<text x="46" y="238" font-size="13" fill="#e6edf3">agents you text · 豆包 · 元宝</text>
+<rect x="40" y="262" width="240" height="34" rx="8" fill="#21262d"/><text x="160" y="284" text-anchor="middle" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#d2a8ff">agents card &lt;skill&gt;</text></g>
+<g><rect x="320" y="92" width="280" height="222" rx="14" fill="#161b22" stroke="#58a6ff" stroke-width="2"/><rect x="320" y="92" width="280" height="6" rx="3" fill="#58a6ff"/><text x="346" y="140" font-size="26">📁</text><text x="386" y="134" font-size="17" font-weight="700" fill="#e6edf3">Skills folder</text><text x="386" y="153" font-size="11.5" fill="#8b949e">coding agents and Claude</text>
+<text x="346" y="190" font-size="13" fill="#e6edf3">Claude and Claude Duet</text>
+<text x="346" y="214" font-size="13" fill="#e6edf3">Muse Code · Gemini CLI</text>
+<text x="346" y="238" font-size="13" fill="#e6edf3">Qwen Code · Kimi CLI</text>
+<rect x="340" y="262" width="240" height="34" rx="8" fill="#21262d"/><text x="460" y="284" text-anchor="middle" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#58a6ff">add --agent &lt;name&gt;</text></g>
+<g><rect x="620" y="92" width="280" height="222" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="2"/><rect x="620" y="92" width="280" height="6" rx="3" fill="#3fb950"/><text x="646" y="140" font-size="26">🔌</text><text x="686" y="134" font-size="17" font-weight="700" fill="#e6edf3">Connector</text><text x="686" y="153" font-size="11.5" fill="#8b949e">agents that take MCP servers</text>
+<text x="646" y="190" font-size="13" fill="#e6edf3">read-only hosted server</text>
+<text x="646" y="214" font-size="13" fill="#e6edf3">search, get a skill</text>
+<text x="646" y="238" font-size="13" fill="#e6edf3">get a paste card</text>
+<rect x="640" y="262" width="240" height="34" rx="8" fill="#21262d"/><text x="760" y="284" text-anchor="middle" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#3fb950">get_card</text></g>
+<rect x="20" y="334" width="880" height="46" rx="12" fill="#1c2330"/>
+<text x="460" y="362" text-anchor="middle" font-size="13.5" font-weight="600" fill="#3fb950">Every card opens with one rule: the skill never authorises sending, paying, booking or deleting. Ask first, every time.</text>
+</svg>

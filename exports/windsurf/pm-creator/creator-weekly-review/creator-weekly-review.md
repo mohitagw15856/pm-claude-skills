@@ -76,5 +76,5 @@ Which numbers came from an agent's summary and should be confirmed in Insights f
 - "Review my week and plan next week's three posts"
 - "Rank this week's posts by saves and shares"
 
-<!-- pm-claude-skills v85.0.0 | skill: creator-weekly-review | source: skills/creator-weekly-review/SKILL.md | sha256: 0ff4ecb11d59c012e41537f96d839ab75d1e6e266001d0d1f089ad7d87ede62f | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: creator-weekly-review | source: skills/creator-weekly-review/SKILL.md | sha256: 0ff4ecb11d59c012e41537f96d839ab75d1e6e266001d0d1f089ad7d87ede62f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

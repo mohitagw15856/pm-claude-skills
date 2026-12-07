@@ -1,7 +1,7 @@
 # 🧭 Disambiguation — you want *this* one, not that one
 
 > **Generated — do not edit.** Run `node scripts/build-disambiguation.mjs`.
-> 1444 live skills across 177 bundles, plus 12 retired names that still resolve.
+> 1470 live skills across 179 bundles, plus 12 retired names that still resolve.
 
 At this size the hard part is not finding *a* skill — it is telling two similar ones apart, and
 knowing whether the thing you are about to write already exists under a different noun.
@@ -21,9 +21,15 @@ choosing between them.
 | Acquirer Red Team / Red-Team My Plan | `acquirer-red-team` | `red-team-my-plan` | Modelling how an acquirer will attack your numbers in diligence vs general plan stress-testing. |
 | Agent Design Review / Agent Output Review | `agent-design-review` | `agent-output-review` | Reviewing how an agent is designed (tools, permissions, autonomy) before it runs, vs checking the work one agent actually produced after it ran. |
 | Agent Design Review / Design Doc Review | `agent-design-review` | `design-doc-review` | Reviewing the design of an AI agent (tools, permissions, autonomy) vs reviewing any engineering design document or RFC. |
+| Agent Fleet Cost Review / Agent Output Review | `agent-fleet-cost-review` | `agent-output-review` | A company-level review of what each agent costs and returns, vs checking the correctness of one piece of work an agent produced. |
 | Agent Incident Postmortem / Incident Postmortem | `agent-incident-postmortem` | `incident-postmortem` | Agent incidents have failure modes (runaway tool use, shipped hallucinations) that a general postmortem does not prompt for. |
+| Agent Kill Switch Plan / Agent Switch Plan | `agent-kill-switch-plan` | `agent-switch-plan` | Name overlap only: a runbook for stopping an agent quickly when it misbehaves, vs a plan for moving from one agent app to another. |
+| Agent Negotiation Brief / Agent To Agent Brief | `agent-negotiation-brief` | `agent-to-agent-brief` | A brief for bargaining over price or terms with another party's agent, vs a brief for a routine exchange (booking, rescheduling, a support request) where nothing is negotiated and the risk is oversharing. |
 | Agent Observability Spec / Agent Spec | `agent-observability-spec` | `agent-spec` | Specifying an agent's behaviour before building vs specifying its tracing and alerting in production. |
 | Agent Scheduled Task Spec / Agent Spec | `agent-scheduled-task-spec` | `agent-spec` | Name overlap only: agent-spec specifies a whole agent for builders, while this one writes a single recurring task for a consumer agent's built-in scheduler, with a silence rule and an end date. |
+| Agent Subscription Audit / Subscription Audit | `agent-subscription-audit` | `subscription-audit` | An audit of AI assistant and agent plans only, judged by what each was used for last month and where two plans do the same job, vs an audit of every recurring payment a person has. |
+| Agent To Agent Brief / Briefing an AI Assistant for an Errand (让 AI 助理办事的交代清单) | `agent-to-agent-brief` | `cn-agent-errand-brief` | A brief for an exchange with another party's agent, vs a brief for errands on mainland China platforms where verification codes, real-name checks and payment stay with the person. |
+| Agent To Agent Brief / Parallel Agent Brief | `agent-to-agent-brief` | `parallel-agent-brief` | A brief for one's own agent dealing with someone else's agent, vs a brief for running one job across several of one's own agents at once. |
 | AI-Assisted Performance Review / Performance Review | `ai-assisted-performance-review` | `performance-review` | Judging performance when output is AI-assisted raises attribution questions a standard review does not. |
 | AI Code Review / Code Review Guide | `ai-code-review` | `code-review-guide` | AI-authored code has its own failure modes (hallucinated APIs, plausible-but-wrong logic) that a general review guide does not cover. |
 | Async Decision Memo / Decision Memo | `async-decision-memo` | `decision-memo` | Running a decision asynchronously (read window, comment protocol, deadline) vs writing the memo itself. |
@@ -94,6 +100,41 @@ point at their successor. See [docs/DEPRECATION.md](docs/DEPRECATION.md).
 Groups sharing a first word — where a guessed name usually lands. Skim the family before
 assuming the skill you want is missing.
 
+**`agent-*`** (32)
+
+- `agent-access-policy-writer` · pm-agent-product — Draft the policy a business publishes for AI agents that visit its site or API on behalf of customers: what agents may read, what they may do, the checkout and account rules, rate limits, how an agent should identify itself, and where to ask.
+- `agent-ads-guardrails` · pm-agent-product — Write the rules an AI agent must follow before it touches an advertising account: what it may read, what it may change within limits (bids, budgets, pausing) and what always needs a person (new campaigns, audiences, creative, billing), with daily caps, a change log and a rollback.
+- `agent-checkout-readiness` · pm-muse — Review whether an AI agent buying for a customer can complete a purchase in your shop and report it truthfully: total and fees readable before payment, stock and delivery in text, refund terms findable, no pre-ticked extras, and a confirmation it can quote.
+- `agent-chooser` · pm-agent-apps — Choose which AI agent app to use for a set of jobs: list what you need done, score each agent on whether it can do the job, act or only read, where it runs, what it costs and what it can reach, and name the one to start with and what to leave to a second.
+- `agent-design-review` · pm-ai — Review an LLM agent design and find where it will be unreliable, expensive, or unsafe.
+- `agent-era-pricing` · pm-agentnative — Redesign seat-based pricing for the agent era — when one human runs ten agents, per-seat models collapse.
+- `agent-fleet-cost-review` · pm-agent-product — Review what a company's AI agents cost and what they return, agent by agent: spend, runs, tasks completed, human time saved or added, failure and rework rate, and an owner for each, ending in keep, fix, merge or retire.
+- `agent-hiring-panel` · pm-2027 — Hire an AI agent the way you'd hire an employee — a role spec with success criteria, a structured work-sample interview run on your real tasks, reference checks (what do actual users report), probation KPIs, and termination criteria written before day one.
+- `agent-impersonation-check` · pm-agent-apps — Check whether a message, call or approval request that claims to come from your AI agent, or from a business's agent, is real before you act on it: where it arrived, whether it matches something you asked for, what it wants, and how to confirm through a channel you already trust.
+- `agent-inbox-rules` · pm-muse — Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a holding line, and what it must never agree to.
+- `agent-incident-postmortem` · pm-agentops — Run a blameless postmortem for an incident caused by an AI agent or LLM feature — hallucinated facts shipped to users, runaway tool use, prompt injection, cost blowouts, or wrong actions taken autonomously.
+- `agent-kill-switch-plan` · pm-duet — Prepare, before you need it, the runbook for stopping a proactive agent that is misbehaving: how to pause it in seconds, which connections to revoke in what order, how to check what it did, who to tell, and how to restart safely.
+- `agent-memory-audit` · pm-muse — Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never store, and write the exact requests that make the agent do it.
+- `agent-metrics-verifier` · pm-agent-apps — Check the numbers an AI agent reports from a dashboard, such as web analytics, an ads account or a shop, against the source before anyone acts on them: same date range, same metric definition, same filters, same currency and time zone.
+- `agent-mistake-recovery` · pm-agent-apps — Recover when your AI agent has done the wrong thing in the world: booked the wrong date, bought the wrong item, sent a message to the wrong person, or cancelled something it should not have.
+- `agent-negotiation-brief` · pm-agentnative — Brief an AI agent that will negotiate for you with another party's agent or a person (a refund, a price, a meeting time, a contract term): your goal, your opening, your limits, your walk-away point, what it must never reveal, and when it must come back to you.
+- `agent-observability-spec` · pm-agentops — Specify the tracing, metrics, and alerting for an AI agent or LLM feature in production.
+- `agent-output-review` · pm-method — Review work that another AI agent produced, the way a careful supervisor would: check it against the task, verify its claims instead of trusting its summary, and decide whether to accept, send back or escalate.
+- `agent-project-file` · pm-agentnative — Set up the project file an AI agent keeps for work that runs over days or weeks: the goal, the definition of done, milestones, the current state, decisions made, open questions, and the exact point to resume from after an interruption.
+- `agent-readiness-audit` · pm-agentnative — Audit whether AI agents can actually use your product — docs, APIs, onboarding, errors, and discoverability, evaluated from a non-human user's perspective.
+- `agent-ready-business-page` · pm-agent-product — Write the facts page a small business publishes so AI agents and assistants give customers the right answers about it: opening hours with exceptions, prices, what is and is not offered, booking and cancellation terms, contact routes, and the date each fact was checked.
+- `agent-scheduled-task-spec` · pm-muse — Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts as nothing to report, the budget, the stop condition and the review date.
+- `agent-severance` · pm-2027 — Offboard an AI agent the way you'd offboard an employee — inventory what it knew and touched, export then purge its memory, revoke every credential and access grant, and write the handover for its successor (human or agent).
+- `agent-spec` · pm-ai — Specify an autonomous or tool-using AI agent before building it.
+- `agent-spending-mandate` · pm-agentnative — Write a spending mandate that lets an AI agent buy things for you within strict limits: what it may buy, from whom, up to how much per purchase and in total, until when, and what needs your yes.
+- `agent-store-listing` · pm-agent-product — Write the listing for an AI agent, connector or skill in an agent directory or app store: the one-line promise, what it does and does not do, every permission it asks for with the reason, what it costs, screenshots to take and the review notes.
+- `agent-subscription-audit` · pm-agent-apps — Audit the AI assistant and agent plans you pay for: list each with its price and what you used it for in the last month, find where two plans do the same job, and decide what to keep, downgrade or cancel.
+- `agent-switch-plan` · pm-agent-apps — Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the scheduled tasks it runs, the accounts it can reach and the payment methods it holds, what to recreate, what to drop, and the order to switch off.
+- `agent-to-agent-brief` · pm-agent-apps — Brief your AI agent for an exchange with another party's agent that is not a negotiation, such as booking, rescheduling or a support request: what it may share about you, what it must get in writing, how it checks who it is dealing with, and when it hands back to you.
+- `agent-traffic-metrics` · pm-agent-product — Write the measurement plan for AI agents that visit your product on behalf of customers: how to tell them from people and from crawlers, the funnel an agent goes through, the success and harm metrics, and what to log.
+- `agent-usage-budgeter` · pm-muse — Rank the recurring jobs you have given an AI agent by how much of your plan each one uses and what it gives back, then say what to cut, slow down or merge first.
+- `agent-wallet-setup` · pm-agent-apps — Set up the payment method an AI agent may use before it buys anything: which card or token to give it, a cap per purchase and per month, which merchants and categories it covers, when it expires, the alerts to switch on at the bank, and what to do if it is misused.
+
 **`the-*`** (32)
 
 - `the-2-minute-launch` · pm-focus — Break the paralysis on the thing you keep not starting with a 2-minute launch sequence — a countdown into motion before the resistance can win.
@@ -128,29 +169,6 @@ assuming the skill you want is missing.
 - `the-visa-interview` · pm-simulators — Simulate a consular visa interview — the 90-second assessment, the questions behind the questions, and a debrief on which answers helped and hurt.
 - `the-worry-decompiler` · pm-focus — Turn an anxious spiral into a concrete list — separate the specific worries from the vague dread, sort what you can act on from what you can't, and get one action.
 - `the-year-of-firsts` · pm-grief — Get through the first year after losing someone — the birthdays, holidays, and ordinary triggers that ambush you — with a gentle plan for the hard days instead of being blindsided.
-
-**`agent-*`** (20)
-
-- `agent-access-policy-writer` · pm-agent-product — Draft the policy a business publishes for AI agents that visit its site or API on behalf of customers: what agents may read, what they may do, the checkout and account rules, rate limits, how an agent should identify itself, and where to ask.
-- `agent-checkout-readiness` · pm-muse — Review whether an AI agent buying for a customer can complete a purchase in your shop and report it truthfully: total and fees readable before payment, stock and delivery in text, refund terms findable, no pre-ticked extras, and a confirmation it can quote.
-- `agent-design-review` · pm-ai — Review an LLM agent design and find where it will be unreliable, expensive, or unsafe.
-- `agent-era-pricing` · pm-agentnative — Redesign seat-based pricing for the agent era — when one human runs ten agents, per-seat models collapse.
-- `agent-hiring-panel` · pm-2027 — Hire an AI agent the way you'd hire an employee — a role spec with success criteria, a structured work-sample interview run on your real tasks, reference checks (what do actual users report), probation KPIs, and termination criteria written before day one.
-- `agent-inbox-rules` · pm-muse — Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a holding line, and what it must never agree to.
-- `agent-incident-postmortem` · pm-agentops — Run a blameless postmortem for an incident caused by an AI agent or LLM feature — hallucinated facts shipped to users, runaway tool use, prompt injection, cost blowouts, or wrong actions taken autonomously.
-- `agent-kill-switch-plan` · pm-duet — Prepare, before you need it, the runbook for stopping a proactive agent that is misbehaving: how to pause it in seconds, which connections to revoke in what order, how to check what it did, who to tell, and how to restart safely.
-- `agent-memory-audit` · pm-muse — Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never store, and write the exact requests that make the agent do it.
-- `agent-negotiation-brief` · pm-agentnative — Brief an AI agent that will negotiate for you with another party's agent or a person (a refund, a price, a meeting time, a contract term): your goal, your opening, your limits, your walk-away point, what it must never reveal, and when it must come back to you.
-- `agent-observability-spec` · pm-agentops — Specify the tracing, metrics, and alerting for an AI agent or LLM feature in production.
-- `agent-output-review` · pm-method — Review work that another AI agent produced, the way a careful supervisor would: check it against the task, verify its claims instead of trusting its summary, and decide whether to accept, send back or escalate.
-- `agent-project-file` · pm-agentnative — Set up the project file an AI agent keeps for work that runs over days or weeks: the goal, the definition of done, milestones, the current state, decisions made, open questions, and the exact point to resume from after an interruption.
-- `agent-readiness-audit` · pm-agentnative — Audit whether AI agents can actually use your product — docs, APIs, onboarding, errors, and discoverability, evaluated from a non-human user's perspective.
-- `agent-scheduled-task-spec` · pm-muse — Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts as nothing to report, the budget, the stop condition and the review date.
-- `agent-severance` · pm-2027 — Offboard an AI agent the way you'd offboard an employee — inventory what it knew and touched, export then purge its memory, revoke every credential and access grant, and write the handover for its successor (human or agent).
-- `agent-spec` · pm-ai — Specify an autonomous or tool-using AI agent before building it.
-- `agent-spending-mandate` · pm-agentnative — Write a spending mandate that lets an AI agent buy things for you within strict limits: what it may buy, from whom, up to how much per purchase and in total, until when, and what needs your yes.
-- `agent-traffic-metrics` · pm-agent-product — Write the measurement plan for AI agents that visit your product on behalf of customers: how to tell them from people and from crawlers, the funnel an agent goes through, the success and harm metrics, and what to log.
-- `agent-usage-budgeter` · pm-muse — Rank the recurring jobs you have given an AI agent by how much of your plan each one uses and what it gives back, then say what to cut, slow down or merge first.
 
 **`data-*`** (10)
 
@@ -464,6 +482,13 @@ assuming the skill you want is missing.
 - `layoff-communication` · pm-crisis — Plan and write the communications for a layoff or restructure with clarity and dignity.
 - `layoff-financial-triage` · pm-layoff — The first-72-hours money plan after a layoff — runway computed, deadlines caught, bleeding stopped, in priority order.
 - `layoff-first-72-hours` · pm-career — Steady the first 72 hours after being laid off — the practical, financial, and emotional moves in the right order, before panic-applying to everything.
+
+**`long-*`** (4)
+
+- `long-distance-relationship-plan` · pm-family — Build a plan to keep a long-distance relationship close and healthy — communication rhythms, visits, shared experiences, and a shared sense of the finish line.
+- `long-running-task-plan` · pm-method — Plan a task that an AI agent will work on for hours or across several sessions: the goal as a checkable end state, milestones, what to write down at each checkpoint, when to stop and ask, and what the agent may and may not do unattended.
+- `long-task-handoff` · pm-agent-apps — Hand a long task to an autonomous AI agent that will work for hours without you: the goal, what done looks like, the budget in time and money, checkpoints where it must stop and report, what it may not touch, and when to give up.
+- `long-term-care-options` · pm-caregiving — Understand the long-term care options for an older or ill loved one — from in-home care to assisted living to nursing care.
 
 **`model-*`** (4)
 
