@@ -192,7 +192,7 @@ Muse sends mail, fills forms, runs scheduled tasks and checks out. The [pm-muse]
   </tr>
 </table>
 
-More to see: the **[Showcase gallery](docs/SHOWCASE.md)** has the Playground, the tech tree, Galaxy 3D and Skill City.
+More to see: the **[Showcase gallery](docs/SHOWCASE.md)** has the Playground, the tech tree, Galaxy 3D and Skill City. Short **[skill clips](https://mohitagw15856.github.io/pm-claude-skills/clips.html)** show what ten skills produce, and **[skills by topic](https://mohitagw15856.github.io/pm-claude-skills/topic/)** groups them by the job you have.
 
 ## 🧭 How it works
 
@@ -344,7 +344,7 @@ No. Skills are text files on your machine, and the CLI and the local MCP server 
 
 ## 💛 Sponsor this project
 
-Put your product in front of the product managers, engineers, founders and operators who use this library. **Up to three main sponsors appear at the top of this page**, side by side at equal size: one place is taken and two are open. There are five other placements, each held by one sponsor at a time.
+Put your product in front of the product managers, engineers, founders and operators who use this library. **Up to three main sponsors appear at the top of this page**, side by side at equal size: one place is taken and two are open. Other placements include a text row under the logos, topic pages, the newsletter and a sponsored skill; the full list and prices are in [SPONSORS.md](SPONSORS.md).
 
 <!-- sponsor-reach:start (written by scripts/sponsor-report.mjs --update-docs) -->
 Figures as of 30 November 2026:
@@ -369,6 +369,9 @@ Top source of visitors in those 14 days: Google, 4,647 views.
 | Playground and site | Sponsor wall and playground footer |
 | Release newsletter | One labelled line in each release issue |
 | Skill of the week | "Supported by" line on the weekly featured-skill post |
+| Text row (four places) | One line under the main sponsor logos: your name, a link and up to 20 words |
+| Topic page | One labelled line on a topic page of the site |
+| Supported provider | For model API companies: a named, labelled entry in the provider client |
 | Sponsored skill | A labelled skill about your own product |
 
 **To book or ask for pricing:** email [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills). Terms, the monthly report you get back and the rules for sponsored skills are in **[SPONSORS.md](SPONSORS.md)**. A printable media kit is on the **[sponsor page](https://mohitagw15856.github.io/pm-claude-skills/sponsor.html)**. Individuals can sponsor through [GitHub Sponsors](https://github.com/sponsors/mohitagw15856).
@@ -379,6 +382,8 @@ Current sponsor: **[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=di
 
 - **Show and Tell:** share what a skill produced, including what it got wrong: [open a Show and Tell](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=show-and-tell.yml). The best entries become [showcases](docs/showcases/).
 - **Vote on what gets built next:** the [tech tree](https://mohitagw15856.github.io/pm-claude-skills/tech-tree/) ranks open [skill requests](https://github.com/mohitagw15856/pm-claude-skills/issues/new?labels=skill-request&title=Skill:%20) by 👍; the top three are in research.
+- **Use the badge:** if your tool or template works with this library, add the ["Works with PM Skills" badge](docs/BADGE.md).
+- **How it compares:** honest comparisons with [awesome lists](https://mohitagw15856.github.io/pm-claude-skills/compare/vs-awesome-lists.html), [custom GPTs](https://mohitagw15856.github.io/pm-claude-skills/compare/vs-custom-gpts.html), [Anthropic's official skills](https://mohitagw15856.github.io/pm-claude-skills/compare/vs-anthropic-skills.html) and [MCP servers](https://mohitagw15856.github.io/pm-claude-skills/compare/vs-mcp-servers.html), each saying where the alternative wins.
 - **Roadmap:** confirmed direction in [ROADMAP.md](ROADMAP.md), the live signals behind it in [docs/roadmap.md](docs/roadmap.md).
 - **Chat:** TODO, a Discord or GitHub Discussions link goes here once the maintainer enables one; until then, issues are the front door.
 

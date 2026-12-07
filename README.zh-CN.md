@@ -249,7 +249,7 @@ npx --registry=https://registry.npmmirror.com pm-claude-skills add --agent trae 
 | 每周技能 | 每周精选技能帖子中的“由…支持”一行 |
 | 赞助技能 | 一个明确标注为赞助、只讲你自家产品的技能 |
 
-**预订或询价：** 发邮件到 [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills)。期限、每月回报给你的数据报告，以及赞助技能的规则，见 **[SPONSORS.md](SPONSORS.md)**（英文）。个人可以通过 [GitHub Sponsors](https://github.com/sponsors/mohitagw15856) 赞助。
+**预订或询价：** 发邮件到 [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills)。期限、每月回报给你的数据报告，以及赞助技能的规则，见 **[SPONSORS.md](SPONSORS.md)**（英文）和[中文赞助说明](docs/zh/sponsor.md)。个人可以通过 [GitHub Sponsors](https://github.com/sponsors/mohitagw15856) 赞助。
 
 当前赞助方：**[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=readme_sponsor_section)**，自 2026 年 11 月 25 日起。
 

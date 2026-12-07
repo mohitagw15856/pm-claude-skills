@@ -100,6 +100,8 @@
       ['changes.html', '📝 What changed'],
       ['annotate.html', '✍️ Annotate a draft'],
       ['demos.html', '▶️ Demo videos'],
+      ['clips.html', '🎞 Skill clips'],
+      ['topic/index.html', '🧩 Skills by topic'],
       ['firm-live.html', '🏢 The live Firm'],
       ['compile.html', '🧑‍🏫 Expert-to-skill compiler'],
       ['use.html', '📱 Skill apps'],

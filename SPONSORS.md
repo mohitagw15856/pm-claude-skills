@@ -59,7 +59,28 @@ The top of the README holds up to three main sponsors. Every other placement goe
 | **Playground and site** | Logo and link on the sponsor wall of the community page and in the playground footer | A logo, a link |
 | **Release newsletter** | One labelled sponsor line in the newsletter sent with each release | Up to 30 words and a link |
 | **Skill of the week** | "Supported by" line on the weekly featured-skill post | Up to 20 words and a link |
+| **Text row** (four places) | One line under the main sponsor logos at the top of the English README: your name as a link, then up to 20 words. | A name, a link, up to 20 words |
+| **Topic page** | One labelled line at the top of a [topic page](https://mohitagw15856.github.io/pm-claude-skills/topic/) on the site, such as web research, code review or founders. You do not choose or write the skills on the page. | A name, a link, up to 20 words |
+| **Supported provider** | For companies that sell model access: a named entry in the provider client and a usage guide in [docs/PROVIDERS.md](docs/PROVIDERS.md), labelled as sponsored and never the default | API documentation and a test key |
 | **Sponsored skill or bundle** | A skill about your own product, in a bundle labelled as sponsored. See the rules below. | Product documentation and a reviewer on your side |
+
+### Prices
+
+<!-- sponsor-prices:start (written by scripts/build-sponsor-block.mjs from sponsors.json) -->
+| Placement | Term | Price |
+|---|---|---|
+| Main sponsor | one month | on request |
+| Text row | one month | on request |
+| Chinese README banner | one month | on request |
+| Playground and site | one month | on request |
+| Release newsletter | per issue | on request |
+| Skill of the week | per post | on request |
+| Topic page | one month | on request |
+| Supported provider | one month | on request |
+| Sponsored skill or bundle | one month | on request |
+<!-- sponsor-prices:end -->
+
+Prices are set in `sponsors.json` and this table is written from it, so the page, the media kit and any quote always agree.
 
 The same information as a printable media kit: **[sponsor page](https://mohitagw15856.github.io/pm-claude-skills/sponsor.html)**.
 
@@ -74,12 +95,15 @@ Placements can be combined. A natural pairing is a main sponsor place with a spo
 - **One sponsor per slot everywhere else.** The Chinese README banner, the site wall, the newsletter line, skill of the week and a sponsored skill each go to one sponsor at a time.
 - **Renewal.** The current sponsor has first refusal on the next term until ten days before the current one ends. After that the slot is open to the next sponsor.
 - **Changeover.** The logo goes up on the first day of the term and comes down on the last. Marks are removed promptly when a term ends.
+- **Click counts, if you want them.** Your link can go through a counting address on the project's own server, which records one number per month and nothing about the visitor, then sends the reader on to your page. It is off unless you ask for it. Counts include automated visits, so read them beside your own analytics.
 - **Links.** UTM parameters are welcome. GitHub strips scripts and tracking pixels, so none are accepted.
 - **A polite no** to crypto, gambling and anything that conflicts with the project's trust model, whatever the budget.
 
 ## What you get back each month
 
-Within five days of the end of each term you receive a short report: repository views and unique visitors, views of the page your placement sits on, top referrers and npm downloads for the term. Clicks are counted on your side under your UTM campaign, since GitHub does not report outbound clicks. The report is produced by [`scripts/sponsor-report.mjs`](scripts/sponsor-report.mjs), so every sponsor gets the same figures from the same sources.
+Within five days of the end of each term you receive a short report, as a PDF if you prefer: repository views and unique visitors, views of the page your placement sits on, top referrers and npm downloads for the term. Clicks are counted on your side under your UTM campaign, since GitHub does not report outbound clicks. The report is produced by [`scripts/sponsor-report.mjs`](scripts/sponsor-report.mjs), so every sponsor gets the same figures from the same sources.
+
+If your link goes through the click counter, the report adds the month's clicks. It also lists the skills people run most, from opt-in usage pings ([docs/TELEMETRY.md](docs/TELEMETRY.md)): skill names and counts only.
 
 ## Sponsored skills: the rules
 

@@ -128,3 +128,32 @@ export async function handleStats(env, jsonResponse) {
   const total = +((await env.TRY_KV.get('use:__total')) || 0);
   return jsonResponse({ total, note: 'Opt-in pings only (PM_SKILLS_TELEMETRY=1) — counts, never content.', skills: rows.slice(0, 50) });
 }
+
+// ── Sponsor click counter: one number per sponsor per month ──────────────────
+// GET /go/<id> redirects to the sponsor's own address and adds one to a monthly
+// counter. The only destinations are those in sponsor-links.js, written from
+// sponsors.json, so this cannot be used as an open redirect. Nothing about the
+// visitor is read or kept. The redirect never waits on, or fails with, the counter.
+export function handleGo(id, env, links, ctx, count = true) {
+  const to = Object.prototype.hasOwnProperty.call(links, id) ? links[id] : null;
+  if (!to) return new Response('Unknown sponsor link.', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
+  if (count && env.TRY_KV) {
+    const key = `go:${id}:${new Date().toISOString().slice(0, 7)}`;
+    const add = (async () => { try { await env.TRY_KV.put(key, String(+((await env.TRY_KV.get(key)) || 0) + 1)); } catch { /* counting must never break the link */ } })();
+    if (ctx && typeof ctx.waitUntil === 'function') ctx.waitUntil(add);
+  }
+  return new Response(null, { status: 302, headers: { location: to, 'cache-control': 'no-store', 'referrer-policy': 'no-referrer-when-downgrade' } });
+}
+
+// GET /stats/sponsors: the monthly counters, public. Counts include automated visits.
+export async function handleSponsorStats(env, jsonResponse) {
+  if (!env.TRY_KV) return jsonResponse({ months: {}, note: 'click counting not configured' });
+  const list = await env.TRY_KV.list({ prefix: 'go:', limit: 1000 });
+  const months = {};
+  for (const k of list.keys) {
+    const [, id, month] = k.name.split(':');
+    if (!id || !month) continue;
+    (months[month] ||= {})[id] = +((await env.TRY_KV.get(k.name)) || 0);
+  }
+  return jsonResponse({ months, note: 'Clicks through /go/<id>, one counter per sponsor per month. Includes automated visits; nothing about a visitor is stored.' });
+}
