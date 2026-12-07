@@ -1,12 +1,13 @@
 {
-  "week": 2969,
-  "skill": "executive-summary",
-  "title": "Executive Summary",
-  "summary": "Write an executive summary for any document, report, or proposal.",
-  "link": "https://mohitagw15856.github.io/pm-claude-skills/index.html?skill=executive-summary",
-  "generatedAt": "2026-11-30T20:22:29.212Z",
+  "week": 2970,
+  "skill": "feature-prioritisation",
+  "title": "Feature Prioritisation",
+  "summary": "Apply prioritisation frameworks (RICE, MoSCoW, Kano, ICE, Opportunity Scoring) to rank features and backlog items.",
+  "link": "https://mohitagw15856.github.io/pm-claude-skills/index.html?skill=feature-prioritisation",
+  "generatedAt": "2026-12-07T20:52:42.854Z",
   "posts": {
-    "x": "🛠️ Skill of the week: Executive Summary\n\nWrite an executive summary for any document, report, or proposal.\n\nRun it free in your browser (no install) 👇\nhttps://mohitagw15856.github.io/pm-claude-skills/index.html?skill=executive-summary\n\n#ClaudeAI #AItools #ProductManagement",
-    "linkedin": "🛠️ Skill of the week: Executive Summary\n\nWrite an executive summary for any document, report, or proposal.\n\nIt's one of 174 open-source AI skills that make Claude, ChatGPT, and Gemini produce real professional work. Try this one free in the browser — no install:\nhttps://mohitagw15856.github.io/pm-claude-skills/index.html?skill=executive-summary\n\n⭐ https://github.com/mohitagw15856/pm-claude-skills"
-  }
+    "x": "🛠️ Skill of the week: Feature Prioritisation\n\nApply prioritisation frameworks (RICE, MoSCoW, Kano, ICE, Opportunity Scoring) to rank features and backlog items.\n\nRun it free in your browser (no install) 👇\nhttps://mohitagw15856.github.io/pm-claude-skills/index.html?skill=feature-prioritisation\n\n#ClaudeAI #AItools #ProductManagement",
+    "linkedin": "🛠️ Skill of the week: Feature Prioritisation\n\nApply prioritisation frameworks (RICE, MoSCoW, Kano, ICE, Opportunity Scoring) to rank features and backlog items.\n\nIt's one of 1482 open-source AI skills that make Claude, ChatGPT, and Gemini produce real professional work. Try this one free in the browser — no install:\nhttps://mohitagw15856.github.io/pm-claude-skills/index.html?skill=feature-prioritisation\n\n⭐ https://github.com/mohitagw15856/pm-claude-skills"
+  },
+  "supportedBy": null
 }
