@@ -4,7 +4,7 @@
 
 <p align="center"><sub>Sponsored by</sub></p>
 <p align="center">
-  <a href="https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=readme_banner">
+  <a href="https://pm-skills-mcp.pm-claude-skills.workers.dev/go/focusee">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/focusee-dark.png">
       <img src="assets/sponsors/focusee-light.png" alt="FocuSee: Record Better Software Demos and Tutorials with Auto-Editing" width="830">
