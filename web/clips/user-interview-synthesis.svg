@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-labelledby="t d">
+<title id="t">User Interview Synthesis: what the skill produces</title>
+<desc id="d">A request, "Analyse interview notes.", loads the user-interview-synthesis skill, which produces: Research Synthesis; Theme 1; Low-Confidence Signals (1-2 participants on…; Recommended Next Steps. An illustration from the skill's own text, not a recorded model run.</desc>
+<style>text{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}.bg{fill:#ffffff}.pn{fill:#f6f8fa;stroke:#d0d7de}.t{fill:#1f2328;font-size:14px}.m{fill:#656d76;font-size:12px}.ok{fill:#1a7f37;font-size:14px;font-weight:700}.sk{fill:#8250df;font-size:13px;font-family:ui-monospace,Menlo,monospace}.h{fill:#1f2328;font-size:15px;font-weight:700}@media (prefers-color-scheme: dark){.bg{fill:#0d1117}.pn{fill:#161b22;stroke:#30363d}.t,.h{fill:#e6edf3}.m{fill:#8b949e}.ok{fill:#3fb950}.sk{fill:#d2a8ff}}@keyframes k0{0%,2.1%{opacity:0}5.9%,96%{opacity:1}100%{opacity:0}}@keyframes k1{0%,14.9%{opacity:0}18.6%,96%{opacity:1}100%{opacity:0}}@keyframes k2{0%,25.5%{opacity:0}29.3%,96%{opacity:1}100%{opacity:0}}@keyframes k3{0%,31.9%{opacity:0}35.6%,96%{opacity:1}100%{opacity:0}}@keyframes k4{0%,38.3%{opacity:0}42.0%,96%{opacity:1}100%{opacity:0}}@keyframes k5{0%,44.7%{opacity:0}48.4%,96%{opacity:1}100%{opacity:0}}.a0{animation:k0 9.4s linear infinite}.a1{animation:k1 9.4s linear infinite}.a2{animation:k2 9.4s linear infinite}.a3{animation:k3 9.4s linear infinite}.a4{animation:k4 9.4s linear infinite}.a5{animation:k5 9.4s linear infinite}@media (prefers-reduced-motion: reduce){[class^="a"]{animation:none;opacity:1}}</style>
+<rect class="bg" width="640" height="270" rx="14"/>
+<rect class="pn" x="16" y="16" width="608" height="238" rx="10"/>
+<g class="a0"><text x="36" y="50" class="m">You</text><text x="36" y="74" class="h">Analyse interview notes.</text></g>
+<g class="a1"><text x="36" y="112" class="m">Your assistant loads</text><text x="186" y="112" class="sk">user-interview-synthesis</text><text x="36" y="132" class="m">and returns</text></g>
+<g class="a2"><text x="44" y="158" class="ok">✓</text><text x="66" y="158" class="t">Research Synthesis</text></g>
+<g class="a3"><text x="44" y="188" class="ok">✓</text><text x="66" y="188" class="t">Theme 1</text></g>
+<g class="a4"><text x="44" y="218" class="ok">✓</text><text x="66" y="218" class="t">Low-Confidence Signals (1-2 participants on…</text></g>
+<g class="a5"><text x="44" y="248" class="ok">✓</text><text x="66" y="248" class="t">Recommended Next Steps</text></g>
+</svg>

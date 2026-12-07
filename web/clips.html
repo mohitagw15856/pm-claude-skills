@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Skill clips: what ten AI skills produce, at a glance | PM Skills</title>
+<meta name="description" content="Short animated clips showing a plain request, the skill it loads and the sections that come back, for a PRD, a lease, a postmortem, pricing and more. Drawn from each skill's own text." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/clips.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .dm-wrap { max-width: 720px; margin: 0 auto; padding: 22px 22px 70px; }
+  .dm-wrap h1 { font-size: 30px; margin-bottom: 6px; }
+  .lead { color: var(--muted); line-height: 1.6; }
+  .note { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 10px; padding: 10px 14px; background: var(--panel); margin: 14px 0; line-height: 1.6; }
+  .dm { margin: 26px 0; }
+  .dm h2 { font-size: 18px; margin: 0 0 8px; }
+  .dm img { display: block; width: 100%; height: auto; border-radius: 14px; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="dm-wrap">
+  <h1>Skill clips</h1>
+  <p class="lead">A plain request, the skill it loads, and the sections that come back. One clip for each of ten skills people start with.</p>
+  <div class="note"><b>What these are:</b> illustrations built from each skill's own text: the request is one of its trigger phrases and the ticks are the headings of its output section. They are not recordings of a model run. To see real output, run the skill in the playground, or watch the recorded <a href="demos.html">demo videos</a>.</div>
+  <section class="dm">
+    <h2>PRD Template</h2>
+    <img src="clips/prd-template.svg" width="640" height="300" loading="lazy" alt="A request, &quot;Write a PRD.&quot;, loads the prd-template skill, which produces: Overview; Context &amp; Background; User Stories &amp; Use Cases; Requirements; Design &amp; User Experience." />
+    <p><a href="index.html?skill=prd-template">▶ Run it in the playground</a> · <a href="skill/prd-template.html">Read the skill</a></p>
+  </section>
+  <section class="dm">
+    <h2>Lease Decoder</h2>
+    <img src="clips/lease-decoder.svg" width="640" height="300" loading="lazy" alt="A request, &quot;What am I signing?&quot;, loads the lease-decoder skill, which produces: The one-paragraph verdict; Clause-by-clause decode; 🚩 Red flags, ranked; Exit &amp; deposit math; Questions to ask before signing." />
+    <p><a href="index.html?skill=lease-decoder">▶ Run it in the playground</a> · <a href="skill/lease-decoder.html">Read the skill</a></p>
+  </section>
+  <section class="dm">
+    <h2>User Interview Synthesis</h2>
+    <img src="clips/user-interview-synthesis.svg" width="640" height="270" loading="lazy" alt="A request, &quot;Analyse interview notes.&quot;, loads the user-interview-synthesis skill, which produces: Research Synthesis; Theme 1; Low-Confidence Signals (1-2 participants on…; Recommended Next Steps." />
+    <p><a href="index.html?skill=user-interview-synthesis">▶ Run it in the playground</a> · <a href="skill/user-interview-synthesis.html">Read the skill</a></p>
+  </section>
+  <section class="dm">
+    <h2>Stakeholder Update</h2>
+    <img src="clips/stakeholder-update.svg" width="640" height="300" loading="lazy" alt="A request, &quot;Write a status update.&quot;, loads the stakeholder-update skill, which produces: BLUF (Bottom Line Up Front); Progress Summary; Metrics Dashboard; Risks &amp; Blockers; Upcoming Milestones." />
+    <p><a href="index.html?skill=stakeholder-update">▶ Run it in the playground</a> · <a href="skill/stakeholder-update.html">Read the skill</a></p>
+  </section>
+  <section class="dm">
+    <h2>Launch Readiness</h2>
+    <img src="clips/launch-readiness.svg" width="640" height="300" loading="lazy" alt="A request, &quot;Are we ready to launch?&quot;, loads the launch-readiness skill, which produces: Launch Date; Launch Tier; Overall Status; Blockers (must resolve before launch); Risks (monitor closely)." />
+    <p><a href="index.html?skill=launch-readiness">▶ Run it in the playground</a> · <a href="skill/launch-readiness.html">Read the skill</a></p>
+  </section>
+  <section class="dm">
+    <h2>Pricing Strategy</h2>
+    <img src="clips/pricing-strategy.svg" width="640" height="300" loading="lazy" alt="A request, &quot;Set pricing.&quot;, loads the pricing-strategy skill, which produces: Current State; Problem to Solve; Recommended Pricing Model; Value Metric; Proposed Tiers." />
+    <p><a href="index.html?skill=pricing-strategy">▶ Run it in the playground</a> · <a href="skill/pricing-strategy.html">Read the skill</a></p>
+  </section>
+  <section class="dm">
+    <h2>Competitor Teardown</h2>
+    <img src="clips/competitor-teardown.svg" width="640" height="300" loading="lazy" alt="A request, &quot;Do a competitor analysis of [Product] vs [Competitor A] a…&quot;, loads the competitor-teardown skill, which produces: Competitive Landscape Overview; Positioning Map; Feature Comparison Table; Messaging Analysis; SWOT Summary." />
+    <p><a href="index.html?skill=competitor-teardown">▶ Run it in the playground</a> · <a href="skill/competitor-teardown.html">Read the skill</a></p>
+  </section>
+  <section class="dm">
+    <h2>Code Review Checklist</h2>
+    <img src="clips/code-review-checklist.svg" width="640" height="300" loading="lazy" alt="A request, &quot;Review code.&quot;, loads the code-review-checklist skill, which produces: PR Overview; Correctness Checks; Change-Type-Specific Checks; Risk-Appropriate Checks; Testing Adequacy." />
+    <p><a href="index.html?skill=code-review-checklist">▶ Run it in the playground</a> · <a href="skill/code-review-checklist.html">Read the skill</a></p>
+  </section>
+  <section class="dm">
+    <h2>Agent Wallet Setup</h2>
+    <img src="clips/agent-wallet-setup.svg" width="640" height="300" loading="lazy" alt="A request, &quot;Set up a wallet for my agent&quot;, loads the agent-wallet-setup skill, which produces: Which payment method; Limits, set on the payment method; Alerts at the bank; What still needs a yes; If it is misused or lost." />
+    <p><a href="index.html?skill=agent-wallet-setup">▶ Run it in the playground</a> · <a href="skill/agent-wallet-setup.html">Read the skill</a></p>
+  </section>
+  <section class="dm">
+    <h2>Resume</h2>
+    <img src="clips/resume.svg" width="640" height="300" loading="lazy" alt="A request, &quot;Rewrite a resume or CV.&quot;, loads the resume skill, which produces: Summary; Experience; Skills; Education; Tailoring note." />
+    <p><a href="index.html?skill=resume">▶ Run it in the playground</a> · <a href="skill/resume.html">Read the skill</a></p>
+  </section>
+  <p class="lead">Embed a clip in your own page or README: <code>https://mohitagw15856.github.io/pm-claude-skills/clips/&lt;skill&gt;.svg</code>.</p>
+</main>
+<script src="nav.js" defer></script>
+</body>
+</html>

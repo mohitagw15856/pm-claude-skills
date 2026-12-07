@@ -1,5 +1,5 @@
 {
-  "_note": "Sponsor tiers + current sponsors — the single source for the README section, the Community page sponsor wall, and SPONSORS.md. Add a sponsor by appending to \"sponsors\" (name, url, logo, tier). Run: node scripts/build-community.mjs to refresh the wall. The sponsor row under the README title holds up to three main sponsors: the entries whose placement is \"readme-banner\", ordered by \"since\", written by scripts/build-sponsor-block.mjs; set \"until\" (YYYY-MM-DD) to be warned when the term has ended.",
+  "_note": "Sponsor tiers + current sponsors — the single source for the README section, the Community page sponsor wall, and SPONSORS.md. Add a sponsor by appending to \"sponsors\" (name, url, logo, tier). Run: node scripts/build-community.mjs to refresh the wall. The sponsor row under the README title holds up to three main sponsors: the entries whose placement is \"readme-banner\", ordered by \"since\", written by scripts/build-sponsor-block.mjs; set \"until\" (YYYY-MM-DD) to be warned when the term has ended. A sponsor with placement \"readme-text\" (name, url, text of up to 20 words, since) appears in the text row under the logos. Set \"track\": true on a sponsor to send its README link through the click counter at /go/<id> on the hosted Worker. Set \"price\" on a placement to publish it: the price tables in SPONSORS.md and web/sponsor.html are written from here.",
   "sponsorUrl": "https://github.com/sponsors/mohitagw15856",
   "coffeeUrl": "https://www.buymeacoffee.com/mohit15856",
   "tiers": [
@@ -70,6 +70,14 @@
       "slots": 3
     },
     {
+      "id": "readme-text",
+      "name": "Text row",
+      "where": "One line under the main sponsor logos in the English README",
+      "term": "one month",
+      "price": "on request",
+      "slots": 4
+    },
+    {
       "id": "readme-zh-banner",
       "name": "Chinese README banner",
       "where": "Top of README.zh-CN.md and the Gitee and GitCode mirrors",
@@ -95,6 +103,20 @@
       "name": "Skill of the week",
       "where": "Supported-by line on the weekly featured-skill post",
       "term": "per post",
+      "price": "on request"
+    },
+    {
+      "id": "topic-page",
+      "name": "Topic page",
+      "where": "One labelled sponsor line on a topic page of the site, such as web research or code review",
+      "term": "one month",
+      "price": "on request"
+    },
+    {
+      "id": "supported-provider",
+      "name": "Supported provider",
+      "where": "A named, labelled entry in the provider client and docs/PROVIDERS.md",
+      "term": "one month",
       "price": "on request"
     },
     {

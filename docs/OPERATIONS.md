@@ -74,6 +74,20 @@ Manual dispatches of benchmark workflows still run when you start them. The PM-8
 
 After that, publishing a GitHub release publishes to npm by itself and no two-factor code is needed at release time. Once one release has gone out this way, delete the `NPM_TOKEN` secret.
 
+## Cutting a release with its files attached
+
+A published release here cannot take new files, so the offline bundle has to be attached while the release is still a draft. `node scripts/release-create.mjs --notes <file>` shows the plan and changes nothing; add `--yes` and it pushes the tag, creates a draft, runs the Release assets workflow against it, checks a file was attached, and only then publishes. If the bundle fails, the release stays a draft and nothing is published. The script was written after v86.0.0 and has not yet been used for a real release.
+
+For the release notes, `node scripts/build-sponsor-block.mjs --release-line` prints the "supported by" line for the current sponsors.
+
+## Sponsors
+
+- **Add or change a sponsor:** edit `sponsors.json`, then run `node scripts/build-sponsor-block.mjs`. It writes the README row, the price tables and the Worker's redirect list.
+- **Count clicks for a sponsor:** set `"track": true` on its entry. Its README link then goes through `/go/<id>` on the hosted Worker. Counts are at `/stats/sponsors`.
+- **Monthly report:** `node scripts/sponsor-report.mjs --month 2026-12 --sponsor <name> --pdf report.pdf`.
+- **Record a tester report:** `node scripts/add-tested-report.mjs` (see its header), then `node scripts/build-agents-page.mjs`.
+- **Which skills are run:** `node scripts/usage-summary.mjs`.
+
 ## Deleting merged branches
 
 `node scripts/prune-merged-branches.mjs` lists branches whose pull request merged and whose tip has not moved since. It changes nothing unless run with `--apply`. Branches named in a workflow, branches with an open pull request, and `main`, `media` and `exports` are always kept.

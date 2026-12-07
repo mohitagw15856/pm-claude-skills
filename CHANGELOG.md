@@ -9,6 +9,17 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+### Added
+- **Sponsors:** a text row under the main sponsor logos (four places), a topic-page placement and a supported-provider placement; a price table in `SPONSORS.md` and the media kit, written from `sponsors.json`; an optional click counter (`/go/<id>` on the hosted Worker, one number per sponsor per month, nothing about the visitor); clicks, most-run skills and a PDF option in the monthly sponsor report; a "supported by" line for release notes and the weekly post; a Chinese sponsor guide (`docs/zh/sponsor.md`).
+- **`compatible` model provider:** any OpenAI-compatible service can be used by the commands that call a model, by setting three environment variables (`docs/PROVIDERS.md`).
+- **Pages:** ten animated skill clips (`clips.html`), six topic pages (`topic/`), eleven more profession pages (`for/`), and comparisons with custom GPTs, Anthropic's official skills and MCP servers.
+- **"Works with PM Skills" badge** (`docs/BADGE.md`).
+- **Scripts:** `release-create.mjs` attaches the offline bundle before a release is published; `add-tested-report.mjs` records a tester report; `usage-summary.mjs` lists the most-run skills from opt-in pings.
+
+### Fixed
+- The Release assets workflow no longer fails on a release that already has its bundle.
+- The weekly post counted the library's skills from a fixed, out-of-date number.
+
 ## [86.0.0] - Every agent app - 2026-12-07
 
 **1,470 skills across 179 bundles** (from 1,427 across 176 in v85.0.0).

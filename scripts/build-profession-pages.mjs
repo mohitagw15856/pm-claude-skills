@@ -41,6 +41,17 @@ const PROFESSIONS = [
   ['operations', 'Operations Teams', ['pm-operations', 'pm-compliance'], 'SOPs someone can actually follow, vendor management, compliance checklists, and process docs with owners.'],
   ['researchers', 'Researchers', ['pm-research'], 'Study designs, synthesis with provenance, literature structure, and findings that decision-makers read.'],
   ['job-seekers', 'Job Seekers', ['pm-jobsearch', 'pm-personal'], 'Resumes that survive the six-second scan, cover letters with a spine, interview prep, and offer comparison with real math.'],
+  ['nurses', 'Nurses', ['pm-nursing'], 'A structured shift handover, a care plan with measurable goals, an incident report that sticks to facts, and a plain-language update for a patient\'s family.'],
+  ['farmers', 'Farmers & Smallholders', ['pm-agriculture'], 'A season crop plan, a subsidy or grant application, farm records that survive an inspection, a buyer contract check, and a crop insurance claim.'],
+  ['retail-shop-floor', 'Shop-Floor Retail Teams', ['pm-retail-shopfloor'], 'Build the rota, plan and reconcile a stock take, write the shrink report, and hand a shift over so nothing is dropped.'],
+  ['sports-coaches', 'Sports Coaches', ['pm-sports-coaching'], 'Plan the season and each session, write to parents, and review the match without blaming players.'],
+  ['procurement-teams', 'Procurement Teams', ['pm-procurement'], 'Write the RFP, score tenders on a weighted matrix, score suppliers each quarter, track renewal notice dates, and write the renew, renegotiate or exit brief.'],
+  ['phd-students', 'PhD Students', ['pm-phd'], 'The supervisor update, the literature review, the thesis outline and chapter plan, the reviewer rebuttal letter, and viva preparation with a mock defence.'],
+  ['students', 'Students', ['pm-students'], 'Study guides with retrieval practice, literature reviews that argue, thesis outlines, coaching on your own statement, and exam plans that survive a bad week.'],
+  ['individual-investors', 'Individual Investors', ['pm-investor'], 'An equity research note, an earnings call summary, a portfolio review and an investing policy statement. General information, not financial advice.'],
+  ['seo-specialists', 'SEO Specialists', ['pm-seo'], 'A technical SEO audit, a keyword cluster map, an SEO content brief, schema markup, and answer engine optimisation.'],
+  ['video-podcast-creators', 'Video & Podcast Creators', ['pm-video'], 'YouTube and short-form scripts, clip sheets, thumbnails, captions, titles, show notes, sponsor reads and a release plan.'],
+  ['ai-agent-users', 'People Using AI Agents', ['pm-agent-apps', 'pm-muse'], 'Set up an agent you text, give it a wallet with limits at the bank, hand over a long task, and recover when it books or sends the wrong thing.'],
   ['everyone', 'Everyone Signing Things', ['pm-decoders', 'pm-lifeadmin'], 'Your lease, medical bill, job offer, and terms of service — decoded into plain English with the red flags ranked.'],
 ];
 

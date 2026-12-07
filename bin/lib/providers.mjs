@@ -3,6 +3,13 @@
 // the critic is a DIFFERENT vendor's model than the author.
 //
 // Keys come from the environment: ANTHROPIC_API_KEY, OPENAI_API_KEY, GEMINI_API_KEY, MODEL_API_KEY (Meta).
+//
+// "compatible" is any service that speaks the OpenAI Chat Completions format, which
+// most model gateways and inference hosts do. Set three variables and it joins the list:
+//   PM_SKILLS_COMPAT_BASE_URL   for example https://api.example.com/v1 (https only)
+//   PM_SKILLS_COMPAT_API_KEY    the key for that service
+//   PM_SKILLS_COMPAT_MODEL      the model name that service expects
+// See docs/PROVIDERS.md. Nothing is sent anywhere unless you set these yourself.
 
 import { modelFor, requestShape } from './models.mjs';
 
@@ -65,7 +72,31 @@ const PROVIDERS = {
       return (await res.json()).choices?.[0]?.message?.content || '';
     },
   },
+  compatible: {
+    env: 'PM_SKILLS_COMPAT_API_KEY',
+    get defaultModel() { return process.env.PM_SKILLS_COMPAT_MODEL || ''; },
+    async complete({ key, model, system, user, maxTokens }) {
+      const base = compatBase();
+      if (!model) throw new Error('PM_SKILLS_COMPAT_MODEL not set (the model name your service expects)');
+      const res = await fetch(`${base}/chat/completions`, {
+        method: 'POST',
+        headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+        body: JSON.stringify({ model, max_tokens: maxTokens, messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }),
+      });
+      if (!res.ok) throw new Error(`compatible ${res.status}: ${(await res.text()).slice(0, 200)}`);
+      return (await res.json()).choices?.[0]?.message?.content || '';
+    },
+  },
 };
+
+// The base address for the "compatible" provider: https only, no trailing slash.
+export function compatBase(value = process.env.PM_SKILLS_COMPAT_BASE_URL) {
+  const base = String(value || '').trim().replace(/\/+$/, '');
+  if (!base) throw new Error('PM_SKILLS_COMPAT_BASE_URL not set (for example https://api.example.com/v1)');
+  let u; try { u = new URL(base); } catch { throw new Error('PM_SKILLS_COMPAT_BASE_URL is not a valid address'); }
+  if (u.protocol !== 'https:') throw new Error('PM_SKILLS_COMPAT_BASE_URL must start with https://');
+  return base;
+}
 
 export function provider(id) {
   const p = PROVIDERS[id];
@@ -73,7 +104,7 @@ export function provider(id) {
   return p;
 }
 export function available() {
-  return Object.entries(PROVIDERS).filter(([, p]) => process.env[p.env]).map(([id]) => id);
+  return Object.entries(PROVIDERS).filter(([id, p]) => process.env[p.env] && (id !== 'compatible' || (process.env.PM_SKILLS_COMPAT_BASE_URL && process.env.PM_SKILLS_COMPAT_MODEL))).map(([id]) => id);
 }
 export async function complete(id, { model, system, user, maxTokens = 4096 }) {
   const p = provider(id);

@@ -8,7 +8,8 @@
 
 import { WIDGETS, UI_TOOLS, runUiTool } from './widgets.js';
 import { STYLE_RULES, pocketFrom, wrapCard } from '../../bin/lib/card.mjs';
-import { handleScan, handlePing, handleStats } from './scan.js';
+import { handleScan, handlePing, handleStats, handleGo, handleSponsorStats } from './scan.js';
+import { SPONSOR_LINKS } from './sponsor-links.js';
 
 import { jevConfigured, jevMethod, jevLastProvider, jevProviders, routeSkill, guardInput } from './jev.js';
 const SKILLS_URL = 'https://mohitagw15856.github.io/pm-claude-skills/skills.json';
@@ -660,7 +661,7 @@ async function handleSignal(request, url, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
     const url = new URL(request.url);
     // A2A: standard discovery card + minimal message/send endpoint (see handleA2A).
@@ -743,6 +744,9 @@ export default {
     }
     // Opt-in usage telemetry: counts only. POST /ping {skill}; GET /stats/skills.
     if (url.pathname === '/ping' && request.method === 'POST') return handlePing(request, env, jsonResponse);
+    // Sponsor click counter: GET /go/<id> redirects and counts; GET /stats/sponsors reports.
+    if (url.pathname.startsWith('/go/') && (request.method === 'GET' || request.method === 'HEAD')) return handleGo(url.pathname.slice(4), env, SPONSOR_LINKS, ctx, request.method === 'GET');
+    if (url.pathname === '/stats/sponsors' && (request.method === 'GET' || request.method === 'HEAD')) return handleSponsorStats(env, jsonResponse);
     if (url.pathname === '/stats/skills' && (request.method === 'GET' || request.method === 'HEAD')) return handleStats(env, jsonResponse);
     if (url.pathname === '/badge' && (request.method === 'GET' || request.method === 'HEAD')) {
       const key = new Request(url.toString());
