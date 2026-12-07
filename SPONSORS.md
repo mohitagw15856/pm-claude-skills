@@ -16,7 +16,7 @@ This library is free and MIT-licensed. Sponsorship pays for the work that keeps 
   </a>
 </p>
 
-**FocuSee** holds the README banner. It went live on 25 November 2026.
+**FocuSee** is a main sponsor at the top of the README. It went live on 25 November 2026. One of the three main sponsor places is taken; two are open.
 
 ## Who you reach
 
@@ -50,11 +50,11 @@ Most visitors arrive from search. Stars and weekly npm downloads refresh daily i
 
 ## Placements for companies
 
-Each placement is sold by the month, to one sponsor at a time. Pricing is on request: email [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills) with the placement and the months you want.
+The top of the README holds up to three main sponsors. Every other placement goes to one sponsor at a time. All are sold by the month. Pricing is on request: email [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills) with the placement and the months you want.
 
 | Placement | Where it appears | What you supply |
 |---|---|---|
-| **README banner** | Top of the English README, directly under the title, labelled "Sponsored by". Light and dark versions. | Two PNG banners at 1200 by 300, alt text, a link |
+| **Main sponsor** (three places) | Top of the English README, directly under the title, labelled "Sponsored by". Up to three logos sit side by side at equal size, in the order the sponsors joined. Light and dark versions. | Two PNG banners at 1200 by 300 that still read clearly at 260 pixels wide, alt text, a link |
 | **Chinese README banner** | Top of `README.zh-CN.md`. The Gitee and GitCode mirrors show the Chinese README as their front page. | The same, with Chinese alt text |
 | **Playground and site** | Logo and link on the sponsor wall of the community page and in the playground footer | A logo, a link |
 | **Release newsletter** | One labelled sponsor line in the newsletter sent with each release | Up to 30 words and a link |
@@ -63,14 +63,17 @@ Each placement is sold by the month, to one sponsor at a time. Pricing is on req
 
 The same information as a printable media kit: **[sponsor page](https://mohitagw15856.github.io/pm-claude-skills/sponsor.html)**.
 
-Placements can be combined. A natural pairing is a banner with a sponsored skill: for example a screen recording tool beside [`demo-video-kit`](skills/demo-video-kit/SKILL.md), or a design tool beside [`stitch-design-handoff`](skills/stitch-design-handoff/SKILL.md).
+Placements can be combined. A natural pairing is a main sponsor place with a sponsored skill: for example a screen recording tool beside [`demo-video-kit`](skills/demo-video-kit/SKILL.md), or a design tool beside [`stitch-design-handoff`](skills/stitch-design-handoff/SKILL.md).
 
 ## Terms
 
 - **Fixed term.** A slot runs for a term agreed up front, normally one month from the day it goes live, and carries its month in the repository history, for example "Add FocuSee sponsor banner (Nov 2026)".
-- **One sponsor per slot.** No rotation inside a term and no second banner beside yours.
+- **Three main sponsors at most.** The top of the README never carries more than three logos. They are shown at equal size, with no rotation inside a term. A line under the logos says how many places are open.
+- **How the row is drawn.** One main sponsor is shown as a full-width banner. With two or three, the logos share the row: about 400 pixels wide each for two, about 260 each for three.
+- **Sponsors who joined under the earlier terms.** A term agreed when the top of the README was sold to a single sponsor keeps that position to itself until the term ends, unless the sponsor agrees to share it sooner.
+- **One sponsor per slot everywhere else.** The Chinese README banner, the site wall, the newsletter line, skill of the week and a sponsored skill each go to one sponsor at a time.
 - **Renewal.** The current sponsor has first refusal on the next term until ten days before the current one ends. After that the slot is open to the next sponsor.
-- **Changeover.** The banner goes up on the first day of the term and comes down on the last. Marks are removed promptly when a term ends.
+- **Changeover.** The logo goes up on the first day of the term and comes down on the last. Marks are removed promptly when a term ends.
 - **Links.** UTM parameters are welcome. GitHub strips scripts and tracking pixels, so none are accepted.
 - **A polite no** to crypto, gambling and anything that conflicts with the project's trust model, whatever the budget.
 
