@@ -11,7 +11,7 @@
     </picture>
   </a>
 </p>
-<p align="center"><sub><a href="#-sponsor-this-project">Sponsor this project</a>: who you reach, what you can book and the terms</sub></p>
+<p align="center"><sub>Main sponsors: 1 of 3 places taken, 2 open · <a href="#-sponsor-this-project">Sponsor this project</a>: who you reach, what you can book and the terms</sub></p>
 
 > **Your landlord kept your deposit. You got laid off on a Tuesday. Your boss wants the PRD by Friday.**
 > Generic AI is a very confident intern. **PM Skills** is the senior colleague's notes: 1470 of them, one markdown file each. *(PM stands for Professional. Yes, we get asked.)*
@@ -344,7 +344,7 @@ No. Skills are text files on your machine, and the CLI and the local MCP server 
 
 ## 💛 Sponsor this project
 
-Put your product in front of the product managers, engineers, founders and operators who use this library. The banner at the top of this page is one of six placements; each is exclusive to one sponsor for its term.
+Put your product in front of the product managers, engineers, founders and operators who use this library. **Up to three main sponsors appear at the top of this page**, side by side at equal size: one place is taken and two are open. There are five other placements, each held by one sponsor at a time.
 
 <!-- sponsor-reach:start (written by scripts/sponsor-report.mjs --update-docs) -->
 Figures as of 30 November 2026:
@@ -364,7 +364,7 @@ Top source of visitors in those 14 days: Google, 4,647 views.
 
 | You can book | Where it appears |
 |---|---|
-| README banner | Top of this page, under the title, light and dark |
+| Main sponsor (three places, two open) | Top of this page, under the title, light and dark; up to three logos side by side |
 | Chinese README banner | Top of [README.zh-CN.md](README.zh-CN.md), the front page of the Gitee and GitCode mirrors |
 | Playground and site | Sponsor wall and playground footer |
 | Release newsletter | One labelled line in each release issue |

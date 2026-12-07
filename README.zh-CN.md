@@ -222,7 +222,7 @@ npx --registry=https://registry.npmmirror.com pm-claude-skills add --agent trae 
 
 ## 💛 赞助本项目
 
-把你的产品放到使用这个技能库的产品经理、工程师、创业者和运营人员面前。共有六个赞助位，每个赞助位在约定期限内只给一家赞助方。
+把你的产品放到使用这个技能库的产品经理、工程师、创业者和运营人员面前。**英文 README 顶部最多并排展示三家主赞助方**，大小相同，目前已有一家，还有两个名额。另有五种赞助位，每种在约定期限内只给一家赞助方。
 
 <!-- sponsor-reach:start (written by scripts/sponsor-report.mjs --update-docs) -->
 数据截至 2026年11月30日：
@@ -242,7 +242,7 @@ npx --registry=https://registry.npmmirror.com pm-claude-skills add --agent trae 
 
 | 可预订的位置 | 展示在哪里 |
 |---|---|
-| README 横幅 | [英文 README](README.md) 顶部，标题下方，含浅色和深色两版 |
+| 主赞助位（共三个，余两个） | [英文 README](README.md) 顶部，标题下方，最多三个标志并排，含浅色和深色两版 |
 | 中文 README 横幅 | 本页顶部，同时也是 Gitee 和 GitCode 镜像的首页 |
 | Playground 与网站 | 赞助墙和 Playground 页脚 |
 | 版本通讯 | 每期版本通讯中一行带标注的赞助信息 |
