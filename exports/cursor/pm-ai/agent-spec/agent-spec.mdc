@@ -11,6 +11,7 @@ model. This skill specifies an agent so its *authority is explicit*: what it can
 yes, and what happens when it's wrong. Scope and guardrails first; cleverness second.
 
 > **Not quite this?** Use `agent-observability-spec` when the agent is in production and needs tracing and alerting.
+> **Not quite this?** Use `agent-scheduled-task-spec` when you only need one recurring task for an agent you already use, not a spec for building an agent.
 
 ## Required Inputs
 
@@ -77,5 +78,5 @@ Tool-using / agentic design practice — bounded control loops, least-privilege 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/agent-spec.html
 
-<!-- pm-claude-skills v84.2.0 | skill: agent-spec | source: skills/agent-spec/SKILL.md | sha256: c8c60907024b005a4992bbb13c6c2a6e1a3e7b5b23d3477a88dce2bcfa6f7fd8 | licence: MIT
+<!-- pm-claude-skills v85.0.0 | skill: agent-spec | source: skills/agent-spec/SKILL.md | sha256: d32c1a32e82f43fa077795a27bc292d9ada420cdd081a69e2324ff2688f34ff8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

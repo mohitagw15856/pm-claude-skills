@@ -105,6 +105,7 @@
       ['use.html', '📱 Skill apps'],
       ['how.html', '❓ How do I…?'],
       ['duet.html', '⚡ Proactive agents (Duet)'],
+      ['muse.html', '🛒 Agents that act and buy (Muse)'],
       ['forms.html', '📋 Forms explained'],
       ['reckoning.html', '⚖️ Reckoning'],
       ['ledger.html', '📓 Outcome Ledger'],

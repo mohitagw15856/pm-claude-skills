@@ -89,5 +89,5 @@ Use only the data supplied. Do not quote a general "ideal success rate" as fact:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/lesson-difficulty-calibration.html
 
-<!-- pm-claude-skills v84.2.0 | skill: lesson-difficulty-calibration | source: skills/lesson-difficulty-calibration/SKILL.md | sha256: 5e7d74f24d5227bb492e5a5920bb9b72d8e91bfaefb954ae9e99c9e8ca2323c5 | licence: MIT
+<!-- pm-claude-skills v85.0.0 | skill: lesson-difficulty-calibration | source: skills/lesson-difficulty-calibration/SKILL.md | sha256: 5e7d74f24d5227bb492e5a5920bb9b72d8e91bfaefb954ae9e99c9e8ca2323c5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

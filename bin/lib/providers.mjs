@@ -2,7 +2,7 @@
 // Used by the Council for cross-provider adversarial review — the point is that
 // the critic is a DIFFERENT vendor's model than the author.
 //
-// Keys come from the environment: ANTHROPIC_API_KEY, OPENAI_API_KEY, GEMINI_API_KEY.
+// Keys come from the environment: ANTHROPIC_API_KEY, OPENAI_API_KEY, GEMINI_API_KEY, MODEL_API_KEY (Meta).
 
 import { modelFor, requestShape } from './models.mjs';
 
@@ -46,6 +46,23 @@ const PROVIDERS = {
       if (!res.ok) throw new Error(`gemini ${res.status}: ${(await res.text()).slice(0, 200)}`);
       const j = await res.json();
       return (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
+    },
+  },
+  // Meta Model API (Muse Spark and kin). OpenAI-compatible Chat Completions at
+  // https://api.meta.ai/v1; the key is MODEL_API_KEY (dev.meta.ai/docs/sdks, read
+  // 2026-12-07). Pay-as-you-go with no free tier on the pricing page, so this
+  // provider is only used when the user sets the key and names it. Not run here.
+  meta: {
+    env: 'MODEL_API_KEY',
+    defaultModel: 'muse-spark-1.3',
+    async complete({ key, model, system, user, maxTokens }) {
+      const res = await fetch('https://api.meta.ai/v1/chat/completions', {
+        method: 'POST',
+        headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+        body: JSON.stringify({ model, max_tokens: maxTokens, messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }),
+      });
+      if (!res.ok) throw new Error(`meta ${res.status}: ${(await res.text()).slice(0, 200)}`);
+      return (await res.json()).choices?.[0]?.message?.content || '';
     },
   },
 };

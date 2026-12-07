@@ -2,6 +2,11 @@
   "_comment": "Skill pairs that score as near-duplicates but are deliberately separate. Every entry is a reviewed decision — see docs/DEPRECATION.md, 'When not to deprecate'. Regenerate the report with `node scripts/skill-dupes.mjs`.",
   "pairs": [
     {
+      "a": "agent-scheduled-task-spec",
+      "b": "agent-spec",
+      "reason": "Name overlap only: agent-spec specifies a whole agent for builders, while this one writes a single recurring task for a consumer agent's built-in scheduler, with a silence rule and an end date."
+    },
+    {
       "a": "open-house-plan",
       "b": "the-open-house",
       "reason": "Opposite sides of the same event: planning an open house as the seller's agent vs simulating one as the buyer being read by that agent."

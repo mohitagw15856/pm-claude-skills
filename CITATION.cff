@@ -8,8 +8,8 @@ authors:
 repository-code: "https://github.com/mohitagw15856/pm-claude-skills"
 url: "https://mohitagw15856.github.io/pm-claude-skills/"
 license: MIT
-version: 84.2.0
-date-released: 2026-11-29
+version: 85.0.0
+date-released: 2026-12-07
 keywords:
   - agent-skills
   - ai-agents

@@ -2280,6 +2280,38 @@
     {
       "skill": "ai-assistance-statement",
       "input": "Write an AI assistance statement for a job application. The work is an open-source library I maintain. An AI assistant wrote most of the code and the first drafts of most documents, working under my direction over about ten months. I decided what to build, rejected a lot of what it proposed, reviewed every pull request before merging, ran the releases, signed the first sponsor and handled contributors. I had it measure the skills against the bare model and published the results even though they did not favour us. The automated checks run on every change; I did not personally read every generated file. The employer has no stated policy on AI use. Proof I have: the commit history showing AI co-authorship, the public issue and pull request threads, and the published measurement page."
+    },
+    {
+      "skill": "purchase-approval-check",
+      "input": "My agent has a basket ready on a furniture site and wants a yes. Standing desk frame, black, 140 cm, listed at 289.00 GBP. At checkout it shows delivery 24.95 and a pre-ticked \"5-year protection plan\" at 39.00, total 352.95. Payment method on file is my Visa ending 4417. The page says \"Sale ends in 09:41\" and \"30-day returns, customer pays return shipping\". My spending mandate says 300 GBP per purchase, 500 per month, furniture allowed, no add-on warranties. I asked for a desk frame under 300."
+    },
+    {
+      "skill": "action-receipt",
+      "input": "Write the receipt. My agent booked a table for four at Brasa on Friday 11 December at 19:30 through the restaurant booking site, under my name and my personal email. Confirmation code BR-88213. The site took a card hold of 10 GBP per person on my Mastercard ending 0092, released if cancelled before 15:00 on the day. It also added the booking to my calendar and emailed the three guests an invite. I had said \"book somewhere for Friday, four of us\" on Tuesday and did not approve this specific restaurant."
+    },
+    {
+      "skill": "prepare-for-muse",
+      "input": "I run a two-person design studio and have just installed Muse. I want it to chase late invoices, keep my calendar tidy, reorder printer supplies and answer simple enquiries. Accounts I could connect: work Gmail, Google Calendar, Shopify (we sell prints), the business debit card, Instagram for the studio, and WhatsApp where my partner and I share a group chat with clients. My Instagram and Facebook are already linked to the same Meta account. No spending limit decided yet."
+    },
+    {
+      "skill": "agent-scheduled-task-spec",
+      "input": "I want my agent to watch the price of a specific flight, London to Lisbon on 14 March returning 18 March, and tell me when it drops below 120 GBP return. Right now it messages me every morning with the price even when nothing changed, and I had three of these tasks still running from trips I already took. I would book within a day of a real drop. I am on a paid plan with limited usage."
+    },
+    {
+      "skill": "agent-memory-audit",
+      "input": "Audit this. I asked my agent what it remembers and it returned: \"User is a product manager at a logistics company. Prefers short replies. Manager is Dana; Dana is going through a divorce and is often unavailable on Thursdays. User's sister Priya has a gambling debt of about 8,000. User has an anxiety diagnosis and takes medication. Purchases under 50 are fine without a check. User's son attends Oakfield Primary, pick-up at 3:15. User is interviewing at two competitors.\" I never told it most of this directly; it read my email."
+    },
+    {
+      "skill": "spoken-brief",
+      "input": "Make the 30-second spoken version for my walk to work. Source: \"Weekly product update. Sign-ups 41,250 (up 3.7% week on week). Activation 38.2% (down 1.1 points), driven by the new onboarding step 3 where 22% drop off. Paid conversions 612 (flat). Incident on Tuesday: checkout unavailable for 47 minutes, 3 regions (EU-West, US-East, APAC-South), root cause a config push; postmortem due Thursday. Decision needed: roll back onboarding step 3 or ship the fix planned for 16 December. See table 2 for regional detail.\""
+    },
+    {
+      "skill": "muse-connector-brief",
+      "input": "We are a UK parcel delivery company with a customer app. Our API today can: track a parcel, list a customer's parcels, change the delivery date, redirect to a pickup point, leave safe-place instructions, cancel a collection, request a refund for a late delivery, update the saved address, and delete the account. Customers log in with email and a one-time code. Leadership wants us \"inside Muse\" by spring. Write the connector brief."
+    },
+    {
+      "skill": "agent-checkout-readiness",
+      "input": "Review our shop for buying agents. We sell refurbished laptops. Product pages show the price as an image banner with \"from 399\"; the exact price depends on RAM and storage chosen from colour swatches without text labels. Stock is a green or red dot. Delivery cost appears after the card details are entered. A 2-year warranty at 49 is pre-ticked. Guest checkout exists but sits behind a CAPTCHA. Returns policy is a PDF linked in the footer. The confirmation page shows an order number and \"thanks\"."
     }
   ]
 }

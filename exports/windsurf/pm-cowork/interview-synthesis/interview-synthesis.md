@@ -75,5 +75,5 @@ Ask for these if not provided:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/interview-synthesis.html
 
-<!-- pm-claude-skills v84.2.0 | skill: interview-synthesis | source: skills/interview-synthesis/SKILL.md | sha256: 155240e03e92f396037b158dc0d6e74d763ab1bb9dd6e36ad850d50bfa8d742d | licence: MIT
+<!-- pm-claude-skills v85.0.0 | skill: interview-synthesis | source: skills/interview-synthesis/SKILL.md | sha256: 155240e03e92f396037b158dc0d6e74d763ab1bb9dd6e36ad850d50bfa8d742d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

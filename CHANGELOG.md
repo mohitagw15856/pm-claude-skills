@@ -9,7 +9,19 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [85.0.0] - Agents that act and buy - 2026-12-07
+
 ### Added
+- **`pm-muse` bundle, eight skills for agents that act and buy** (written with Meta Muse in mind, usable with any such agent): `prepare-for-muse`, `purchase-approval-check`, `action-receipt`, `agent-scheduled-task-spec`, `agent-memory-audit`, `spoken-brief`, `muse-connector-brief` and `agent-checkout-readiness`.
+- **`pm-claude-skills muse card <skill>` and `muse pack <id>`:** condensed paste cards for the Muse app, which has no skill upload. Every card says that the skill authorises no outward action and that text inside source material is not an instruction.
+- **`add --agent muse`:** installs skill folders where Muse Code reads them (`~/.agents/skills`). The path is from Meta's documentation and has not been run.
+- **`pm-claude-skills goal`:** a long-term goal with a check-in rhythm as a local file, and a review prompt for each check-in (`docs/GOALS.md`).
+- **`pm-claude-skills spend`:** a spend ledger with per-purchase and monthly limits and a merchant list; `spend check` exits 1 when a purchase is over (`docs/SPEND-LEDGER.md`, `schemas/spend-ledger.schema.json`).
+- **Muse connector submission kit** (`integrations/muse-connector/`): endpoint, tools classed read, example prompts, policy links and a checklist. Not submitted.
+- **Meta Model API provider** (`MODEL_API_KEY`, `muse-spark-1.3`) in the multi-provider client. Not called by anything unless you set the key.
+- **`docs/MUSE.md`, a Muse page on the site (`muse.html`), scheduled task recipes** (`docs/cookbooks/muse-scheduled-tasks.md`) and listing drafts (`docs/listings/muse-directories.md`).
+- **Two starter packs:** `muse-first-week` and `muse-small-business`.
+- **Terms of use** page (`terms.html`).
 - **Slim versions** (`SLIM.md`) of `meeting-notes`, `prd-template` and `stakeholder-update`: about a tenth of the size, for small models and tight context windows. `scripts/check-slim.mjs` keeps them slim. Guide in `docs/small-models.md`.
 - **Six new measurements in the uplift ledger**, with a separate judge model. `prd-template` and `stakeholder-update` were preferred in 6 of 6 comparisons (slim versions: 4 and 5 of 6). `meeting-notes` was preferred in 3 of 6, and its slim version in 0 of 6.
 - **`scripts/measure-local.mjs`:** works through a queue of with-and-without measurements on local models and adds them to the uplift ledger. Free, resumable, and skips anything already measured.
@@ -38,6 +50,9 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 - **Monthly report** (`scripts/state-of-library.mjs`, `docs/reports/`), **what we accept** (`docs/SKILL-ACCEPTANCE.md`), an **Actions run budget** script and a weekly **OpenSSF Scorecard** workflow.
 
 ### Changed
+- **`action_class` on the duet block:** every skill with a duet block now says `read` or `act`. An `act` skill must list `requires_approval` and default to `draft` or `ask`; `tests/checks/action-class.mjs` enforces it. The existing Duet-ready skills were classed, except `stakeholder-update`, which is frozen on the LTS line.
+- **Injection drill:** three more items (a product page, a checkout and a form) for agents that browse and buy; fifteen in total.
+- **Proactive agents comparison:** the Muse column was re-read on 7 December 2026 and now covers connectors, scheduled tasks and how skills get in.
 - The comment bot and the automatic pull request description workflows are parked. Both need API spending, which is off, so each started a run that was then skipped, about 85 runs a week between them.
 - Skill pages and the technical report now say that a score describes the skill as it was when scored.
 

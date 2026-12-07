@@ -93,5 +93,5 @@ If the funnel has no numbers, the first deliverable is the tracking plan, not an
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/onboarding-experiment-plan.html
 
-<!-- pm-claude-skills v84.2.0 | skill: onboarding-experiment-plan | source: skills/onboarding-experiment-plan/SKILL.md | sha256: 4492527055ef2acfde038bbc18dbafe7421c84c8b129d728259a5c40216f7949 | licence: MIT
+<!-- pm-claude-skills v85.0.0 | skill: onboarding-experiment-plan | source: skills/onboarding-experiment-plan/SKILL.md | sha256: 4492527055ef2acfde038bbc18dbafe7421c84c8b129d728259a5c40216f7949 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

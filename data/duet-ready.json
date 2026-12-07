@@ -21,6 +21,12 @@
     "followup-sweep": { "tier": "designed-for-duet", "since": "2026-10-23" },
     "delta-briefing": { "tier": "designed-for-duet", "since": "2026-10-23" },
     "competitive-intelligence-monitor": { "tier": "designed-for-duet", "since": "2026-10-23" },
-    "late-invoice-chaser": { "tier": "designed-for-duet", "since": "2026-10-23" }
+    "late-invoice-chaser": { "tier": "designed-for-duet", "since": "2026-10-23" },
+    "purchase-approval-check": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "action-receipt": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "prepare-for-muse": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "agent-scheduled-task-spec": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "agent-memory-audit": { "tier": "designed-for-duet", "since": "2026-12-07" },
+    "spoken-brief": { "tier": "designed-for-duet", "since": "2026-12-07" }
   }
 }

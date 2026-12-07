@@ -109,5 +109,5 @@ If return rates by time away are not known, say so and make that the first measu
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/learner-reengagement-plan.html
 
-<!-- pm-claude-skills v84.2.0 | skill: learner-reengagement-plan | source: skills/learner-reengagement-plan/SKILL.md | sha256: 396352c1ad5538f2d4278abbe029f1eab51edacb80b76eb03661fc8565cb7e1e | licence: MIT
+<!-- pm-claude-skills v85.0.0 | skill: learner-reengagement-plan | source: skills/learner-reengagement-plan/SKILL.md | sha256: 396352c1ad5538f2d4278abbe029f1eab51edacb80b76eb03661fc8565cb7e1e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

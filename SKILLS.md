@@ -1,4 +1,4 @@
-# 🗂️ All 1419 Skills — full catalog
+# 🗂️ All 1427 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -730,7 +730,7 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (950 skills)
+## 🌍 Industries & Public Sector (958 skills)
 
 ### `other` — 22 skills · 12 eval-scored
 
@@ -1845,6 +1845,19 @@
 | **Verification Before Completion** (`verification-before-completion`) | Verify work actually meets its brief BEFORE declaring it done — a structured self-review pass that catches the gaps, unmet requirements, and… | ✅ 4.8/5 |
 | **Writing Plans** (`writing-plans`) | Write an executable work plan BEFORE starting a complex task — decomposed steps with verification points, risks pre-named, and explicit stop… | ✅ 5/5 |
 
+### `pm-muse` — 8 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Action Receipt** (`action-receipt`) | Write the receipt an agent owes you after it acts: what was done, where, as whom, what it cost, what it changed, and exactly how to undo it. | — |
+| **Agent Checkout Readiness** (`agent-checkout-readiness`) | Review whether an AI agent buying for a customer can complete a purchase in your shop and report it truthfully: total and fees readable before… | — |
+| **Agent Memory Audit** (`agent-memory-audit`) | Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never… | — |
+| **Agent Scheduled Task Spec** (`agent-scheduled-task-spec`) | Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts… | — |
+| **Muse Connector Brief** (`muse-connector-brief`) | Plan your product's connector for a consumer agent platform, written for Meta Muse connectors: the three jobs users will ask for, every tool… | — |
+| **Prepare For Muse** (`prepare-for-muse`) | A readiness audit before you hand accounts to an agent that acts and buys, written for Meta Muse: which connectors get read only and which may… | — |
+| **Purchase Approval Check** (`purchase-approval-check`) | The gate before an agent pays for anything on your behalf: one card showing merchant, item, total with every fee, payment method, whether it… | — |
+| **Spoken Brief** (`spoken-brief`) | Rewrite a written brief, report or update so it works when heard and not read: a 30-second spoken version for a voice assistant or wearable, and… | — |
+
 ### `pm-musician` — 3 skills · 3 eval-scored
 
 | Skill | What it does | Eval |
@@ -2324,4 +2337,4 @@
 
 ---
 
-_1419 skills across 175 bundles · 399 eval-scored (28%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1427 skills across 176 bundles · 399 eval-scored (28%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

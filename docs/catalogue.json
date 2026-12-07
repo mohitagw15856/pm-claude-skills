@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 175,
-  "skills": 1397,
+  "bundles": 176,
+  "skills": 1405,
   "items": [
     {
       "bundle": "pm-2027",
@@ -5486,6 +5486,55 @@
         {
           "name": "windfall-plan",
           "description": "Make a smart plan for a lump sum — a bonus, inheritance, tax refund, settlement, or sale — so it builds your future instead of evaporating into lifestyle."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-muse",
+      "description": "Skills for personal agents that act and buy on your behalf, written with Meta Muse in mind and usable with any agent of that kind: a readiness audit, a purchase approval gate, an action receipt, a scheduled task spec, a memory audit, a spoken brief, a connector submission brief and a checkout readiness review for the selling side.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-muse@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-muse"
+      },
+      "skills": [
+        {
+          "name": "action-receipt",
+          "description": "Write the receipt an agent owes you after it acts: what was done, where, as whom, what it cost, what it changed, and exactly how to undo it.",
+          "duet_ready": "designed-for-duet"
+        },
+        {
+          "name": "agent-checkout-readiness",
+          "description": "Review whether an AI agent buying for a customer can complete a purchase in your shop and report it truthfully: total and fees readable before payment, stock and delivery in text, refund terms findable, no pre-ticked extras, and a confirmation it can quote."
+        },
+        {
+          "name": "agent-memory-audit",
+          "description": "Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never store, and write the exact requests that make the agent do it.",
+          "duet_ready": "designed-for-duet"
+        },
+        {
+          "name": "agent-scheduled-task-spec",
+          "description": "Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts as nothing to report, the budget, the stop condition and the review date.",
+          "duet_ready": "designed-for-duet"
+        },
+        {
+          "name": "muse-connector-brief",
+          "description": "Plan your product's connector for a consumer agent platform, written for Meta Muse connectors: the three jobs users will ask for, every tool classed as read, act or never, the auth and data answers a review will want, example prompts, and the submission checklist."
+        },
+        {
+          "name": "prepare-for-muse",
+          "description": "A readiness audit before you hand accounts to an agent that acts and buys, written for Meta Muse: which connectors get read only and which may act, what is linked without your asking, where it can spend, what it will remember, and which chat surfaces it answers on.",
+          "duet_ready": "designed-for-duet"
+        },
+        {
+          "name": "purchase-approval-check",
+          "description": "The gate before an agent pays for anything on your behalf: one card showing merchant, item, total with every fee, payment method, whether it repeats, and the refund terms, so agreeing that an item looks right is never mistaken for agreeing to be charged.",
+          "duet_ready": "designed-for-duet"
+        },
+        {
+          "name": "spoken-brief",
+          "description": "Rewrite a written brief, report or update so it works when heard and not read: a 30-second spoken version for a voice assistant or wearable, and an optional two-voice audio script for a longer listen.",
+          "duet_ready": "designed-for-duet"
         }
       ]
     },

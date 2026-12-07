@@ -88,6 +88,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "action-receipt": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "action-runner": {
    "role": "default",
    "effort": "medium",
@@ -112,6 +117,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "agent-checkout-readiness": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
   },
   "agent-design-review": {
    "role": "default",
@@ -138,6 +148,11 @@
    "effort": "medium",
    "rule": "vision"
   },
+  "agent-memory-audit": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "agent-negotiation-brief": {
    "role": "default",
    "effort": "medium",
@@ -159,6 +174,11 @@
    "rule": "short"
   },
   "agent-readiness-audit": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "agent-scheduled-task-spec": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
@@ -4310,6 +4330,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "muse-connector-brief": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "mx-declaracion-anual-prep": {
    "role": "deep",
    "effort": "high",
@@ -4906,6 +4931,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "prepare-for-muse": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "prescription-cost-navigator": {
    "role": "default",
    "effort": "medium",
@@ -5137,6 +5167,11 @@
    "rule": "base"
   },
   "punch-list-builder": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "purchase-approval-check": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
@@ -6052,6 +6087,11 @@
    "rule": "base"
   },
   "speaking-practice-coach": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "spoken-brief": {
    "role": "default",
    "effort": "medium",
    "rule": "base"

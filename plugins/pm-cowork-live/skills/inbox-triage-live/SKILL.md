@@ -7,6 +7,7 @@ duet:
   default_action: draft
   requires_approval: send, delete
   cadence: daily
+  action_class: act
 ---
 
 # Inbox Triage (Live)
