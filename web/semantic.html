@@ -40,7 +40,7 @@
 const el = (id) => document.getElementById(id);
 let SKILLS = [], VECS = null, embedder = null;
 
-const { skills } = await (await fetch('skills.json')).json();
+const { skills } = await (await fetch('skills-index.json')).json();
 SKILLS = skills;
 window.__semanticReady = SKILLS.length;   // smoke: page functional without the model
 if (window.pmTrack) pmTrack('semantic/open');

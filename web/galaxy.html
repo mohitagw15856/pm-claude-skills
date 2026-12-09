@@ -93,10 +93,10 @@ const label = (p) => p.replace(/^pm-/, '').replace(/(^|-)(\w)/g, (_, d, c) => (d
 
 (async function () {
   let skills = [], trending = {}, journeys = [];
-  try { skills = (await (await fetch('skills.json')).json()).skills; } catch (_) {}
+  try { skills = (await (await fetch('skills-index.json')).json()).skills; } catch (_) {}
   try { trending = ((await (await fetch('trending.json', { cache: 'no-store' })).json()).skills || []).reduce((m, t) => (m[t.name] = true, m), {}); } catch (_) {}
   try { journeys = (await (await fetch('hubs.json')).json()).journeys || []; } catch (_) {}
-  if (!skills.length) { el('galaxyCount').textContent = '— could not load skills.json'; return; }
+  if (!skills.length) { el('galaxyCount').textContent = '— could not load skills-index.json'; return; }
 
   const canvas = el('galaxyCanvas');
   const r = canvas.getBoundingClientRect(), W = r.width, H = r.height, cx = W / 2, cy = H / 2;

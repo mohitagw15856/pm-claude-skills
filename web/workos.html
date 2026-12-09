@@ -74,7 +74,7 @@ async function init(){
   el('loops').value=localStorage.getItem('pm_workos_loops')||'';
   el('loops').addEventListener('input',()=>localStorage.setItem('pm_workos_loops',el('loops').value));
   tick(); setInterval(tick,1000);
-  try{ SKILLS=(await (await fetch('skills.json')).json()).skills; }catch(e){}
+  try{ SKILLS=(await (await fetch('skills-index.json')).json()).skills; }catch(e){}
   renderRecos();
 }
 function tick(){ const d=new Date(); el('clock').innerHTML=d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})+'<small>'+d.toLocaleDateString([], {weekday:'long',month:'short',day:'numeric'})+'</small>'; const h=d.getHours(); el('greet').textContent=(h<12?'Morning':h<18?'Afternoon':'Evening')+' — what are we winning today?'; }

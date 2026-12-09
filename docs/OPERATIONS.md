@@ -80,6 +80,14 @@ A published release here cannot take new files, so the offline bundle has to be 
 
 For the release notes, `node scripts/build-sponsor-block.mjs --release-line` prints the "supported by" line for the current sponsors.
 
+## The catalogue files, and growing the library
+
+- **Three files, one build.** `web/build-skills.mjs` writes `skills-index.json` (every field except the skill body), `skills-body/<bundle>.json` (the bodies of one bundle) and `skills.json` (everything in one file). Pages and the hosted server read the first two. `skills.json` stays for tools that want the whole library at once (the update and review actions, the Obsidian plugin, older CLI versions).
+- **A page that needs skills** loads `skills-data.js` and calls `PMSkillsData.index()`, then `PMSkillsData.body(skill)` for the text of one skill. `tests/checks/skills-split.mjs` fails if a page fetches `skills.json`.
+- **Size limits** are in `web-budget.json`, with the reason for each under `_why`. Each skill adds about 53 KB to the site across its page, image, card, ZIP and catalogue entries.
+- **What to write next:** `node scripts/gap-report.mjs --issues` lists searches that found nothing and open skill requests by votes.
+- **A batch of bundles:** write one spec file per bundle and run `node scripts/bundle-from-spec.mjs <spec> [more]` (a dry run that reports problems, including names already taken), then the same with `--write`, then `npm run regen`. The field list is at the top of the script.
+
 ## Sponsors
 
 - **Add or change a sponsor:** edit `sponsors.json`, then run `node scripts/build-sponsor-block.mjs`. It writes the README row, the price tables and the Worker's redirect list.

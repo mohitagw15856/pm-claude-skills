@@ -1132,26 +1132,34 @@ function ensureBody(s) {
     BUNDLE_BODIES.set(plugin, fetch(`skills-body/${encodeURIComponent(plugin)}.json`)
       .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then((bodies) => {
-        for (const x of ALL_SKILLS) if (x.plugin === plugin && bodies[x.name]) x.instructions = bodies[x.name];
+        for (const x of ALL_SKILLS) if ((x.plugin || 'other') === plugin && bodies[x.name]) x.instructions = bodies[x.name];
         return true;
       })
-      .catch(() => hydrateBodies()));
+      .catch(() => { BUNDLE_BODIES.delete(plugin); return hydrateBodies(); }));
   }
   return BUNDLE_BODIES.get(plugin).then(() => (s.instructions ? true : hydrateBodies()));
 }
 let BODIES = null;
 function hydrateBodies() {
   if (BODIES) return BODIES;
-  BODIES = fetch('skills.json')
-    .then((r) => r.json())
-    .then((data) => {
+  // Every bundle's bodies, a few requests at a time. Each file is cached on its
+  // own, so a release that changes ten bundles re-downloads ten small files.
+  const plugins = [...new Set(ALL_SKILLS.map((x) => x.plugin || 'other'))].filter((p) => !BUNDLE_BODIES.has(p));
+  const one = (plugin) => fetch(`skills-body/${encodeURIComponent(plugin)}.json`)
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((bodies) => { for (const x of ALL_SKILLS) if ((x.plugin || 'other') === plugin && bodies[x.name]) x.instructions = bodies[x.name]; });
+  const workers = Array.from({ length: 6 }, async () => { while (plugins.length) await one(plugins.shift()); });
+  BODIES = Promise.all(workers)
+    .then(() => true)
+    // A bare checkout has no skills-body/: fall back to the single file.
+    .catch(() => fetch('skills.json').then((r) => r.json()).then((data) => {
       const byName = new Map(data.skills.map((x) => [x.name, x]));
       for (const s of ALL_SKILLS) {
         const full = byName.get(s.name);
         if (full && full.instructions) s.instructions = full.instructions;
       }
       return true;
-    })
+    }))
     .catch(() => false); // search and run degrade rather than break
   return BODIES;
 }
