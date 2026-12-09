@@ -88,6 +88,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "acquisition-proposal": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "action-feature-launch-gate": {
    "role": "default",
    "effort": "medium",
@@ -214,6 +219,11 @@
    "rule": "base"
   },
   "agent-project-file": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "agent-query-letter": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -413,10 +423,20 @@
    "effort": "low",
    "rule": "short"
   },
+  "annual-meeting-pack": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "annual-report-tutor": {
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "anz-arrival-setup-checklist": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "api-docs-writer": {
    "role": "default",
@@ -442,6 +462,11 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "app-review-rejection-response": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
   },
   "app-store-submission-guard": {
    "role": "default",
@@ -498,6 +523,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "archival-finding-aid": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "archive-strategy": {
    "role": "default",
    "effort": "medium",
@@ -512,6 +542,11 @@
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "asset-condition-summary": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "assumption-audit": {
    "role": "fast",
@@ -558,6 +593,36 @@
    "effort": "medium",
    "rule": "vision"
   },
+  "au-centrelink-claim-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "au-dismissal-facts-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "au-payslip-super-check": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "au-rental-bond-dispute-prep": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "au-tax-return-records-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "audit-finding-response": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "audited-boundary-check": {
    "role": "default",
    "effort": "high",
@@ -573,7 +638,17 @@
    "effort": "medium",
    "rule": "base"
   },
+  "aviation-safety-report-writeup": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "awkward-message-helper": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "back-cover-copy": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -582,6 +657,16 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "baggage-claim-reply": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "balance-change-note": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "band-agreement": {
    "role": "default",
@@ -623,6 +708,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "beta-reader-brief": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "bid-tender-review": {
    "role": "default",
    "effort": "medium",
@@ -642,6 +732,11 @@
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "billing-dispute-response": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "birdwatching-log": {
    "role": "fast",
@@ -698,6 +793,16 @@
    "effort": "medium",
    "rule": "base"
   },
+  "book-chapter-outline": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "booking-confirmation-and-reminders": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "bookkeeping-categorization": {
    "role": "default",
    "effort": "medium",
@@ -713,10 +818,55 @@
    "effort": "medium",
    "rule": "base"
   },
+  "br-contrato-de-aluguel-check": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "br-documentos-setup-checklist": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "br-ferias-decimo-terceiro-check": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "br-fgts-seguro-desemprego-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "br-holerite-decoder": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "br-inss-requerimento-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "br-irpf-prep": {
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "br-juizado-especial-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "br-mei-obrigacoes-organizer": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "br-reclamacao-consumidor": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
   },
   "br-rescisao-clt": {
    "role": "deep",
@@ -798,6 +948,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "bunker-discrepancy-letter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "burnout-recovery-plan": {
    "role": "default",
    "effort": "high",
@@ -817,6 +972,51 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "ca-access-to-information-request": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "ca-benefits-and-credits-checklist": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "ca-ei-claim-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "ca-money-dispute-demand-notice": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "ca-notice-of-assessment-decoder": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "ca-registered-accounts-organiser": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "ca-tax-return-records-prep": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "ca-tenancy-board-application-prep": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "ca-termination-pay-review": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "calendar-defrag": {
    "role": "default",
@@ -908,6 +1108,21 @@
    "effort": "medium",
    "rule": "base"
   },
+  "cargo-damage-notice": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "case-chronology-builder": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "case-closure-summary": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "case-for-support": {
    "role": "default",
    "effort": "medium",
@@ -937,6 +1152,11 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "cell-capacity-planning-note": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "change-management-plan": {
    "role": "default",
@@ -968,6 +1188,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "changeover-time-analysis": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "channel-hygiene": {
    "role": "default",
    "effort": "medium",
@@ -993,6 +1218,11 @@
    "effort": "high",
    "rule": "override",
    "why": "Reads values off chart pixels; the skill's own requirements section asks for the strongest vision model available."
+  },
+  "charter-party-clause-decoder": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "chess-opening-coach": {
    "role": "fast",
@@ -1079,6 +1309,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "client-progress-review": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "client-red-flags": {
    "role": "default",
    "effort": "high",
@@ -1090,6 +1325,16 @@
    "rule": "base"
   },
   "clinical-case-summary": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "clinical-complaint-response": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "clinical-supervision-prep": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -1524,6 +1769,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "collection-weeding-rationale": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "collections-email": {
    "role": "default",
    "effort": "medium",
@@ -1548,6 +1798,16 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "community-appeal-and-thanks": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "community-event-risk-checklist": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "community-management-playbook": {
    "role": "default",
@@ -1629,6 +1889,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "compute-request-justification": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "computer-use-runbook": {
    "role": "default",
    "effort": "medium",
@@ -1648,6 +1913,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "consent-form-plain-language-check": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "construction-rfi-response": {
    "role": "default",
@@ -1749,12 +2019,27 @@
    "effort": "low",
    "rule": "short"
   },
+  "control-centre-shift-handover": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "controlled-substance-audit": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
   },
   "conversion-rate-optimization": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "core-loop-and-progression-spec": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "corrective-action-report": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -1773,6 +2058,11 @@
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "court-report-structure": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "cover-letter": {
    "role": "fast",
@@ -1818,6 +2108,16 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "crew-briefing-sheet": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "crew-change-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "crm-hygiene-sweep": {
    "role": "fast",
@@ -1954,6 +2254,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "data-labelling-guideline": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "data-pipeline-spec": {
    "role": "default",
    "effort": "medium",
@@ -2069,6 +2374,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "decision-letter-to-family": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "decision-log-setup": {
    "role": "default",
    "effort": "medium",
@@ -2125,6 +2435,11 @@
    "rule": "base"
   },
   "declutter-by-room": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "deep-link-map": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
@@ -2254,6 +2569,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "design-fee-proposal": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "design-handoff-brief": {
    "role": "default",
    "effort": "medium",
@@ -2329,6 +2649,11 @@
    "effort": "high",
    "rule": "high-stakes"
   },
+  "digitisation-project-brief": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "dingtalk-work-log": {
    "role": "default",
    "effort": "high",
@@ -2384,6 +2709,16 @@
    "effort": "low",
    "rule": "short"
   },
+  "dk-a-kasse-dagpenge-prep": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "dk-arsopgorelse-forskud-check": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "dnd-campaign-starter": {
    "role": "default",
    "effort": "medium",
@@ -2409,6 +2744,16 @@
    "effort": "low",
    "rule": "short"
   },
+  "doctor-appraisal-reflection": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "doctor-on-call-handover": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "doctor-visit-prep": {
    "role": "default",
    "effort": "medium",
@@ -2418,6 +2763,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "documentary-interview-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "docx-tracked-changes": {
    "role": "default",
@@ -2479,6 +2829,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "editorial-revision-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "elder-scam-briefing": {
    "role": "deep",
@@ -2589,6 +2944,16 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "episode-retrospective": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "equipment-calibration-record": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "equity-research-note": {
    "role": "default",
@@ -2750,6 +3115,16 @@
    "effort": "medium",
    "rule": "base"
   },
+  "exercise-swap-guide": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "exhibition-label-writer": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "exit-interview-strategy": {
    "role": "default",
    "effort": "high",
@@ -2789,6 +3164,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "experiment-plan-with-controls": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "experiment-readout": {
    "role": "default",
@@ -2900,6 +3280,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "feature-definition-spec": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "feature-flag-guide": {
    "role": "default",
    "effort": "high",
@@ -2926,6 +3311,21 @@
    "rule": "consequential"
   },
   "feynman-explainer": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "ffe-schedule-builder": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "fi-verokortti-kela-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "field-engineer-job-pack": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -3025,6 +3425,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "finishes-schedule": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "fire-number": {
    "role": "default",
    "effort": "medium",
@@ -3039,6 +3444,11 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "first-article-inspection-summary": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "first-client-contract": {
    "role": "default",
@@ -3059,6 +3469,16 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "fit-for-work-statement": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "fit-out-snag-list": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "five-minds": {
    "role": "fast",
@@ -3089,6 +3509,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "flight-disruption-passenger-notice": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "flight-tracker": {
    "role": "default",
@@ -3155,6 +3580,51 @@
    "effort": "low",
    "rule": "short"
   },
+  "fr-bulletin-de-paie-decoder": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "fr-declaration-revenus-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "fr-depot-de-garantie-litige": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "fr-dossier-caf-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "fr-dossier-de-location": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "fr-lettre-de-motivation": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "fr-lettre-de-resiliation": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "fr-mise-en-demeure": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "fr-rupture-conventionnelle-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "franchise-decoder": {
    "role": "deep",
    "effort": "high",
@@ -3220,6 +3690,16 @@
    "effort": "low",
    "rule": "short"
   },
+  "game-design-one-pager": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "game-economy-table": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "game-night-planner": {
    "role": "default",
    "effort": "medium",
@@ -3234,6 +3714,11 @@
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "gemba-walk-to-actions": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "generate-then-execute": {
    "role": "fast",
@@ -3305,6 +3790,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "gp-specialist-referral-letter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "graduate-cv": {
    "role": "default",
    "effort": "high",
@@ -3324,6 +3814,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "grid-connection-application-summary": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "grief-admin": {
    "role": "default",
@@ -3370,10 +3865,20 @@
    "effort": "high",
    "rule": "high-stakes"
   },
+  "gym-incident-report": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "habit-builder": {
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "hall-hire-booking-reply": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "handbook-page": {
    "role": "default",
@@ -3575,6 +4080,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "image-delivery-notes": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "immigration-document-checklist": {
    "role": "default",
    "effort": "medium",
@@ -3685,6 +4195,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "inspection-deficiency-response": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "inspection-report-decoder": {
    "role": "deep",
    "effort": "high",
@@ -3714,6 +4229,21 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "interconnect-agreement-decoder": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "interior-concept-statement": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "interior-design-brief": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "interrupt-rules": {
    "role": "fast",
@@ -3795,6 +4325,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "irregular-ops-recovery-brief": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "is-this-actually-good": {
    "role": "fast",
    "effort": "low",
@@ -3829,6 +4364,16 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "job-completion-report": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "job-costing-review": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "job-description-writer": {
    "role": "default",
@@ -3879,6 +4424,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "kaizen-event-charter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "karaoke-song-picker": {
    "role": "fast",
@@ -3960,6 +4510,26 @@
    "effort": "high",
    "rule": "high-stakes"
   },
+  "lab-deviation-record": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "lab-meeting-data-update": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "lab-notebook-entry": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "lab-sop-from-practice": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "landing-page-copy": {
    "role": "fast",
    "effort": "low",
@@ -4025,6 +4595,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "laytime-statement-check": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "learn-anything-roadmap": {
    "role": "default",
    "effort": "medium",
@@ -4085,6 +4660,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "level-design-brief": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "licence-notice-auditor": {
    "role": "default",
    "effort": "high",
@@ -4101,6 +4681,11 @@
    "rule": "short"
   },
   "linkedin-profile": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "listener-survey-and-sponsor-package": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -4150,6 +4735,11 @@
    "effort": "high",
    "rule": "long"
   },
+  "loan-agreement-checklist": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "loan-covenant-review": {
    "role": "deep",
    "effort": "high",
@@ -4165,7 +4755,17 @@
    "effort": "high",
    "rule": "long"
   },
+  "local-listing-profile-copy": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "localization-brief": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "location-recce-report": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -4241,6 +4841,11 @@
    "rule": "consequential"
   },
   "managing-up": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "marine-incident-report": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -4360,6 +4965,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "member-retention-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "memoir-story-capture": {
    "role": "default",
    "effort": "medium",
@@ -4435,6 +5045,21 @@
    "effort": "low",
    "rule": "short"
   },
+  "ml-experiment-writeup": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "ml-reproducibility-checklist": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "mobile-crash-triage": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "model-card": {
    "role": "default",
    "effort": "medium",
@@ -4500,6 +5125,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "multi-agency-meeting-minutes": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "multi-source-signal-synthesiser": {
    "role": "default",
    "effort": "medium",
@@ -4555,6 +5185,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "network-maintenance-change-request": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "networking-for-introverts": {
    "role": "default",
    "effort": "medium",
@@ -4585,6 +5220,11 @@
    "effort": "high",
    "rule": "high-stakes"
   },
+  "newcomer-welcome-pack": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "newsletter-digest-brief": {
    "role": "default",
    "effort": "medium",
@@ -4604,6 +5244,31 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "no-nav-soknad-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "no-skattemelding-check": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "non-conformance-report-draft": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "nonfiction-book-proposal": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "nordic-move-in-registration-checklist": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
   },
   "note-taking-system": {
    "role": "default",
@@ -4630,10 +5295,20 @@
    "effort": "medium",
    "rule": "base"
   },
+  "novel-synopsis-writer": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "nt-translator": {
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "number-porting-dispute-response": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "nursing-care-plan": {
    "role": "deep",
@@ -4655,6 +5330,31 @@
    "effort": "high",
    "rule": "high-stakes"
   },
+  "nz-ird-income-tax-check": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "nz-personal-grievance-prep": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "nz-tenancy-tribunal-prep": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "object-condition-report": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "oee-loss-breakdown": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "offer-comparison": {
    "role": "default",
    "effort": "medium",
@@ -4674,6 +5374,16 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "offline-online-gap-investigation": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "offline-sync-behaviour-spec": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "offsite-planner": {
    "role": "default",
@@ -4750,6 +5460,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "os-version-support-decision": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "out-of-office-designer": {
    "role": "default",
    "effort": "medium",
@@ -4764,6 +5479,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "outpatient-clinic-letter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "outreach-message": {
    "role": "default",
@@ -4835,6 +5555,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "pastoral-visit-notes": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "patient-communication": {
    "role": "default",
    "effort": "medium",
@@ -4844,6 +5569,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "patient-results-letter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "pay-stub-decoder": {
    "role": "deep",
@@ -4870,6 +5600,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "performance-regression-writeup": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "performance-review": {
    "role": "default",
    "effort": "high",
@@ -4879,6 +5614,11 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "permission-request-rationale": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "permit-navigator": {
    "role": "default",
@@ -4920,6 +5660,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "phased-rollout-plan": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "phd-supervisor-update": {
    "role": "default",
    "effort": "high",
@@ -4934,6 +5679,16 @@
    "role": "default",
    "effort": "medium",
    "rule": "vision"
+  },
+  "photo-shot-list": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "photography-quote-and-licence": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "physio-discharge-summary": {
    "role": "default",
@@ -4985,20 +5740,50 @@
    "effort": "medium",
    "rule": "base"
   },
+  "plain-language-care-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "plain-language-rewrite": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "plan-change-notification": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "plan-my-day": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
   },
+  "planned-works-notification": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "planning-application-statement": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "player-patch-notes": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "playtest-findings-synthesis": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "playtest-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "playwright-cli-pointer": {
    "role": "default",
@@ -5010,10 +5795,45 @@
    "effort": "medium",
    "rule": "base"
   },
+  "podcast-edit-notes": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "podcast-episode-outline": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "podcast-guest-pitch": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "podcast-guest-prep-brief": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "podcast-season-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "podcast-show-concept": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "podcast-show-notes": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "podcast-trailer-script": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "poke-holes-in-this": {
    "role": "fast",
@@ -5035,6 +5855,11 @@
    "effort": "high",
    "rule": "high-stakes"
   },
+  "port-call-brief": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "portfolio-page": {
    "role": "default",
    "effort": "medium",
@@ -5050,6 +5875,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "post-production-handover": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "posture-reset-plan": {
    "role": "default",
    "effort": "high",
@@ -5064,6 +5894,11 @@
    "role": "deep",
    "effort": "high",
    "rule": "high-stakes"
+  },
+  "power-purchase-agreement-decoder": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "pptx-slide-auditor": {
    "role": "deep",
@@ -5191,6 +6026,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "procurement-tracker": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "product-description": {
    "role": "fast",
    "effort": "low",
@@ -5225,6 +6065,16 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "production-budget-top-sheet": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "production-shift-handover": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "professional-brain": {
    "role": "default",
@@ -5331,6 +6181,21 @@
    "effort": "low",
    "rule": "short"
   },
+  "pt-client-intake-summary": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "pt-pricing-and-packages": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "pt-session-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "public-comment": {
    "role": "default",
    "effort": "high",
@@ -5340,6 +6205,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "public-programme-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "public-speaking-prep": {
    "role": "default",
@@ -5360,6 +6230,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "push-notification-strategy": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "qa-handoff-package": {
    "role": "default",
@@ -5491,6 +6366,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "recurring-service-plan-offer": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "red-team-my-plan": {
    "role": "fast",
    "effort": "low",
@@ -5515,6 +6395,11 @@
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "reference-enquiry-reply": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "reference-letter": {
    "role": "fast",
@@ -5571,6 +6456,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "regulatory-submission-narrative": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "rehab-programme-design": {
    "role": "default",
    "effort": "medium",
@@ -5590,6 +6480,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "release-form-checklist": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "relocation-planner": {
    "role": "default",
@@ -5701,6 +6596,16 @@
    "effort": "low",
    "rule": "short"
   },
+  "retention-offer-rules": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "retraining-and-rollback-policy": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "retro-analysis": {
    "role": "default",
    "effort": "medium",
@@ -5806,6 +6711,11 @@
    "effort": "medium",
    "rule": "vision"
   },
+  "room-lighting-brief": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "roommate-agreement": {
    "role": "default",
    "effort": "medium",
@@ -5861,6 +6771,16 @@
    "effort": "high",
    "rule": "high-stakes"
   },
+  "safeguarding-role-and-record": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "safety-netting-advice": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "salary-benchmarking": {
    "role": "default",
    "effort": "high",
@@ -5892,6 +6812,11 @@
    "rule": "base"
   },
   "sales-page": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "sample-inventory-map": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -5966,6 +6891,21 @@
    "effort": "medium",
    "rule": "vision"
   },
+  "se-andrahand-uthyrning-check": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "se-foraldrapenning-plan": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "se-inkomstdeklaration-check": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "second-opinion-request": {
    "role": "default",
    "effort": "medium",
@@ -6006,6 +6946,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "self-publishing-launch-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "self-review": {
    "role": "default",
    "effort": "high",
@@ -6031,6 +6976,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "series-bible-builder": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "server-training-guide": {
    "role": "fast",
    "effort": "low",
@@ -6040,6 +6990,21 @@
    "role": "default",
    "effort": "high",
    "rule": "long"
+  },
+  "service-complaint-recovery": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "service-enquiry-reply": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "service-round-schedule": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "session-handoff": {
    "role": "fast",
@@ -6081,6 +7046,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "shoot-call-sheet": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "short-form-script": {
    "role": "fast",
    "effort": "low",
@@ -6121,6 +7091,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "significant-event-analysis": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "singapore-cpf-explainer": {
    "role": "default",
    "effort": "medium",
@@ -6146,6 +7121,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "site-survey-job-scope": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "skill-fusion": {
    "role": "default",
    "effort": "medium",
@@ -6170,6 +7150,11 @@
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "slice-error-analysis": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "slide-deck": {
    "role": "default",
@@ -6220,6 +7205,21 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "social-work-assessment-writeup": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "social-work-case-note": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "social-work-supervision-prep": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "solar-breakeven": {
    "role": "default",
@@ -6280,6 +7280,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "split-and-leakage-review": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "spoken-brief": {
    "role": "default",
@@ -6376,6 +7381,16 @@
    "effort": "medium",
    "rule": "base"
   },
+  "stand-and-gate-change-comms": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "standard-work-instruction": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "standing-meeting-audit": {
    "role": "default",
    "effort": "medium",
@@ -6451,6 +7466,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "storm-readiness-briefing": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "story-pitch": {
    "role": "fast",
    "effort": "low",
@@ -6485,6 +7505,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "studio-class-timetable": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "study-notes-synthesizer": {
    "role": "fast",
@@ -6580,6 +7605,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "vision"
+  },
+  "switching-programme-review": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "sycophancy-challenger": {
    "role": "default",
@@ -6690,6 +7720,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "telecom-major-incident-report": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "template-designer": {
    "role": "default",
@@ -6891,6 +7926,46 @@
    "effort": "high",
    "rule": "high-stakes"
   },
+  "therapy-ending-summary": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "therapy-enquiry-replies": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "therapy-intake-summary": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "therapy-practice-policies": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "therapy-referrer-letter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "therapy-safety-plan-record": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "therapy-session-note": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "therapy-treatment-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "thesis-chapter-plan": {
    "role": "default",
    "effort": "high",
@@ -6981,6 +8056,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "training-block-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "transcreation": {
    "role": "fast",
    "effort": "low",
@@ -7001,6 +8081,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "trial-monitoring-visit-report": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "trip-planner": {
    "role": "default",
    "effort": "medium",
@@ -7010,6 +8095,11 @@
    "role": "default",
    "effort": "medium",
    "rule": "base"
+  },
+  "turnaround-debrief": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "tw-labour-standards": {
    "role": "deep",
@@ -7032,6 +8122,51 @@
    "rule": "vision"
   },
   "ui-ux-pro-max-pointer": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "uk-council-tax-query-letter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "uk-flexible-working-request": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "uk-letter-before-claim": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "uk-nhs-complaint-letter": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "uk-payslip-tax-code-decoder": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "uk-school-admission-appeal": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "uk-self-assessment-records-prep": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "uk-subject-access-request": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "uk-tenancy-deposit-dispute-prep": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -7111,6 +8246,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "variation-and-handover-pack": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "vc-partner-meeting": {
    "role": "default",
    "effort": "high",
@@ -7171,6 +8311,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "vertical-slice-definition": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "vet-estimate-decoder": {
    "role": "deep",
    "effort": "high",
@@ -7216,6 +8361,11 @@
    "effort": "medium",
    "rule": "base"
   },
+  "volunteer-rota-and-role": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "volunteer-treasurer-basics": {
    "role": "default",
    "effort": "medium",
@@ -7226,10 +8376,20 @@
    "effort": "medium",
    "rule": "base"
   },
+  "voyage-report-digest": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "vuln-triage": {
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "vulnerable-customer-contact-plan": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "wage-garnishment-response": {
    "role": "deep",
@@ -7240,6 +8400,11 @@
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "wayleave-request-letter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "weather-now": {
    "role": "default",
@@ -7280,6 +8445,11 @@
    "role": "default",
    "effort": "high",
    "rule": "consequential"
+  },
+  "weekly-notice-sheet": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
   },
   "weekly-review-ritual": {
    "role": "default",

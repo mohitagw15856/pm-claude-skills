@@ -1,0 +1,22 @@
+{
+  "name": "pm-social-work",
+  "displayName": "PM Skills: Social Work",
+  "version": "1.0.0",
+  "description": "Social workers: assessment write-ups, chronologies, case notes, court and panel reports, plans in plain language, meeting minutes, supervision and closure.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "social-work",
+    "safeguarding",
+    "case-notes",
+    "assessment",
+    "care-planning"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

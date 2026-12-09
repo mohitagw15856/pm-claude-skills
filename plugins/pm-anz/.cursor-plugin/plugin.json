@@ -1,0 +1,22 @@
+{
+  "name": "pm-anz",
+  "displayName": "PM Skills: Anz",
+  "version": "1.0.0",
+  "description": "Australia and New Zealand everyday admin: ATO return records, payslip and super checks, bond disputes, Centrelink claims, dismissal facts, Inland Revenue summaries, Tenancy Tribunal prep, grievances and arrival setup.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "australia",
+    "new-zealand",
+    "ato",
+    "ird",
+    "tenancy"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

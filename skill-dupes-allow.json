@@ -280,6 +280,31 @@
       "a": "agent-to-agent-brief",
       "b": "cn-agent-errand-brief",
       "reason": "A brief for an exchange with another party's agent, vs a brief for errands on mainland China platforms where verification codes, real-name checks and payment stay with the person."
+    },
+    {
+      "a": "fit-for-work-statement",
+      "b": "statement-of-work",
+      "reason": "Name collision only: wording a clinician's fit note about what a patient can do at work, vs a commercial statement of work that defines a project's scope and deliverables."
+    },
+    {
+      "a": "anz-arrival-setup-checklist",
+      "b": "arrival-setup",
+      "reason": "The general order of setup after moving to any country, vs the Australia and New Zealand chain with the named agencies (tax file or IRD number, super or KiwiSaver, Medicare)."
+    },
+    {
+      "a": "the-school-appeal",
+      "b": "uk-school-admission-appeal",
+      "reason": "Rehearsing against a simulated appeal panel, vs preparing the written case, evidence table and hearing script for a UK admission appeal."
+    },
+    {
+      "a": "complaint-letter",
+      "b": "uk-nhs-complaint-letter",
+      "reason": "A complaint to a company about a product or service, vs a complaint about NHS care with a clinical timeline, numbered questions and the route for each UK nation."
+    },
+    {
+      "a": "app-review-rejection-response",
+      "b": "review-response",
+      "reason": "Name overlap only: replying to an app store reviewer who rejected a build, vs replying to a customer's public review of a business."
     }
   ]
 }

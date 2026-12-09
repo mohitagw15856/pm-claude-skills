@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-local-services",
+  "version": "1.0.0",
+  "description": "Local service businesses such as cleaners, gardeners and plumbers: enquiry replies, survey notes, booking reminders, completion reports, complaint recovery, service plans, listing copy and job costing.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "local-business",
+    "trades",
+    "home-services",
+    "cleaning",
+    "gardening"
+  ]
+}

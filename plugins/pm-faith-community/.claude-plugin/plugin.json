@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-faith-community",
+  "version": "1.0.0",
+  "description": "Faith and community groups: weekly notices, volunteer rotas and roles, annual meeting packs, hall hire, appeals and thanks, safeguarding records, welcome packs and visiting notes.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "community",
+    "faith",
+    "volunteers",
+    "congregation",
+    "charity"
+  ]
+}

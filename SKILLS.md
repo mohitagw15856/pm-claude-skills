@@ -1,4 +1,4 @@
-# 🗂️ All 1470 Skills — full catalog
+# 🗂️ All 1704 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -734,7 +734,7 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (997 skills)
+## 🌍 Industries & Public Sector (1231 skills)
 
 ### `other` — 22 skills · 12 eval-scored
 
@@ -915,6 +915,20 @@
 | **AI Usage Policy** (`ai-usage-policy`) | Write an AI usage policy people can actually follow — approved tools, data rules, disclosure duties, and review obligations, in one page instead… | ✅ 5/5 |
 | **Role Redesign For AI** (`role-redesign-for-ai`) | Redesign a job role that AI now does a large part of — deliberately, instead of quietly expecting the same headcount to absorb 140% output. | ✅ 4.8/5 |
 
+### `pm-anz` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Anz Arrival Setup Checklist** (`anz-arrival-setup-checklist`) | Build an ordered setup checklist for someone arriving to live in Australia or New Zealand: tax number, bank account, retirement savings account… | — |
+| **Au Centrelink Claim Prep** (`au-centrelink-claim-prep`) | Prepare a Services Australia Centrelink claim or a reply to a request: the payment area the situation relates to, the facts and dates asked for… | — |
+| **Au Dismissal Facts Prep** (`au-dismissal-facts-prep`) | Organise the facts of a dismissal in Australia so the person can get advice and act quickly: employment details, what happened and when, what was… | — |
+| **Au Payslip Super Check** (`au-payslip-super-check`) | Explain an Australian payslip and check pay and superannuation against the employment terms the user supplies: base rate, hours, penalties and… | — |
+| **Au Rental Bond Dispute Prep** (`au-rental-bond-dispute-prep`) | Prepare a tenant's or landlord's case in an Australian rental bond dispute: the claims against the bond, the entry and exit condition reports… | — |
+| **Au Tax Return Records Prep** (`au-tax-return-records-prep`) | Organise records ahead of an Australian individual tax return: income sources against the pre-filled data, work-related expenses by category with… | — |
+| **Nz Ird Income Tax Check** (`nz-ird-income-tax-check`) | Check a New Zealand individual income tax assessment and tax code with Inland Revenue: compare the income IRD shows with your records, see whether… | — |
+| **Nz Personal Grievance Prep** (`nz-personal-grievance-prep`) | Organise the facts of an employment problem in New Zealand for raising a personal grievance: what happened, when, how it disadvantaged you or… | — |
+| **Nz Tenancy Tribunal Prep** (`nz-tenancy-tribunal-prep`) | Prepare a tenant's or landlord's application or response for New Zealand's Tenancy Tribunal or a bond refund disagreement: the issue, dated facts… | — |
+
 ### `pm-architecture` — 6 skills
 
 | Skill | What it does | Eval |
@@ -926,6 +940,20 @@
 | **Planning Application Statement** (`planning-application-statement`) | Write the design and access statement that supports a planning application — the site analysis, the design rationale, the policy compliance, and… | — |
 | **Site Analysis Report** (`site-analysis-report`) | Analyse a site before designing on it — what is physically there, what the law and the neighbours allow, and which constraints will actually shape… | — |
 
+### `pm-authors` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Agent Query Letter** (`agent-query-letter`) | Write a query letter to a literary agent from the author's own book: the hook, a short pitch that shows character, stakes and voice, the book's… | — |
+| **Back Cover Copy** (`back-cover-copy`) | Write back-cover and retailer-page copy for the author's own book: a hook line, a short description that sets up the story or promise without… | — |
+| **Beta Reader Brief** (`beta-reader-brief`) | Write a brief and question set for beta readers, and turn their replies into a revision list: what to read for, what not to comment on, questions… | — |
+| **Book Chapter Outline** (`book-chapter-outline`) | Build a chapter-by-chapter outline for a novel or a non-fiction book: what each chapter does, what changes in it, how it hands over to the next… | — |
+| **Editorial Revision Plan** (`editorial-revision-plan`) | Turn an editorial letter or developmental notes into a revision plan: each note restated, the underlying problem, the options, the author's… | — |
+| **Nonfiction Book Proposal** (`nonfiction-book-proposal`) | Structure a non-fiction book proposal from the author's material: overview, the reader and why now, the author's platform as it truly is, chapter… | — |
+| **Novel Synopsis Writer** (`novel-synopsis-writer`) | Write a synopsis of a novel at a required length: the whole story including the ending, told through the main character's decisions, with only the… | — |
+| **Self Publishing Launch Plan** (`self-publishing-launch-plan`) | Plan the launch of a self-published book: what must be ready and when, the production and distribution checklist, advance readers, the launch… | — |
+| **Series Bible Builder** (`series-bible-builder`) | Build a series or story bible from the author's manuscript notes: characters with fixed facts, timeline, places, rules of the world, recurring… | — |
+
 ### `pm-autopilot` — 4 skills · 4 eval-scored
 
 | Skill | What it does | Eval |
@@ -935,6 +963,20 @@
 | **Outcome Tracker** (`outcome-tracker`) | Record the testable predictions inside a decision, then score them against reality later — so frameworks earn trust from outcomes, not vibes. | ✅ 5/5 |
 | **Schedule Recipe** (`schedule-recipe`) | Turn 'run this every Friday at 4pm' into a working, copy-paste schedule on the user's actual runner. | ✅ 1.3/5 |
 
+### `pm-aviation` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Audit Finding Response** (`audit-finding-response`) | Draft the response to an audit or inspection finding: restate the finding and the requirement as the auditor wrote them, give immediate… | — |
+| **Aviation Safety Report Writeup** (`aviation-safety-report-writeup`) | Turn a staff member's account of an occurrence or hazard into a clear voluntary safety report: what happened in sequence, where and when… | — |
+| **Baggage Claim Reply** (`baggage-claim-reply`) | Reply to a passenger about delayed, damaged or lost baggage from the file: what the records show, where the bag is or what has been done to find… | — |
+| **Control Centre Shift Handover** (`control-centre-shift-handover`) | Write the shift handover for an airline operations or maintenance control centre: open disruptions, aircraft out of service or carrying deferred… | — |
+| **Crew Briefing Sheet** (`crew-briefing-sheet`) | Build a briefing sheet for a crew, ramp team or terminal shift from the day's operational information: the plan, what is different today, hazards… | — |
+| **Flight Disruption Passenger Notice** (`flight-disruption-passenger-notice`) | Write passenger communications for a delayed, cancelled or diverted flight from what operations has confirmed: what has happened, what happens… | — |
+| **Irregular Ops Recovery Brief** (`irregular-ops-recovery-brief`) | Write a recovery brief for an operations controller during irregular operations: the situation by aircraft and crew, the constraints, the options… | — |
+| **Stand And Gate Change Comms** (`stand-and-gate-change-comms`) | Write the coordinated messages for a stand or gate change so that passengers, crew, handlers and service providers all get the same fact at once… | — |
+| **Turnaround Debrief** (`turnaround-debrief`) | Write a turnaround debrief from the timeline of a late or difficult aircraft turn: planned against actual for each activity, where the time went… | — |
+
 ### `pm-banking` — 4 skills
 
 | Skill | What it does | Eval |
@@ -943,6 +985,48 @@
 | **KYC Escalation** (`kyc-escalation`) | Write an internal KYC/AML escalation memo: a factual time-stamped trigger description, customer-profile vs activity mismatch analysis, red-flag… | — |
 | **Lending Risk Brief** (`lending-risk-brief`) | Write a portfolio-level lending risk brief: concentration analysis by sector, geography and single name, vintage performance, migration matrix… | — |
 | **Loan Covenant Review** (`loan-covenant-review`) | Run a quarterly loan covenant compliance review: covenant table with required vs actual vs headroom, trend and trajectory-to-breach analysis… | — |
+
+### `pm-biotech-lab` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Consent Form Plain Language Check** (`consent-form-plain-language-check`) | Check a participant information sheet and consent form for plain language and completeness against the headings your ethics committee or sponsor… | — |
+| **Equipment Calibration Record** (`equipment-calibration-record`) | Assemble an equipment record from scattered documents: identity, intended use, calibration and maintenance history, current status and next due… | — |
+| **Experiment Plan With Controls** (`experiment-plan-with-controls`) | Write an experiment plan before bench work starts: the question, hypothesis, variables, the controls that make the result interpretable… | — |
+| **Lab Deviation Record** (`lab-deviation-record`) | Document a deviation, out-of-specification result or unexpected event in a lab or facility: what happened against what should have happened… | — |
+| **Lab Meeting Data Update** (`lab-meeting-data-update`) | Prepare a short data update for lab meeting or a supervisor: the question, what was done since last time, the key result with one figure… | — |
+| **Lab Notebook Entry** (`lab-notebook-entry`) | Turn messy bench notes into a complete lab notebook entry: aim, materials with lot numbers, what was actually done including changes from plan… | — |
+| **Lab Sop From Practice** (`lab-sop-from-practice`) | Draft a standard operating procedure for a routine lab or facility task from the way the team already does it: purpose, scope, responsibilities… | — |
+| **Sample Inventory Map** (`sample-inventory-map`) | Build or clean a sample and reagent inventory from a messy list: a consistent naming scheme, a location map by freezer, rack, box and position… | — |
+| **Trial Monitoring Visit Report** (`trial-monitoring-visit-report`) | Write a clinical trial monitoring visit report from the monitor's notes: what was reviewed, findings by category with the reference they depart… | — |
+
+### `pm-brazil` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Br Contrato De Aluguel Check** (`br-contrato-de-aluguel-check`) | Review a Brazilian residential lease (contrato de locação) before signing or during a dispute: the parties, rent and adjustment index, the… | — |
+| **Br Documentos Setup Checklist** (`br-documentos-setup-checklist`) | Build an ordered checklist for getting or regularising core Brazilian documents and accounts: CPF, the gov.br account, identity, voter and work… | — |
+| **Br Ferias Decimo Terceiro Check** (`br-ferias-decimo-terceiro-check`) | Check a Brazilian vacation payment (férias) or thirteenth salary (décimo terceiro) statement against the worker's records: the period earned, days… | — |
+| **Br Fgts Seguro Desemprego Prep** (`br-fgts-seguro-desemprego-prep`) | Prepare a worker in Brazil to access the severance fund (FGTS) and unemployment insurance (seguro-desemprego) after a job ends: the type of… | — |
+| **Br Holerite Decoder** (`br-holerite-decoder`) | Explain a Brazilian payslip (holerite or contracheque) line by line: salary, additions, the INSS and IRRF deductions, FGTS deposited, benefits and… | — |
+| **Br Inss Requerimento Prep** (`br-inss-requerimento-prep`) | Prepare a request to Brazil's social security institute (INSS) through Meu INSS: which benefit area the situation relates to, the contribution… | — |
+| **Br Juizado Especial Prep** (`br-juizado-especial-prep`) | Prepare a claim for Brazil's small claims court (Juizado Especial Cível): the facts in order, the request with amounts, the evidence, the… | — |
+| **Br Mei Obrigacoes Organizer** (`br-mei-obrigacoes-organizer`) | Organise a Brazilian individual microentrepreneur's obligations (MEI): monthly revenue log, the monthly payment slip (DAS), the annual declaration… | — |
+| **Br Reclamacao Consumidor** (`br-reclamacao-consumidor`) | Prepare a consumer complaint in Brazil: the facts, what was promised, the remedy requested, the first written complaint to the company and the… | — |
+
+### `pm-canada` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Ca Access To Information Request** (`ca-access-to-information-request`) | Draft a request for your own personal information, or for government records, from a Canadian public body or business: which law and office it… | — |
+| **Ca Benefits And Credits Checklist** (`ca-benefits-and-credits-checklist`) | Build a checklist of Canadian federal and provincial benefits and credits to look into for a household, from the facts the user gives: what each… | — |
+| **Ca Ei Claim Prep** (`ca-ei-claim-prep`) | Prepare an Employment Insurance claim in Canada: the facts of the job ending, the records of employment expected, the information the application… | — |
+| **Ca Money Dispute Demand Notice** (`ca-money-dispute-demand-notice`) | Write a demand letter for a money dispute in Canada before a small claims filing: the facts, the amount with arithmetic, what is demanded and by… | — |
+| **Ca Notice Of Assessment Decoder** (`ca-notice-of-assessment-decoder`) | Explain a CRA notice of assessment or reassessment section by section and compare it with the return as filed: what changed, what the CRA says… | — |
+| **Ca Registered Accounts Organiser** (`ca-registered-accounts-organiser`) | Organise a person's Canadian registered accounts on one page: which accounts they hold, contributions made, room figures as shown in their CRA… | — |
+| **Ca Tax Return Records Prep** (`ca-tax-return-records-prep`) | Organise a person's slips and records ahead of a Canadian income tax return: income slips expected and received, deductions and credits to ask… | — |
+| **Ca Tenancy Board Application Prep** (`ca-tenancy-board-application-prep`) | Prepare a tenant's or landlord's application or response for a provincial residential tenancy board or tribunal in Canada: the issue, the facts in… | — |
+| **Ca Termination Pay Review** (`ca-termination-pay-review`) | Organise the facts of a job termination in Canada for review against employment standards and the contract: service length, pay components, what… | — |
 
 ### `pm-caregiving` — 10 skills
 
@@ -1422,6 +1506,20 @@
 | **Safe Online Shopping** (`safe-online-shopping`) | Check whether an online store or seller is legit before you pay — and pay in a way you can get your money back if it isn't. | — |
 | **Secure a Lost Phone** (`secure-a-lost-phone`) | Do the right things fast when your phone is lost or stolen — lock it, protect your accounts and money, and decide on wipe vs. | — |
 
+### `pm-doctors` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Clinical Complaint Response** (`clinical-complaint-response`) | Draft a response to a patient complaint about clinical care: acknowledge, set out what happened from the record in date order, answer each point… | — |
+| **Doctor Appraisal Reflection** (`doctor-appraisal-reflection`) | Turn a doctor's raw notes about a case, course, audit or piece of feedback into a reflective entry for an appraisal or revalidation portfolio… | — |
+| **Doctor On Call Handover** (`doctor-on-call-handover`) | Build a doctor's on-call or end-of-shift handover list from scribbled notes: sickest first, each patient with the situation, what is outstanding… | — |
+| **Fit For Work Statement** (`fit-for-work-statement`) | Draft the wording of a fit-for-work or sick note statement from the clinician's assessment: what the person can and cannot do, for how long, and… | — |
+| **Gp Specialist Referral Letter** (`gp-specialist-referral-letter`) | Draft a referral letter from a GP or ward doctor to a specialty so that it can be triaged in one read: the question being asked, the findings that… | — |
+| **Outpatient Clinic Letter** (`outpatient-clinic-letter`) | Write an outpatient clinic letter addressed to the patient and copied to the GP, from dictated or bulleted notes: diagnosis list, what was… | — |
+| **Patient Results Letter** (`patient-results-letter`) | Turn test results and the clinician's interpretation into a letter a patient can understand and act on: what was tested, what it showed in plain… | — |
+| **Safety Netting Advice** (`safety-netting-advice`) | Write safety-netting advice for a patient going home with an uncertain or evolving problem, from the clinician's own list of what to watch for… | — |
+| **Significant Event Analysis** (`significant-event-analysis`) | Write up a significant event or learning event for a practice or department meeting: what happened, why it happened in terms of the system, what… | — |
+
 ### `pm-documents` — 3 skills
 
 | Skill | What it does | Eval |
@@ -1485,6 +1583,20 @@
 | **Lost Documents Replacement** (`lost-documents-replacement`) | Replace identity and important documents lost or destroyed in a fire, flood, theft or move, in the order that unlocks the rest: ID and birth… | ✅ 5/5 |
 | **Power Outage Plan** (`power-outage-plan`) | Plan for an extended power outage — keeping medically-essential devices running, food safe, the home warm or cool enough, and communication alive… | ✅ 4.8/5 |
 
+### `pm-energy-utilities` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Asset Condition Summary** (`asset-condition-summary`) | Summarise an asset condition assessment from inspection findings and test data: the asset, condition against each criterion, defects with… | — |
+| **Billing Dispute Response** (`billing-dispute-response`) | Answer a utility billing or metering dispute from the account data: restate the complaint, reconstruct the bill from readings, show where the… | — |
+| **Grid Connection Application Summary** (`grid-connection-application-summary`) | Summarise a grid connection application or offer for a generation or demand project into the decisions a developer must make: capacity, point of… | — |
+| **Planned Works Notification** (`planned-works-notification`) | Write the customer notification for planned utility works that interrupt supply or access: what is happening and why, exact dates and times, what… | — |
+| **Power Purchase Agreement Decoder** (`power-purchase-agreement-decoder`) | Decode a power purchase agreement or heads of terms into plain language for a non-specialist: price structure, volume and shape, term, who bears… | — |
+| **Regulatory Submission Narrative** (`regulatory-submission-narrative`) | Structure the narrative for a regulatory submission or performance report from the company's own data and commentary: what is being reported… | — |
+| **Storm Readiness Briefing** (`storm-readiness-briefing`) | Write a storm or severe-weather readiness briefing for a utility's operations team from the forecast and the resource picture: expected impact by… | — |
+| **Switching Programme Review** (`switching-programme-review`) | Review a draft switching programme, isolation plan or permit-to-work document for completeness and internal consistency before it goes to the… | — |
+| **Vulnerable Customer Contact Plan** (`vulnerable-customer-contact-plan`) | Plan contact with customers who need extra support during an incident or planned work: who to reach first, by what channel, what to say, what help… | — |
+
 ### `pm-estate` — 4 skills
 
 | Skill | What it does | Eval |
@@ -1504,6 +1616,20 @@
 | **Event Vendor Brief** (`event-vendor-brief`) | Brief an event supplier so they quote accurately and deliver what you pictured — the outcome, the constraints, the deliverables, and the questions… | — |
 | **Post-Event Debrief** (`post-event-debrief`) | Run an event debrief that changes the next event — what the numbers say, what actually went wrong versus what felt stressful, and the specific… | — |
 | **Venue Contract Review** (`venue-contract-review`) | Read a venue contract for the clauses that actually cost money — the minimum spend, the cancellation ladder, the attrition clause, and everything… | — |
+
+### `pm-faith-community` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Annual Meeting Pack** (`annual-meeting-pack`) | Assemble the papers for a community group's annual meeting from what the officers supply: notice and agenda, last year's minutes, a chair's… | — |
+| **Community Appeal And Thanks** (`community-appeal-and-thanks`) | Write a fundraising or giving appeal letter for a community or faith group, and the thank-you that follows: the need in concrete terms, what a… | — |
+| **Community Event Risk Checklist** (`community-event-risk-checklist`) | Build a practical risk checklist and day plan for a community event run by volunteers: what could go wrong, who is watching for it, what is in… | — |
+| **Hall Hire Booking Reply** (`hall-hire-booking-reply`) | Handle a hall or room hire enquiry for a community venue: a reply with availability and cost from the venue's own price list, a plain summary of… | — |
+| **Newcomer Welcome Pack** (`newcomer-welcome-pack`) | Write a welcome pack for people new to a congregation or community group: who we are in two sentences, what happens when, what to expect at a… | — |
+| **Pastoral Visit Notes** (`pastoral-visit-notes`) | Turn a visitor's jottings after pastoral or befriending visits into brief respectful notes and a follow-up list: who was seen, how they are in… | — |
+| **Safeguarding Role And Record** (`safeguarding-role-and-record`) | Draft a safeguarding lead's role description and the group's concern record form, and structure a specific concern into a factual record: what was… | — |
+| **Volunteer Rota And Role** (`volunteer-rota-and-role`) | Build a volunteer rota and a one-page role description for each role from a list of people, their availability and the slots to fill: fair spread… | — |
+| **Weekly Notice Sheet** (`weekly-notice-sheet`) | Turn a pile of submitted notices into a weekly notice sheet or bulletin people will read: this week first, each item with what, when, where and… | — |
 
 ### `pm-family` — 15 skills · 3 eval-scored
 
@@ -1540,6 +1666,20 @@
 | **Stitch Design Handoff** (`stitch-design-handoff`) | Turn a PRD or feature brief into prompts and a screen plan for an AI design generator such as Google Stitch, so the first generated screens match… | — |
 | **SVG Diagram Studio** (`svg-diagram-studio`) | Draw a roadmap, journey map, swimlane, funnel, quadrant or system picture as one self-contained HTML file with inline SVG, with no Mermaid and no… | — |
 | **Verified Security Audit** (`verified-security-audit`) | Run a security audit in separate phases where every finding is re-checked by an independent verification pass before it is reported, and deliver… | — |
+
+### `pm-fitness` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Client Progress Review** (`client-progress-review`) | Write a progress review for a training client: what was planned, attendance, changes in the agreed measures, what the training log shows, what the… | — |
+| **Exercise Swap Guide** (`exercise-swap-guide`) | Provide easier, harder and alternative versions of an exercise for a given constraint: the movement pattern it trains, regressions, progressions… | — |
+| **Gym Incident Report** (`gym-incident-report`) | Write an incident or near-miss report for a gym, studio or training session: what happened in order, who was involved, the response, the condition… | — |
+| **Member Retention Plan** (`member-retention-plan`) | Build a retention plan for a gym, studio or training business from its own attendance and cancellation data: the points where members lapse, early… | — |
+| **Pt Client Intake Summary** (`pt-client-intake-summary`) | Turn a new client's questionnaire and consultation notes into an intake summary for a personal trainer: goals in the client's words, training… | — |
+| **Pt Pricing And Packages** (`pt-pricing-and-packages`) | Build a pricing structure for a personal trainer or small studio from the owner's own costs and capacity: the hourly figure needed, packages, what… | — |
+| **Pt Session Plan** (`pt-session-plan`) | Write a single training session plan: the aim, warm-up, main work with sets, reps, effort and coaching cues, alternatives ready for each exercise… | — |
+| **Studio Class Timetable** (`studio-class-timetable`) | Design or revise a studio or gym class timetable from attendance data: which classes run when, instructor and room loading, gaps and clashes, and… | — |
+| **Training Block Plan** (`training-block-plan`) | Write a multi-week training block for a cleared client: the aim, weekly structure, exercise selection by movement pattern, how load or difficulty… | — |
 
 ### `pm-fleet` — 6 skills
 
@@ -1583,6 +1723,20 @@
 | **Weekly Unstuck** (`weekly-unstuck`) | A short weekly ritual that clears the mental backlog, picks the one thing that matters, and keeps you honest about your dependence on autopilot. | — |
 | **Where Do I Start** (`where-do-i-start`) | Turn a chaotic pile of everything-in-your-head into one clear first action — the antidote to the paralysis of too much at once. | — |
 
+### `pm-france` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Fr Bulletin De Paie Decoder** (`fr-bulletin-de-paie-decoder`) | Explain a French payslip (bulletin de paie) line by line: brut, the blocks of cotisations, net à payer avant impôt, prélèvement à la source, net… | — |
+| **Fr Declaration Revenus Prep** (`fr-declaration-revenus-prep`) | Organise a household's records ahead of the French annual income declaration (déclaration de revenus): income by type, the pre-filled figures to… | — |
+| **Fr Depot De Garantie Litige** (`fr-depot-de-garantie-litige`) | Prepare a tenant's or landlord's position in a French deposit dispute (dépôt de garantie): compare the état des lieux d'entrée and de sortie, list… | — |
+| **Fr Dossier Caf Prep** (`fr-dossier-caf-prep`) | Prepare a household's file for the French family benefits office (CAF): the situation to declare, the supporting documents, the changes to report… | — |
+| **Fr Dossier De Location** (`fr-dossier-de-location`) | Assemble a French rental application file (dossier de location): the documents a landlord may ask for, your summary page, the guarantor's file… | — |
+| **Fr Lettre De Motivation** (`fr-lettre-de-motivation`) | Write a French cover letter (lettre de motivation) in the expected form: the layout, an opening tied to the company, what you bring with two… | — |
+| **Fr Lettre De Resiliation** (`fr-lettre-de-resiliation`) | Draft a French contract cancellation letter (lettre de résiliation) for a subscription, insurance, phone, gym or utility contract: references, the… | — |
+| **Fr Mise En Demeure** (`fr-mise-en-demeure`) | Draft a French formal notice (mise en demeure) demanding that a person or company perform an obligation or pay a sum: the facts, the obligation… | — |
+| **Fr Rupture Conventionnelle Prep** (`fr-rupture-conventionnelle-prep`) | Prepare an employee or employer for a French rupture conventionnelle: the facts, what to discuss in the meetings, the elements of the agreement… | — |
+
 ### `pm-freelance` — 10 skills
 
 | Skill | What it does | Eval |
@@ -1597,6 +1751,20 @@
 | **Pricing Your Services** (`pricing-your-services`) | Design a freelance/consulting pricing structure — hourly vs day-rate vs project vs retainer chosen per engagement type, anchored packages, and the… | — |
 | **Scope Creep Response** (`scope-creep-response`) | Handle scope creep on client work without torching the relationship — classify the ask against the agreement, respond with the… | — |
 | **Testimonial Request** (`testimonial-request`) | Ask happy clients for a testimonial or review the right way — timed well, easy to give, and specific enough to actually persuade future clients. | — |
+
+### `pm-gamedev` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Balance Change Note** (`balance-change-note`) | Write a balance change note from data and observation: the problem and its evidence, the proposed change with before and after values, the… | — |
+| **Core Loop And Progression Spec** (`core-loop-and-progression-spec`) | Specify a game's core loop and progression: the moment-to-moment actions, the session loop, the long-term loop, what the player earns and spends… | — |
+| **Game Design One Pager** (`game-design-one-pager`) | Write a one-page pitch for an original game: the hook, the player fantasy, the core loop, what makes it different, target player and platform… | — |
+| **Game Economy Table** (`game-economy-table`) | Lay out a game's economy as sources and sinks: every way a resource enters and leaves, rates per hour of play, the balance over time for typical… | — |
+| **Level Design Brief** (`level-design-brief`) | Write a level or encounter design brief: purpose in the game's arc, what the player learns or is tested on, the beats in order, spaces and… | — |
+| **Player Patch Notes** (`player-patch-notes`) | Write patch notes and a live event brief for players from the internal change list: what changed in terms the player feels, grouped and ordered by… | — |
+| **Playtest Findings Synthesis** (`playtest-findings-synthesis`) | Synthesise playtest notes into findings: what happened by question, how many testers showed each behaviour, quotes as evidence, severity, and a… | — |
+| **Playtest Plan** (`playtest-plan`) | Plan a playtest: the questions it must answer, who to recruit, the build and what is excluded, the session script, what to observe and record, and… | — |
+| **Vertical Slice Definition** (`vertical-slice-definition`) | Define a vertical slice or milestone for a publisher or for the team: exactly what will be playable, to what quality, what is deliberately absent… | — |
 
 ### `pm-gov` — 5 skills
 
@@ -1712,6 +1880,20 @@
 | **Policy Renewal Review** (`policy-renewal-review`) | Run a pre-renewal review of an insurance programme: scan coverage gaps against current operations, test limit adequacy against inflation and… | — |
 | **Underwriting Narrative** (`underwriting-narrative`) | Write the underwriting file narrative for a risk: the risk story, exposure quantification, loss-history read, mitigating and aggravating factors… | — |
 
+### `pm-interior-design` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Design Fee Proposal** (`design-fee-proposal`) | Write a fee proposal and scope letter for an interior design project: what the studio will do by stage, what is excluded, the fee and how it is… | — |
+| **Ffe Schedule Builder** (`ffe-schedule-builder`) | Build a furniture, fixtures and equipment schedule from a scheme: every item per room with a reference code, description, supplier, dimensions… | — |
+| **Finishes Schedule** (`finishes-schedule`) | Write a finishes and materials schedule for a fit-out: each surface in each room with product, colour, finish, supplier reference, quantity basis… | — |
+| **Fit Out Snag List** (`fit-out-snag-list`) | Turn a site walk into a snag list for an interior fit-out: each defect located precisely, described, assigned to a trade, prioritised, with what… | — |
+| **Interior Concept Statement** (`interior-concept-statement`) | Write the concept statement for an interior scheme: the idea in one sentence, the narrative that links it to the client and the building, the… | — |
+| **Interior Design Brief** (`interior-design-brief`) | Turn a client discovery conversation into a written interior design brief: who uses the space and how, what must change, what stays, style… | — |
+| **Procurement Tracker** (`procurement-tracker`) | Build a procurement tracker for an interiors project: each order with supplier, order and deposit dates, promised and revised delivery, where it… | — |
+| **Room Lighting Brief** (`room-lighting-brief`) | Write a lighting brief for a room: what happens there and when, the layers of light needed, positions and control, the character of light wanted… | — |
+| **Variation And Handover Pack** (`variation-and-handover-pack`) | Write a variation note when the client changes the scope, and assemble the handover pack at the end: what was supplied, care instructions as the… | — |
+
 ### `pm-investing-literacy` — 5 skills · 5 eval-scored
 
 | Skill | What it does | Eval |
@@ -1826,6 +2008,20 @@
 | **Placement Test Design** (`placement-test-design`) | Design a short placement test that puts a new learner at the right starting level without boring the advanced or discouraging the beginner. | — |
 | **Spaced Review Schedule Spec** (`spaced-review-schedule-spec`) | Specify how a learning product decides what a learner should review and when: what counts as an item, what signals update its strength, how the… | — |
 
+### `pm-libraries-museums` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Acquisition Proposal** (`acquisition-proposal`) | Write a proposal to acquire or to dispose of a collection item for a committee: what it is, how it fits the collecting policy, provenance and… | — |
+| **Archival Finding Aid** (`archival-finding-aid`) | Draft a finding aid or catalogue description for an archive collection from a box list and notes: collection-level description, administrative or… | — |
+| **Collection Weeding Rationale** (`collection-weeding-rationale`) | Write the rationale and plan for withdrawing items from a library collection: criteria applied, the evidence per title or range, what is kept and… | — |
+| **Digitisation Project Brief** (`digitisation-project-brief`) | Write a brief for a digitisation project: what will be digitised and why, selection, condition and preparation, technical specification as your… | — |
+| **Exhibition Label Writer** (`exhibition-label-writer`) | Write exhibition text at set word counts from curatorial notes: an introductory panel, section panels and object labels that lead with what the… | — |
+| **Loan Agreement Checklist** (`loan-agreement-checklist`) | Prepare the checklist and summary for an incoming or outgoing museum loan: what is being lent, dates, the conditions each side must meet… | — |
+| **Object Condition Report** (`object-condition-report`) | Write an object condition report from an examination: identification, materials and construction as observed, condition by area with location… | — |
+| **Public Programme Plan** (`public-programme-plan`) | Plan a public programme session for a library, museum or archive: audience, aim, the running order minute by minute, materials, staffing, access… | — |
+| **Reference Enquiry Reply** (`reference-enquiry-reply`) | Write a reply to a research or reference enquiry: restate the question, give the answer or what was found, list the sources searched including… | — |
+
 ### `pm-live` — 21 skills
 
 | Skill | What it does | Eval |
@@ -1852,6 +2048,20 @@
 | **Wiki Summary** (`wiki-summary`) | Fetch Wikipedia's current summary of any topic with zero API keys — the REST summary endpoint via curl, for answers that need today's article… | — |
 | **World Clock** (`world-clock`) | Get the current time anywhere and convert between time zones with zero API keys — timeapi.io via curl (worldtimeapi fallback), plus the DST-safe… | — |
 
+### `pm-local-services` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Booking Confirmation And Reminders** (`booking-confirmation-and-reminders`) | Write the booking confirmation and reminder sequence for appointments: what is booked, the arrival window, what the customer must do beforehand… | — |
+| **Job Completion Report** (`job-completion-report`) | Write the completion report handed to a customer after a job: what was done, what was found, parts and materials used, photos indexed, advice for… | — |
+| **Job Costing Review** (`job-costing-review`) | Compare what a job was quoted at with what it actually cost: hours, materials, travel and extras, the margin achieved, why it differed, and what… | — |
+| **Local Listing Profile Copy** (`local-listing-profile-copy`) | Write the copy for a local business's listing or profile: a description that says what you do, where and for whom, services in plain words… | — |
+| **Recurring Service Plan Offer** (`recurring-service-plan-offer`) | Design a recurring service or maintenance plan for a local business: what is included at each visit, frequency, the price built from the owner's… | — |
+| **Service Complaint Recovery** (`service-complaint-recovery`) | Handle a customer complaint for a local service business: understand what went wrong from both sides, decide the remedy, and write the reply and… | — |
+| **Service Enquiry Reply** (`service-enquiry-reply`) | Reply to a new customer enquiry for a local service business: acknowledge the job, ask only the questions needed to quote, say what happens next… | — |
+| **Service Round Schedule** (`service-round-schedule`) | Plan the week's jobs for a small service team: group by area, fit job lengths and arrival windows into working days, allow travel and buffer… | — |
+| **Site Survey Job Scope** (`site-survey-job-scope`) | Turn site visit notes into a written job scope for a domestic service job: what was found, what will be done, what is excluded, access and… | — |
+
 ### `pm-localization` — 6 skills
 
 | Skill | What it does | Eval |
@@ -1870,6 +2080,34 @@
 | **First Maintainer Month** (`first-maintainer-month`) | Set up a new open-source project's first month so it can grow without eating its maintainer — the README that routes people correctly… | ✅ 4.5/5 |
 | **Maintainer Triage** (`maintainer-triage`) | Get an open-source repo's issue backlog from 400-and-drowning to triaged-and-honest in one pass — a label taxonomy that encodes decisions, batch… | ✅ 4.5/5 |
 | **The Maintainer's No** (`the-maintainers-no`) | Say no as an open-source maintainer without burning contributors or yourself — the feature that doesn't fit, the PR that took someone a weekend… | ✅ 5/5 |
+
+### `pm-manufacturing` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Changeover Time Analysis** (`changeover-time-analysis`) | Analyse a changeover from a timed observation and split every element into internal or external work, then propose what to move, simplify or… | — |
+| **Corrective Action Report** (`corrective-action-report`) | Write a corrective action report from an investigation: problem statement, containment, root cause with the evidence for it, the corrective… | — |
+| **First Article Inspection Summary** (`first-article-inspection-summary`) | Summarise a first-article or first-off inspection from the measurement results: each characteristic against its requirement, what passed, what… | — |
+| **Gemba Walk To Actions** (`gemba-walk-to-actions`) | Turn notes from a gemba or floor walk into a short, owned action list: what was observed, the standard it was compared with, the gap, one next… | — |
+| **Kaizen Event Charter** (`kaizen-event-charter`) | Write a charter for a kaizen or improvement event: the problem in numbers, the scope with start and end points, the target, the team, what is in… | — |
+| **Non Conformance Report Draft** (`non-conformance-report-draft`) | Draft a non-conformance report from what was found: what is wrong against which requirement, how much is affected and where it is, immediate… | — |
+| **Oee Loss Breakdown** (`oee-loss-breakdown`) | Break down a line's OEE from shift or weekly data into availability, performance and quality losses, rank the losses in minutes, and separate what… | — |
+| **Production Shift Handover** (`production-shift-handover`) | Write a production shift handover from a supervisor's notes: safety first, then output against plan by line, quality holds, downtime with causes… | — |
+| **Standard Work Instruction** (`standard-work-instruction`) | Write a standard work instruction for one task from an experienced operator's description: steps in order, the key point for each, the reason it… | — |
+
+### `pm-maritime` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Bunker Discrepancy Letter** (`bunker-discrepancy-letter`) | Draft a letter of protest and supporting note for a bunker delivery discrepancy in quantity or quality: what was ordered, what the delivery note… | — |
+| **Cargo Damage Notice** (`cargo-damage-notice`) | Draft the notice of cargo damage or shortage and the evidence plan when damage is found at loading or discharge: what was found, where and when… | — |
+| **Charter Party Clause Decoder** (`charter-party-clause-decoder`) | Decode a charter party or recap into plain language for operations staff: who does and pays for what, laytime and demurrage terms, notice… | — |
+| **Crew Change Plan** (`crew-change-plan`) | Plan a crew change at a port: who is joining and leaving, travel, documents to verify, the handover on board, timings against the vessel's stay… | — |
+| **Inspection Deficiency Response** (`inspection-deficiency-response`) | Draft the response to deficiencies raised at a port state, vetting or class inspection: each deficiency as recorded, immediate rectification, root… | — |
+| **Laytime Statement Check** (`laytime-statement-check`) | Check a laytime calculation against the statement of facts and the charter party terms as supplied: rebuild the time used event by event, apply… | — |
+| **Marine Incident Report** (`marine-incident-report`) | Write up a near miss, incident or accident on board or in port from the first accounts: factual sequence, conditions, immediate actions, injuries… | — |
+| **Port Call Brief** (`port-call-brief`) | Write the port call brief and agent instruction for a vessel's call: purpose of call, ETA and berth, cargo operation, services ordered, documents… | — |
+| **Voyage Report Digest** (`voyage-report-digest`) | Digest a series of noon reports or a voyage summary into what the operator needs: speed and consumption against the charter party description as… | — |
 
 ### `pm-mena` — 4 skills
 
@@ -1896,6 +2134,34 @@
 | **Subagent Orchestration** (`subagent-orchestration`) | Decompose work across parallel subagents properly — task slicing that avoids collisions, briefs that stand alone, and result integration that… | ✅ 4.8/5 |
 | **Verification Before Completion** (`verification-before-completion`) | Verify work actually meets its brief BEFORE declaring it done — a structured self-review pass that catches the gaps, unmet requirements, and… | ✅ 4.8/5 |
 | **Writing Plans** (`writing-plans`) | Write an executable work plan BEFORE starting a complex task — decomposed steps with verification points, risks pre-named, and explicit stop… | ✅ 5/5 |
+
+### `pm-ml-engineering` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Compute Request Justification** (`compute-request-justification`) | Write a request for training compute or cloud budget: what will be run, the estimate with its arithmetic, what has been done to reduce it, what… | — |
+| **Data Labelling Guideline** (`data-labelling-guideline`) | Write a labelling guideline for an annotation task: the label definitions, decision rules for hard cases, worked examples and counter-examples… | — |
+| **Feature Definition Spec** (`feature-definition-spec`) | Write the specification for a machine learning feature or feature group so that training and serving compute the same thing: definition, source… | — |
+| **Ml Experiment Writeup** (`ml-experiment-writeup`) | Write up a machine learning experiment from run logs and notes so that someone else can judge and repeat it: the question, what changed against… | — |
+| **Ml Reproducibility Checklist** (`ml-reproducibility-checklist`) | Audit a machine learning result for reproducibility before it is shared, published or built upon: code, data, environment, randomness, evaluation… | — |
+| **Offline Online Gap Investigation** (`offline-online-gap-investigation`) | Structure an investigation into why a model that improved offline did not improve, or got worse, online: check the experiment first, then… | — |
+| **Retraining And Rollback Policy** (`retraining-and-rollback-policy`) | Write the policy for when a production model is retrained, promoted or rolled back: the signals watched, thresholds chosen by the team, the… | — |
+| **Slice Error Analysis** (`slice-error-analysis`) | Plan and write up an error analysis by slice: which segments to cut by, the metric per slice with counts, where the model underperforms beyond… | — |
+| **Split And Leakage Review** (`split-and-leakage-review`) | Review a train, validation and test split for leakage and mismatch: duplicated or near-duplicated entities across splits, time leakage, features… | — |
+
+### `pm-mobile-dev` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **App Review Rejection Response** (`app-review-rejection-response`) | Respond to an app store review rejection: restate what the reviewer cited, work out what in the app triggered it, decide between fixing and… | — |
+| **Deep Link Map** (`deep-link-map`) | Map an app's deep links and universal links: every route, its parameters, the screen it opens, behaviour when the user is signed out or the app is… | — |
+| **Mobile Crash Triage** (`mobile-crash-triage`) | Triage crash reports for a mobile release: group by signature, rank by users affected and severity, read the stack and breadcrumbs for the first… | — |
+| **Offline Sync Behaviour Spec** (`offline-sync-behaviour-spec`) | Specify how an app behaves offline and syncs when back online: what works without a connection, how local changes are queued, how conflicts are… | — |
+| **Os Version Support Decision** (`os-version-support-decision`) | Prepare the decision to drop or keep support for an older OS version or device class: usage and revenue from affected users, engineering cost of… | — |
+| **Performance Regression Writeup** (`performance-regression-writeup`) | Write up a mobile performance regression in startup time, frame rate, memory or app size: the measurement and its method, when it appeared, the… | — |
+| **Permission Request Rationale** (`permission-request-rationale`) | Design how an app asks for a device permission: whether it is needed at all, the moment to ask, the in-app explanation shown before the system… | — |
+| **Phased Rollout Plan** (`phased-rollout-plan`) | Plan a mobile release rollout: stages and percentages, the health metrics watched at each stage with the team's thresholds, who decides to… | — |
+| **Push Notification Strategy** (`push-notification-strategy`) | Design a push notification strategy: which messages earn a push, who gets each, frequency caps, quiet hours, user controls, and the measures that… | — |
 
 ### `pm-muse` — 14 skills
 
@@ -1968,6 +2234,20 @@
 | **Donor Update** (`donor-update`) | Write a warm donor update or stewardship message that makes a supporter feel their gift mattered. | ✅ 4/5 |
 | **Impact Report** (`impact-report`) | Write a compelling nonprofit impact or annual report that shows donors what their money achieved. | ✅ 4.3/5 |
 
+### `pm-nordics` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Dk A Kasse Dagpenge Prep** (`dk-a-kasse-dagpenge-prep`) | Prepare a Danish unemployment benefit claim through an a-kasse: the facts of the job ending, the registrations to make, the documents the a-kasse… | — |
+| **Dk Arsopgorelse Forskud Check** (`dk-arsopgorelse-forskud-check`) | Check a Danish annual tax statement (årsopgørelse) and update the preliminary assessment (forskudsopgørelse): compare reported income and… | — |
+| **Fi Verokortti Kela Prep** (`fi-verokortti-kela-prep`) | Prepare a Finnish tax card (verokortti) update and a Kela benefit application: the income estimate and deductions to enter in MyTax, and the facts… | — |
+| **No Nav Soknad Prep** (`no-nav-soknad-prep`) | Prepare an application or a reply to NAV in Norway: which benefit area the situation relates to, the facts and dates NAV will ask for, the… | — |
+| **No Skattemelding Check** (`no-skattemelding-check`) | Check a Norwegian tax return (skattemelding) before submitting: compare pre-filled income, deductions, wealth and debt with your own documents… | — |
+| **Nordic Move In Registration Checklist** (`nordic-move-in-registration-checklist`) | Build a step-by-step registration checklist for moving to Sweden, Norway, Denmark or Finland: population registration, identity number, tax card… | — |
+| **Se Andrahand Uthyrning Check** (`se-andrahand-uthyrning-check`) | Prepare a second-hand rental (andrahandsuthyrning) of a Swedish flat, as the person subletting or the subtenant: the permission needed, the… | — |
+| **Se Foraldrapenning Plan** (`se-foraldrapenning-plan`) | Plan a Swedish parental leave schedule: the periods each parent wants off, which days are taken at which level, the notices to the employers and… | — |
+| **Se Inkomstdeklaration Check** (`se-inkomstdeklaration-check`) | Check a Swedish income tax return (inkomstdeklaration) before approving it: compare the pre-filled figures with your own statements, list what is… | — |
+
 ### `pm-nursing` — 4 skills
 
 | Skill | What it does | Eval |
@@ -2029,6 +2309,20 @@
 | **Thesis Chapter Plan** (`thesis-chapter-plan`) | Plan one thesis or dissertation chapter in detail: the chapter's claim and its job in the thesis, section-by-section argument, the evidence and… | — |
 | **Viva Prep Pack** (`viva-prep-pack`) | Prepare a doctoral candidate for the viva or thesis defence with a written pack: a three-minute thesis summary, the contribution stated plainly… | — |
 
+### `pm-photo-film` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Documentary Interview Plan** (`documentary-interview-plan`) | Plan a documentary or corporate interview: what the film needs this person to give, the arc of questions from easy to essential, follow-ups, how… | — |
+| **Image Delivery Notes** (`image-delivery-notes`) | Write the delivery note that goes with a set of final images or a film: what is in the delivery, how files are named and organised, the sizes and… | — |
+| **Location Recce Report** (`location-recce-report`) | Write a location recce report: what the place offers for the shoot, light through the day, sound, power, access, permissions needed, hazards and… | — |
+| **Photo Shot List** (`photo-shot-list`) | Turn a client brief into a shot list for a stills or video shoot: every required image with subject, framing, orientation, location, who and what… | — |
+| **Photography Quote And Licence** (`photography-quote-and-licence`) | Write a photography or video quote that separates the fee for the work from the licence to use it, in plain language: what is included, how the… | — |
+| **Post Production Handover** (`post-production-handover`) | Write the handover from shoot to edit, or from edit to grade and sound: what was shot, where the media lives and how it is organised, the selects… | — |
+| **Production Budget Top Sheet** (`production-budget-top-sheet`) | Build a production budget top sheet for a small film or photo production: costs by category from your own rates and quotes, contingency, what is… | — |
+| **Release Form Checklist** (`release-form-checklist`) | Prepare the release checklist for a shoot: who and what appears, which need a signed release, plain-language summaries of the model, location and… | — |
+| **Shoot Call Sheet** (`shoot-call-sheet`) | Write the call sheet for a shoot day: who is needed where and when, the schedule, locations with access and parking, contacts, kit, catering… | — |
+
 ### `pm-physio` — 6 skills
 
 | Skill | What it does | Eval |
@@ -2039,6 +2333,20 @@
 | **Physiotherapy Progress Note** (`physio-progress-note`) | Write a physiotherapy progress note that shows clinical reasoning rather than attendance — what changed against the reassessment markers, what… | — |
 | **Rehabilitation Programme Design** (`rehab-programme-design`) | Design a rehabilitation programme the patient will actually do — dosed and progressed against stated criteria, built around their week rather than… | — |
 | **Return-to-Activity Criteria** (`return-to-activity-criteria`) | Set criteria-based return-to-activity milestones so the decision rests on what the patient can demonstrate rather than on how long it has been —… | — |
+
+### `pm-podcasters` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Episode Retrospective** (`episode-retrospective`) | Review a published episode or a season against the show's own numbers and feedback: what worked, where listeners left, what to repeat, what to… | — |
+| **Listener Survey And Sponsor Package** (`listener-survey-and-sponsor-package`) | Design a short listener survey, then build a sponsorship package from the show's real numbers: who listens, what you offer, your own prices and… | — |
+| **Podcast Edit Notes** (`podcast-edit-notes`) | Write edit notes for a recorded episode: what to keep, cut and move, with timestamps, the structure after the edit, pickups to record, and the… | — |
+| **Podcast Episode Outline** (`podcast-episode-outline`) | Outline a podcast episode before recording: the one thing the listener takes away, a cold open, segments with timings, the questions or beats in… | — |
+| **Podcast Guest Pitch** (`podcast-guest-pitch`) | Write a pitch inviting someone to be a guest on your podcast, or pitching yourself as a guest on another show: why them, why this show, the… | — |
+| **Podcast Guest Prep Brief** (`podcast-guest-prep-brief`) | Prepare for a podcast interview: a research summary from supplied sources, the story you want from this guest, a question plan with follow-ups… | — |
+| **Podcast Season Plan** (`podcast-season-plan`) | Plan a podcast season: the theme or question for the season, the episode list with the job each does, guest and research needs, the production… | — |
+| **Podcast Show Concept** (`podcast-show-concept`) | Define a podcast before launch or at a relaunch: who it is for, the promise of every episode, the format and length, what makes it different in… | — |
+| **Podcast Trailer Script** (`podcast-trailer-script`) | Write a trailer for a podcast or a new season: under a set length, opening on a moment, saying who it is for and what they will get, when it… | — |
 
 ### `pm-procurement` — 4 skills · 1 eval-scored
 
@@ -2187,6 +2495,20 @@
 | **Promoter Scan** (`promoter-scan`) | Find the requests you keep making to your AI assistant by scanning Claude Code transcripts and claude.ai exports, clustering them by intent, and… | ✅ 4.3/5 |
 | **Promoter Test** (`promoter-test`) | Generate an evals file for a drafted skill and measure whether its trigger description fires on the right requests: five to eight phrases that… | ✅ 5/5 |
 
+### `pm-social-work` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Case Chronology Builder** (`case-chronology-builder`) | Build a chronology from case notes, emails and reports: significant events in date order, each with its source and its significance for the… | — |
+| **Case Closure Summary** (`case-closure-summary`) | Write a closure or transfer summary for a case file: why the service was involved, what was done, what changed, the risks that remain and who… | — |
+| **Court Report Structure** (`court-report-structure`) | Structure a social worker's report or statement for a court or panel from the assessment and chronology: what the court is being asked to decide… | — |
+| **Decision Letter To Family** (`decision-letter-to-family`) | Write a letter to a person or family explaining a decision made about them in plain words: what was decided, why, what it means for them from… | — |
+| **Multi Agency Meeting Minutes** (`multi-agency-meeting-minutes`) | Turn notes from a multi-agency meeting into minutes that hold: who attended and who did not, information shared by each agency, the family's… | — |
+| **Plain Language Care Plan** (`plain-language-care-plan`) | Rewrite a care and support plan or child's plan in plain language the person and family can use: what we are worried about, what needs to change… | — |
+| **Social Work Assessment Writeup** (`social-work-assessment-writeup`) | Structure a social work assessment from visit notes and agency information: what was seen and said, what it means for the person or child… | — |
+| **Social Work Case Note** (`social-work-case-note`) | Write a case note from a visit, call or meeting in a clear factual format: date, who, purpose, what was seen and said, the worker's analysis in a… | — |
+| **Social Work Supervision Prep** (`social-work-supervision-prep`) | Prepare a social worker for case supervision: which cases to bring and why, the decision or dilemma in each, what has changed since last time… | — |
+
 ### `pm-sports-coaching` — 4 skills
 
 | Skill | What it does | Eval |
@@ -2254,6 +2576,34 @@
 | **Team Context Interview** (`team-context-interview`) | Interview a team lead to build the shared context file that makes an AI assistant useful for the whole team: the product, customers, terminology… | — |
 | **Template to Skill** (`template-to-skill`) | Turn a company's existing document template, with one or two good filled-in examples, into a skill that produces documents the way that company… | — |
 
+### `pm-telecoms` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Cell Capacity Planning Note** (`cell-capacity-planning-note`) | Write a capacity planning note for a cell site, sector or exchange area from utilisation data: current load against thresholds the operator uses… | — |
+| **Field Engineer Job Pack** (`field-engineer-job-pack`) | Assemble a job pack for a field engineer visit from the order and site notes: what to do, where exactly, access and contacts, equipment and… | — |
+| **Interconnect Agreement Decoder** (`interconnect-agreement-decoder`) | Decode a roaming, interconnect or wholesale access agreement into plain language for commercial and operations teams: services covered, rates and… | — |
+| **Network Maintenance Change Request** (`network-maintenance-change-request`) | Write a change request for planned network maintenance: what is changing and why, services and customers affected, the window, step-by-step method… | — |
+| **Number Porting Dispute Response** (`number-porting-dispute-response`) | Respond to a complaint about a number port or provider switch that went wrong: reconstruct what happened from the order events, say where it… | — |
+| **Plan Change Notification** (`plan-change-notification`) | Write the notification to customers of a price, plan or terms change: what is changing, from when, what it means for this customer in money or… | — |
+| **Retention Offer Rules** (`retention-offer-rules`) | Write the rules a retention team works to when a customer asks to leave: who gets which offer, in what order, with what limits, what must never be… | — |
+| **Telecom Major Incident Report** (`telecom-major-incident-report`) | Write the post-incident report for a major telecom service outage: timeline, customer and service impact with numbers, cause as established, how… | — |
+| **Wayleave Request Letter** (`wayleave-request-letter`) | Write the letter asking a landowner or building owner for a wayleave or access agreement to install or maintain telecom equipment: what is… | — |
+
+### `pm-therapists` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Clinical Supervision Prep** (`clinical-supervision-prep`) | Prepare a therapist or counsellor for a supervision session: choose which clients to bring, frame a clear question for each, summarise only what… | — |
+| **Therapy Ending Summary** (`therapy-ending-summary`) | Write an ending or discharge summary at the close of therapy: what the client came with, what was worked on, what changed with any measures, what… | — |
+| **Therapy Enquiry Replies** (`therapy-enquiry-replies`) | Write a set of replies for a therapist's enquiries and waiting list: first response to a new enquiry, no current availability, offer of an initial… | — |
+| **Therapy Intake Summary** (`therapy-intake-summary`) | Turn intake or assessment notes into a structured summary a therapist can work from: presenting concerns in the client's words, history relevant… | — |
+| **Therapy Practice Policies** (`therapy-practice-policies`) | Draft a private practice's client-facing policies in plain language: fees and payment, cancellation and missed sessions, contact between sessions… | — |
+| **Therapy Referrer Letter** (`therapy-referrer-letter`) | Write a letter from a therapist to a GP or referrer with the client's consent: reason for contact, a brief summary of the work, anything the… | — |
+| **Therapy Safety Plan Record** (`therapy-safety-plan-record`) | Document a safety plan made with a client and the risk conversation around it: what was asked, what the client said, the plan in the client's own… | — |
+| **Therapy Session Note** (`therapy-session-note`) | Write a therapy session note from rough jottings in the note format the practitioner uses (for example DAP, SOAP or BIRP): what was covered, what… | — |
+| **Therapy Treatment Plan** (`therapy-treatment-plan`) | Draft a treatment plan from an assessment: the problems to work on, goals the client would recognise, how progress will be measured, the… | — |
+
 ### `pm-thinking` — 25 skills · 1 eval-scored
 
 | Skill | What it does | Eval |
@@ -2302,6 +2652,20 @@
 | **Apprentice First Week** (`apprentice-first-week`) | Plan an apprentice's or new laborer's first week so they're useful by Friday and safe from hour one — day-by-day teaching order, the safety… | ✅ 4.8/5 |
 | **Stage Payment Shield** (`stage-payment-shield`) | Set up deposits and stage payments that protect a tradesperson from the customer who won't pay AND read as fair to the customer — stage triggers… | ✅ 5/5 |
 | **Trade Quote Builder** (`trade-quote-builder`) | Build a trade quote that wins the job and protects the margin — materials and labor itemized, assumptions and exclusions stated, variations priced… | ✅ 4.8/5 |
+
+### `pm-uk` — 9 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Uk Council Tax Query Letter** (`uk-council-tax-query-letter`) | Draft a query, challenge or application to a UK council about council tax: a band challenge, a discount or exemption application, a billing error… | — |
+| **Uk Flexible Working Request** (`uk-flexible-working-request`) | Draft a UK flexible working request to an employer: the change wanted, the start date, how the work would still be done, the effect on the team… | — |
+| **Uk Letter Before Claim** (`uk-letter-before-claim`) | Prepare a money claim for the small claims route in the UK: the facts, what is owed and how it is calculated, the letter before claim, the… | — |
+| **Uk Nhs Complaint Letter** (`uk-nhs-complaint-letter`) | Write a complaint about NHS care or a GP practice: what happened in date order, the specific concerns, the questions you want answered and the… | — |
+| **Uk Payslip Tax Code Decoder** (`uk-payslip-tax-code-decoder`) | Explain a UK payslip line by line and check the tax code against the person's circumstances as they describe them: gross pay, deductions, pension… | — |
+| **Uk School Admission Appeal** (`uk-school-admission-appeal`) | Prepare a UK school admission appeal: the grounds, the reasons this school meets the child's needs, the evidence, and a written case and short… | — |
+| **Uk Self Assessment Records Prep** (`uk-self-assessment-records-prep`) | Organise a person's records ahead of a UK Self Assessment tax return: income sources, expenses by category, documents held and missing, questions… | — |
+| **Uk Subject Access Request** (`uk-subject-access-request`) | Draft a UK data subject access request to an organisation: who you are, what personal data you want, the context that helps them find it, the… | — |
+| **Uk Tenancy Deposit Dispute Prep** (`uk-tenancy-deposit-dispute-prep`) | Prepare a tenant's or landlord's case for a UK tenancy deposit dispute: the deductions claimed, the evidence for and against each, the check-in… | — |
 
 ### `pm-veterinary` — 4 skills
 
@@ -2395,4 +2759,4 @@
 
 ---
 
-_1470 skills across 179 bundles · 399 eval-scored (27%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1704 skills across 205 bundles · 399 eval-scored (23%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

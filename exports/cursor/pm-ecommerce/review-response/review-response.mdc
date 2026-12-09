@@ -11,6 +11,8 @@ at once. A good response thanks genuinely, takes ownership without being defensi
 channel, and shows future shoppers you're a business that cares. This skill writes that reply for the review in
 front of you, and gives you templates for next time.
 
+> **Not quite this?** Use `app-review-rejection-response` when an app store has rejected your build and you need to answer the reviewer.
+
 ## Working from a brief
 
 Given a review (or just "reply to a 1-star about late delivery"), **write the full response anyway** — infer a
@@ -71,5 +73,5 @@ Online reputation & customer-service practice — specific, ownership-led public
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/review-response.html
 
-<!-- pm-claude-skills v86.0.0 | skill: review-response | source: skills/review-response/SKILL.md | sha256: 3813c12bda7a40e5ee1848f2c3211041f7bb2edeaeec9602cf7488ea8ef786b2 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: review-response | source: skills/review-response/SKILL.md | sha256: 2a34f7033ee855851aea3455f9a6268e406fa243d93334857f7b0d793896e800 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -1,0 +1,22 @@
+{
+  "name": "pm-biotech-lab",
+  "displayName": "PM Skills: Biotech Lab",
+  "version": "1.0.0",
+  "description": "Life-science labs and trial operations: notebook entries, SOP drafts, experiment plans with controls, deviation records, sample inventories, equipment records, data updates, monitoring reports and consent checks.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "biotech",
+    "laboratory",
+    "research",
+    "clinical-trials",
+    "quality"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

@@ -15,6 +15,8 @@ instead of getting stuck in them. It's the after-you've-arrived companion to the
 ([[immigration-document-checklist]]) and the move ([[relocation-planner]]); the specific
 offices and rules are local, so everything routes to the official source.
 
+> **Not quite this?** Use `anz-arrival-setup-checklist` when you are arriving in Australia or New Zealand and want the steps with the agencies named.
+
 ## What This Skill Produces
 
 - A **sequenced arrival checklist**: the essentials (residence registration, tax/social
@@ -118,5 +120,5 @@ for the deeper newcomer steps; [[two-worlds-translator]] for the cultural side.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/arrival-setup.html
 
-<!-- pm-claude-skills v86.0.0 | skill: arrival-setup | source: skills/arrival-setup/SKILL.md | sha256: 63fa7101704a21979da0765bd2ae0238cbcbce8c6e959caecc31a28e66fd1dd5 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: arrival-setup | source: skills/arrival-setup/SKILL.md | sha256: f866b204fe560e172d519047109c397c352f04208ae43bdf6a6a76d78687433d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

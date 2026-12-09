@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-ml-engineering",
+  "version": "1.0.0",
+  "description": "Machine learning engineers: labelling guidelines, split and leakage reviews, experiment write-ups, slice error analysis, offline-online gap investigations, feature specs, retraining policies and reproducibility checks.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "machine-learning",
+    "mlops",
+    "evaluation",
+    "training",
+    "data"
+  ]
+}

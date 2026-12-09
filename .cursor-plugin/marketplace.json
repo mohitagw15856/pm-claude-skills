@@ -9,6 +9,136 @@
   },
   "plugins": [
     {
+      "name": "pm-uk",
+      "source": "plugins/pm-uk",
+      "description": "United Kingdom everyday admin: Self Assessment records, payslips and tax codes, deposit disputes, council tax, NHS complaints, subject access requests, flexible working, school appeals and money claims."
+    },
+    {
+      "name": "pm-therapists",
+      "source": "plugins/pm-therapists",
+      "description": "Therapists and counsellors: intake summaries, session notes, treatment plans, safety plan records, referrer letters, supervision prep, endings and practice policies."
+    },
+    {
+      "name": "pm-telecoms",
+      "source": "plugins/pm-telecoms",
+      "description": "Telecom operators and ISPs: maintenance change requests, major incident reports, plan-change notices, wayleave letters, porting disputes, cell capacity notes, interconnect terms, field job packs and retention rules."
+    },
+    {
+      "name": "pm-social-work",
+      "source": "plugins/pm-social-work",
+      "description": "Social workers: assessment write-ups, chronologies, case notes, court and panel reports, plans in plain language, meeting minutes, supervision and closure."
+    },
+    {
+      "name": "pm-podcasters",
+      "source": "plugins/pm-podcasters",
+      "description": "Independent podcasters: show concepts, season plans, episode outlines, guest pitches and prep, trailer scripts, edit notes, listener surveys, sponsorship packages from real numbers and episode retrospectives."
+    },
+    {
+      "name": "pm-photo-film",
+      "source": "plugins/pm-photo-film",
+      "description": "Photographers and small production crews: shot lists, call sheets, recce reports, release checklists, quotes and licences in plain words, delivery notes, interview plans, budget top sheets and post handovers."
+    },
+    {
+      "name": "pm-nordics",
+      "source": "plugins/pm-nordics",
+      "description": "Nordic everyday admin: Swedish deklaration, föräldrapenning and sublets, Norwegian skattemelding and NAV, Danish årsopgørelse and a-kasse, Finnish verokortti and Kela, and a move-in registration checklist."
+    },
+    {
+      "name": "pm-mobile-dev",
+      "source": "plugins/pm-mobile-dev",
+      "description": "Mobile app teams: review rejection responses, phased rollout plans, crash triage, permission rationales, push strategy, deep link maps, offline and sync specs, performance regressions and OS support decisions."
+    },
+    {
+      "name": "pm-ml-engineering",
+      "source": "plugins/pm-ml-engineering",
+      "description": "Machine learning engineers: labelling guidelines, split and leakage reviews, experiment write-ups, slice error analysis, offline-online gap investigations, feature specs, retraining policies and reproducibility checks."
+    },
+    {
+      "name": "pm-maritime",
+      "source": "plugins/pm-maritime",
+      "description": "Shipping and port teams: port call briefs, voyage report digests, charter party decodes, laytime statement checks, crew change plans, incident reports, inspection responses, bunker and cargo letters, berth-delay notices."
+    },
+    {
+      "name": "pm-manufacturing",
+      "source": "plugins/pm-manufacturing",
+      "description": "Plant, production and quality teams: shift handovers, work instructions, changeover and OEE analysis, non-conformance and corrective action, gemba actions, kaizen charters and first-article summaries."
+    },
+    {
+      "name": "pm-local-services",
+      "source": "plugins/pm-local-services",
+      "description": "Local service businesses such as cleaners, gardeners and plumbers: enquiry replies, survey notes, booking reminders, completion reports, complaint recovery, service plans, listing copy and job costing."
+    },
+    {
+      "name": "pm-libraries-museums",
+      "source": "plugins/pm-libraries-museums",
+      "description": "Libraries, museums and archives: weeding rationales, finding aids, exhibition labels, condition reports, loan checklists, acquisition proposals, enquiry replies, programme plans and digitisation briefs."
+    },
+    {
+      "name": "pm-interior-design",
+      "source": "plugins/pm-interior-design",
+      "description": "Interior designers and small studios: client briefs, concept statements, FF&E and finishes schedules, fee proposals, procurement trackers, snag lists, lighting briefs, variation notes and handover packs."
+    },
+    {
+      "name": "pm-gamedev",
+      "source": "plugins/pm-gamedev",
+      "description": "Game developers and small studios: design pitches, core loop specs, level briefs, playtest plans and synthesis, balance notes, economy tables, vertical slice definitions, live event briefs and patch notes."
+    },
+    {
+      "name": "pm-france",
+      "source": "plugins/pm-france",
+      "description": "France everyday admin: déclaration de revenus, bulletin de paie, lettre de résiliation, mise en demeure, dépôt de garantie, dossier CAF, rupture conventionnelle, dossier de location and lettre de motivation."
+    },
+    {
+      "name": "pm-fitness",
+      "source": "plugins/pm-fitness",
+      "description": "Personal trainers, coaches and studio owners: client intake summaries, training block plans, session plans, exercise swaps, progress reviews, class timetables, pricing packages, retention plans and incident reports."
+    },
+    {
+      "name": "pm-faith-community",
+      "source": "plugins/pm-faith-community",
+      "description": "Faith and community groups: weekly notices, volunteer rotas and roles, annual meeting packs, hall hire, appeals and thanks, safeguarding records, welcome packs and visiting notes."
+    },
+    {
+      "name": "pm-energy-utilities",
+      "source": "plugins/pm-energy-utilities",
+      "description": "Electricity, gas, water and renewables teams: planned-works notices, asset condition, switching reviews, regulatory narratives, vulnerable-customer plans, billing disputes, grid connection and PPAs."
+    },
+    {
+      "name": "pm-doctors",
+      "source": "plugins/pm-doctors",
+      "description": "Doctors and GPs: referral letters, results letters, clinic letters, fit-for-work statements, safety-netting, handover, complaints, significant events and appraisal."
+    },
+    {
+      "name": "pm-canada",
+      "source": "plugins/pm-canada",
+      "description": "Canada everyday admin: tax slips and return records, notices of assessment, tenancy board applications, EI claims, termination pay, registered accounts, benefits checklists, access requests and demand letters."
+    },
+    {
+      "name": "pm-brazil",
+      "source": "plugins/pm-brazil",
+      "description": "Brazil everyday admin: holerite, férias and décimo terceiro, MEI obligations, FGTS and seguro-desemprego, contrato de aluguel, Procon complaints, INSS requests, documents setup and Juizado Especial prep."
+    },
+    {
+      "name": "pm-biotech-lab",
+      "source": "plugins/pm-biotech-lab",
+      "description": "Life-science labs and trial operations: notebook entries, SOP drafts, experiment plans with controls, deviation records, sample inventories, equipment records, data updates, monitoring reports and consent checks."
+    },
+    {
+      "name": "pm-aviation",
+      "source": "plugins/pm-aviation",
+      "description": "Airline, airport and ground-handling teams: safety reports, disruption notices, recovery briefs, turnaround debriefs, control-centre handovers, audit responses, briefing sheets and baggage replies."
+    },
+    {
+      "name": "pm-authors",
+      "source": "plugins/pm-authors",
+      "description": "Authors of fiction and non-fiction: query letters, synopses, non-fiction proposals, chapter outlines, beta reader briefs, revision plans from editorial notes, cover copy, series bibles and self-publishing launch plans."
+    },
+    {
+      "name": "pm-anz",
+      "source": "plugins/pm-anz",
+      "description": "Australia and New Zealand everyday admin: ATO return records, payslip and super checks, bond disputes, Centrelink claims, dismissal facts, Inland Revenue summaries, Tenancy Tribunal prep, grievances and arrival setup."
+    },
+    {
       "name": "pm-china-agents",
       "source": "plugins/pm-china-agents",
       "description": "个人 AI 助理（会办事的 AI）在中国大陆的用法：上手与授权顺序、让 AI 办事的交代清单（验证码、实名、付款必须本人）、支付限额与免密设置、帮爸妈安全使用并防 AI 拟声换脸诈骗，以及拟人化互动服务新规的逐条自查（只依据用户提供的官方文本，不是法律意见）。Personal AI assistants that act, for mainland China: setup and authorisation order, an errand brief, payment limits, a guide for ageing parents, and a clause-by-clause self-check against the human-like interaction rules."

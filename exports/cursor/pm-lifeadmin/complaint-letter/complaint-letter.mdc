@@ -10,6 +10,8 @@ A complaint gets resolved when it's specific, reasonable, and makes the desired 
 angry. This skill writes a letter that lays out the facts, states exactly what you want, and gives a clear
 deadline, in a firm professional tone that a customer-service team can actually action.
 
+> **Not quite this?** Use `uk-nhs-complaint-letter` when the complaint is about NHS care or a GP practice in the UK.
+
 ## Working from a brief
 
 Given "complain about a flight that was cancelled and they won't refund me", **write the full letter anyway** —
@@ -70,5 +72,5 @@ Consumer-advocacy correspondence practice — factual specificity, a concrete re
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/complaint-letter.html
 
-<!-- pm-claude-skills v86.0.0 | skill: complaint-letter | source: skills/complaint-letter/SKILL.md | sha256: b2e81bd8f81d19c269cae0ca8ea9d52e4ec42c01d56553e3f9ad9020409d8257 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: complaint-letter | source: skills/complaint-letter/SKILL.md | sha256: fd3d5a271d919da806cae37aac833299451265d660cc4f8590848f611bfe0526 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

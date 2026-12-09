@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 179,
-  "skills": 1448,
+  "bundles": 205,
+  "skills": 1682,
   "items": [
     {
       "bundle": "pm-2027",
@@ -679,6 +679,53 @@
       ]
     },
     {
+      "bundle": "pm-anz",
+      "description": "Australia and New Zealand everyday admin: ATO return records, payslip and super checks, bond disputes, Centrelink claims, dismissal facts, Inland Revenue summaries, Tenancy Tribunal prep, grievances and arrival setup.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-anz@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-anz"
+      },
+      "skills": [
+        {
+          "name": "anz-arrival-setup-checklist",
+          "description": "Build an ordered setup checklist for someone arriving to live in Australia or New Zealand: tax number, bank account, retirement savings account, health cover, identity and licence, and the documents each needs, in dependency order."
+        },
+        {
+          "name": "au-centrelink-claim-prep",
+          "description": "Prepare a Services Australia Centrelink claim or a reply to a request: the payment area the situation relates to, the facts and dates asked for, identity and supporting documents, reporting duties and a log."
+        },
+        {
+          "name": "au-dismissal-facts-prep",
+          "description": "Organise the facts of a dismissal in Australia so the person can get advice and act quickly: employment details, what happened and when, what was said, payments made, and the questions for the Fair Work Commission, the Fair Work Ombudsman or a lawyer."
+        },
+        {
+          "name": "au-payslip-super-check",
+          "description": "Explain an Australian payslip and check pay and superannuation against the employment terms the user supplies: base rate, hours, penalties and allowances as printed, tax withheld, super accrued, leave balances and points to raise."
+        },
+        {
+          "name": "au-rental-bond-dispute-prep",
+          "description": "Prepare a tenant's or landlord's case in an Australian rental bond dispute: the claims against the bond, the entry and exit condition reports compared, evidence, a negotiation message and a short statement for the state or territory tribunal."
+        },
+        {
+          "name": "au-tax-return-records-prep",
+          "description": "Organise records ahead of an Australian individual tax return: income sources against the pre-filled data, work-related expenses by category with evidence, other deductions and offsets to ask about, and what is missing."
+        },
+        {
+          "name": "nz-ird-income-tax-check",
+          "description": "Check a New Zealand individual income tax assessment and tax code with Inland Revenue: compare the income IRD shows with your records, see whether the tax code matched your situation, list other income to tell IRD about and donation or other credits to look into."
+        },
+        {
+          "name": "nz-personal-grievance-prep",
+          "description": "Organise the facts of an employment problem in New Zealand for raising a personal grievance: what happened, when, how it disadvantaged you or ended your job, what you want, and a letter raising the grievance with the employer."
+        },
+        {
+          "name": "nz-tenancy-tribunal-prep",
+          "description": "Prepare a tenant's or landlord's application or response for New Zealand's Tenancy Tribunal or a bond refund disagreement: the issue, dated facts, what the tenancy agreement says, the order sought, evidence and a hearing statement."
+        }
+      ]
+    },
+    {
       "bundle": "pm-architecture",
       "description": "Architectural practice: project briefs, site analysis, planning statements, specifications, RFIs and client design presentations.",
       "category": "productivity",
@@ -710,6 +757,53 @@
         {
           "name": "site-analysis-report",
           "description": "Analyse a site before designing on it — what is physically there, what the law and the neighbours allow, and which constraints will actually shape the building."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-authors",
+      "description": "Authors of fiction and non-fiction: query letters, synopses, non-fiction proposals, chapter outlines, beta reader briefs, revision plans from editorial notes, cover copy, series bibles and self-publishing launch plans.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-authors@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-authors"
+      },
+      "skills": [
+        {
+          "name": "agent-query-letter",
+          "description": "Write a query letter to a literary agent from the author's own book: the hook, a short pitch that shows character, stakes and voice, the book's category and length, and a brief biography with only true credentials."
+        },
+        {
+          "name": "back-cover-copy",
+          "description": "Write back-cover and retailer-page copy for the author's own book: a hook line, a short description that sets up the story or promise without giving the ending, and a brief author note, in several lengths."
+        },
+        {
+          "name": "beta-reader-brief",
+          "description": "Write a brief and question set for beta readers, and turn their replies into a revision list: what to read for, what not to comment on, questions by section, and a method for weighing conflicting feedback."
+        },
+        {
+          "name": "book-chapter-outline",
+          "description": "Build a chapter-by-chapter outline for a novel or a non-fiction book: what each chapter does, what changes in it, how it hands over to the next, and where the structure sags or repeats."
+        },
+        {
+          "name": "editorial-revision-plan",
+          "description": "Turn an editorial letter or developmental notes into a revision plan: each note restated, the underlying problem, the options, the author's decision, and the order of work from structural to line level."
+        },
+        {
+          "name": "nonfiction-book-proposal",
+          "description": "Structure a non-fiction book proposal from the author's material: overview, the reader and why now, the author's platform as it truly is, chapter outline, comparable books the author names, and a sample chapter plan."
+        },
+        {
+          "name": "novel-synopsis-writer",
+          "description": "Write a synopsis of a novel at a required length: the whole story including the ending, told through the main character's decisions, with only the cast and subplots that the main line needs."
+        },
+        {
+          "name": "self-publishing-launch-plan",
+          "description": "Plan the launch of a self-published book: what must be ready and when, the production and distribution checklist, advance readers, the launch week, and the author's own budget and measures."
+        },
+        {
+          "name": "series-bible-builder",
+          "description": "Build a series or story bible from the author's manuscript notes: characters with fixed facts, timeline, places, rules of the world, recurring objects and phrases, and open threads, each with a chapter reference."
         }
       ]
     },
@@ -755,6 +849,53 @@
       ]
     },
     {
+      "bundle": "pm-aviation",
+      "description": "Airline, airport and ground-handling teams: safety reports, disruption notices, recovery briefs, turnaround debriefs, control-centre handovers, audit responses, briefing sheets and baggage replies.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-aviation@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-aviation"
+      },
+      "skills": [
+        {
+          "name": "audit-finding-response",
+          "description": "Draft the response to an audit or inspection finding: restate the finding and the requirement as the auditor wrote them, give immediate correction, root cause, corrective action, how effectiveness will be shown, owners and dates."
+        },
+        {
+          "name": "aviation-safety-report-writeup",
+          "description": "Turn a staff member's account of an occurrence or hazard into a clear voluntary safety report: what happened in sequence, where and when, conditions, what was done, what could have happened, and factual detail an investigator needs."
+        },
+        {
+          "name": "baggage-claim-reply",
+          "description": "Reply to a passenger about delayed, damaged or lost baggage from the file: what the records show, where the bag is or what has been done to find it, what the passenger should do next and what the airline is offering under its own policy."
+        },
+        {
+          "name": "control-centre-shift-handover",
+          "description": "Write the shift handover for an airline operations or maintenance control centre: open disruptions, aircraft out of service or carrying deferred defects as reported, crew issues, decisions pending with deadlines, and what the incoming shift must watch."
+        },
+        {
+          "name": "crew-briefing-sheet",
+          "description": "Build a briefing sheet for a crew, ramp team or terminal shift from the day's operational information: the plan, what is different today, hazards and notices as issued, roles, and the questions to ask the team."
+        },
+        {
+          "name": "flight-disruption-passenger-notice",
+          "description": "Write passenger communications for a delayed, cancelled or diverted flight from what operations has confirmed: what has happened, what happens next and when you will hear again, what the airline is providing, and what passengers should do."
+        },
+        {
+          "name": "irregular-ops-recovery-brief",
+          "description": "Write a recovery brief for an operations controller during irregular operations: the situation by aircraft and crew, the constraints, the options with their knock-on effects, and the decisions needed with deadlines."
+        },
+        {
+          "name": "stand-and-gate-change-comms",
+          "description": "Write the coordinated messages for a stand or gate change so that passengers, crew, handlers and service providers all get the same fact at once: what changed, from when, what each group must do."
+        },
+        {
+          "name": "turnaround-debrief",
+          "description": "Write a turnaround debrief from the timeline of a late or difficult aircraft turn: planned against actual for each activity, where the time went, what caused it, and the one or two changes that would prevent a repeat."
+        }
+      ]
+    },
+    {
       "bundle": "pm-banking",
       "description": "Banking & lending skills: credit memos with covenant headroom, quarterly covenant compliance reviews, KYC/AML escalation write-ups, and portfolio risk briefs — credit and compliance judgment for analysts and RMs.",
       "category": "productivity",
@@ -778,6 +919,100 @@
         {
           "name": "loan-covenant-review",
           "description": "Run a quarterly loan covenant compliance review: covenant table with required vs actual vs headroom, trend and trajectory-to-breach analysis, waiver and amendment options with pricing implications, early-warning indicators, and a watch-list recommendation."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-biotech-lab",
+      "description": "Life-science labs and trial operations: notebook entries, SOP drafts, experiment plans with controls, deviation records, sample inventories, equipment records, data updates, monitoring reports and consent checks.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-biotech-lab@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-biotech-lab"
+      },
+      "skills": [
+        {
+          "name": "consent-form-plain-language-check",
+          "description": "Check a participant information sheet and consent form for plain language and completeness against the headings your ethics committee or sponsor template requires: reading level, sentence length, undefined terms, missing sections and statements that overpromise."
+        },
+        {
+          "name": "equipment-calibration-record",
+          "description": "Assemble an equipment record from scattered documents: identity, intended use, calibration and maintenance history, current status and next due dates, with gaps flagged for the equipment owner."
+        },
+        {
+          "name": "experiment-plan-with-controls",
+          "description": "Write an experiment plan before bench work starts: the question, hypothesis, variables, the controls that make the result interpretable, replicates, the analysis decided in advance and what each possible outcome would mean."
+        },
+        {
+          "name": "lab-deviation-record",
+          "description": "Document a deviation, out-of-specification result or unexpected event in a lab or facility: what happened against what should have happened, immediate containment, impact assessment on samples and data, cause analysis and proposed actions for the quality lead."
+        },
+        {
+          "name": "lab-meeting-data-update",
+          "description": "Prepare a short data update for lab meeting or a supervisor: the question, what was done since last time, the key result with one figure described, what it means, what is uncertain and what you want from the group."
+        },
+        {
+          "name": "lab-notebook-entry",
+          "description": "Turn messy bench notes into a complete lab notebook entry: aim, materials with lot numbers, what was actually done including changes from plan, raw observations, results with file locations, and what it means for the next step."
+        },
+        {
+          "name": "lab-sop-from-practice",
+          "description": "Draft a standard operating procedure for a routine lab or facility task from the way the team already does it: purpose, scope, responsibilities, materials, numbered procedure, records and what to do when something deviates."
+        },
+        {
+          "name": "sample-inventory-map",
+          "description": "Build or clean a sample and reagent inventory from a messy list: a consistent naming scheme, a location map by freezer, rack, box and position, duplicates and orphans flagged, and a short rule set to keep it current."
+        },
+        {
+          "name": "trial-monitoring-visit-report",
+          "description": "Write a clinical trial monitoring visit report from the monitor's notes: what was reviewed, findings by category with the reference they depart from, actions agreed with the site, and follow-up from the last visit."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-brazil",
+      "description": "Brazil everyday admin: holerite, férias and décimo terceiro, MEI obligations, FGTS and seguro-desemprego, contrato de aluguel, Procon complaints, INSS requests, documents setup and Juizado Especial prep.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-brazil@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-brazil"
+      },
+      "skills": [
+        {
+          "name": "br-contrato-de-aluguel-check",
+          "description": "Review a Brazilian residential lease (contrato de locação) before signing or during a dispute: the parties, rent and adjustment index, the guarantee type, who pays what, the term and early exit, and the entry inspection."
+        },
+        {
+          "name": "br-documentos-setup-checklist",
+          "description": "Build an ordered checklist for getting or regularising core Brazilian documents and accounts: CPF, the gov.br account, identity, voter and work records, bank account and, for foreigners, registration with the Federal Police."
+        },
+        {
+          "name": "br-ferias-decimo-terceiro-check",
+          "description": "Check a Brazilian vacation payment (férias) or thirteenth salary (décimo terceiro) statement against the worker's records: the period earned, days taken or sold, the components listed, payment dates and the points to raise with the employer."
+        },
+        {
+          "name": "br-fgts-seguro-desemprego-prep",
+          "description": "Prepare a worker in Brazil to access the severance fund (FGTS) and unemployment insurance (seguro-desemprego) after a job ends: the type of termination, documents, where to apply, what to check in the statements and a tracker."
+        },
+        {
+          "name": "br-holerite-decoder",
+          "description": "Explain a Brazilian payslip (holerite or contracheque) line by line: salary, additions, the INSS and IRRF deductions, FGTS deposited, benefits and net pay, checked against the contract and the previous month."
+        },
+        {
+          "name": "br-inss-requerimento-prep",
+          "description": "Prepare a request to Brazil's social security institute (INSS) through Meu INSS: which benefit area the situation relates to, the contribution record to check, the documents, and how to follow or contest the decision."
+        },
+        {
+          "name": "br-juizado-especial-prep",
+          "description": "Prepare a claim for Brazil's small claims court (Juizado Especial Cível): the facts in order, the request with amounts, the evidence, the statement of claim in plain Portuguese and preparation for the conciliation hearing."
+        },
+        {
+          "name": "br-mei-obrigacoes-organizer",
+          "description": "Organise a Brazilian individual microentrepreneur's obligations (MEI): monthly revenue log, the monthly payment slip (DAS), the annual declaration (DASN-SIMEI), invoices issued and the questions on limits and permitted activities to confirm."
+        },
+        {
+          "name": "br-reclamacao-consumidor",
+          "description": "Prepare a consumer complaint in Brazil: the facts, what was promised, the remedy requested, the first written complaint to the company and the escalation to consumidor.gov.br, the Procon or a sector regulator."
         }
       ]
     },
@@ -952,6 +1187,53 @@
         {
           "name": "wedding-budget",
           "description": "Build a wedding budget that survives to the wedding — allocation by real shares, the per-guest lever made explicit, the routinely-forgotten line items priced in from day one, and a contingency that isn't decorative."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-canada",
+      "description": "Canada everyday admin: tax slips and return records, notices of assessment, tenancy board applications, EI claims, termination pay, registered accounts, benefits checklists, access requests and demand letters.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-canada@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-canada"
+      },
+      "skills": [
+        {
+          "name": "ca-access-to-information-request",
+          "description": "Draft a request for your own personal information, or for government records, from a Canadian public body or business: which law and office it goes to, a scope precise enough to search, and a log to track the reply."
+        },
+        {
+          "name": "ca-benefits-and-credits-checklist",
+          "description": "Build a checklist of Canadian federal and provincial benefits and credits to look into for a household, from the facts the user gives: what each is called, who administers it, what triggers eligibility in general terms and what to do to apply or keep it."
+        },
+        {
+          "name": "ca-ei-claim-prep",
+          "description": "Prepare an Employment Insurance claim in Canada: the facts of the job ending, the records of employment expected, the information the application asks for, and a log of reports and contacts with Service Canada."
+        },
+        {
+          "name": "ca-money-dispute-demand-notice",
+          "description": "Write a demand letter for a money dispute in Canada before a small claims filing: the facts, the amount with arithmetic, what is demanded and by when, the evidence, and the checks to make for the province's court."
+        },
+        {
+          "name": "ca-notice-of-assessment-decoder",
+          "description": "Explain a CRA notice of assessment or reassessment section by section and compare it with the return as filed: what changed, what the CRA says about why, balances, carry-forward amounts and the options if you disagree."
+        },
+        {
+          "name": "ca-registered-accounts-organiser",
+          "description": "Organise a person's Canadian registered accounts on one page: which accounts they hold, contributions made, room figures as shown in their CRA account, what each account is for in general terms, and the questions to settle before the next contribution."
+        },
+        {
+          "name": "ca-tax-return-records-prep",
+          "description": "Organise a person's slips and records ahead of a Canadian income tax return: income slips expected and received, deductions and credits to ask about, receipts held, what is missing and questions for the CRA or a preparer."
+        },
+        {
+          "name": "ca-tenancy-board-application-prep",
+          "description": "Prepare a tenant's or landlord's application or response for a provincial residential tenancy board or tribunal in Canada: the issue, the facts in date order, the remedy sought, the evidence and a short hearing statement."
+        },
+        {
+          "name": "ca-termination-pay-review",
+          "description": "Organise the facts of a job termination in Canada for review against employment standards and the contract: service length, pay components, what was offered, what the contract says, and the questions for the provincial standards office or an employment lawyer."
         }
       ]
     },
@@ -3250,6 +3532,53 @@
       ]
     },
     {
+      "bundle": "pm-doctors",
+      "description": "Doctors and GPs: referral letters, results letters, clinic letters, fit-for-work statements, safety-netting, handover, complaints, significant events and appraisal.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-doctors@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-doctors"
+      },
+      "skills": [
+        {
+          "name": "clinical-complaint-response",
+          "description": "Draft a response to a patient complaint about clinical care: acknowledge, set out what happened from the record in date order, answer each point raised, say what has changed, and explain the next step if the patient remains unhappy."
+        },
+        {
+          "name": "doctor-appraisal-reflection",
+          "description": "Turn a doctor's raw notes about a case, course, audit or piece of feedback into a reflective entry for an appraisal or revalidation portfolio: what happened, what was learned, what changed in practice, and what evidence shows it."
+        },
+        {
+          "name": "doctor-on-call-handover",
+          "description": "Build a doctor's on-call or end-of-shift handover list from scribbled notes: sickest first, each patient with the situation, what is outstanding, who must do it by when, and what should trigger a call."
+        },
+        {
+          "name": "fit-for-work-statement",
+          "description": "Draft the wording of a fit-for-work or sick note statement from the clinician's assessment: what the person can and cannot do, for how long, and the adjustments that would let them work."
+        },
+        {
+          "name": "gp-specialist-referral-letter",
+          "description": "Draft a referral letter from a GP or ward doctor to a specialty so that it can be triaged in one read: the question being asked, the findings that support it, what has been tried, and what the patient has been told."
+        },
+        {
+          "name": "outpatient-clinic-letter",
+          "description": "Write an outpatient clinic letter addressed to the patient and copied to the GP, from dictated or bulleted notes: diagnosis list, what was discussed, the plan, and exactly what the GP is being asked to do."
+        },
+        {
+          "name": "patient-results-letter",
+          "description": "Turn test results and the clinician's interpretation into a letter a patient can understand and act on: what was tested, what it showed in plain words, what happens next and when to get in touch sooner."
+        },
+        {
+          "name": "safety-netting-advice",
+          "description": "Write safety-netting advice for a patient going home with an uncertain or evolving problem, from the clinician's own list of what to watch for: what to expect, the specific changes that mean come back, how fast, and where to go."
+        },
+        {
+          "name": "significant-event-analysis",
+          "description": "Write up a significant event or learning event for a practice or department meeting: what happened, why it happened in terms of the system, what went well, what has changed, and how the change will be checked."
+        }
+      ]
+    },
+    {
       "bundle": "pm-documents",
       "description": "Produce real, editable Office files (not markdown): Excel Model (live formulas), Slide Deck (.pptx), and Word Document (.docx). Generated via openpyxl / python-pptx / python-docx — needs a code-execution environment (Claude Code, API code tool, or Claude.ai).",
       "category": "productivity",
@@ -3468,6 +3797,53 @@
         {
           "name": "power-outage-plan",
           "description": "Plan for an extended power outage — keeping medically-essential devices running, food safe, the home warm or cool enough, and communication alive — before the lights go out, with the special focus on power-dependent medical needs."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-energy-utilities",
+      "description": "Electricity, gas, water and renewables teams: planned-works notices, asset condition, switching reviews, regulatory narratives, vulnerable-customer plans, billing disputes, grid connection and PPAs.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-energy-utilities@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-energy-utilities"
+      },
+      "skills": [
+        {
+          "name": "asset-condition-summary",
+          "description": "Summarise an asset condition assessment from inspection findings and test data: the asset, condition against each criterion, defects with severity, the evidence, what cannot be judged, and intervention options for the asset owner."
+        },
+        {
+          "name": "billing-dispute-response",
+          "description": "Answer a utility billing or metering dispute from the account data: restate the complaint, reconstruct the bill from readings, show where the disputed amount comes from, say what is being corrected, and explain the next step if the customer remains unhappy."
+        },
+        {
+          "name": "grid-connection-application-summary",
+          "description": "Summarise a grid connection application or offer for a generation or demand project into the decisions a developer must make: capacity, point of connection, works and who builds them, costs and securities as stated, milestones and the conditions that could change any of it."
+        },
+        {
+          "name": "planned-works-notification",
+          "description": "Write the customer notification for planned utility works that interrupt supply or access: what is happening and why, exact dates and times, what the customer must do, help for those who need it and who to contact."
+        },
+        {
+          "name": "power-purchase-agreement-decoder",
+          "description": "Decode a power purchase agreement or heads of terms into plain language for a non-specialist: price structure, volume and shape, term, who bears which risk, credit and security, termination and change-in-law, with each point tied to its clause."
+        },
+        {
+          "name": "regulatory-submission-narrative",
+          "description": "Structure the narrative for a regulatory submission or performance report from the company's own data and commentary: what is being reported, performance against each commitment, reasons for variance, actions and evidence, with every claim tied to a source."
+        },
+        {
+          "name": "storm-readiness-briefing",
+          "description": "Write a storm or severe-weather readiness briefing for a utility's operations team from the forecast and the resource picture: expected impact by area, resources stood up, gaps, decision points with times, and customer messaging triggers."
+        },
+        {
+          "name": "switching-programme-review",
+          "description": "Review a draft switching programme, isolation plan or permit-to-work document for completeness and internal consistency before it goes to the authorised person: sequence, points of isolation, earthing or proving dead, labels, and restoration in reverse."
+        },
+        {
+          "name": "vulnerable-customer-contact-plan",
+          "description": "Plan contact with customers who need extra support during an incident or planned work: who to reach first, by what channel, what to say, what help can be offered from the company's own list, and how each contact is recorded."
         }
       ]
     },
@@ -3781,6 +4157,53 @@
       ]
     },
     {
+      "bundle": "pm-faith-community",
+      "description": "Faith and community groups: weekly notices, volunteer rotas and roles, annual meeting packs, hall hire, appeals and thanks, safeguarding records, welcome packs and visiting notes.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-faith-community@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-faith-community"
+      },
+      "skills": [
+        {
+          "name": "annual-meeting-pack",
+          "description": "Assemble the papers for a community group's annual meeting from what the officers supply: notice and agenda, last year's minutes, a chair's report, a treasurer's summary in plain words, elections, and resolutions."
+        },
+        {
+          "name": "community-appeal-and-thanks",
+          "description": "Write a fundraising or giving appeal letter for a community or faith group, and the thank-you that follows: the need in concrete terms, what a gift does, how to give, and thanks that say what the money did."
+        },
+        {
+          "name": "community-event-risk-checklist",
+          "description": "Build a practical risk checklist and day plan for a community event run by volunteers: what could go wrong, who is watching for it, what is in place, and who decides to stop or change the event."
+        },
+        {
+          "name": "hall-hire-booking-reply",
+          "description": "Handle a hall or room hire enquiry for a community venue: a reply with availability and cost from the venue's own price list, a plain summary of the hire terms, and a booking confirmation with what the hirer must do on the day."
+        },
+        {
+          "name": "newcomer-welcome-pack",
+          "description": "Write a welcome pack for people new to a congregation or community group: who we are in two sentences, what happens when, what to expect at a first visit, how to get involved at three levels of commitment, and who to talk to."
+        },
+        {
+          "name": "pastoral-visit-notes",
+          "description": "Turn a visitor's jottings after pastoral or befriending visits into brief respectful notes and a follow-up list: who was seen, how they are in their own words, practical needs, what was promised and who else should know with the person's agreement."
+        },
+        {
+          "name": "safeguarding-role-and-record",
+          "description": "Draft a safeguarding lead's role description and the group's concern record form, and structure a specific concern into a factual record: what was seen or said, when, by whom, what was done and who was told."
+        },
+        {
+          "name": "volunteer-rota-and-role",
+          "description": "Build a volunteer rota and a one-page role description for each role from a list of people, their availability and the slots to fill: fair spread, no one doubled up, gaps shown, and a swap rule."
+        },
+        {
+          "name": "weekly-notice-sheet",
+          "description": "Turn a pile of submitted notices into a weekly notice sheet or bulletin people will read: this week first, each item with what, when, where and who to contact, in the group's own voice and within a set length."
+        }
+      ]
+    },
+    {
       "bundle": "pm-family",
       "description": "Family, care & relationships skills: new-baby logistics, childcare & school choice, co-parenting messages, family emergency planning, wedding vows, love letters, long-distance relationships, in-law boundaries, condolences, relationship check-ins, and blending families.",
       "category": "productivity",
@@ -3997,6 +4420,53 @@
       ]
     },
     {
+      "bundle": "pm-fitness",
+      "description": "Personal trainers, coaches and studio owners: client intake summaries, training block plans, session plans, exercise swaps, progress reviews, class timetables, pricing packages, retention plans and incident reports.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-fitness@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-fitness"
+      },
+      "skills": [
+        {
+          "name": "client-progress-review",
+          "description": "Write a progress review for a training client: what was planned, attendance, changes in the agreed measures, what the training log shows, what the client says, and the plan for the next block."
+        },
+        {
+          "name": "exercise-swap-guide",
+          "description": "Provide easier, harder and alternative versions of an exercise for a given constraint: the movement pattern it trains, regressions, progressions, equipment substitutes and the reason for each choice."
+        },
+        {
+          "name": "gym-incident-report",
+          "description": "Write an incident or near-miss report for a gym, studio or training session: what happened in order, who was involved, the response, the condition of equipment and area, witnesses, and follow-up actions."
+        },
+        {
+          "name": "member-retention-plan",
+          "description": "Build a retention plan for a gym, studio or training business from its own attendance and cancellation data: the points where members lapse, early warning signs, the contact made at each, and what to measure."
+        },
+        {
+          "name": "pt-client-intake-summary",
+          "description": "Turn a new client's questionnaire and consultation notes into an intake summary for a personal trainer: goals in the client's words, training history, constraints, health flags to refer, starting measures and the agreed first steps."
+        },
+        {
+          "name": "pt-pricing-and-packages",
+          "description": "Build a pricing structure for a personal trainer or small studio from the owner's own costs and capacity: the hourly figure needed, packages, what each includes, terms for cancellation and expiry, and how to present a price rise."
+        },
+        {
+          "name": "pt-session-plan",
+          "description": "Write a single training session plan: the aim, warm-up, main work with sets, reps, effort and coaching cues, alternatives ready for each exercise, cool-down and what to record."
+        },
+        {
+          "name": "studio-class-timetable",
+          "description": "Design or revise a studio or gym class timetable from attendance data: which classes run when, instructor and room loading, gaps and clashes, and the changes to test."
+        },
+        {
+          "name": "training-block-plan",
+          "description": "Write a multi-week training block for a cleared client: the aim, weekly structure, exercise selection by movement pattern, how load or difficulty progresses, deload or easier weeks, and what triggers a change."
+        }
+      ]
+    },
+    {
       "bundle": "pm-fleet",
       "description": "Trucking and fleet operations: incident investigation, hours compliance, maintenance programmes, freight rates, audits and driver retention.",
       "category": "productivity",
@@ -4182,6 +4652,53 @@
       ]
     },
     {
+      "bundle": "pm-france",
+      "description": "France everyday admin: déclaration de revenus, bulletin de paie, lettre de résiliation, mise en demeure, dépôt de garantie, dossier CAF, rupture conventionnelle, dossier de location and lettre de motivation.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-france@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-france"
+      },
+      "skills": [
+        {
+          "name": "fr-bulletin-de-paie-decoder",
+          "description": "Explain a French payslip (bulletin de paie) line by line: brut, the blocks of cotisations, net à payer avant impôt, prélèvement à la source, net payé, and cumulative figures, with anything worth raising with the employer."
+        },
+        {
+          "name": "fr-declaration-revenus-prep",
+          "description": "Organise a household's records ahead of the French annual income declaration (déclaration de revenus): income by type, the pre-filled figures to verify, deductible charges and credits to ask about, supporting documents and what is missing."
+        },
+        {
+          "name": "fr-depot-de-garantie-litige",
+          "description": "Prepare a tenant's or landlord's position in a French deposit dispute (dépôt de garantie): compare the état des lieux d'entrée and de sortie, list each deduction with its justification, and draft the letter requesting or contesting the amounts."
+        },
+        {
+          "name": "fr-dossier-caf-prep",
+          "description": "Prepare a household's file for the French family benefits office (CAF): the situation to declare, the supporting documents, the changes to report, and a tracker for requests and replies."
+        },
+        {
+          "name": "fr-dossier-de-location",
+          "description": "Assemble a French rental application file (dossier de location): the documents a landlord may ask for, your summary page, the guarantor's file, and a short presentation message, with a check against the official list of permitted documents."
+        },
+        {
+          "name": "fr-lettre-de-motivation",
+          "description": "Write a French cover letter (lettre de motivation) in the expected form: the layout, an opening tied to the company, what you bring with two concrete examples, why this role, and the customary closing formula, in French with an English version."
+        },
+        {
+          "name": "fr-lettre-de-resiliation",
+          "description": "Draft a French contract cancellation letter (lettre de résiliation) for a subscription, insurance, phone, gym or utility contract: references, the ground relied on, the date requested, and how to send and track it."
+        },
+        {
+          "name": "fr-mise-en-demeure",
+          "description": "Draft a French formal notice (mise en demeure) demanding that a person or company perform an obligation or pay a sum: the facts, the obligation, the demand with a date, and the next steps if nothing happens."
+        },
+        {
+          "name": "fr-rupture-conventionnelle-prep",
+          "description": "Prepare an employee or employer for a French rupture conventionnelle: the facts, what to discuss in the meetings, the elements of the agreement, the steps and waiting periods to confirm, and a request letter."
+        }
+      ]
+    },
+    {
       "bundle": "pm-freelance",
       "description": "Freelance business survival: price your services with structure, shut down scope creep without losing the client, and collect late invoices with a graduated ladder",
       "category": "productivity",
@@ -4234,6 +4751,53 @@
         {
           "name": "the-price-pushback",
           "description": "Simulate the client who grinds on your price — the budget theater, the competitor quote, the scope squeeze — against your actual offer, with a debrief on where you caved and what holding would have sounded like."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-gamedev",
+      "description": "Game developers and small studios: design pitches, core loop specs, level briefs, playtest plans and synthesis, balance notes, economy tables, vertical slice definitions, live event briefs and patch notes.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-gamedev@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-gamedev"
+      },
+      "skills": [
+        {
+          "name": "balance-change-note",
+          "description": "Write a balance change note from data and observation: the problem and its evidence, the proposed change with before and after values, the expected effect, what else it touches, and how the result will be checked."
+        },
+        {
+          "name": "core-loop-and-progression-spec",
+          "description": "Specify a game's core loop and progression: the moment-to-moment actions, the session loop, the long-term loop, what the player earns and spends, how difficulty and options grow, and the points where players are likely to stall or leave."
+        },
+        {
+          "name": "game-design-one-pager",
+          "description": "Write a one-page pitch for an original game: the hook, the player fantasy, the core loop, what makes it different, target player and platform, scope and the riskiest assumption."
+        },
+        {
+          "name": "game-economy-table",
+          "description": "Lay out a game's economy as sources and sinks: every way a resource enters and leaves, rates per hour of play, the balance over time for typical players, and where inflation, starvation or dead currencies will appear."
+        },
+        {
+          "name": "level-design-brief",
+          "description": "Write a level or encounter design brief: purpose in the game's arc, what the player learns or is tested on, the beats in order, spaces and sightlines, enemy or puzzle composition, pacing, and how success and failure feel."
+        },
+        {
+          "name": "player-patch-notes",
+          "description": "Write patch notes and a live event brief for players from the internal change list: what changed in terms the player feels, grouped and ordered by what matters to them, with known issues and honest reasons."
+        },
+        {
+          "name": "playtest-findings-synthesis",
+          "description": "Synthesise playtest notes into findings: what happened by question, how many testers showed each behaviour, quotes as evidence, severity, and a decision or next test for each."
+        },
+        {
+          "name": "playtest-plan",
+          "description": "Plan a playtest: the questions it must answer, who to recruit, the build and what is excluded, the session script, what to observe and record, and how results will be turned into decisions."
+        },
+        {
+          "name": "vertical-slice-definition",
+          "description": "Define a vertical slice or milestone for a publisher or for the team: exactly what will be playable, to what quality, what is deliberately absent, the acceptance criteria and the risks to the date."
         }
       ]
     },
@@ -4740,6 +5304,53 @@
       ]
     },
     {
+      "bundle": "pm-interior-design",
+      "description": "Interior designers and small studios: client briefs, concept statements, FF&E and finishes schedules, fee proposals, procurement trackers, snag lists, lighting briefs, variation notes and handover packs.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-interior-design@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-interior-design"
+      },
+      "skills": [
+        {
+          "name": "design-fee-proposal",
+          "description": "Write a fee proposal and scope letter for an interior design project: what the studio will do by stage, what is excluded, the fee and how it is calculated, expenses, procurement terms, the client's responsibilities and what triggers additional fees."
+        },
+        {
+          "name": "ffe-schedule-builder",
+          "description": "Build a furniture, fixtures and equipment schedule from a scheme: every item per room with a reference code, description, supplier, dimensions, finish, quantity, cost, lead time and status, plus totals against budget."
+        },
+        {
+          "name": "finishes-schedule",
+          "description": "Write a finishes and materials schedule for a fit-out: each surface in each room with product, colour, finish, supplier reference, quantity basis and the notes a contractor needs, plus the samples and approvals still outstanding."
+        },
+        {
+          "name": "fit-out-snag-list",
+          "description": "Turn a site walk into a snag list for an interior fit-out: each defect located precisely, described, assigned to a trade, prioritised, with what acceptable looks like and a re-inspection date."
+        },
+        {
+          "name": "interior-concept-statement",
+          "description": "Write the concept statement for an interior scheme: the idea in one sentence, the narrative that links it to the client and the building, the palette of colour, material and light described in words, and how the idea shows up room by room."
+        },
+        {
+          "name": "interior-design-brief",
+          "description": "Turn a client discovery conversation into a written interior design brief: who uses the space and how, what must change, what stays, style direction in the client's own words, budget, programme and the decisions still open."
+        },
+        {
+          "name": "procurement-tracker",
+          "description": "Build a procurement tracker for an interiors project: each order with supplier, order and deposit dates, promised and revised delivery, where it is delivered, inspection on arrival and risk to the install date."
+        },
+        {
+          "name": "room-lighting-brief",
+          "description": "Write a lighting brief for a room: what happens there and when, the layers of light needed, positions and control, the character of light wanted and questions for the electrician or lighting supplier."
+        },
+        {
+          "name": "variation-and-handover-pack",
+          "description": "Write a variation note when the client changes the scope, and assemble the handover pack at the end: what was supplied, care instructions as the makers give them, warranties, paint and finish references, and who to call."
+        }
+      ]
+    },
+    {
       "bundle": "pm-investing-literacy",
       "description": "Financial literacy for reading company accounts: a beginner's tutor for an uploaded annual report, an audited-boundary check on every headline figure, a profit-to-cash walk with the arithmetic shown, a same-definitions comparison of two companies, and a vocabulary explainer anchored to the document. Every figure carries a page reference and anything missing is marked not disclosed. Educational — not financial advice; decisions with real money belong with a regulated adviser.",
       "category": "productivity",
@@ -5214,6 +5825,53 @@
       ]
     },
     {
+      "bundle": "pm-libraries-museums",
+      "description": "Libraries, museums and archives: weeding rationales, finding aids, exhibition labels, condition reports, loan checklists, acquisition proposals, enquiry replies, programme plans and digitisation briefs.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-libraries-museums@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-libraries-museums"
+      },
+      "skills": [
+        {
+          "name": "acquisition-proposal",
+          "description": "Write a proposal to acquire or to dispose of a collection item for a committee: what it is, how it fits the collecting policy, provenance and title as known, condition, costs of care, risks and a recommendation with the questions still open."
+        },
+        {
+          "name": "archival-finding-aid",
+          "description": "Draft a finding aid or catalogue description for an archive collection from a box list and notes: collection-level description, administrative or biographical history, scope and content, arrangement into series, and box or file-level entries."
+        },
+        {
+          "name": "collection-weeding-rationale",
+          "description": "Write the rationale and plan for withdrawing items from a library collection: criteria applied, the evidence per title or range, what is kept and why, disposal routes and how the decision will be explained to users and staff."
+        },
+        {
+          "name": "digitisation-project-brief",
+          "description": "Write a brief for a digitisation project: what will be digitised and why, selection, condition and preparation, technical specification as your institution defines it, metadata, rights assessment status, workflow, storage and access, and costs."
+        },
+        {
+          "name": "exhibition-label-writer",
+          "description": "Write exhibition text at set word counts from curatorial notes: an introductory panel, section panels and object labels that lead with what the visitor can see, in a consistent voice and reading level."
+        },
+        {
+          "name": "loan-agreement-checklist",
+          "description": "Prepare the checklist and summary for an incoming or outgoing museum loan: what is being lent, dates, the conditions each side must meet, environment and security requirements as stated, transport, insurance or indemnity arrangements, and open items before signature."
+        },
+        {
+          "name": "object-condition-report",
+          "description": "Write an object condition report from an examination: identification, materials and construction as observed, condition by area with location references, damage old and new, handling and display notes, and recommended next steps for a conservator."
+        },
+        {
+          "name": "public-programme-plan",
+          "description": "Plan a public programme session for a library, museum or archive: audience, aim, the running order minute by minute, materials, staffing, access needs, how it will be promoted and how you will know it worked."
+        },
+        {
+          "name": "reference-enquiry-reply",
+          "description": "Write a reply to a research or reference enquiry: restate the question, give the answer or what was found, list the sources searched including those that yielded nothing, and suggest next steps and other places to try."
+        }
+      ]
+    },
+    {
       "bundle": "pm-lifeadmin",
       "description": "Life-admin letters that get results: Complaint Letter, Dispute Letter, Reference Letter, Rental Application, and Insurance Claim. The everyday correspondence everyone needs, done well.",
       "category": "productivity",
@@ -5432,6 +6090,53 @@
       ]
     },
     {
+      "bundle": "pm-local-services",
+      "description": "Local service businesses such as cleaners, gardeners and plumbers: enquiry replies, survey notes, booking reminders, completion reports, complaint recovery, service plans, listing copy and job costing.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-local-services@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-local-services"
+      },
+      "skills": [
+        {
+          "name": "booking-confirmation-and-reminders",
+          "description": "Write the booking confirmation and reminder sequence for appointments: what is booked, the arrival window, what the customer must do beforehand, the cancellation terms as the business sets them, and an on-the-way message."
+        },
+        {
+          "name": "job-completion-report",
+          "description": "Write the completion report handed to a customer after a job: what was done, what was found, parts and materials used, photos indexed, advice for looking after it, anything recommended next, and guarantee terms as the business gives them."
+        },
+        {
+          "name": "job-costing-review",
+          "description": "Compare what a job was quoted at with what it actually cost: hours, materials, travel and extras, the margin achieved, why it differed, and what to change in future quotes."
+        },
+        {
+          "name": "local-listing-profile-copy",
+          "description": "Write the copy for a local business's listing or profile: a description that says what you do, where and for whom, services in plain words, service area, and answers to the questions customers ask, using only true claims."
+        },
+        {
+          "name": "recurring-service-plan-offer",
+          "description": "Design a recurring service or maintenance plan for a local business: what is included at each visit, frequency, the price built from the owner's own costs, terms, and how to offer it to existing customers."
+        },
+        {
+          "name": "service-complaint-recovery",
+          "description": "Handle a customer complaint for a local service business: understand what went wrong from both sides, decide the remedy, and write the reply and the follow-up, with a note for the business on what to change."
+        },
+        {
+          "name": "service-enquiry-reply",
+          "description": "Reply to a new customer enquiry for a local service business: acknowledge the job, ask only the questions needed to quote, say what happens next and when, and offer a time."
+        },
+        {
+          "name": "service-round-schedule",
+          "description": "Plan the week's jobs for a small service team: group by area, fit job lengths and arrival windows into working days, allow travel and buffer, assign people and kit, and produce the day sheets."
+        },
+        {
+          "name": "site-survey-job-scope",
+          "description": "Turn site visit notes into a written job scope for a domestic service job: what was found, what will be done, what is excluded, access and preparation, materials, time, and the questions still open before pricing."
+        }
+      ]
+    },
+    {
       "bundle": "pm-localization",
       "description": "Translation & localization skills: Professional Translator, Transcreation, Localization Brief, Subtitle & Caption, Glossary Builder, and i18n Readiness Review. Reach every market — translation as a real job, not word-for-word.",
       "category": "productivity",
@@ -5486,6 +6191,100 @@
         {
           "name": "the-maintainers-no",
           "description": "Say no as an open-source maintainer without burning contributors or yourself — the feature that doesn't fit, the PR that took someone a weekend but can't merge, the company that wants free support, the fork suggestion said kindly."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-manufacturing",
+      "description": "Plant, production and quality teams: shift handovers, work instructions, changeover and OEE analysis, non-conformance and corrective action, gemba actions, kaizen charters and first-article summaries.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-manufacturing@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-manufacturing"
+      },
+      "skills": [
+        {
+          "name": "changeover-time-analysis",
+          "description": "Analyse a changeover from a timed observation and split every element into internal or external work, then propose what to move, simplify or remove, with the expected new time shown as an estimate."
+        },
+        {
+          "name": "corrective-action-report",
+          "description": "Write a corrective action report from an investigation: problem statement, containment, root cause with the evidence for it, the corrective action, proof that it worked and what was changed to stop recurrence elsewhere."
+        },
+        {
+          "name": "first-article-inspection-summary",
+          "description": "Summarise a first-article or first-off inspection from the measurement results: each characteristic against its requirement, what passed, what failed or is marginal, the measurement method, and a recommendation for the approver."
+        },
+        {
+          "name": "gemba-walk-to-actions",
+          "description": "Turn notes from a gemba or floor walk into a short, owned action list: what was observed, the standard it was compared with, the gap, one next step, an owner on the shop floor and a date to go back and look."
+        },
+        {
+          "name": "kaizen-event-charter",
+          "description": "Write a charter for a kaizen or improvement event: the problem in numbers, the scope with start and end points, the target, the team, what is in and out of bounds, the data to gather beforehand and how results will be held."
+        },
+        {
+          "name": "non-conformance-report-draft",
+          "description": "Draft a non-conformance report from what was found: what is wrong against which requirement, how much is affected and where it is, immediate containment, and the disposition options for the authorised person to choose from."
+        },
+        {
+          "name": "oee-loss-breakdown",
+          "description": "Break down a line's OEE from shift or weekly data into availability, performance and quality losses, rank the losses in minutes, and separate what the data shows from what needs checking on the floor."
+        },
+        {
+          "name": "production-shift-handover",
+          "description": "Write a production shift handover from a supervisor's notes: safety first, then output against plan by line, quality holds, downtime with causes, staffing, and the three things the incoming shift must do in the first hour."
+        },
+        {
+          "name": "standard-work-instruction",
+          "description": "Write a standard work instruction for one task from an experienced operator's description: steps in order, the key point for each, the reason it matters, what good looks like and what to do when it is not."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-maritime",
+      "description": "Shipping and port teams: port call briefs, voyage report digests, charter party decodes, laytime statement checks, crew change plans, incident reports, inspection responses, bunker and cargo letters, berth-delay notices.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-maritime@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-maritime"
+      },
+      "skills": [
+        {
+          "name": "bunker-discrepancy-letter",
+          "description": "Draft a letter of protest and supporting note for a bunker delivery discrepancy in quantity or quality: what was ordered, what the delivery note states, what the vessel measured or what analysis shows, the difference, and what is reserved."
+        },
+        {
+          "name": "cargo-damage-notice",
+          "description": "Draft the notice of cargo damage or shortage and the evidence plan when damage is found at loading or discharge: what was found, where and when, the extent as first assessed, parties put on notice, survey arrangements and steps to stop it getting worse."
+        },
+        {
+          "name": "charter-party-clause-decoder",
+          "description": "Decode a charter party or recap into plain language for operations staff: who does and pays for what, laytime and demurrage terms, notice provisions, cargo and port warranties, and the clauses that create deadlines, each with its reference."
+        },
+        {
+          "name": "crew-change-plan",
+          "description": "Plan a crew change at a port: who is joining and leaving, travel, documents to verify, the handover on board, timings against the vessel's stay, and the fallback if the ship's schedule moves."
+        },
+        {
+          "name": "inspection-deficiency-response",
+          "description": "Draft the response to deficiencies raised at a port state, vetting or class inspection: each deficiency as recorded, immediate rectification, root cause, corrective and preventive action, evidence and close-out status."
+        },
+        {
+          "name": "laytime-statement-check",
+          "description": "Check a laytime calculation against the statement of facts and the charter party terms as supplied: rebuild the time used event by event, apply the stated exceptions, and show where the result differs from the counterparty's figure."
+        },
+        {
+          "name": "marine-incident-report",
+          "description": "Write up a near miss, incident or accident on board or in port from the first accounts: factual sequence, conditions, immediate actions, injuries or damage, evidence preserved, and who has been notified."
+        },
+        {
+          "name": "port-call-brief",
+          "description": "Write the port call brief and agent instruction for a vessel's call: purpose of call, ETA and berth, cargo operation, services ordered, documents and formalities, husbandry items, contacts and the funds position."
+        },
+        {
+          "name": "voyage-report-digest",
+          "description": "Digest a series of noon reports or a voyage summary into what the operator needs: speed and consumption against the charter party description as supplied, weather encountered, deviations and stoppages, ETA drift and items to query with the master."
         }
       ]
     },
@@ -5572,6 +6371,100 @@
         {
           "name": "writing-plans",
           "description": "Write an executable work plan BEFORE starting a complex task — decomposed steps with verification points, risks pre-named, and explicit stop conditions — so execution becomes checking boxes instead of improvising."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-ml-engineering",
+      "description": "Machine learning engineers: labelling guidelines, split and leakage reviews, experiment write-ups, slice error analysis, offline-online gap investigations, feature specs, retraining policies and reproducibility checks.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-ml-engineering@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-ml-engineering"
+      },
+      "skills": [
+        {
+          "name": "compute-request-justification",
+          "description": "Write a request for training compute or cloud budget: what will be run, the estimate with its arithmetic, what has been done to reduce it, what the organisation gets, and the cheaper alternatives considered."
+        },
+        {
+          "name": "data-labelling-guideline",
+          "description": "Write a labelling guideline for an annotation task: the label definitions, decision rules for hard cases, worked examples and counter-examples, what to do when unsure, and how disagreements are adjudicated and measured."
+        },
+        {
+          "name": "feature-definition-spec",
+          "description": "Write the specification for a machine learning feature or feature group so that training and serving compute the same thing: definition, source, entity and time semantics, freshness, defaults, ownership and tests."
+        },
+        {
+          "name": "ml-experiment-writeup",
+          "description": "Write up a machine learning experiment from run logs and notes so that someone else can judge and repeat it: the question, what changed against the baseline, the setup, results with variance, what was learned and the decision."
+        },
+        {
+          "name": "ml-reproducibility-checklist",
+          "description": "Audit a machine learning result for reproducibility before it is shared, published or built upon: code, data, environment, randomness, evaluation and reporting, each marked as satisfied, missing or not applicable with what is needed to close it."
+        },
+        {
+          "name": "offline-online-gap-investigation",
+          "description": "Structure an investigation into why a model that improved offline did not improve, or got worse, online: check the experiment first, then training-serving skew, metric mismatch, feedback loops and population differences, each with the evidence that would confirm it."
+        },
+        {
+          "name": "retraining-and-rollback-policy",
+          "description": "Write the policy for when a production model is retrained, promoted or rolled back: the signals watched, thresholds chosen by the team, the promotion gate, the rollback trigger and procedure, and who decides."
+        },
+        {
+          "name": "slice-error-analysis",
+          "description": "Plan and write up an error analysis by slice: which segments to cut by, the metric per slice with counts, where the model underperforms beyond noise, hypotheses for each gap and the data or modelling action to test."
+        },
+        {
+          "name": "split-and-leakage-review",
+          "description": "Review a train, validation and test split for leakage and mismatch: duplicated or near-duplicated entities across splits, time leakage, features that encode the target, preprocessing fitted on all data, and a test set that does not resemble production."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-mobile-dev",
+      "description": "Mobile app teams: review rejection responses, phased rollout plans, crash triage, permission rationales, push strategy, deep link maps, offline and sync specs, performance regressions and OS support decisions.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-mobile-dev@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-mobile-dev"
+      },
+      "skills": [
+        {
+          "name": "app-review-rejection-response",
+          "description": "Respond to an app store review rejection: restate what the reviewer cited, work out what in the app triggered it, decide between fixing and clarifying, and write the reply and the resubmission notes."
+        },
+        {
+          "name": "deep-link-map",
+          "description": "Map an app's deep links and universal links: every route, its parameters, the screen it opens, behaviour when the user is signed out or the app is not installed, and the tests for each."
+        },
+        {
+          "name": "mobile-crash-triage",
+          "description": "Triage crash reports for a mobile release: group by signature, rank by users affected and severity, read the stack and breadcrumbs for the first frame in your own code, form a hypothesis and decide what ships a fix now."
+        },
+        {
+          "name": "offline-sync-behaviour-spec",
+          "description": "Specify how an app behaves offline and syncs when back online: what works without a connection, how local changes are queued, how conflicts are resolved, what the user sees in each state, and the failure cases to test."
+        },
+        {
+          "name": "os-version-support-decision",
+          "description": "Prepare the decision to drop or keep support for an older OS version or device class: usage and revenue from affected users, engineering cost of keeping it, what those users experience after the change, and a communication plan."
+        },
+        {
+          "name": "performance-regression-writeup",
+          "description": "Write up a mobile performance regression in startup time, frame rate, memory or app size: the measurement and its method, when it appeared, the candidates, the evidence that isolates the cause, the fix and the guard that stops a repeat."
+        },
+        {
+          "name": "permission-request-rationale",
+          "description": "Design how an app asks for a device permission: whether it is needed at all, the moment to ask, the in-app explanation shown before the system dialog, the system prompt's purpose text, and what the app does when the answer is no."
+        },
+        {
+          "name": "phased-rollout-plan",
+          "description": "Plan a mobile release rollout: stages and percentages, the health metrics watched at each stage with the team's thresholds, who decides to proceed, pause or roll back, and what rollback actually means when binaries cannot be recalled."
+        },
+        {
+          "name": "push-notification-strategy",
+          "description": "Design a push notification strategy: which messages earn a push, who gets each, frequency caps, quiet hours, user controls, and the measures that show whether pushes help or drive opt-outs and uninstalls."
         }
       ]
     },
@@ -5910,6 +6803,53 @@
         {
           "name": "impact-report",
           "description": "Write a compelling nonprofit impact or annual report that shows donors what their money achieved."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-nordics",
+      "description": "Nordic everyday admin: Swedish deklaration, föräldrapenning and sublets, Norwegian skattemelding and NAV, Danish årsopgørelse and a-kasse, Finnish verokortti and Kela, and a move-in registration checklist.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-nordics@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-nordics"
+      },
+      "skills": [
+        {
+          "name": "dk-a-kasse-dagpenge-prep",
+          "description": "Prepare a Danish unemployment benefit claim through an a-kasse: the facts of the job ending, the registrations to make, the documents the a-kasse asks for, and a log of duties and contacts."
+        },
+        {
+          "name": "dk-arsopgorelse-forskud-check",
+          "description": "Check a Danish annual tax statement (årsopgørelse) and update the preliminary assessment (forskudsopgørelse): compare reported income and deductions with your records, list what to correct in TastSelv, and note what to ask Skattestyrelsen."
+        },
+        {
+          "name": "fi-verokortti-kela-prep",
+          "description": "Prepare a Finnish tax card (verokortti) update and a Kela benefit application: the income estimate and deductions to enter in MyTax, and the facts and documents for the Kela benefit area concerned."
+        },
+        {
+          "name": "no-nav-soknad-prep",
+          "description": "Prepare an application or a reply to NAV in Norway: which benefit area the situation relates to, the facts and dates NAV will ask for, the documents, a message in Norwegian with English version and a log of the case."
+        },
+        {
+          "name": "no-skattemelding-check",
+          "description": "Check a Norwegian tax return (skattemelding) before submitting: compare pre-filled income, deductions, wealth and debt with your own documents, list what to add, and note the deduction topics to look into with Skatteetaten."
+        },
+        {
+          "name": "nordic-move-in-registration-checklist",
+          "description": "Build a step-by-step registration checklist for moving to Sweden, Norway, Denmark or Finland: population registration, identity number, tax card, electronic ID, bank account, health cover and the documents each step needs, in dependency order."
+        },
+        {
+          "name": "se-andrahand-uthyrning-check",
+          "description": "Prepare a second-hand rental (andrahandsuthyrning) of a Swedish flat, as the person subletting or the subtenant: the permission needed, the contract contents, the rent question and the handover inventory."
+        },
+        {
+          "name": "se-foraldrapenning-plan",
+          "description": "Plan a Swedish parental leave schedule: the periods each parent wants off, which days are taken at which level, the notices to the employers and the applications to Försäkringskassan, using the day balances shown in your own account."
+        },
+        {
+          "name": "se-inkomstdeklaration-check",
+          "description": "Check a Swedish income tax return (inkomstdeklaration) before approving it: compare the pre-filled figures with your own statements, list what is not pre-filled, and note deductions to look into with Skatteverket."
         }
       ]
     },
@@ -6277,6 +7217,53 @@
       ]
     },
     {
+      "bundle": "pm-photo-film",
+      "description": "Photographers and small production crews: shot lists, call sheets, recce reports, release checklists, quotes and licences in plain words, delivery notes, interview plans, budget top sheets and post handovers.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-photo-film@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-photo-film"
+      },
+      "skills": [
+        {
+          "name": "documentary-interview-plan",
+          "description": "Plan a documentary or corporate interview: what the film needs this person to give, the arc of questions from easy to essential, follow-ups, how to get complete sentences for the edit, and the practical and ethical preparation."
+        },
+        {
+          "name": "image-delivery-notes",
+          "description": "Write the delivery note that goes with a set of final images or a film: what is in the delivery, how files are named and organised, the sizes and formats for each use, what the licence allows in one paragraph, and how to ask for changes."
+        },
+        {
+          "name": "location-recce-report",
+          "description": "Write a location recce report: what the place offers for the shoot, light through the day, sound, power, access, permissions needed, hazards and the shots it suits, with photos indexed."
+        },
+        {
+          "name": "photo-shot-list",
+          "description": "Turn a client brief into a shot list for a stills or video shoot: every required image with subject, framing, orientation, location, who and what is needed, priority and the order to shoot it in."
+        },
+        {
+          "name": "photography-quote-and-licence",
+          "description": "Write a photography or video quote that separates the fee for the work from the licence to use it, in plain language: what is included, how the images may be used, where, for how long, what costs extra and what happens if the client wants more later."
+        },
+        {
+          "name": "post-production-handover",
+          "description": "Write the handover from shoot to edit, or from edit to grade and sound: what was shot, where the media lives and how it is organised, the selects, the intended structure, technical settings and the notes the next person needs."
+        },
+        {
+          "name": "production-budget-top-sheet",
+          "description": "Build a production budget top sheet for a small film or photo production: costs by category from your own rates and quotes, contingency, what is assumed, and the options if the budget has to come down."
+        },
+        {
+          "name": "release-form-checklist",
+          "description": "Prepare the release checklist for a shoot: who and what appears, which need a signed release, plain-language summaries of the model, location and property releases you use, and a log of what was signed."
+        },
+        {
+          "name": "shoot-call-sheet",
+          "description": "Write the call sheet for a shoot day: who is needed where and when, the schedule, locations with access and parking, contacts, kit, catering, safety notes and the weather plan."
+        }
+      ]
+    },
+    {
       "bundle": "pm-physio",
       "description": "Physiotherapy and rehab: initial assessment, programme design, progress notes, return-to-activity criteria, discharge and patient education.",
       "category": "productivity",
@@ -6398,6 +7385,53 @@
         {
           "name": "win-loss-analysis",
           "description": "Analyze why deals are won and lost and turn it into an action plan."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-podcasters",
+      "description": "Independent podcasters: show concepts, season plans, episode outlines, guest pitches and prep, trailer scripts, edit notes, listener surveys, sponsorship packages from real numbers and episode retrospectives.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-podcasters@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-podcasters"
+      },
+      "skills": [
+        {
+          "name": "episode-retrospective",
+          "description": "Review a published episode or a season against the show's own numbers and feedback: what worked, where listeners left, what to repeat, what to stop, and the changes to make next time."
+        },
+        {
+          "name": "listener-survey-and-sponsor-package",
+          "description": "Design a short listener survey, then build a sponsorship package from the show's real numbers: who listens, what you offer, your own prices and the terms."
+        },
+        {
+          "name": "podcast-edit-notes",
+          "description": "Write edit notes for a recorded episode: what to keep, cut and move, with timestamps, the structure after the edit, pickups to record, and the technical clean-up required."
+        },
+        {
+          "name": "podcast-episode-outline",
+          "description": "Outline a podcast episode before recording: the one thing the listener takes away, a cold open, segments with timings, the questions or beats in each, transitions, and the close with a single call to action."
+        },
+        {
+          "name": "podcast-guest-pitch",
+          "description": "Write a pitch inviting someone to be a guest on your podcast, or pitching yourself as a guest on another show: why them, why this show, the specific conversation proposed, what it asks of them, and an easy way to say yes."
+        },
+        {
+          "name": "podcast-guest-prep-brief",
+          "description": "Prepare for a podcast interview: a research summary from supplied sources, the story you want from this guest, a question plan with follow-ups, and the note sent to the guest beforehand."
+        },
+        {
+          "name": "podcast-season-plan",
+          "description": "Plan a podcast season: the theme or question for the season, the episode list with the job each does, guest and research needs, the production calendar and the batch-recording schedule."
+        },
+        {
+          "name": "podcast-show-concept",
+          "description": "Define a podcast before launch or at a relaunch: who it is for, the promise of every episode, the format and length, what makes it different in practice, and whether the host can sustain it."
+        },
+        {
+          "name": "podcast-trailer-script",
+          "description": "Write a trailer for a podcast or a new season: under a set length, opening on a moment, saying who it is for and what they will get, when it starts, and how to follow."
         }
       ]
     },
@@ -7098,6 +8132,53 @@
       ]
     },
     {
+      "bundle": "pm-social-work",
+      "description": "Social workers: assessment write-ups, chronologies, case notes, court and panel reports, plans in plain language, meeting minutes, supervision and closure.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-social-work@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-social-work"
+      },
+      "skills": [
+        {
+          "name": "case-chronology-builder",
+          "description": "Build a chronology from case notes, emails and reports: significant events in date order, each with its source and its significance for the person, so that patterns become visible."
+        },
+        {
+          "name": "case-closure-summary",
+          "description": "Write a closure or transfer summary for a case file: why the service was involved, what was done, what changed, the risks that remain and who holds them, what the person has been told, and what should trigger a new referral."
+        },
+        {
+          "name": "court-report-structure",
+          "description": "Structure a social worker's report or statement for a court or panel from the assessment and chronology: what the court is being asked to decide, the evidence in order, analysis of the realistic options, the recommendation and the person's views."
+        },
+        {
+          "name": "decision-letter-to-family",
+          "description": "Write a letter to a person or family explaining a decision made about them in plain words: what was decided, why, what it means for them from tomorrow, what they can do if they disagree and who to talk to."
+        },
+        {
+          "name": "multi-agency-meeting-minutes",
+          "description": "Turn notes from a multi-agency meeting into minutes that hold: who attended and who did not, information shared by each agency, the family's views, decisions with reasons, and actions with a named owner and date."
+        },
+        {
+          "name": "plain-language-care-plan",
+          "description": "Rewrite a care and support plan or child's plan in plain language the person and family can use: what we are worried about, what needs to change, who will do what by when, how we will know it is working and what happens if it is not."
+        },
+        {
+          "name": "social-work-assessment-writeup",
+          "description": "Structure a social work assessment from visit notes and agency information: what was seen and said, what it means for the person or child, strengths and risks set side by side, the views of those involved, and analysis that leads to a recommendation."
+        },
+        {
+          "name": "social-work-case-note",
+          "description": "Write a case note from a visit, call or meeting in a clear factual format: date, who, purpose, what was seen and said, the worker's analysis in a separate paragraph, and actions with owners."
+        },
+        {
+          "name": "social-work-supervision-prep",
+          "description": "Prepare a social worker for case supervision: which cases to bring and why, the decision or dilemma in each, what has changed since last time, overdue actions and the worker's own wellbeing and caseload pressures."
+        }
+      ]
+    },
+    {
       "bundle": "pm-sports-coaching",
       "description": "Coach a club or school team: plan the season, plan each session, write to parents, and review the match without blaming players",
       "category": "productivity",
@@ -7391,6 +8472,100 @@
       ]
     },
     {
+      "bundle": "pm-telecoms",
+      "description": "Telecom operators and ISPs: maintenance change requests, major incident reports, plan-change notices, wayleave letters, porting disputes, cell capacity notes, interconnect terms, field job packs and retention rules.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-telecoms@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-telecoms"
+      },
+      "skills": [
+        {
+          "name": "cell-capacity-planning-note",
+          "description": "Write a capacity planning note for a cell site, sector or exchange area from utilisation data: current load against thresholds the operator uses, growth trend, when thresholds are forecast to be crossed and under what assumptions, and the options."
+        },
+        {
+          "name": "field-engineer-job-pack",
+          "description": "Assemble a job pack for a field engineer visit from the order and site notes: what to do, where exactly, access and contacts, equipment and spares, safety notes as supplied, tests to complete and what to record before leaving."
+        },
+        {
+          "name": "interconnect-agreement-decoder",
+          "description": "Decode a roaming, interconnect or wholesale access agreement into plain language for commercial and operations teams: services covered, rates and how they change, volume commitments, quality and fault obligations, billing and disputes, and termination."
+        },
+        {
+          "name": "network-maintenance-change-request",
+          "description": "Write a change request for planned network maintenance: what is changing and why, services and customers affected, the window, step-by-step method with timings, pre-checks, the back-out plan with its trigger time, and who is on the bridge."
+        },
+        {
+          "name": "number-porting-dispute-response",
+          "description": "Respond to a complaint about a number port or provider switch that went wrong: reconstruct what happened from the order events, say where it failed and whose side it failed on as far as the records show, restore or fix, and explain next steps."
+        },
+        {
+          "name": "plan-change-notification",
+          "description": "Write the notification to customers of a price, plan or terms change: what is changing, from when, what it means for this customer in money or service, what their options are and how to act."
+        },
+        {
+          "name": "retention-offer-rules",
+          "description": "Write the rules a retention team works to when a customer asks to leave: who gets which offer, in what order, with what limits, what must never be done, and how each call is recorded."
+        },
+        {
+          "name": "telecom-major-incident-report",
+          "description": "Write the post-incident report for a major telecom service outage: timeline, customer and service impact with numbers, cause as established, how it was detected and restored, what was communicated and when, and actions."
+        },
+        {
+          "name": "wayleave-request-letter",
+          "description": "Write the letter asking a landowner or building owner for a wayleave or access agreement to install or maintain telecom equipment: what is proposed, where exactly, what the owner is being asked to grant, what the operator will do in return, and the next step."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-therapists",
+      "description": "Therapists and counsellors: intake summaries, session notes, treatment plans, safety plan records, referrer letters, supervision prep, endings and practice policies.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-therapists@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-therapists"
+      },
+      "skills": [
+        {
+          "name": "clinical-supervision-prep",
+          "description": "Prepare a therapist or counsellor for a supervision session: choose which clients to bring, frame a clear question for each, summarise only what the supervisor needs, and note the practitioner's own reactions worth exploring."
+        },
+        {
+          "name": "therapy-ending-summary",
+          "description": "Write an ending or discharge summary at the close of therapy: what the client came with, what was worked on, what changed with any measures, what the client will keep doing, warning signs and how to return."
+        },
+        {
+          "name": "therapy-enquiry-replies",
+          "description": "Write a set of replies for a therapist's enquiries and waiting list: first response to a new enquiry, no current availability, offer of an initial session, enquiry outside your competence with signposting, waiting-list update and a reply to someone who seems to be in crisis."
+        },
+        {
+          "name": "therapy-intake-summary",
+          "description": "Turn intake or assessment notes into a structured summary a therapist can work from: presenting concerns in the client's words, history relevant to them, risk as assessed, strengths, the client's goals and a working formulation marked as provisional."
+        },
+        {
+          "name": "therapy-practice-policies",
+          "description": "Draft a private practice's client-facing policies in plain language: fees and payment, cancellation and missed sessions, contact between sessions, confidentiality and its limits, record keeping, online sessions and endings."
+        },
+        {
+          "name": "therapy-referrer-letter",
+          "description": "Write a letter from a therapist to a GP or referrer with the client's consent: reason for contact, a brief summary of the work, anything the referrer needs to act on, and what the client has agreed can be shared."
+        },
+        {
+          "name": "therapy-safety-plan-record",
+          "description": "Document a safety plan made with a client and the risk conversation around it: what was asked, what the client said, the plan in the client's own words, who was informed and the follow-up agreed."
+        },
+        {
+          "name": "therapy-session-note",
+          "description": "Write a therapy session note from rough jottings in the note format the practitioner uses (for example DAP, SOAP or BIRP): what was covered, what the client said and did, the practitioner's assessment, and the plan."
+        },
+        {
+          "name": "therapy-treatment-plan",
+          "description": "Draft a treatment plan from an assessment: the problems to work on, goals the client would recognise, how progress will be measured, the interventions planned in the practitioner's model, session frequency and a review date."
+        }
+      ]
+    },
+    {
       "bundle": "pm-thinking",
       "description": "Thinking-mode skills that change HOW your AI reasons, not just what it does: escape the generic answer, run cognitive panels, and adversarially stress-test your own decisions. Inspired by parallel-divergent-ideation research.",
       "category": "productivity",
@@ -7556,6 +8731,53 @@
         {
           "name": "trade-quote-builder",
           "description": "Build a trade quote that wins the job and protects the margin — materials and labor itemized, assumptions and exclusions stated, variations priced by rule, and the professional one-page layout customers trust."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-uk",
+      "description": "United Kingdom everyday admin: Self Assessment records, payslips and tax codes, deposit disputes, council tax, NHS complaints, subject access requests, flexible working, school appeals and money claims.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-uk@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-uk"
+      },
+      "skills": [
+        {
+          "name": "uk-council-tax-query-letter",
+          "description": "Draft a query, challenge or application to a UK council about council tax: a band challenge, a discount or exemption application, a billing error or a payment arrangement request, with the facts and evidence set out."
+        },
+        {
+          "name": "uk-flexible-working-request",
+          "description": "Draft a UK flexible working request to an employer: the change wanted, the start date, how the work would still be done, the effect on the team and how to handle it, and preparation for the meeting."
+        },
+        {
+          "name": "uk-letter-before-claim",
+          "description": "Prepare a money claim for the small claims route in the UK: the facts, what is owed and how it is calculated, the letter before claim, the evidence bundle and the particulars of claim in plain words."
+        },
+        {
+          "name": "uk-nhs-complaint-letter",
+          "description": "Write a complaint about NHS care or a GP practice: what happened in date order, the specific concerns, the questions you want answered and the outcome sought, addressed to the right organisation."
+        },
+        {
+          "name": "uk-payslip-tax-code-decoder",
+          "description": "Explain a UK payslip line by line and check the tax code against the person's circumstances as they describe them: gross pay, deductions, pension, student loan, year-to-date figures and what looks worth querying."
+        },
+        {
+          "name": "uk-school-admission-appeal",
+          "description": "Prepare a UK school admission appeal: the grounds, the reasons this school meets the child's needs, the evidence, and a written case and short oral statement for the panel."
+        },
+        {
+          "name": "uk-self-assessment-records-prep",
+          "description": "Organise a person's records ahead of a UK Self Assessment tax return: income sources, expenses by category, documents held and missing, questions for HMRC or an accountant, and a timeline built from dates the user confirms."
+        },
+        {
+          "name": "uk-subject-access-request",
+          "description": "Draft a UK data subject access request to an organisation: who you are, what personal data you want, the context that helps them find it, the format, and a log for tracking the response."
+        },
+        {
+          "name": "uk-tenancy-deposit-dispute-prep",
+          "description": "Prepare a tenant's or landlord's case for a UK tenancy deposit dispute: the deductions claimed, the evidence for and against each, the check-in and check-out comparison, and a clear statement for the deposit scheme's dispute service."
         }
       ]
     },

@@ -1,0 +1,22 @@
+{
+  "name": "pm-energy-utilities",
+  "displayName": "PM Skills: Energy Utilities",
+  "version": "1.0.0",
+  "description": "Electricity, gas, water and renewables teams: planned-works notices, asset condition, switching reviews, regulatory narratives, vulnerable-customer plans, billing disputes, grid connection and PPAs.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "energy",
+    "utilities",
+    "water",
+    "grid",
+    "renewables"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

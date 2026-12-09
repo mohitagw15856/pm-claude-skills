@@ -1,0 +1,22 @@
+{
+  "name": "pm-doctors",
+  "displayName": "PM Skills: Doctors",
+  "version": "1.0.0",
+  "description": "Doctors and GPs: referral letters, results letters, clinic letters, fit-for-work statements, safety-netting, handover, complaints, significant events and appraisal.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "doctors",
+    "gp",
+    "clinical",
+    "letters",
+    "primary-care"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

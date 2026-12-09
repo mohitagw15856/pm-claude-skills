@@ -10,6 +10,8 @@ meant," late or withheld payment — traces to a vague SOW. This skill writes a 
 in (and explicitly *out*), how each deliverable is accepted, when money changes hands, and how changes are
 handled — so both sides are protected.
 
+> **Not quite this?** Use `fit-for-work-statement` when a clinician needs to word a fit note or sick note about what a patient can do at work.
+
 ## Required Inputs
 
 Ask for these only if they aren't already provided:

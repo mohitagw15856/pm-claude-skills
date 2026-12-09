@@ -9,6 +9,214 @@
   },
   "plugins": [
     {
+      "name": "pm-uk",
+      "description": "United Kingdom everyday admin: Self Assessment records, payslips and tax codes, deposit disputes, council tax, NHS complaints, subject access requests, flexible working, school appeals and money claims.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-uk",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-therapists",
+      "description": "Therapists and counsellors: intake summaries, session notes, treatment plans, safety plan records, referrer letters, supervision prep, endings and practice policies.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-therapists",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-telecoms",
+      "description": "Telecom operators and ISPs: maintenance change requests, major incident reports, plan-change notices, wayleave letters, porting disputes, cell capacity notes, interconnect terms, field job packs and retention rules.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-telecoms",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-social-work",
+      "description": "Social workers: assessment write-ups, chronologies, case notes, court and panel reports, plans in plain language, meeting minutes, supervision and closure.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-social-work",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-podcasters",
+      "description": "Independent podcasters: show concepts, season plans, episode outlines, guest pitches and prep, trailer scripts, edit notes, listener surveys, sponsorship packages from real numbers and episode retrospectives.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-podcasters",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-photo-film",
+      "description": "Photographers and small production crews: shot lists, call sheets, recce reports, release checklists, quotes and licences in plain words, delivery notes, interview plans, budget top sheets and post handovers.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-photo-film",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-nordics",
+      "description": "Nordic everyday admin: Swedish deklaration, föräldrapenning and sublets, Norwegian skattemelding and NAV, Danish årsopgørelse and a-kasse, Finnish verokortti and Kela, and a move-in registration checklist.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-nordics",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-mobile-dev",
+      "description": "Mobile app teams: review rejection responses, phased rollout plans, crash triage, permission rationales, push strategy, deep link maps, offline and sync specs, performance regressions and OS support decisions.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-mobile-dev",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-ml-engineering",
+      "description": "Machine learning engineers: labelling guidelines, split and leakage reviews, experiment write-ups, slice error analysis, offline-online gap investigations, feature specs, retraining policies and reproducibility checks.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-ml-engineering",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-maritime",
+      "description": "Shipping and port teams: port call briefs, voyage report digests, charter party decodes, laytime statement checks, crew change plans, incident reports, inspection responses, bunker and cargo letters, berth-delay notices.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-maritime",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-manufacturing",
+      "description": "Plant, production and quality teams: shift handovers, work instructions, changeover and OEE analysis, non-conformance and corrective action, gemba actions, kaizen charters and first-article summaries.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-manufacturing",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-local-services",
+      "description": "Local service businesses such as cleaners, gardeners and plumbers: enquiry replies, survey notes, booking reminders, completion reports, complaint recovery, service plans, listing copy and job costing.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-local-services",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-libraries-museums",
+      "description": "Libraries, museums and archives: weeding rationales, finding aids, exhibition labels, condition reports, loan checklists, acquisition proposals, enquiry replies, programme plans and digitisation briefs.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-libraries-museums",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-interior-design",
+      "description": "Interior designers and small studios: client briefs, concept statements, FF&E and finishes schedules, fee proposals, procurement trackers, snag lists, lighting briefs, variation notes and handover packs.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-interior-design",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-gamedev",
+      "description": "Game developers and small studios: design pitches, core loop specs, level briefs, playtest plans and synthesis, balance notes, economy tables, vertical slice definitions, live event briefs and patch notes.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-gamedev",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-france",
+      "description": "France everyday admin: déclaration de revenus, bulletin de paie, lettre de résiliation, mise en demeure, dépôt de garantie, dossier CAF, rupture conventionnelle, dossier de location and lettre de motivation.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-france",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-fitness",
+      "description": "Personal trainers, coaches and studio owners: client intake summaries, training block plans, session plans, exercise swaps, progress reviews, class timetables, pricing packages, retention plans and incident reports.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-fitness",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-faith-community",
+      "description": "Faith and community groups: weekly notices, volunteer rotas and roles, annual meeting packs, hall hire, appeals and thanks, safeguarding records, welcome packs and visiting notes.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-faith-community",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-energy-utilities",
+      "description": "Electricity, gas, water and renewables teams: planned-works notices, asset condition, switching reviews, regulatory narratives, vulnerable-customer plans, billing disputes, grid connection and PPAs.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-energy-utilities",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-doctors",
+      "description": "Doctors and GPs: referral letters, results letters, clinic letters, fit-for-work statements, safety-netting, handover, complaints, significant events and appraisal.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-doctors",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-canada",
+      "description": "Canada everyday admin: tax slips and return records, notices of assessment, tenancy board applications, EI claims, termination pay, registered accounts, benefits checklists, access requests and demand letters.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-canada",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-brazil",
+      "description": "Brazil everyday admin: holerite, férias and décimo terceiro, MEI obligations, FGTS and seguro-desemprego, contrato de aluguel, Procon complaints, INSS requests, documents setup and Juizado Especial prep.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-brazil",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-biotech-lab",
+      "description": "Life-science labs and trial operations: notebook entries, SOP drafts, experiment plans with controls, deviation records, sample inventories, equipment records, data updates, monitoring reports and consent checks.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-biotech-lab",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-aviation",
+      "description": "Airline, airport and ground-handling teams: safety reports, disruption notices, recovery briefs, turnaround debriefs, control-centre handovers, audit responses, briefing sheets and baggage replies.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-aviation",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-authors",
+      "description": "Authors of fiction and non-fiction: query letters, synopses, non-fiction proposals, chapter outlines, beta reader briefs, revision plans from editorial notes, cover copy, series bibles and self-publishing launch plans.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-authors",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-anz",
+      "description": "Australia and New Zealand everyday admin: ATO return records, payslip and super checks, bond disputes, Centrelink claims, dismissal facts, Inland Revenue summaries, Tenancy Tribunal prep, grievances and arrival setup.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-anz",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
       "name": "pm-china-agents",
       "description": "个人 AI 助理（会办事的 AI）在中国大陆的用法：上手与授权顺序、让 AI 办事的交代清单（验证码、实名、付款必须本人）、支付限额与免密设置、帮爸妈安全使用并防 AI 拟声换脸诈骗，以及拟人化互动服务新规的逐条自查（只依据用户提供的官方文本，不是法律意见）。Personal AI assistants that act, for mainland China: setup and authorisation order, an errand brief, payment limits, a guide for ageing parents, and a clause-by-clause self-check against the human-like interaction rules.",
       "version": "1.0.0",

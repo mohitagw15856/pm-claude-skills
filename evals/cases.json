@@ -2484,6 +2484,942 @@
     {
       "skill": "agent-ready-business-page",
       "input": "I run a two-chair barber shop in Bristol. Customers tell me AI assistants say we are open Sundays (we are not) and quote old prices. Open Tue to Sat 9 to 6, cut 22 pounds, beard trim 12, no walk-ins on Saturdays, booking by phone or our booking page. Write the page."
+    },
+    {
+      "skill": "au-tax-return-records-prep",
+      "input": "Get my return ready. I am a registered nurse in Brisbane, one employer, income statement shows 96,400 gross. Bank interest 310. I sold some shares in March. Expenses I think are work related: uniforms and shoes 420, laundry, union fees 780, a conference in Sydney 1,150 including flights, my phone (use it for rostering), a stethoscope 260. I studied a postgraduate certificate, fees 4,200. I worked from home about 5 hours a week doing online training, no diary. I have a HELP debt and private health cover."
+    },
+    {
+      "skill": "au-payslip-super-check",
+      "input": "Check this. I am a casual barista in Melbourne, 22, Level 2 I think under the restaurant or hospitality award, not sure which. Payslip for the fortnight: 46 hours at 31.20 = 1,435.20; tax 148; super 165.05 shown; no penalty lines. I worked 3 Saturdays and 2 Sundays in that fortnight, and two shifts finished after 11 pm. My super fund app shows the last contribution was in February, it is now August. No contract, just texts."
+    },
+    {
+      "skill": "au-rental-bond-dispute-prep",
+      "input": "Bond dispute, I am the tenant, New South Wales, unit in Parramatta, 18 months, bond 2,200. Agent claims: carpet steam clean 180, repaint one bedroom wall 450 (marks from a bedhead), replace a cracked stove top 690, garden tidy 150 (it is a balcony with two pots). Entry report says stove top 'hairline crack near left burner', carpets 'cleaned', walls 'good'. Exit report photos show the wall marks and the crack is longer. I had the carpets cleaned, receipt 120. I got a notice saying the agent lodged a claim last week."
+    },
+    {
+      "skill": "au-centrelink-claim-prep",
+      "input": "Centrelink prep. I was a retail store manager in Adelaide, made redundant on 12 September. Paid out 6 weeks' redundancy and 3 weeks of annual leave. I am 44, Australian citizen, single, renting at 420 a week, savings about 9,000, a car. I have picked up 2 casual shifts a week at a cafe since October. I have not claimed anything because someone said I had to wait. I got no separation certificate."
+    },
+    {
+      "skill": "au-dismissal-facts-prep",
+      "input": "I was dismissed on Monday. I worked as a warehouse team leader in Perth for a transport company with about 60 staff, full time, started 14 February 2022. On Monday the operations manager called me in, said 'it is not working out' and that there had been complaints about my attitude, handed me a letter saying my employment ends today with 2 weeks' pay in lieu. No warnings before. Three weeks ago I complained in writing about forklift safety. I got wages and the 2 weeks; nothing about my annual leave, I had about 15 days. They want me to sign a 'deed' for an extra 1,000."
+    },
+    {
+      "skill": "nz-ird-income-tax-check",
+      "input": "Check this. myIR shows for the year to 31 March: employer A (full time) income 71,200, PAYE deducted, code M SL; employer B (weekend bar work from October) income 9,800, code M. Assessment says tax to pay 1,140. I also rent out a room in my house to a flatmate for 220 a week, drove for a rideshare app a few times, and gave 600 to a charity with receipts. I have a student loan. KiwiSaver at 3 percent."
+    },
+    {
+      "skill": "nz-tenancy-tribunal-prep",
+      "input": "Tenancy Tribunal prep, I am the tenant, Wellington, periodic tenancy since February 2023, rent 640 a week, bond 2,560 lodged. The heat pump in the lounge has not worked since May, I reported it 5 times by text and email, landlord says 'parts on order'. There is mould in the bedroom and no extractor fan in the bathroom. I bought two heaters and a dehumidifier (310) and my power bills went up. On 1 September he gave me notice to leave in 6 weeks saying he wants to renovate. I want the repairs, compensation and to know if the notice is right."
+    },
+    {
+      "skill": "nz-personal-grievance-prep",
+      "input": "Personal grievance prep. I am a dental assistant in Christchurch, employed since June 2021 on an individual agreement. On 3 October my manager called me in without warning, said two patients had complained I was rude, and gave me a final written warning on the spot. I was not shown the complaints or asked for my side, and I had no support person. Since then my hours have been cut from 38 to 28 a week 'until things settle'. I have the warning letter and my rosters. I want the warning withdrawn and my hours back."
+    },
+    {
+      "skill": "anz-arrival-setup-checklist",
+      "input": "Arrival checklist. I am a British civil engineer moving to Auckland on 3 February on an accredited employer work visa, 3 years, job starts 10 February. My husband comes on a partner visa and our son is 8. We have an Airbnb for 3 weeks and no permanent address. I hold a UK driving licence. I have heard I need an IRD number before my first pay and something about KiwiSaver. We will need to rent."
+    },
+    {
+      "skill": "agent-query-letter",
+      "input": "Query letter for my novel. 'The Salt Road', historical fiction, 92,000 words. 1840s, a salt-carrier's daughter, Ines, inherits her father's mule train and his debts after he dies on the mountain pass. She needs to make one crossing before winter to keep the animals, but the only trader who will hire a woman is the man her father owed, and the cargo he wants carried is not salt. Her younger brother wants to sell up. I have no publications; I worked as a mountain guide for 9 years. Agent's page says: query in the body of the email, first 10 pages pasted below, no attachments, include word count and genre."
+    },
+    {
+      "skill": "novel-synopsis-writer",
+      "input": "Synopsis, 500 words, for The Salt Road. Plot: Ines's father dies on the pass. She inherits 11 mules and a debt to the trader Baptiste. Her brother Marc wants to sell. Baptiste offers one crossing that clears the debt; the cargo is rifles for a rising on the far side. She agrees without telling Marc. On the road she is joined by a deserter, Lucien, who knows the cargo. A customs patrol follows. Marc, who followed her, is taken by the patrol. She can trade the rifles for him or deliver them. She hides the rifles in a snow cave, gets Marc freed by giving up Baptiste's name, and loses the mule train to the customs. She ends as a guide on the pass, on foot, owing nobody. Subplots: her mother's letters; a rival carrier; Lucien's past."
+    },
+    {
+      "skill": "nonfiction-book-proposal",
+      "input": "Proposal skeleton. Book: 'Slow Ground', about what nine years as a mountain guide taught me about risk and decision-making, for people who make decisions under uncertainty at work. Argument: most bad decisions on a mountain are made hours before the dangerous moment, by small commitments, and the same is true in offices. Chapters I have in mind: the turnaround time; reading the group not the weather; the cost of a summit; saying no to a paying client; near misses and why we forget them; the walk out. I have a newsletter with 2,300 subscribers and I give about 10 talks a year to companies. 70,000 words, 12 months. Comparable: I think of two popular books on decision-making that I can name, mine differs by being from the field."
+    },
+    {
+      "skill": "book-chapter-outline",
+      "input": "Outline help for The Salt Road. I have 24 chapters. 1 to 4: father's death, the funeral, the debt revealed, Marc wants to sell. 5: Baptiste's offer. 6 to 8: preparing the mules, mother's letters, a rival carrier mocks her. 9: sets off. 10 to 15: the road, village stops, Lucien joins in 12, she learns about the rifles in 15. 16 to 18: patrol follows, storm, shelter at a monastery. 19: Marc taken. 20 to 22: the choice, the snow cave, the bargain. 23: loses the mules. 24: a year later. Single point of view, Ines. I feel 10 to 14 are all 'walking and thinking' and the rival carrier vanishes after 8."
+    },
+    {
+      "skill": "beta-reader-brief",
+      "input": "Beta brief and then collate. The Salt Road, historical fiction, for readers of literary historical novels. Six readers: two from my writing group, my sister, three strangers from a readers' forum. I worry the middle is slow and that Lucien is a cliché. Replies so far: reader 1 'loved it, skimmed a bit around the villages'; reader 2 'put it down at chapter 12 for a week'; reader 3 (sister) 'perfect'; reader 4 'Lucien should die, it would be more powerful'; reader 5 'did not understand why she did not just tell Marc'; reader 6 'the mules were my favourite characters, wanted the ending to be happier'. Readers 2 and 5 are forum strangers."
+    },
+    {
+      "skill": "editorial-revision-plan",
+      "input": "Revision plan. Editor's letter on The Salt Road, main points: the first four chapters take too long to reach the offer; the middle (10 to 14) lacks tension and could lose 15,000 words; Marc's reasons for following her are unclear; Lucien's secret is revealed too early and then he has nothing to do; the mother's letters are lovely but stall the pace; the ending is right but rushed, chapter 23 needs room; overuse of weather as mood; a timeline problem, the crossing takes 9 days in one place and 12 in another. I agree with most. I do not want to cut the mother's letters. Deadline 10 weeks. Draft is 92,000 words."
+    },
+    {
+      "skill": "back-cover-copy",
+      "input": "Back-cover copy for The Salt Road. Historical fiction, readers of literary historical novels. Set-up: 1840s, mountain border. Ines inherits her father's mule train and his debts. One crossing before winter will clear them, carrying a cargo she is told not to open. Her brother wants to sell. A stranger joins her on the road. Tone: spare, physical, cold. No quotes or prizes yet. I was a mountain guide for nine years. Needed for the back cover (about 120 words) and a retailer page, plus a one-line hook for social posts."
+    },
+    {
+      "skill": "series-bible-builder",
+      "input": "Bible from my notes on The Salt Road. Ines is 22 in chapter 1; in chapter 8 her mother's letter says she was born 'the winter of the great snow, nineteen years ago'. Marc is 17, grey eyes in chapter 2, brown in chapter 19. Father died on the pass in October. The crossing: 'nine days in good weather' (ch 5), and they arrive on 'the twelfth day' (ch 22) after a 2 day storm at the monastery. 11 mules; lead mule is Perdiu; one mule lost in the storm in ch 17 but 11 are counted in ch 21. Lucien deserted from a regiment, has a scar on his left hand. Baptiste's warehouse is in the lower town. The father's knife passes to Ines in ch 3. I plan a second book about Marc."
+    },
+    {
+      "skill": "self-publishing-launch-plan",
+      "input": "Launch plan. I am self-publishing 'Slow Ground' as ebook and paperback, want to publish on 14 May. Manuscript is with a copyeditor until 20 February. No cover yet; a designer quoted 450 and 4 weeks. I will format it myself. Newsletter 2,300 subscribers, about 800 followers on one social platform, and I speak at about 10 company events a year. Budget 1,500 total: copyedit 700 already committed. I would like 30 advance readers from the newsletter. One retailer for ebook, print on demand through a distributor so bookshops can order. Three talks are booked in May and June."
+    },
+    {
+      "skill": "aviation-safety-report-writeup",
+      "input": "Help me write this up for our safety reporting system. Last night about 21:40 on stand 14, I was headset operator for the pushback of an A320. Raining, dark. The belt loader from the previous step was still parked just inside the stand safety line near the right wing, engine off, nobody with it. I did my walkround but started from the left because the fuel bowser was leaving on the right. Tug driver asked if we were clear, I said clear. As the aircraft started moving I saw the loader and called stop. Stopped after maybe 2 metres. Wingtip was I would guess 3 to 4 metres from the loader. We moved the loader and pushed back 6 minutes late. I told the turnaround coordinator. We were one person short and had a 25 minute turn."
+    },
+    {
+      "skill": "flight-disruption-passenger-notice",
+      "input": "Messages needed. Flight 482 to Lisbon, 174 passengers, scheduled 18:15, boarded at 17:50 then offloaded at 19:00. Ops says: technical issue found during pre-flight checks, engineers working on it, a part is being driven from another airport, earliest departure estimate 23:30 but not firm, decision at 21:30 whether to cancel and rebook on tomorrow's 07:10 (120 seats free) and a partner flight at 09:40. Meal vouchers being issued at gate B12 now. If cancelled, hotels for those who need them, coaches from door 4. 23 passengers have onward connections in Lisbon. 3 wheelchair users. Customer-rights team's approved line: you can find your rights under the applicable passenger regulations at the link in your booking, and you may choose a refund instead of travelling."
+    },
+    {
+      "skill": "irregular-ops-recovery-brief",
+      "input": "Situation 19:30. Fog closed our base 16:00 to 18:40. Three aircraft diverted. Fleet of 6 narrowbodies. A1 and A2 at base, serviceable. A3 diverted to airport X, 140 pax on board, crew will run out of hours at 21:15 per crewing. A4 diverted to Y, pax offloaded, crew ok until 23:00. A5 at an outstation on the ground, tech log entry open, maintenance control says engineer arrives 20:30, fix unknown. A6 airborne inbound, lands 20:10. Tonight still to fly: 4 rotations, about 620 pax, base curfew 23:30. Tomorrow first wave 06:00 needs 5 aircraft at base. One standby crew at base. Options I see: ferry A3 pax by coach (2.5 hours), send standby crew to X by taxi, cancel the last two rotations and position aircraft for the morning."
+    },
+    {
+      "skill": "turnaround-debrief",
+      "input": "Debrief. Flight 317, A320, stand 22 (changed from 18 at 13:55). Scheduled arrival 14:05 actual 14:12. Scheduled departure 14:45, actual pushback 15:11. Plan for a 40 min turn: disembark 14:05 to 14:13, cleaning 14:13 to 14:23, catering 14:10 to 14:25, fuel 14:10 to 14:28, bags off by 14:18, bags on 14:20 to 14:38, boarding 14:25 to 14:40, doors 14:42. Actual: steps on 14:15, disembark finished 14:24 (one wheelchair passenger, ambulift arrived 14:20), cleaners arrived 14:29 (went to stand 18), finished 14:38, catering 14:20 to 14:36, fuel 14:18 to 14:37, bags on done 14:50, boarding 14:40 to 15:01, doors 15:04, waited for tug 15:04 to 15:11. Coordinator says radio message about stand change did not reach cleaning."
+    },
+    {
+      "skill": "control-centre-shift-handover",
+      "input": "Handover 21:00 to the night duty manager. From my log: A5 still at outstation, engineer found a hydraulic leak, part arrives on the 06:10 freight, maintenance control estimate serviceable 11:00 tomorrow, so tomorrow's 06:30 and 09:15 from there need a plan, I have provisionally asked for A2 to position empty at 05:00 but not confirmed with crewing. A3 has a deferred cabin item, system shows expiry tomorrow 23:59. A1 due a scheduled check tomorrow night, hangar slot 22:00. Fog forecast again 04:00 to 08:00 at base, 40 percent. Crewing flagged two first officers sick for the morning, one standby called. 38 passengers from tonight's cancelled flight are in hotels, rebooked on the 07:10. Airport notice: runway works 23:30 to 05:00, single runway."
+    },
+    {
+      "skill": "stand-and-gate-change-comms",
+      "input": "Late change. Flight 317 arriving 14:05 was on stand 18 (bridge) and is now stand 22 (remote, steps and buses) from 13:55 because the aircraft on 18 has a technical delay. Departure 14:45 unchanged, gate changes from A18 to bus gate A3, about 6 minutes walk. Teams: our ramp and bags, cleaning contractor, caterer, fuel company, assistance provider (2 wheelchair passengers outbound, 1 inbound needs the ambulift now), bus operator. About 60 passengers are already sitting at A18. Channels: flight displays, app push, PA, airport radio channel 4, and phones."
+    },
+    {
+      "skill": "audit-finding-response",
+      "input": "Response due in 14 days. Finding from an airline's audit of us as ground handler, level 2: During the audit, 3 of 10 sampled ramp staff training records showed recurrent dangerous goods awareness training overdue by between 2 and 7 weeks, contrary to the handler's own training manual section 4.2 and the airline's ground operations manual. What I found: all 3 have now done the training (last week). Our tracking is a spreadsheet kept by one coordinator who was on leave for 5 weeks; nobody covered. I checked all 84 ramp staff: 6 more overdue or due this month. Rostering does not see training expiry. I want to move tracking into the rostering system with a block on rostering when expired."
+    },
+    {
+      "skill": "crew-briefing-sheet",
+      "input": "Briefing for the 05:00 ramp shift, 14 staff planned, 12 in (two sick). 9 departures before 09:00, first at 06:00. Different today: stand 14 closed for resurfacing so 3 flights move to remote stands 21 to 23 with steps and buses; a widebody charter arrives 07:40 on stand 9, we rarely handle that type, high-loader needed; fog forecast as issued: visibility 300 to 600 m until 08:00, low visibility procedures notice in force from 04:30, reference LVP 12/09; belt loader 3 unserviceable, de-icing rig 2 limited to type 2 fluid. Last week 2 safety reports on equipment left inside stand lines. I lead, Tomas is the widebody lead, Ana holds the bus radio."
+    },
+    {
+      "skill": "baggage-claim-reply",
+      "input": "Reply to this: I flew with you to Lisbon on 2 December for my sister's wedding and my suitcase never arrived. It had my suit in it. I filed a report at the airport, heard nothing for 5 days, had to buy clothes, and got home yesterday still without it. Nobody answers the phone. File: report filed 2 Dec 22:10. Tracing: bag missed the connection at our hub on 2 Dec, tagged for 3 Dec flight, record shows loaded 3 Dec, arrived Lisbon 3 Dec 14:00, held in baggage hall, delivery attempted to hotel 4 Dec, hotel refused as guest name not found (booking was under sister's name). Bag still in Lisbon. Passenger returned home 7 Dec. Our policy: reasonable interim expenses with receipts; we forward the bag home free. Claims wording: claims for delay must be made in writing within the time limit shown in our conditions of carriage."
+    },
+    {
+      "skill": "lab-notebook-entry",
+      "input": "Notebook entry from my notes, Tuesday. Project: reporter assay optimisation, experiment RA-031, protocol v3. Aim: test whether serum lot affects luciferase signal in our standard cell line. Plated cells Monday in a 96 well plate, 3 serum lots A, B, C, 8 wells each plus 8 no-cell blanks. Lot numbers on the bottles, I only wrote down A. Transfected Tuesday 10:15 with the usual reagent, used the new tube opened last week. Incubated, read at 24 h on the plate reader in room 2. Changed from protocol: used 80 microlitres lysis buffer not 100, ran out. Row H looked dry at the edges. Signal: A about 41,000, B about 39,500, C about 22,000, blanks about 300. Data exported somewhere on the shared drive under my folder. I think lot C is bad."
+    },
+    {
+      "skill": "lab-sop-from-practice",
+      "input": "SOP for receiving and logging incoming research samples (non-infectious, de-identified plasma aliquots from our collaborator). How Dana does it: courier arrives at goods-in, she checks the box is still frozen and the dry ice is not gone, checks the manifest against tube labels, notes any cracked or unlabelled tubes, takes a photo, logs each tube in the inventory spreadsheet with box and position, puts them in freezer 3 rack B, emails the collaborator confirming receipt and listing problems, files the manifest. Anyone trained can do it, lab manager checks the log weekly. Goes wrong when the delivery comes after 4 pm and nobody is there. Our template has purpose, scope, responsibilities, procedure, records."
+    },
+    {
+      "skill": "experiment-plan-with-controls",
+      "input": "Plan this. Question: does serum lot C reduce reporter signal because of lower transfection efficiency or lower cell number? Following up RA-031 where lot C gave about half the signal. Hypothesis: lot C reduces cell growth, so fewer cells, not a transfection problem. I can measure luciferase and I can run a viability read on the same plate with a second reagent, and we have a co-transfected control reporter. One 96 well plate, three serum lots, existing protocol v3. Last time I had 8 wells per lot on one plate on one day. I was going to compare means with t-tests."
+    },
+    {
+      "skill": "lab-deviation-record",
+      "input": "Deviation write-up. Freezer 3 (minus 80) alarmed Saturday 02:10, the alarm goes to a phone that was with someone on leave. Found Monday 08:05 by Dana, display read minus 41. Logger trace shows above minus 70 from Saturday 03:30, peaked at minus 38 Sunday 19:00. Compressor fault, engineer called. Contents moved to freezer 5 by 08:40. Affected: rack A reagents (enzymes and antibodies), rack B the collaborator's plasma aliquots (312 tubes, study PL-2), rack C our own cell pellets. Monitoring procedure says alarm must go to two people. Study PL-2 samples are meant to be kept at minus 70 or below per the study plan."
+    },
+    {
+      "skill": "sample-inventory-map",
+      "input": "Clean this up. Freezer 5, rack B, three boxes of 81 positions. List as typed by different people: Box 1: A1 PL2-0001 plasma 12/3; A2 PL2-0002; A3 pl2_3; A4 to A9 'Tom cells' no date; B1 PL2-0001 (again); B2 HEK p12 Dana 2025-06-01; C1 to C5 unlabelled; rest empty. Box 2: all PL-2 study plasma 0100 to 0180, in order. Box 3: 'Maria misc' about 40 tubes, Maria left in 2023; 10 tubes labelled RA-031 lysates. We need per sample: study or project, type, owner, date, and for PL-2 the collaborator's subject code which is on the manifest not the tube."
+    },
+    {
+      "skill": "equipment-calibration-record",
+      "input": "Record for analytical balance BAL-02, 220 g capacity, in weighing room 1, owner Dana. Used for weighing standards from 5 mg to 50 g. External calibration by a service company yearly per our procedure: certificates dated 14 March 2024 (pass) and 20 March 2025 (as found: 100 g reading out by more than tolerance, adjusted, as left pass). Nothing found for 2026 yet, it is December. Daily check with a 10 g and 100 g weight is on a paper log, mostly complete, blank from 3 to 21 August. Balance was moved to this room in June 2026. Check weights were last certified in 2022, our procedure says every 2 years."
+    },
+    {
+      "skill": "lab-meeting-data-update",
+      "input": "Lab meeting Thursday, 10 minutes. Working on why reporter signal dropped. Since last time: RA-031 showed serum lot C gives about half the signal (8 wells each, one plate, once). RA-032 repeat with viability and the co-transfected control: lot C signal again about 55 percent of A, viability read about 60 percent of A, control reporter also down in proportion, so the normalised ratio is the same across lots. Only done once with 6 wells each. One plate failed, contaminated. I think it is cell number not transfection. I need to know whether to just switch lot and move on or repeat properly, and whether we should batch-test serum before buying."
+    },
+    {
+      "skill": "trial-monitoring-visit-report",
+      "input": "Report from my notes. Study PL-2, site 04, routine monitoring visit 2 December, met the research nurse and briefly the investigator. 14 enrolled, I reviewed 5 (004-009 to 004-013). Consent: 004-011 signed version 2 of the consent form on 3 November but version 3 was approved for the site on 20 October. 004-012 consent date is the same day as the first study blood draw, time of consent not recorded. Source: 004-009 visit 3 weight in the case report form is 81.4, source says 84.1. Pharmacy: temperature log has no entries 15 to 17 November (weekend plus Monday). Delegation log: new nurse started 10 November doing study visits, not yet on the log, training certificate seen. Previous action: file the lab accreditation certificate, done. Sponsor categories: critical, major, minor. Site agreed to re-consent 004-011 at next visit on 9 December."
+    },
+    {
+      "skill": "consent-form-plain-language-check",
+      "input": "Check this extract. Our ethics template headings: what is the study about, why have I been invited, what will happen, risks, benefits, what happens to my samples and data, do I have to take part, who to contact. Target reading age 12. Text: 'You are being invited to participate in a longitudinal observational cohort study investigating plasma biomarkers predictive of metabolic dysregulation. Participation entails venepuncture at baseline and at three subsequent timepoints, at which approximately 20 ml of blood will be obtained. Samples will be pseudonymised and may be shared with collaborating institutions for ancillary analyses. There are no anticipated risks beyond those associated with routine phlebotomy. Your participation will contribute to improved treatments. You may withdraw at any time without prejudice to your care.' Nothing in it about who to contact or how long samples are kept."
+    },
+    {
+      "skill": "br-holerite-decoder",
+      "input": "Explain my holerite. CLT, salário base 4,200.00, 220 hours. This month: horas extras 50% 12h 343.64; DSR sobre horas extras 68.73; adiantamento salarial -1,680.00; INSS -507.42; IRRF -188.30; vale-transporte 6% -252.00; plano de saúde -129.90; faltas 1 dia -140.00; líquido 1,714.75. Foot: base INSS 4,472.37, base FGTS 4,472.37, FGTS do mês 357.79, base IRRF 3,964.95. Last month líquido was 3,512 with no adiantamento line. I do not use public transport any more, I moved near the office in March."
+    },
+    {
+      "skill": "br-ferias-decimo-terceiro-check",
+      "input": "Check my férias. Admitted 10 March 2023. I am taking 20 days from 6 January and selling 10. Recibo: férias 20 dias 2,800.00; 1/3 constitucional 933.33; abono pecuniário 10 dias 1,400.00; 1/3 abono 466.67; média horas extras 0.00; INSS and IRRF lines; paid on 5 January. My base salary is 4,200. Over the last 12 months I did overtime most months, about 300 to 400 a month on my holerites. I was told about the dates on 20 December. I had 2 unjustified absences."
+    },
+    {
+      "skill": "br-mei-obrigacoes-organizer",
+      "input": "Organise my MEI. I opened it in April last year as a freelance photographer and also sell printed photos. Revenue: April 2,100; May 3,400; June 5,800 (a wedding); July 4,200; August 6,900; September 7,300; October 8,100; November 9,400; December 11,200. About a third is prints. I only issue nota fiscal when a company asks. I paid DAS April to September, missed October and November. No employee. I also work CLT part time at a studio."
+    },
+    {
+      "skill": "br-fgts-seguro-desemprego-prep",
+      "input": "I was dismissed sem justa causa on 14 October, aviso prévio indenizado. Admitted 3 February 2021, salary 3,800. I got the termo de rescisão and a paper with a 'chave'. In the FGTS app I see deposits missing for March to June this year. I received seguro-desemprego once before, in 2020. I am doing some freelance design while I look for work. I want to withdraw the FGTS and apply for the seguro."
+    },
+    {
+      "skill": "br-contrato-de-aluguel-check",
+      "input": "Check this lease before I sign. Flat in Belo Horizonte through an imobiliária, 30 months, rent 2,300, condomínio 480 and IPTU 95 a month paid by me. Clause 4: annual reajuste by IGP-M. Clause 7: garantia is caução of 3 months' rent AND they also ask for a fiador. Clause 11: leaving before 30 months means a multa of 3 months' rent. Clause 14: tenant returns the flat 'pintado com tinta nova'. The vistoria is scheduled for the day I get the keys. My company may transfer me to Recife next year."
+    },
+    {
+      "skill": "br-reclamacao-consumidor",
+      "input": "Complaint. I bought a refrigerator online from a large retailer on 2 September for 3,899.00, order 778214, delivered 9 September. It stopped cooling on 20 September. I called the SAC on 21 September (protocol 2025-88123), they sent a technician on 30 September who said a part was needed; no return since. I called again on 15 and 28 October (two more protocols). It is now 6 November, 47 days without a fridge. I want my money back. I have the nota fiscal and the technician's report."
+    },
+    {
+      "skill": "br-inss-requerimento-prep",
+      "input": "INSS prep. I am 58 and want to check my record before asking about retirement. Work history: bank clerk 1989 to 2001; self-employed 2002 to 2009, paid carnês irregularly; MEI 2010 to 2016; CLT at a school since 2017. My CNIS shows the bank only from 1991, nothing for 2002 to 2005, and the MEI years with some months missing. I have my old paper carteira de trabalho and a box of carnês. I also had 4 months on sick benefit in 2019."
+    },
+    {
+      "skill": "br-documentos-setup-checklist",
+      "input": "Checklist. I am Portuguese, moving to Florianópolis in March with a residence authorisation based on a job offer from a software company. My wife is Brazilian and has lived in Lisbon for 11 years; her CPF shows as 'suspenso' and she has not voted since she left. We have a 4 year old with both nationalities. I need a CPF, a bank account and the work record; she needs to regularise everything. We will rent a flat."
+    },
+    {
+      "skill": "br-juizado-especial-prep",
+      "input": "JEC prep. The retailer never refunded my refrigerator (3,899.00, bought 2 September, stopped working 20 September, three SAC protocols, a consumidor.gov.br complaint answered with 'we are analysing'). I bought a second-hand fridge for 900 in the meantime and lost about 400 of food. I want the refund, those costs, and something for the two months of hassle. I am in Curitiba. I have the nota fiscal, technician's report, protocols and photos."
+    },
+    {
+      "skill": "ca-tax-return-records-prep",
+      "input": "Get me ready to file. I live in Ontario. Employed full time, I have a T4. I drove for a delivery app on weekends from May, about 9,200 earned, no slip yet. I have a savings account and some shares that paid dividends. I contributed to an RRSP in February and to a TFSA. Receipts: daycare 7,800, physio not covered by insurance 640, donations 300. I moved from Winnipeg to Toronto in March for the job. My partner and I had a baby in September."
+    },
+    {
+      "skill": "ca-notice-of-assessment-decoder",
+      "input": "Explain this. Notice of reassessment dated 14 October for last tax year. I filed showing a refund of 1,120. The notice says balance owing 864. Explanation of changes: 'We adjusted your total income to include T4A income of 5,300 reported by a payer. We disallowed your claim for moving expenses of 3,900 because supporting documents were not received.' I did get a letter in July asking for receipts, I was away and missed it. The T4A is from a contract I did in January and forgot. I have the moving receipts."
+    },
+    {
+      "skill": "ca-tenancy-board-application-prep",
+      "input": "Tenancy dispute, I am the tenant, British Columbia, basement suite, month-to-month since 2022, rent 1,650. On 2 September my landlord gave me a typed letter (not a form) saying I must leave by 31 October because his daughter is moving in. On 20 September the suite was listed online for 2,300, I have a screenshot. Separately the bathroom fan has been broken since March and there is mould; I asked in writing four times. I want to stay, or at least get the repairs done and know my rights. I have paid rent on time."
+    },
+    {
+      "skill": "ca-ei-claim-prep",
+      "input": "EI prep. I was a warehouse lead in Calgary, laid off on 15 November, 'restructuring', letter in hand. Worked there since April last year. Before that 6 months at a call centre. They paid me 2 weeks in lieu of notice and 9 days of vacation pay. Record of employment not issued yet, HR says 'soon'. I have done two cash shifts helping a friend's moving company since. I have not applied because I was waiting for the ROE. Regular benefits."
+    },
+    {
+      "skill": "ca-termination-pay-review",
+      "input": "Termination review. I am 52, operations manager at a logistics firm in Mississauga, Ontario, started 4 March 2016, terminated without cause on 28 November. Salary 104,000, bonus averaged 11,000, benefits, RRSP match of 4 percent. Offer: 16 weeks' pay as salary continuance, benefits for 8 weeks, no bonus, conditional on signing a full release by 6 December. My contract clause says: 'The Company may terminate your employment without cause by providing the minimum notice required by the Employment Standards Act.' I was recruited from another firm."
+    },
+    {
+      "skill": "ca-registered-accounts-organiser",
+      "input": "Organise my accounts. RRSP at my bank, contributed 3,000 in February and 200 a month since April. A group RRSP at work, I put in 4 percent and they match 4 percent, salary 78,000. TFSA at an online broker: put in 6,000 in January, took out 4,000 in June for a car repair, put 4,000 back in September. I opened an FHSA in March with 2,000. My CRA account shows RRSP deduction limit 14,300 and TFSA room 9,500 as of 1 January. I want to buy a first home in about 3 years."
+    },
+    {
+      "skill": "ca-benefits-and-credits-checklist",
+      "input": "Checklist please. We live in Nova Scotia. Two adults, I work part time, my partner is on a disability pension after an accident last year. Two children, 3 and 9; the 9 year old has a diagnosis of autism. We rent. We moved here from Alberta in June. My partner has not filed a tax return for last year. We get the child benefit but nothing else that I know of. We have never heard back about anything to do with disability credits."
+    },
+    {
+      "skill": "ca-access-to-information-request",
+      "input": "Access request. I applied for permanent residence in 2023 and it has been 'in process' with no update for 14 months. I want the officer's notes on my immigration file to see what is holding it up. I have my application number and client identifier. Separately I want the complaint file a telecom company holds about me, including call recordings from two calls in August. I am in Manitoba. I want electronic copies."
+    },
+    {
+      "skill": "ca-money-dispute-demand-notice",
+      "input": "Demand letter. I hired a roofing company (incorporated, name on the quote) in Halifax to replace shingles on my garage for 6,200 including tax. Paid 3,100 deposit by e-transfer on 6 June. They stripped half the roof on 20 June, tarped it, and have not returned. Texts promise 'next week' five times, last on 2 August. Water got in on 9 August and damaged stored tools; I have photos and a 480 receipt for replacements. Another roofer finished the job for 4,900 on 30 August. I want my money back or the difference."
+    },
+    {
+      "skill": "gp-specialist-referral-letter",
+      "input": "Write the referral. 58 year old man, bus driver. Three weeks of central chest tightness walking uphill to the depot, settles in 5 minutes with rest, twice this week on the flat. No pain at rest. Ex-smoker, stopped 2019. Dad had a heart attack at 61. On amlodipine 5 mg for blood pressure, no allergies. BP today 148/92, pulse 76 regular, chest clear. ECG done here today, I read it as normal. Bloods from 2 December: cholesterol 6.4, HbA1c 41. I started aspirin and a GTN spray today and told him not to drive the bus until seen. He is worried about his licence. I want the rapid access chest pain clinic."
+    },
+    {
+      "skill": "patient-results-letter",
+      "input": "Results letter please. 44 year old woman, tired for months, was worried about her thyroid because her mum has it. Bloods 3 December: TSH 2.1 normal, full blood count shows Hb 104 with low MCV, ferritin 6, B12 and folate normal, coeliac screen negative, kidney and liver normal. My interpretation: iron deficiency anaemia, thyroid fine. Plan: start ferrous fumarate once daily, repeat bloods in 8 weeks, and I want her to book a routine appointment to talk about her periods, which she told me are heavy. Contact sooner if breathless, chest pain or black stools."
+    },
+    {
+      "skill": "fit-for-work-statement",
+      "input": "Help me word the fit note comment. Patient is a warehouse picker, 36, six weeks after a lower back strain. Much better, walking fine, still gets pain lifting from the floor and after standing more than about two hours. Job is 8 hour shifts, lots of lifting up to 20 kg and standing. I think she may be fit for work with adjustments for the next four weeks, then I will review. She is happy for me to say back problem but nothing else. She wants to go back, employer has offered light duties but not said what."
+    },
+    {
+      "skill": "outpatient-clinic-letter",
+      "input": "Clinic letter from my notes. Rheumatology follow-up 8 December. Mrs A, 63, seropositive rheumatoid arthritis since 2021. On methotrexate 15 mg weekly and folic acid. Hands worse last 3 months, morning stiffness 2 hours, 6 swollen joints today, CRP 28 last week. Bloods otherwise fine. Discussed options, agreed increase methotrexate to 20 mg weekly, I have given 4 weeks supply. Need GP to continue prescribing under the shared care agreement and do monitoring bloods at 2 weeks then monthly for 3 months. Steroid injection given today left knee. X-rays hands and feet requested. See again 3 months, nurse helpline if flare. She mentioned low mood, I suggested she talk to GP."
+    },
+    {
+      "skill": "clinical-complaint-response",
+      "input": "Draft our reply. Complaint from Mr D's daughter received 1 December: (1) her father phoned three times in a week about a swollen leg and was only offered a phone call each time, (2) nobody examined him, (3) he was then admitted with a clot and she says it was missed, (4) the receptionist was rude. Record: 10 Nov phone call with Dr K, calf ache 2 days after a long drive, advised rest and call back if swelling, no breathlessness recorded. 12 Nov phone call with nurse, leg more swollen, booked face to face 14 Nov. 13 Nov admitted via emergency department, DVT confirmed. Dr K's account: no swelling was reported on 10 Nov. We have since changed triage so unilateral leg swelling gets a same-day face to face. We have no recording of the reception call."
+    },
+    {
+      "skill": "significant-event-analysis",
+      "input": "SEA write-up please. An urgent blood result (potassium 6.4) came back at 6.40 pm on a Friday for a patient on ramipril and spironolactone. It went to the inbox of the requesting GP who had left at 5. The duty doctor was not alerted because the lab phoned the main line which had switched to the out of hours message at 6.30. Result was seen Monday 8.15 am. Patient was called in, repeat potassium 6.1, sent to same day emergency care, medicines adjusted, no harm. Friday afternoon had two GPs off sick. We have now given the lab the duty mobile number and added a buddy rule for inboxes. Discussing at practice meeting on 17 December."
+    },
+    {
+      "skill": "doctor-appraisal-reflection",
+      "input": "Reflection for my appraisal please. I did a 3 hour online update on prescribing in kidney disease in October. Main thing I took: I was not routinely checking kidney function before starting or increasing metformin and some anticoagulants in older patients, I relied on the pharmacist to flag it. Afterwards I searched my own patients over 75 on a DOAC: 41 patients, 6 had no creatinine in the last 12 months, 2 were on a dose that needed review once bloods were done. I have changed both. I now check before issuing and have asked for a recall to be added to the practice system. I report against the four domains our appraisal toolkit uses."
+    },
+    {
+      "skill": "safety-netting-advice",
+      "input": "Safety-netting wording please, to text to mum. Child aged 3, fever 2 days, runny nose, drinking ok, alert and playing when temperature is down, chest clear, ears a bit red, no rash, I think viral. I expect fever to settle within about 3 more days. I want her to call 999 if he is struggling to breathe, goes blue or floppy, or has a rash that does not fade under a glass. Same day call to us or out of hours if he is not drinking and has had no wet nappy for 12 hours, or is breathing fast, or fever goes beyond 5 days in total, or she is just worried. Mum's first language is Polish, reads English fine."
+    },
+    {
+      "skill": "doctor-on-call-handover",
+      "input": "Handover for the night SHO from my notes, medical ward. Bed 4 man 78 pneumonia day 2, sats dropped to 90 on 2 litres at 7 pm, now 94 on 4 litres, repeat gas due 9.30 pm, if needing more oxygen call reg, for full escalation. Bed 11 woman 54 upper GI bleed, scoped today, Hb 82 at 4 pm, repeat Hb due 10 pm, transfuse if under 70 per day team. Bed 7 man 91 frailty, delirium, family meeting tomorrow, not sure if DNACPR done. Bed 2 potassium 5.9 at 6 pm, treated, recheck at 10 pm. Bed 15 awaiting CT head report after fall, on apixaban. Beds 1, 3, 8 stable awaiting social care."
+    },
+    {
+      "skill": "planned-works-notification",
+      "input": "Notice for 84 homes on Larch Road and Larch Close. We are replacing 310 metres of old cast-iron water main. Water off Tuesday 20 January 9 am to 4 pm. If it overruns or weather stops us, fallback Thursday 22 January same times. Road closed to through traffic 19 to 30 January, access for residents kept, no parking on the even side. Advice: fill kettle and some pans, do not use washing machine or dishwasher, water may be cloudy afterwards, run the cold kitchen tap until clear. We deliver bottled water to priority services customers the day before and have a list of 6 on these streets. Contact 24 hour line, reference PW-20417."
+    },
+    {
+      "skill": "asset-condition-summary",
+      "input": "Condition summary for transformer T2 at Mill Lane primary substation, 33/11 kV, 15 MVA, installed 1978, runs at about 70 percent of rating at winter peak. Inspection 2 Dec: oil leak at the tap changer gasket, slow, staining on plinth; paint breakdown and surface rust on radiators; silica gel breather saturated; bund intact. Oil sample November: moisture 28 ppm (was 19 in 2024), acidity up, dissolved gas shows rising hydrogen and some acetylene, lab comment says possible arcing in tap changer, recommend resample in 3 months. Tap changer last overhauled 2015, operations count unknown. Two tap changer alarms this year. Our scheme scores 1 to 5 on external, oil, tap changer and bushings. Bushings not tested. Supplies about 9,000 customers with T1."
+    },
+    {
+      "skill": "switching-programme-review",
+      "input": "Check this draft. Work: replace 11 kV circuit breaker CB14 at Mill Lane. Programme: 1 confirm load transferred to feeder 7 via normally open point at Bridge St. 2 open CB14. 3 open and lock busbar isolator 14A. 4 open and lock feeder isolator 14B. 5 prove dead at CB14 cable side. 6 apply circuit main earth at 14B. 7 issue permit to working party. 8 work. 9 cancel permit. 10 remove earth at CB-14B. 11 close 14A. 12 close CB14. 13 restore normal open point at Bridge Street. Notes: there is a 250 kW solar site connected on this feeder beyond Bridge St. Our rules need caution notices posted and a step to check the working party is clear."
+    },
+    {
+      "skill": "regulatory-submission-narrative",
+      "input": "Structure our leakage section. Water company annual performance report. Commitment: reduce leakage to 92 megalitres a day (three-year average). Reported 96.4. Last year 97.1. Our explanation: the January freeze-thaw caused 412 extra bursts over 3 weeks (normal for the period about 150), we estimate that added 1.8 megalitres a day to the annual average; plus 40 percent of planned pressure management schemes slipped to next year because of a contractor insolvency. Actions: 3 new district meter areas with smart loggers by June, 14 pressure schemes re-let for delivery by September, 12 more leakage technicians recruited (8 in post). The regulator's template headings: performance, drivers of variance, actions, forecast."
+    },
+    {
+      "skill": "vulnerable-customer-contact-plan",
+      "input": "Power cut, storm damage, 1,900 customers off in three villages since 2 am, estimate is restoration by 10 pm tonight but could go into tomorrow. Priority register in the area: 14 medical equipment dependent (oxygen, dialysis at home, stairlift), 61 aged over 75, 22 with young babies, 9 with communication needs (5 deaf, 4 no English). We can offer: hot meal vouchers, a place at the village hall warm hub (open from noon), a generator for the medical equipment group only (we have 10), hotel in exceptional cases with duty manager sign-off. 6 call agents and 2 welfare vans. Procedure says no contact after 3 attempts on medical group means a van visit."
+    },
+    {
+      "skill": "billing-dispute-response",
+      "input": "Complaint: I have paid 85 a month by direct debit for two years and now you say I owe 640, this is outrageous, I think the meter is faulty. Electricity account. Readings: 4 Jan 2025 actual 41,200; then estimates quarterly 42,050, 42,800, 43,500, 44,300 (Jan 2026), 45,000, 45,700; 12 Nov 2026 actual (meter reader) 48,150. Unit rate on account 27p to March 2026 then 25p. Standing charge 55p a day throughout. Payments 85 a month, 23 payments. No meter test done. Meter is 14 years old. Customer got an electric car in February 2026, mentioned in a call note. Our process: 8 weeks then the ombudsman."
+    },
+    {
+      "skill": "grid-connection-application-summary",
+      "input": "Summarise for our board. 12 MW solar plus 6 MW battery near a market town. Offer from the distribution network operator dated 1 December: export 12 MW, import 6 MW, connect at 33 kV at the existing primary, 2.1 km of new underground cable, a new circuit breaker bay. Non-contestable works 1.34 million, contestable estimated 0.92 million which we can give to an independent connection provider. Payment 10 percent on acceptance, staged thereafter. Offer valid 90 days. Programme 30 months from acceptance subject to transmission reinforcement at the grid supply point which the offer says is outside our control and currently scheduled 2029. Export may be curtailed under an active network management scheme until then, no estimate of curtailment given. Our target energisation was mid 2028."
+    },
+    {
+      "skill": "power-purchase-agreement-decoder",
+      "input": "Decode for our finance director, we are the offtaker, a food manufacturer using about 40 GWh a year. Heads of terms from a wind developer: 10 year virtual PPA starting on commercial operation, expected Q3 2028, longstop 12 months later. We take 60 percent of output of a 30 MW wind farm, pay as produced. Strike price 58 per MWh indexed annually at 2 percent. Settlement monthly against the day-ahead hourly price. Guarantees of origin transferred to us. No settlement in hours when the day-ahead price is negative. Buyer to provide a parent company guarantee or a letter of credit of 4 million. Change in law: parties to negotiate in good faith. Termination payment by mark to market. Nothing on balancing costs."
+    },
+    {
+      "skill": "storm-readiness-briefing",
+      "input": "Briefing for 4 pm Friday. Met service amber wind warning issued 10 am: gusts 70 to 80 mph on coasts and hills, 60 inland, Saturday 3 am to 3 pm, north and west of our region, next update 6 pm today. Weak points: overhead 11 kV in the western valleys with known tree clearance backlog, and the coastal 33 kV line that faulted twice last winter. Stood up: 38 field teams (normal Saturday 12), 4 tree-cutting crews (contractor, 2 more requested not confirmed), control room doubled from midnight, contact centre 45 agents from 5 am (normal 15). 22 mobile generators, 6 already allocated to medical-dependent customers. Helicopter not available until Sunday. We are at level 2 of 4. Duty director is Farah. Two welfare hubs can open with 4 hours notice."
+    },
+    {
+      "skill": "weekly-notice-sheet",
+      "input": "Notices for this weekend, one side of A5 both sides max. We are a community church, we say Sunday gathering and small groups. Submitted: toddler group Tuesday 9.30 hall, needs someone to do teas. Carols on the green Saturday 20th 4pm, bring a torch, contact Bev. Foodbank short of tinned fish and long-life milk, box in foyer. Men's breakfast was last Saturday thanks to all who came (from Ian). Christmas Day gathering 10 am, short, all ages. Hall floor being resealed Monday to Wednesday so NO hall bookings, sorry. Mary is home from hospital and says thank you for cards. Small groups stop after this week until 12 January. Someone left a blue scarf. Treasurer reminder gift aid forms. Youth trip in February, details to follow, from Sam, no date given."
+    },
+    {
+      "skill": "volunteer-rota-and-role",
+      "input": "Rota for January to March, 13 Sundays. Roles each week: welcome (2 people), teas (2), children's group leader (1, must have our safeguarding training), sound desk (1). People: Bev welcome or teas, max twice a month, away 18 Jan. Ian sound only, every week if needed but would love a break. Priya children's leader, trained, max 2 a month. Tom children's leader, trained, away all February. Asha welcome, any, new. Joan teas, every other week. Dev sound, learning, can shadow Ian. Mary welcome or teas, not January. Sam teas or welcome, once a month. Nobody else trained for children's group."
+    },
+    {
+      "skill": "annual-meeting-pack",
+      "input": "AGM papers. Riverside Community Association, annual meeting Thursday 22 January 7.30 pm in the hall. Chair's notes: hall roof repaired in May after a big fundraising push, toddler group doubled, lost our caretaker Reg who retired after 19 years, lunch club restarted in September with 30 regulars, hire income down because of the roof closure, new website by a volunteer called Lena. Money: in 41,200 (hire 18,400, grants 12,000, fundraising 9,300, other 1,500); out 44,900 (roof 21,000, utilities 8,200, insurance 3,100, cleaning 5,600, other 7,000); bank at year end 12,350 of which 5,000 is the kitchen fund. Last year in 36,000 out 33,500. Chair standing again, treasurer stepping down, secretary standing again, 2 committee places open. Constitution says 21 days notice I think."
+    },
+    {
+      "skill": "hall-hire-booking-reply",
+      "input": "Enquiry: Hi, is the hall free Saturday 14 March for my daughter's 18th, about 80 people, 7 till midnight, we would have a DJ and bring our own drinks. Thanks, Carla. Our info: main hall 22 pounds an hour, kitchen 10 pounds flat, Saturday evenings minimum 4 hours, refundable deposit 100 pounds for parties. Capacity 100 standing. Music off by 11 pm, out by 11.30 pm, neighbours close. No hirer may sell alcohol; bringing your own is allowed for private parties. 18th and 21st birthday parties need two named adults over 25 present, committee rule. Diary: free from 5 pm that day, yoga until 4.30. Keys from caretaker Lena. Cancellation under 14 days loses the hire fee."
+    },
+    {
+      "skill": "community-appeal-and-thanks",
+      "input": "Appeal letter from the chair, warm and plain, we are a community association not a church. The kitchen in our hall failed its last inspection advice visit: the cooker is 30 years old and the surfaces cannot be cleaned properly. Lunch club (30 older people weekly) and toddler group both depend on it. Quote for a new kitchen 14,800. We hold 5,000 in the kitchen fund and a local trust has promised 4,000 if we raise the rest by 30 April. Ways to give: bank transfer with reference KITCHEN, cheques to the association, cash in an envelope to the treasurer, online giving page. We are a registered charity and have gift aid forms. Costs we know: cooker 2,100, each metre of worktop about 180."
+    },
+    {
+      "skill": "safeguarding-role-and-record",
+      "input": "We run a youth club Friday nights, ages 11 to 16, in the community hall, about 25 young people, 5 volunteers. I am the safeguarding lead, no written role. We follow the county youth association's policy and report to their safeguarding adviser. I need the role written, a form, and help recording this: last Friday about 8.15 pm a volunteer, Dev, told me that a 13 year old, initials J, said while playing pool that he does not want to go home at weekends because his mum's boyfriend gets angry when he drinks, and then said forget it. Dev did not ask more. J seemed normal the rest of the evening. I rang the adviser Saturday 10 am and left a message, she rang back Monday."
+    },
+    {
+      "skill": "newcomer-welcome-pack",
+      "input": "Welcome pack for our gurdwara's new community outreach, aimed at neighbours and anyone curious, not only Sikhs. Open daily, main gathering Sunday 10 am to 1 pm, people come and go. Langar (free vegetarian meal) served to everyone 12 to 2 pm Sundays, sitting on the floor or at tables by the wall. Visitors: cover your head (scarves at the door), shoes off (racks in the foyer), wash hands. No tobacco or alcohol on site. Step-free entrance at the side, lift to the main hall. Car park fills by 10.30. Children welcome everywhere. Contacts: Harpreet (visitors), Jas (volunteering in the kitchen). Ways in: come for langar; join the Tuesday English conversation group; help in the kitchen Saturdays."
+    },
+    {
+      "skill": "community-event-risk-checklist",
+      "input": "Risk checklist for our Diwali celebration, Saturday 7 November, 4 pm to 8 pm, temple car park and hall, expecting 400 over the evening. Food stalls run by 6 families (samosas, sweets, chai), a small stage with a PA, diya lamps (tea lights) along the path, children's craft table in the hall, and a 10 minute professional firework display at 7.30 on the field behind, run by a hired company. Car park will be closed to cars so people park on the street. 20 volunteers in hi-vis. One volunteer is a nurse. It gets dark at 4.30. Insurer has asked for a written risk assessment. Chair is in charge on the day. Last year a child was lost for 15 minutes."
+    },
+    {
+      "skill": "pastoral-visit-notes",
+      "input": "My visits this week, I coordinate with Jean who runs the befriending team. Mon: Mrs Patel, 88, at home, 40 min. Says she is fed up not lonely. Knee bad. Wants a lift to the lunch club Thursday, I said I would ask Tom. Happy for Jean to know. Tue: Arthur, in the care home, 20 min, sleepy, did not know me at first, daughter there, she asked if someone could visit while she is away 20 to 27 Dec. Wed: Dot, home from hospital Saturday, fall. Carers twice a day. She said do not tell everyone I fell. Fridge nearly empty, I got milk and bread. Said she has not had her tablets sorted since coming home, pharmacy has not delivered. Thu: phoned Ron, fine, wants the Christmas service times."
+    },
+    {
+      "skill": "pt-client-intake-summary",
+      "input": "Intake summary. New client, D, 47, office manager, sits most of the day. Wants to 'not feel wrecked after the stairs and get back to hill walking with my daughter in August'. Did gym classes 10 years ago, hated the mirror wall, liked swimming. Questionnaire: takes medication for blood pressure, 'a bad knee since football', says the left knee sometimes gives way going downstairs; had a dizzy spell last month, did not see anyone. Can do Tuesday and Friday 7 am, 45 minutes, has a pair of dumbbells at home. Does not want to be weighed. Budget for 8 sessions then review."
+    },
+    {
+      "skill": "training-block-plan",
+      "input": "Six-week block for D, now cleared by her GP to exercise, GP says blood pressure is controlled and the dizzy spell was checked; physio has seen the knee and advised: avoid deep knee flexion under load for now, strengthen quads and hips, step-downs are fine if pain-free. Goal: hill walking in August, stairs without being wrecked. Two sessions a week, 45 minutes, studio with dumbbells, kettlebells, a step, bands, a sled. Baseline: sit-to-stand 11 in 30 seconds, 6 minute walk 480 m, single leg balance 12 seconds left, 25 right. I use repetitions in reserve to gauge effort."
+    },
+    {
+      "skill": "pt-session-plan",
+      "input": "Session plan for D, week 2 session 1, 45 minutes, aim: lower body strength and stair confidence. Last session: box squat to a high box 3 x 8 with 8 kg goblet, 3 reps in reserve, step-downs from 10 cm step fine on the right, wobbly on the left; kettlebell deadlift 16 kg 3 x 8 easy; sled push she loved. She said her knee was 'a bit achy the next day but fine'. Avoid deep knee flexion under load. Equipment as before. She asked for 'something for my arms'."
+    },
+    {
+      "skill": "exercise-swap-guide",
+      "input": "Swaps for a step-down from a 20 cm step, in D's programme for knee control going downstairs. Problem: on the left leg her knee drifts inward and she grabs the rail; right is fine. Physio advice: avoid deep knee flexion under load, step-downs fine if pain-free. She says it is 'not pain, just does not feel safe'. Equipment: steps at 10, 20, 30 cm, bands, a rail, dumbbells. She is a beginner. I want easier and harder versions and something for home with no step."
+    },
+    {
+      "skill": "client-progress-review",
+      "input": "Progress review for D after 6 weeks. Attended 11 of 12 sessions (missed one for a work trip). Retest, same methods: sit-to-stand 11 to 16 in 30 seconds; 6 minute walk 480 to 540 m; single leg balance left 12 to 21 seconds, right 25 to 27. Log: goblet box squat 8 kg to 14 kg for 3 x 8; kettlebell deadlift 16 to 28 kg; step-down left from 10 cm with rail to 20 cm no rail. She says stairs at work are 'fine now' and she walked 9 km on a flat route with her daughter; knee ached the day after. Has not done the home balance practice much. Goal: hill walking in August, 14 weeks away. She is deciding whether to buy another 8 sessions."
+    },
+    {
+      "skill": "studio-class-timetable",
+      "input": "Timetable review for my small studio, one room, capacity 14. Last 8 weeks average attendance: Monday 6.30 am strength 13 (waiting list most weeks), Monday 6 pm yoga 9, Tuesday 9.30 am mobility 4, Tuesday 6 pm circuits 14 (waiting list), Wednesday 12.15 lunchtime express 6, Wednesday 7 pm yoga 5, Thursday 6.30 am strength 12, Thursday 6 pm circuits 11, Friday 9.30 am mobility 5, Saturday 9 am strength 14, Saturday 10.15 beginners 7. Instructors are paid 30 a class; drop-in price 9; most members are on a monthly pass. Members have asked for a second Tuesday evening class and a Sunday session. The Tuesday mobility regulars are mostly over 65."
+    },
+    {
+      "skill": "pt-pricing-and-packages",
+      "input": "Pricing. I am a self-employed trainer. Monthly costs: studio rent 620, insurance 18, software 25, equipment and repairs about 60, travel 40. I want to take home 2,400 a month and I put aside roughly a quarter of profit for tax. I can deliver 24 sessions a week, 46 weeks a year; about 1 in 10 sessions is cancelled late and I currently do not charge for those. Planning and admin about 6 hours a week unpaid. I charge 38 a session, block of 10 for 340. 19 regular clients. I also want to offer a small group of 4. Planning to raise prices from 1 March."
+    },
+    {
+      "skill": "member-retention-plan",
+      "input": "Retention plan for my studio. 132 members on monthly passes. Last 6 months: 61 joined, 48 cancelled. Of the 48, 22 had been members under 3 months, 14 between 3 and 12 months, 12 over a year. Reasons given: 'not using it' 21, moved 6, cost 9, injury 5, no reason 7. From the booking system: 31 current members have not booked in the last 14 days. New joiners get an automated welcome email and nothing else. It is me and one part-time front desk person, maybe 3 hours a week for this. Members agreed to email and text."
+    },
+    {
+      "skill": "gym-incident-report",
+      "input": "Incident report. Today 6.40 pm in the Tuesday circuits class, 13 people, me instructing. A member, R, was doing box step-ups on a 40 cm plyo box at station 4. I was at station 1. I heard a bang and turned: he was on the floor beside the box holding his right shin. He said 'my foot slipped off the edge'. Shin had a graze and was swelling. I stopped the class, got the first aid kit, cleaned and covered it, ice pack for 10 minutes. He said he felt fine, no dizziness, declined an ambulance, walked without a limp, his partner collected him at 7.05. Another member, J, saw it and said the box moved. The box was on the rubber floor but there was a towel half under one corner. I took the box out of use. Studio is rented from a community centre."
+    },
+    {
+      "skill": "fr-declaration-revenus-prep",
+      "input": "Prepare my déclaration de revenus. We are a couple, PACS signed in June last year, one child born in October. I am a salaried employee (pre-filled shows 38,400 net imposable, my December payslip cumulative shows 38,950). My partner is a micro-entrepreneur (graphic design), turnover 27,000. We rent out a studio in Lyon unfurnished for 620 a month. We pay a crèche 310 a month and gave 200 to an association. I still have a savings account in Ireland from before I moved here in 2022. This is our first joint declaration."
+    },
+    {
+      "skill": "fr-bulletin-de-paie-decoder",
+      "input": "Explain my bulletin de paie. Non-cadre, 35 hours, convention Syntec, contract says 2,700 brut. This month: salaire de base 2,700.00; heures supplémentaires 25% 112.50; absence maladie -249.23; IJSS line blank; santé complémentaire 28.40 salarié; a block of retraite lines; CSG déductible, CSG/CRDS non déductible; titres-restaurant -76.00; remboursement transport +43.20; net à payer avant impôt 1,998.74; taux PAS 4,8 %; impôt 96.10; net payé 1,902.64. Last month net payé was 2,054. I was sick 2 days."
+    },
+    {
+      "skill": "fr-lettre-de-resiliation",
+      "input": "Lettre de résiliation for my gym. Contract with a fitness chain in Nantes, member number 884120, signed 3 February with a 12 month engagement, 39 a month by direct debit. I am moving to Lille on 1 November for work; the nearest club of this chain there is 40 km from my new address. The contract says résiliation by lettre recommandée with one month's préavis and mentions 'motif légitime' with proof. I have my new employment contract and lease."
+    },
+    {
+      "skill": "fr-depot-de-garantie-litige",
+      "input": "Dépôt de garantie dispute. Unfurnished flat in Toulouse, lease from 1 September 2021 to 31 August this year, deposit 780. Keys returned 31 August, I gave my new address on the exit inventory. Landlord's agency emailed that they keep 540: repainting the living room 380, replacing a kitchen worktop section 160. Entry inventory: living room walls 'état d'usage, traces', worktop 'bon état'. Exit: walls 'traces, trous de chevilles rebouchés', worktop 'brûlure 5 cm'. No quotes or invoices sent. It is now 20 October and I have received 240."
+    },
+    {
+      "skill": "fr-dossier-caf-prep",
+      "input": "CAF file. I moved to Rennes on 1 October into a rented flat, 640 a month, private landlord, lease in my name only. I am 27, Spanish, arrived in France in September, started a CDI on 15 September at 1,900 brut. My partner will join me in January. I have never had a CAF account. The landlord has not filled in any form. I want to apply for housing aid."
+    },
+    {
+      "skill": "fr-rupture-conventionnelle-prep",
+      "input": "Rupture conventionnelle prep. I am a CDI marketing manager, cadre, convention Syntec, started 6 January 2020, in Paris. Gross salary 4,300 a month plus a bonus of 5,000 paid in March. I want to leave to start a business and would like an end date around 31 March and to negotiate above the minimum. My contract has a 12 month clause de non-concurrence with compensation. I have 14 days of paid leave. My manager seems open. No dispute."
+    },
+    {
+      "skill": "fr-dossier-de-location",
+      "input": "Dossier de location. I am 29, just started a CDI in Lyon on 2 September with a 4 month trial period, 2,650 net a month. Flat I want: T2 at 820 plus 60 charges. I arrived from Belgium in August, no French tax notice, I have my Belgian one. Currently staying with a friend. My mother in Brussels could be guarantor, she is retired. I have my passport, contract, one payslip so far."
+    },
+    {
+      "skill": "fr-lettre-de-motivation",
+      "input": "Lettre de motivation. Advert: chef de projet digital at a mid-sized mutual insurance company in Nantes, CDI, 'refonte de l'espace adhérent', team of 6, asks for 5 years' experience and 'anglais professionnel'. Me: 7 years as a digital project manager in Dublin for a bank; led the redesign of the customer app (login failures down from 9 to 3 percent, I have the numbers); ran a team of 5; French B2, I studied a year in Bordeaux. Moving to Nantes in January because my partner is from there. Reference NAN-2231."
+    },
+    {
+      "skill": "fr-mise-en-demeure",
+      "input": "Mise en demeure. I ordered a sofa from an online furniture shop (a French SAS, name and address on the invoice) on 3 May, paid 1,290 by card, delivery promised 'within 6 weeks'. Nothing delivered. I emailed on 20 June, 8 July and 2 August; replies each time said 'delayed at the supplier'. On 10 September I wrote that I was cancelling the order and wanted a refund; no reply. I have the order confirmation, invoice and all emails. I live in Bordeaux."
+    },
+    {
+      "skill": "game-design-one-pager",
+      "input": "One-pager please. Idea: a cosy management game where you run a night ferry on a river between small towns. You pick up passengers and cargo, each passenger has a short story that plays out over the crossing, you upgrade the boat, and the river changes with seasons and weather. I want it calm, no fail state, 20 minute sessions. PC first then handheld. Two of us, one programmer one artist, 14 months, about 60,000 in savings. I think the new thing is that passengers remember you and the towns change based on what you carry. Least sure whether ferrying back and forth stays interesting after 3 hours."
+    },
+    {
+      "skill": "core-loop-and-progression-spec",
+      "input": "Spec the loops for the night ferry game. Moment: steer the ferry, dock, load passengers and cargo by dragging onto deck slots, chat with a passenger during the crossing. Rewards: fares (coins) and 'regard' with each town. Unlocks I have in mind: bigger deck, a tea stall on board, a lantern upgrade for fog, a second route up a tributary, seasonal events, passenger story chains. Intended length about 12 hours, sessions 20 minutes. I suspect hours 3 to 5 are thin: by then you have seen the 4 towns and bought the deck upgrade, and the tributary does not open until about hour 6."
+    },
+    {
+      "skill": "level-design-brief",
+      "input": "Level brief for the first fog crossing in the ferry game. Comes at about hour 2. Player has: steering, docking, loading. New here: fog reduces visibility to a small circle, and the lantern (given at the start of this crossing) reveals marker buoys. I want it to teach reading buoys and feel slightly tense but safe, there is no fail state, worst case you bump a sandbank and lose a minute. A passenger on board, an old pilot, comments on the buoys. River section is wide then narrows at a bend with two sandbanks, then the town's lights appear. About 6 minutes. Art constraint: fog must run on handheld hardware."
+    },
+    {
+      "skill": "playtest-plan",
+      "input": "Playtest plan. Build 0.3 of the ferry game: first 90 minutes playable, towns 1 to 3, fog crossing in, tea stall unlock in, no audio yet, save sometimes fails. Decisions pending: is the fog crossing understandable without a tutorial pop-up; do players talk to passengers or ignore them; is hour 1 too slow. Can recruit 8 people through a local games meetup and 4 friends. 60 minute sessions in a quiet room, screen and voice recording, no telemetry yet. I suspect people skip the dialogue."
+    },
+    {
+      "skill": "playtest-findings-synthesis",
+      "input": "Synthesise. 10 testers (7 meetup, 3 friends), build 0.3. Notes: Fog crossing: 6 of 10 ran aground at least once, 4 did not notice the lantern in the inventory, 2 said 'oh the buoys light up' after the old pilot's line, 3 skipped his line. Dialogue: 7 clicked through passenger dialogue fast in the first 20 minutes; 5 of those slowed down and read after the widow's story at about minute 35; one friend read everything. Hour 1: 4 testers said it was slow before the second town, average time to second town 17 minutes. Tea stall: 9 of 10 smiled or commented, 3 tried to give tea to every passenger. Two saves failed. One tester asked for a minimap, two asked for a fast-forward button."
+    },
+    {
+      "skill": "balance-change-note",
+      "input": "Balance note. In the ferry game the tea stall is too good: selling tea earns 3 coins per passenger and a crossing carries up to 8, so 24 coins on top of about 30 in fares. In the playtest 9 of 10 players bought it first and several had the big deck by minute 50 when I intended about minute 80. Intent: the stall should be a cosy flavour system that slightly raises regard, not the main income. Proposed: tea earns 1 coin, and gives plus 1 regard with that passenger's town, stall cost stays 60. Connected: deck upgrade costs 200, lantern 120, regard gates the tributary at 40. No telemetry, only playtests."
+    },
+    {
+      "skill": "game-economy-table",
+      "input": "Economy table for the ferry game. Coins: fares about 30 per crossing, about 5 crossings an hour for a casual player and 7 for an efficient one (my guess); tea 1 coin per passenger after the rebalance, up to 8 per crossing; cargo jobs 15 to 40 coins, maybe 2 an hour. Regard per town: plus 1 per tea, plus 2 per completed passenger story, plus 3 per cargo delivered. Sinks: tea stall 60, lantern 120, big deck 200, second boat paint jobs 30 each (cosmetic, 6 of them), tributary route needs 40 regard in two towns, seasonal decorations 50 each (4). 12 hour game. No real money."
+    },
+    {
+      "skill": "vertical-slice-definition",
+      "input": "Vertical slice definition for a publisher meeting on 20 March. Ferry game. I want to show: towns 1 and 2 at final art, the crossing between them with day, dusk and fog, 6 passengers with complete stories, the tea stall, one cargo job, the regard system visible, music for one town. Two of us. Handheld performance not yet tested. Save system is flaky. Audio is contracted to a freelancer who starts in February. Publisher said they want to 'feel the tone' and see 20 minutes that represent the final game."
+    },
+    {
+      "skill": "player-patch-notes",
+      "input": "Patch notes for 0.4 of the ferry game demo, community is small and friendly on a chat server. Internal list: fix save serialisation race; tea income 3 to 1, adds regard; lantern now auto-equips in fog; added pop-up hint for buoys after first grounding; second town reachable 5 minutes sooner (moved quest trigger); fix null ref in dock handler at north dock; added fast-forward during open water (hold key); refactor dialogue loader; known: audio crackle on some handhelds, widow story can repeat. Winter event: 15 Dec to 5 Jan, lanterns festival in town 2, carry 10 lantern crates to unlock a boat decoration you keep."
+    },
+    {
+      "skill": "interior-design-brief",
+      "input": "Brief from my notes. Clients: Maya and Tom, two children 4 and 7, a dog. Victorian terrace, ground floor only: front sitting room, middle room currently a dumping ground, kitchen-diner at the back. They want the middle room to become a homework and music room (upright piano stays). Sitting room: 'calm, grown-up, not grey', Maya hates 'show-home'. Tom wants a big sofa and somewhere for records. Likes: dark green, old wood, 'that hotel in Lisbon'. Keep: fireplace, a dresser from her gran. Budget '40-ish' they said, not clear if that includes my fee or the kitchen worktops they also mentioned. Want it done before her parents visit at Easter. Tom travels a lot; Maya decides day to day but Tom wants to sign off the sofa."
+    },
+    {
+      "skill": "interior-concept-statement",
+      "input": "Concept statement for Maya and Tom's ground floor. My scheme: sitting room walls in a deep bottle green up to the picture rail, off-white above; existing pine floor sanded and oiled darker; a large loose-covered sofa in undyed linen; her gran's oak dresser moved in as the record cabinet; brass picture lights; wool rug in rust. Middle room: lighter, warm white walls, a long oak desk along the window wall for both children, piano on the party wall, cork pinboard wall, a daybed. House is north-facing at the front, south at the back, good cornices. They said calm, grown-up, not grey, not show-home, 'that hotel in Lisbon'. My rough idea: a house that looks like it has been collected, not bought."
+    },
+    {
+      "skill": "ffe-schedule-builder",
+      "input": "FF&E schedule, sitting room and middle room, furniture budget 18,000 including tax, install week of 23 March. Sitting room: sofa, 3 seater loose cover linen, maker quotes 2,950 plus tax, 10 to 12 weeks; armchair, vintage, found, 480 no tax; wool rug 2.4 by 3 m, 1,150 inc tax, in stock; 2 brass picture lights 185 each plus tax, 3 weeks; side tables x2, 220 each inc, 4 weeks; curtains made to measure, fabric 38 a metre plus tax need about 22 m, making quote awaited; gran's dresser (reuse). Middle room: oak desk made by joiner, 3.2 m, quote 1,900 plus tax, 6 weeks; 2 desk chairs 145 each inc; daybed 890 inc, 8 weeks, no mattress priced; cork wall, materials 310 plus fitting; pendant light, not chosen; piano (stays)."
+    },
+    {
+      "skill": "finishes-schedule",
+      "input": "Finishes schedule for the decorator and joiner. Sitting room: walls below picture rail deep green, a paint from our usual maker, ref G-142, matt; above the rail and ceiling off-white ref W-07 matt; cornice same white; woodwork (skirting, door, window) in W-07 eggshell; floor: existing pine boards, sand and oil with a darker hardwax oil, colour to be sampled; fireplace: retain, clean tiles. Middle room: walls W-11 warm white matt; ceiling W-07; one wall cork, 6 mm tiles, glued; woodwork W-07 eggshell; floor same as sitting room. Desk: oak, clear matt lacquer. Radiators not decided. Client has only seen the green on a card, not on the wall. North-facing front room."
+    },
+    {
+      "skill": "design-fee-proposal",
+      "input": "Fee proposal for Maya and Tom. Ground floor, 2 rooms plus advice on kitchen worktops. I charge a fixed design fee: brief and survey 600, concept 1,800, developed design (schedules, joinery drawings, lighting) 2,400, installation and styling 2 days at 450 a day. Procurement: I order on their behalf, pass on trade discounts and charge a 15 percent handling fee on purchases; client pays suppliers' deposits upfront into my client account. Two rounds of revisions at concept, one at developed design. Extra hours at 65. I am not registered for tax. Travel local, no charge. I do not manage the decorator or joiner but I answer their questions. Payment: each stage in advance."
+    },
+    {
+      "skill": "procurement-tracker",
+      "input": "Tracker please. Install 23 March. Today 12 January. Sofa ordered 5 January, 50 percent deposit paid, quoted 10 to 12 weeks. Desk: joiner starts when drawings approved, client has not approved yet, 6 weeks. Daybed ordered 8 January, 8 weeks, supplier emailed today saying fabric delayed 'a couple of weeks'. Picture lights not ordered, 3 weeks. Rug in stock, not ordered, they hold stock 14 days only. Curtains: fabric not ordered, maker needs fabric 4 weeks before fitting. Side tables ordered, due 2 February, delivering to my studio. Sofa needs two people and the front door is 76 cm wide; sofa depth 98 cm, arms removable they said. Site is the client's home, someone must be in."
+    },
+    {
+      "skill": "fit-out-snag-list",
+      "input": "Snag notes, walked site 16 March, furniture arrives 23rd. Sitting room: green paint, visible roller lines on window wall near the left corner; paint on the brass socket plate by the fireplace; picture rail line wobbles above the door; floor oil patchy by the bay; one picture light wired but off-centre over where the dresser goes by about 6 cm; client now thinks the green is too dark. Middle room: desk top has a chip on the front edge near the left end; desk drawer 2 sticks; cork wall, two tiles lifting top right; skirting not refitted behind piano; daybed not arrived. Hall: scuffs on the wall from the joiner carrying the desk, hall is not in our scope. Decorator: Sam. Joiner: Ade. Electrician: client's own."
+    },
+    {
+      "skill": "room-lighting-brief",
+      "input": "Lighting brief for the sitting room, 4.2 by 3.8 m, ceiling 2.9 m, north-facing bay window. Evenings: reading on the sofa, records, kids watching films at weekends, occasional drinks with friends. Wants calm, 'like a bar not an office'. Existing: one central ceiling rose with a pendant, 4 double sockets, switch by the door. Chosen: two brass picture lights over the dresser wall and the alcove shelves. Thinking: floor lamp by the armchair, table lamps on the side tables, keep a pendant but dimmed. Sofa faces the fireplace with the TV in the left alcove. Client's own electrician."
+    },
+    {
+      "skill": "variation-and-handover-pack",
+      "input": "Two things. Variation: Maya wants the sitting room green changed to a lighter shade (ref G-118) after seeing it finished. Decorator quotes 2 days at 220 a day plus 95 paint. My time: half a day at 65 an hour for re-sampling and site visit. It pushes the curtain fitting back a week because the decorator is back in on the 26th. Curtains were chosen against the dark green. Then the handover pack: I have the two schedules, the sofa maker's care card (vacuum weekly, loose covers dry clean only, rotate cushions), the hardwax oil maker's sheet (damp mop, their soap only, re-oil high traffic areas as needed), nothing for the cork wall or the rug. Leftover: half a tin of each paint, 6 cork tiles. Open: desk chip to be filled by Ade on 30 March."
+    },
+    {
+      "skill": "collection-weeding-rationale",
+      "input": "Weeding plan for adult non-fiction, computing and technology shelves, 1,140 items, public library branch. Policy criteria: superseded content, poor physical condition, no loans in 4 years for general stock, duplicates beyond 2 copies. We need 6 bays for a study area. Sample of data: 'Getting Started with Windows 7' 2011, last loan 2018, good condition; 'Photoshop CS5 manual' 2 copies, last loans 2019 and 2020; 'History of the town telephone exchange' local author 1998, no loans since 2016, only copy in the county; 'Python Crash Course' 2019 edition, 31 loans, worn, a newer edition exists; 'Excel for Dummies' 3 copies of 3 editions. Disposal: we can offer to the county store, sell at 50p, or recycle."
+    },
+    {
+      "skill": "archival-finding-aid",
+      "input": "Finding aid draft. Accession 2026/14, papers of the Riverside Tenants' Association, deposited by the last secretary in October, 9 boxes. Box list: 1 minute books 1968 to 1984 (4 volumes); 2 minute books 1985 to 2003; 3 correspondence with the council about repairs 1970s, in folders by street; 4 rent strike 1972: leaflets, press cuttings, a banner photo, list of members with addresses; 5 newsletters 1969 to 2001, incomplete; 6 accounts and bank books; 7 photographs, mostly undated, fun days and protests; 8 secretary's own files 1990s including letters about individual tenants' disputes; 9 floppy disks and a box of slides. Depositor says the association was founded in 1967 after a damp campaign and wound up in 2004. Our template follows the general international standard for archival description."
+    },
+    {
+      "skill": "exhibition-label-writer",
+      "input": "Labels for a small exhibition, 'Made on the River', about the town's boatbuilding yards. Intro panel 120 words, object labels 60 words, general family audience. Notes: Object 1, a shipwright's adze, about 1900, ash handle, steel blade, from Harker's yard, the handle is worn smooth where the hand goes, given by the Harker family, accession 1988.12. Used to shape planks, swung between the feet. Object 2, half-model of the trawler Mary Ellen, 1923, pine, used instead of drawings to work out the hull shape, the real boat fished until 1961. On loan from a private collection. Object 3, wage book 1911 to 1914, open at August 1914 when 14 names stop appearing. Big idea: for 200 years the river was the town's factory floor."
+    },
+    {
+      "skill": "object-condition-report",
+      "input": "Incoming loan condition report. Half-model of the trawler Mary Ellen, 1923, painted pine on a mahogany backboard, 92 cm long by 18 cm high, private lender, unpacked today in the store under bench lights. My notes: backboard has a split running along the grain from the right edge about 11 cm, looks old, dark inside. Hull paint: red below waterline flaking near the bow, three losses each about 5 mm, loose flakes in the tissue so maybe recent. White line slightly yellowed. Small dent on the stern left side 8 mm. Brass nameplate tarnished, one of two pins missing. Old glue residue where the hull meets the board. Arrived in a blanket in a cardboard box. 6 photos taken: overall, bow, stern, plate, split, flaking."
+    },
+    {
+      "skill": "loan-agreement-checklist",
+      "input": "Loan in for 'Made on the River'. Private lender, 1 object, the half-model, valued by lender at 4,500. Exhibition 14 March to 30 August, lender wants it collected the week of 2 March and returned within 2 weeks of closing. Lender's letter asks: displayed in a locked case, out of direct sunlight, 'not too dry', insured nail to nail by us, credit line 'Private collection', no photography for commercial use, we collect in our own vehicle with two staff. Our gallery: data logger last year showed 38 to 62 percent relative humidity, 16 to 24 degrees; case available is locked with laminated glass; gallery has a north window; invigilated during opening hours, alarm at night. Our insurance covers loans in up to a total I need to check."
+    },
+    {
+      "skill": "acquisition-proposal",
+      "input": "Committee paper. Offered as a gift by Mrs Harker: the contents of her late husband's workshop from Harker's boatyard, about 140 tools, 3 half-models, 2 ledgers, a workbench 2.4 metres long, and around 300 photographs. She wants it kept together and 'always on display'. Our policy: collect material evidencing the town's industries, priority to items with named local use; avoid duplicates; no acquisitions with conditions on permanent display. We already hold 40 shipwright's tools including an adze from the same yard. She says it has always been in the family; there is no paperwork. Some tools have active woodworm. Store is 85 percent full. Photographs include yard workers 1920 to 1960, many named on the back."
+    },
+    {
+      "skill": "reference-enquiry-reply",
+      "input": "Reply to: 'My grandfather Thomas Reilly worked at Harker's boatyard before the first war, do you have any record of him? I think he was born about 1890.' I searched: our catalogue for Reilly, nothing; the Harker wage book 1911 to 1914 (accession 1988.40), found 'T. Reilly, apprentice' from March 1911, 'T. Reilly, shipwright' from January 1913, last entry week ending 8 August 1914; the yard photograph collection index, one photo captioned 'Yard men 1913' with names on the back including 'Tom Reilly, 3rd from left', ref P/1988/77; local newspaper index 1910 to 1920 not searched, it is on microfilm and takes hours. We offer 30 minutes free per enquiry, copies at a charge. County record office holds census and military records."
+    },
+    {
+      "skill": "public-programme-plan",
+      "input": "Plan a 45 minute family drop-in for half term linked to 'Made on the River'. Ages 5 to 10 with adults, up to 20 children at a time, in the gallery activity corner (step-free, 4 tables). One learning officer and two volunteers. Idea: look at the half-model, then make a paper half-hull and test which shape floats best in a water tray. We have card, tape, a water tray, towels, 12 pairs of scissors. Handling collection: a replica adze and offcuts of pine, not originals. Budget 40 pounds. Runs 3 times a day for 4 days. Want families to go and look at the real objects afterwards."
+    },
+    {
+      "skill": "digitisation-project-brief",
+      "input": "Brief for digitising the Harker photographs if we accept them: about 300 prints, mostly 1920 to 1960, sizes from postcard to 10 by 8 inches, some curled, a few stuck together, names written on the backs. Also 9 floppy disks and a box of slides from the tenants' association accession that someone has asked about. Purpose: online access for local history and to reduce handling. Funder requires we follow the national guidelines they reference; I have not pasted them. In-house flatbed scanner and one volunteer two days a week, or a supplier quote at 1.80 per image. Catalogue has no item-level records yet. Many photos show identifiable people, some possibly still living. Budget 1,500. Want a first batch online by the exhibition opening."
+    },
+    {
+      "skill": "service-enquiry-reply",
+      "input": "Reply to this message that came through my website last night: 'Hi, we have a leak under the kitchen sink, it is dripping into the cupboard and there is a smell. Also the tap in the bathroom has been dripping for months. Can you give me a price? We are in Northfield. Thanks, Hannah.' I am a sole-trader plumber, I cover Northfield, I can do Thursday afternoon or Friday morning. I normally quote small jobs from photos and charge a 45 minimum call-out that comes off the bill. I like to sound friendly and straightforward."
+    },
+    {
+      "skill": "site-survey-job-scope",
+      "input": "Scope from my visit. Garden job for Mr Adeyemi, 14 Larch Close. He asked for 'the back garden sorted out before summer'. Found: lawn about 9 by 6 metres, knee high; two overgrown beds along the fence each about 7 m; a conifer hedge 12 m long, about 3 m high, he wants it down to 2 m; brambles in the far corner about 3 by 3 m; a rotten shed he mentioned 'might go'; side access is a 80 cm gate with a step. There is a wasp nest in the hedge near the far end. No green bin. Dog in the garden. He wants to choose whether to keep a rose in the left bed. I think two of us for two days. Stump of an old tree in the lawn, he did not mention it."
+    },
+    {
+      "skill": "booking-confirmation-and-reminders",
+      "input": "Messages for my domestic cleaning business, two of us. Regular cleans weekly or fortnightly, 2 to 3 hours, arrival window of one hour. Customers need to: leave a key or be in, put pets in one room, clear floors of toys and clothes. I want 48 hours' notice to cancel, otherwise I charge half; I waive it for illness. First cleans are paid by bank transfer the day before; regulars pay monthly. I use text. Two no-shows last month where nobody was in and there was no key."
+    },
+    {
+      "skill": "job-completion-report",
+      "input": "Completion report for Hannah, Northfield, Thursday. Scope was: fix leak under kitchen sink, fix dripping bathroom tap. Did: replaced the kitchen sink trap and waste (the old one was cracked at the nut), re-sealed the sink waste; replaced the ceramic cartridge in the bathroom basin hot tap. Found: the cupboard base under the sink is swollen and mouldy from the long leak; the isolation valve on the cold feed under the sink is seized, I did not replace it (not asked, needs the water off at the main); the flexible hose to the kitchen tap is kinked. Parts: 40 mm trap and waste kit, one tap cartridge. Photos: 3 before, 2 after. I guarantee my work for 12 months. She agreed the trap replacement by text at 2.15 pm."
+    },
+    {
+      "skill": "service-complaint-recovery",
+      "input": "Complaint. Mr Adeyemi emailed: 'Your lads left yesterday and the hedge is butchered, it is brown all along the top and you can see straight into next door. I also did not agree to the rose being cut down. And there is a pile of branches left by the gate. I am not paying the balance.' Our record: scope said reduce conifer hedge from 3 m to 2 m, he signed it; conifers go brown when cut into old wood and I did not warn him in writing. The rose: scope said 'customer to decide', my colleague cut it back hard without asking. The branches: we ran out of room in the van and planned to collect Monday, did not tell him. Balance owed 380 of 760. He has not posted anywhere."
+    },
+    {
+      "skill": "recurring-service-plan-offer",
+      "input": "Garden maintenance plan. Typical regular visit: mow, edge, weed beds, tidy, take green waste. Small garden takes 2 of us 1 hour, plus 20 minutes travel on average. I aim for 30 an hour per person. Green waste disposal costs me about 6 a visit. Fortnightly March to October, monthly November to February. One-off visit price now 75. I have room for about 12 regulars. Hedge cutting, lawn treatments and planting would be extra. I would offer first to 20 customers who had one-off jobs last year."
+    },
+    {
+      "skill": "local-listing-profile-copy",
+      "input": "Listing copy. I am a sole-trader plumber, 14 years, based in Northfield, cover Northfield, Kings Heath and Selly Oak. Mostly households: leaks, taps, toilets, radiators, bathroom refits (I bring in a tiler and electrician I know). I do not do gas. Public liability insurance in place. Customers say I turn up when I say and explain things. Quotes are free from photos; 45 minimum call-out deducted from the job. Monday to Friday 8 to 5, emergencies if I can. Pay by bank transfer or card."
+    },
+    {
+      "skill": "job-costing-review",
+      "input": "Costing review of the Adeyemi garden job. Quoted 760: I allowed 2 people for 2 days (32 hours) at 20 an hour cost, plus 60 disposal, 20 fuel. Actual: 2 people for 2.5 days (40 hours), plus I went back alone for 3 hours to collect branches and tidy, plus 2 hours dealing with the complaint. Disposal was 140 because the conifer filled two loads. Hired a long-reach trimmer for 45 a day for 2 days, not in the quote. Fuel 35. The shed was not in scope and we did not touch it. I gave him 100 off the balance after the complaint. The wasp nest stopped work on the hedge for half a day."
+    },
+    {
+      "skill": "service-round-schedule",
+      "input": "Schedule next week for my cleaning business, me and Dana, each 9 to 3 Monday to Friday, we work separately except deep cleans. Jobs: Northfield: Patel 2 h (wants Tuesday morning), Hughes 3 h, Okoro 2 h. Kings Heath: Lin 2.5 h (Friday only), Brooks 2 h, a deep clean at Flat 4 Mill Court, 4 h for two of us. Selly Oak: Grant 2 h, Shah 3 h (key under pot, not Wednesday), student house end of tenancy 5 h for two, must be done by Thursday. Travel: within an area 10 minutes, between areas 25. Dana does not drive on Mondays, her car is shared. Supplies pick-up takes 40 minutes from the wholesaler in Kings Heath, once a week."
+    },
+    {
+      "skill": "production-shift-handover",
+      "input": "Handover days to nights, 9 Dec. Line 1 plan 4,800 made 4,650, lost 20 min on label jam. Line 2 plan 3,600 made 2,900, filler head 4 leaking from 11 am, fitter swapped seal at 1 pm, still weeping, running at reduced speed, part ordered for tomorrow. Line 3 on changeover since 4 pm, not finished, first-off not yet approved. Quality: 2 pallets from line 2 on hold for low fill, in bay C red tag, QA to decide in the morning. Near miss: forklift and pedestrian at dock door 2, reported. Lockout still on line 3 capper, tag is Raj's, he has gone home, key in supervisor office. Nights are one operator short on line 1. Film for line 1 runs out about 2 am, delivery due 6 am."
+    },
+    {
+      "skill": "standard-work-instruction",
+      "input": "Write the work instruction. Task: changing the film reel on the line 1 flow wrapper. Operator Dana's words: stop the machine at the panel, wait for jaws to open. Gloves on because the knife is hot. Lift the dancer arm and lock it. Cut the old film square, leave about a hand's length through the former. Slide the old core off, check the core chuck is not cracked because they do. New reel on with the print facing the back, you get it wrong and the eye mark is on the wrong side. Tape new to old with the red splice tape, straight, no creases or it snags in the former. Drop the dancer. Jog it through until the splice is past the jaws, bin those packs. Check the eye mark is reading, light goes green. Check date code is still right. Seal temp should be 145. First 5 packs to QA tray."
+    },
+    {
+      "skill": "changeover-time-analysis",
+      "input": "Analyse this. Line 3 capper and filler, changeover from 500 ml to 1 litre, observed 4 Dec, one operator and one fitter. Elements (minutes): stop and clear line 4; fitter walks to stores for change parts 9; wait for fitter 6; remove star wheels 7; fit star wheels 8; adjust guide rails 11; operator fetches 1 litre caps from warehouse 12; change capper chucks 10; clean filler nozzles 14 (required); find the torque wrench 5; set cap torque 4; trial bottles and adjust fill height 16; wait for QA first-off 13; QA first-off check 6 (required); restart and ramp 5. Total 130. Change parts are kept in main stores 80 metres away. Guide rails have no marks for each size."
+    },
+    {
+      "skill": "oee-loss-breakdown",
+      "input": "OEE for line 2, week 49, 5 day shifts of 8 hours. Planned stops: 30 min break per shift, one 60 min planned maintenance on Wednesday. Downtime log (min): filler head leak 190; label jam 45; no bottles from blow moulder 120; changeovers 3 at about 55 each; other 70; waiting for QA 40. Rated speed 60 bottles a minute from the machine plate, though operators say it never runs above 52 on the 1 litre. Total made 88,400. Rejected at checkweigher 1,950, plus 2 pallets (1,440 bottles) on hold. Mix was about half 500 ml and half 1 litre."
+    },
+    {
+      "skill": "non-conformance-report-draft",
+      "input": "Raise the NCR. Bracket part number BR-2210, drawing rev C, hole diameter 8.00 plus 0.05 minus 0.00. At final inspection today QA checked 13 from batch 4471 with a pin gauge and bore micrometer: 5 measured 8.07 to 8.09. Batch is 1,200 pieces, 800 in the finished goods cage, 400 still at deburr. Drill was changed on Monday at the start of this batch. Previous batch 4466, 1,000 pieces, shipped to the customer last Thursday, last inspection record shows all in tolerance. I have red tagged the 800 and stopped deburr. Customer is an automotive tier 1 and the hole takes a press-fit bush."
+    },
+    {
+      "skill": "corrective-action-report",
+      "input": "Corrective action report for the BR-2210 oversize holes, customer wants it in their 8 step format by Friday. Found: drill changed Monday, setter fitted an 8.1 mm drill from the wrong drawer; drawers for 8.0 and 8.1 are adjacent and the labels are worn. First-off check after tool change was done with a go/no-go pin that only checks minimum size. In-process check is every 200 pieces with the same pin. Final inspection found it with a bore micrometer. Contained: 1,200 sorted, 438 rejected, customer stock of batch 4466 checked by them, all fine. Proposed: relabel drawers, colour-code drill shanks, add a no-go pin to first-off and in-process, update control plan. Setter has done the job for 6 years."
+    },
+    {
+      "skill": "gemba-walk-to-actions",
+      "input": "Gemba write-up, packing area, Tuesday 9 Dec, 40 minutes, theme was flow of material. Spoke with team leader Mo and two packers. Notes: pallets of cartons stacked in the walkway by line 2, yellow lines not visible. Packers walking about 15 metres to fetch tape, tape store is a cupboard at the far end. Shadow board for knives has 3 of 8 present. Mo says they are down a pallet truck since October. Line 1 has a neat kanban for cartons that works, cards and a two-bin, line 2 does not. Rework table piled with unlabelled boxes, nobody sure how old. Last walk's actions: fix light over station 4 (done, saw it), label rework bins (not done). They can take on 3 actions."
+    },
+    {
+      "skill": "kaizen-event-charter",
+      "input": "Charter please. Problem: line 3 changeovers average 130 minutes (4 observed in November) and we do 6 a week, sales want smaller batches. Want a 4 day event week of 19 January. Sponsor is the plant manager, Elena. I will lead (CI engineer). Thinking team: 2 operators from line 3 (one from each shift), a fitter, QA tech, someone from the warehouse, and a planner. No capital beyond 2,000 without sign-off. Cannot touch the nozzle cleaning step, that is validated. Line 3 must still ship the Thursday order. Target I would like is under 60 minutes."
+    },
+    {
+      "skill": "first-article-inspection-summary",
+      "input": "FAI summary. Part HS-310 housing, drawing rev B, new mould tool, 5 parts measured on CMM unless stated. Characteristics: 1 overall length 120.0 +/-0.2: 120.05 to 120.12. 2 bore dia 25.00 +0.03/0: 25.01 to 25.03. 3 wall thickness 2.5 +/-0.1: 2.38 to 2.47. 4 boss height 12.0 +/-0.1: 12.04 to 12.08. 5 flatness of base 0.15 max: 0.09 to 0.14. 6 thread M6 gauge: all go, no-go ok. 7 surface finish note Ra 1.6 on sealing face: not measured, no profilometer available. 8 material to spec: certificate promised by moulder, not yet received. Colour matched to plaque by eye. I count marginal as the outer 25 percent of the band."
+    },
+    {
+      "skill": "port-call-brief",
+      "input": "Agent instruction for MV Northern Lark, bulk carrier, 38,000 dwt, flag Marshall Islands, arriving at a West African port to discharge 32,500 tonnes of bagged rice for one receiver. ETA 18 December 06:00, arrival draft 10.2 m. We are owners; vessel is on a voyage charter and the charterer nominated this agent but we want a protecting agent too. Needs: pilot and tugs, 150 tonnes fresh water, provisions order to follow, sludge disposal 12 cubic metres, a radar technician. Crew: 2 off-signers (Filipino) flying home, 2 on-signers arriving 17 December. Cash to master 15,000 dollars. Port costs for owners except discharge costs which are for charterers. We have heard the port is congested and has a draft restriction at the berth."
+    },
+    {
+      "skill": "voyage-report-digest",
+      "input": "Digest these. Laden passage, 6 days of reports. Charter party describes about 13 knots on about 28 tonnes fuel oil plus 0.1 diesel in good weather, defined there as wind not exceeding Beaufort 4 and sea state 3. Day 1: 302 nm, 24 h, 29.1 t, wind 3, sea 2. Day 2: 298 nm, 24 h, 29.4 t, wind 4, sea 3. Day 3: 261 nm, 24 h, 30.2 t, wind 6, sea 5, head seas. Day 4: 240 nm, 20 h steamed, 26.0 t, remarks: stopped 4 h for main engine fuel pump. Day 5: 289 nm, 24 h, 30.8 t, wind 4, sea 3. Day 6: 296 nm, 24 h, 31.0 t, wind 3, sea 3. ETA moved from 14th 0800 to 14th 2200. Vessel was instructed full speed."
+    },
+    {
+      "skill": "charter-party-clause-decoder",
+      "input": "Decode for our ops desk, we are owners. Recap: voyage charter, 32,500 tonnes bagged rice 5 percent more or less in owners' option, one safe berth one safe port in the load country to one safe berth at a West African port. Laycan 20 to 28 November. Freight 41 dollars a tonne, 95 percent within 5 banking days of signing bills of lading, balance with demurrage settlement. Load 4,000 tonnes per weather working day Sundays and holidays excepted, discharge 2,500 tonnes per weather working day of 24 consecutive hours, Sundays and holidays included. Notice of readiness to be tendered in office hours, time to count 12 hours after. Demurrage 14,000 a day, half despatch. Demurrage claims to be submitted with supporting documents within 60 days of completion of discharge or deemed waived. Otherwise as per the standard grain form with riders 20 to 45, which I have not pasted."
+    },
+    {
+      "skill": "laytime-statement-check",
+      "input": "Check discharge laytime. Terms as written: 2,500 tonnes per weather working day of 24 consecutive hours, Sundays and holidays included; notice of readiness to be tendered in office hours 08:00 to 17:00 Monday to Friday, time to count 12 hours after valid notice unless sooner commenced; time shifting from anchorage to berth not to count. Cargo 32,480 tonnes. Demurrage 14,000 a day. Statement of facts: arrived anchorage Thu 18 Dec 05:40, NOR tendered 05:45, re-tendered 08:00. Waited for berth. Shifted to berth Mon 22 Dec 06:00 to 08:30. Discharge commenced Mon 22 Dec 10:00. Rain stoppages: 23 Dec 13:00 to 17:30, 27 Dec 02:00 to 09:00. Stevedore strike 29 Dec 00:00 to 24:00. Completed Mon 5 Jan 16:00. Charterers say time starts 22 Dec 10:00 and the strike does not count; their figure is no demurrage."
+    },
+    {
+      "skill": "crew-change-plan",
+      "input": "Crew change at the discharge port. Vessel ETA 18 Dec 06:00 but may wait at anchor up to 4 days for a berth; agent says crew changes at anchorage are allowed by launch in daylight only, and joiners need a visa on arrival letter he must apply for 5 working days ahead. Off: chief engineer (contract ended 30 Nov, overdue) and one able seaman, both flying to Manila. On: chief engineer from Manila, AB from Cebu. Flights proposed arriving 17 Dec evening, one hotel night. Crewing says the new chief's medical expires 20 January and his contract is 4 months. Next port after this is 9 days' sail and crew changes there are difficult."
+    },
+    {
+      "skill": "marine-incident-report",
+      "input": "Initial report to the office. MV Northern Lark at the discharge berth, 24 Dec about 14:20 ship's time (UTC+0). Discharging bagged rice from hold 3 with ship's crane 2 driven by a stevedore. A sling of about 40 bags swung and struck the hatch coaming, 6 bags fell back into the hold, one landed about 2 metres from two stevedores working below. Nobody hurt. Bosun on deck saw it and stopped the crane. Duty officer says the stevedore signalman was not at his position. Light rain had started 10 minutes earlier. Crane was inspected by the chief officer and bosun, no visible damage, wire fine. Discharge resumed 15:05 on hold 3 after a toolbox talk with the stevedore foreman. Our procedure says near misses with potential for serious injury go to the designated person ashore within 24 hours."
+    },
+    {
+      "skill": "inspection-deficiency-response",
+      "input": "Response needed. Port state inspection 27 Dec, 4 deficiencies, no detention. 1: emergency fire pump failed to deliver pressure at first start, primed and ran on second attempt. 2: two lifejacket lights expired (dated 2025). 3: rest hour records for two engineers show less than required rest on 22 and 23 Dec, not flagged. 4: oil record book entry for sludge discharge ashore on 19 Dec missing the receipt reference. On board: fire pump suction valve found partly seized, freed and greased, tested 3 times ok. Lights replaced from spares. Rest hours: main engine fuel pump repair at sea, all hands. Receipt found in master's files, entry amended and countersigned. Planned maintenance has weekly fire pump tests ticked done. We have 5 sister vessels."
+    },
+    {
+      "skill": "bunker-discrepancy-letter",
+      "input": "Protest letter. Bunkered 9 December at anchorage, ordered 600 tonnes very low sulphur fuel oil. Delivery note says 600.2 tonnes at density 0.9412 at 15 degrees. Chief engineer's soundings before and after, corrected for temperature, trim and list, give 582 tonnes received. Barge refused to let our second engineer witness the barge's closing soundings. Drip samples taken at the ship's manifold, 4 bottles, seals 44781 to 44784, one given to the barge, barge gave us a sample they took at their end which we signed as not witnessed. Chief engineer signed the delivery note for receipt of the document only with a remark of the vessel's figure. Vessel is on time charter; charterers bought the fuel."
+    },
+    {
+      "skill": "cargo-damage-notice",
+      "input": "We are the receiver's agent. Bagged rice ex MV Northern Lark, bills of lading 1 to 4, 32,480 tonnes. On 30 Dec at 09:00, opening hold 5 for the first time, stevedores found the top tiers at the aft end wet and caked, mould smell, staining on the underside of the hatch cover near the aft cross joint. Tally clerk estimates 800 to 1,200 bags affected so far in the top three tiers, bags are 50 kg. Other holds fine. It rained heavily on 27 Dec while hold 5 was closed. Master says hatch covers were tested before loading. Discharge from hold 5 stopped. Receiver wants to know what to send and to whom today. Cargo insurer not yet told. Ship's P&I surveyor is already in port for another matter."
+    },
+    {
+      "skill": "data-labelling-guideline",
+      "input": "Guideline needed. Task: label customer support messages for a telecom with intent, one label per message: billing, technical fault, cancel, complaint, sales, other. 3 annotators per message, in-house support staff. Trouble spots from a 200 message trial: messages that are both a fault and a complaint (my internet has been down 3 days this is disgraceful); threats to cancel that are really price complaints; messages with two requests; thank-you replies; messages in mixed languages. Agreement was poor between complaint and everything else. Labels train a router that sends cancel to retention and fault to tech. Tool allows one label and a free-text flag."
+    },
+    {
+      "skill": "split-and-leakage-review",
+      "input": "Review this. Predicting hospital readmission within 30 days at the time of discharge. 180,000 admissions 2019 to 2024 from 62,000 patients. Random 80/10/10 split by admission row. Features include age, diagnoses, length of stay, number of previous admissions, a count of total admissions for the patient in the dataset, discharge letter text embeddings, and follow-up appointment booked flag. We standardised numeric features and did feature selection by mutual information on the full table before splitting. Hyperparameters tuned on validation, but we looked at test a few times while debugging. AUC is 0.91; published work on similar data reports lower. Production would run on 2026 discharges."
+    },
+    {
+      "skill": "ml-experiment-writeup",
+      "input": "Write-up. Question: does adding the last-30-days purchase sequence as a transformer encoder improve our next-purchase ranking model over the current gradient boosted baseline? Baseline: GBM v14, data snapshot 2026-10-01, NDCG@10 0.412 (single run). New: two-tower with sequence encoder, same snapshot for 3 seeds: 0.431, 0.426, 0.435; one more run on snapshot 2026-11-01 gave 0.447. Also changed: added item category embeddings, and negative sampling went from 4 to 16. Tuned the new model over 40 trials, baseline was tuned last year. Training cost about 6 times the baseline. Offline only. One run diverged with learning rate 1e-3. I want to ship it to an A/B test."
+    },
+    {
+      "skill": "slice-error-analysis",
+      "input": "Error analysis. Speech-to-text model for a call centre, word error rate overall 11.8 percent on 4,200 test calls; between seeds it moves about 0.4. Per slice: landline 9.9 (n 1,900), mobile 12.6 (n 2,100), speakerphone 21.4 (n 200). Accent tags: region A 10.2 (n 2,600), region B 13.1 (n 1,100), region C 17.9 (n 420), non-native 19.5 (n 80). Call topic: billing 10.9, technical 14.2 (lots of product names), sales 10.1. Training data is 70 percent landline and mostly region A. Technical calls are 30 percent of real traffic and growing. We can add data, add a custom vocabulary, or fine-tune."
+    },
+    {
+      "skill": "offline-online-gap-investigation",
+      "input": "Help me structure this. New ranking model: offline NDCG@10 up from 0.412 to 0.431. A/B test 2 weeks, 50/50, about 400,000 users per arm, primary metric purchase conversion: control 3.21 percent, treatment 3.18 percent, not significant. Click-through went up 2 percent. The new model uses a 30 day purchase sequence feature; in training it comes from the warehouse, in serving from a cache that refreshes nightly and returns empty for users not seen in 7 days. p95 latency went from 80 to 140 ms and we have a 150 ms timeout that falls back to popularity ranking. Offline test set is logged impressions from the old model. We also launched a new homepage banner in week 2 for all users."
+    },
+    {
+      "skill": "feature-definition-spec",
+      "input": "Spec please. Feature: purchases_30d, the number of completed purchases by a user in the last 30 days, used by the ranking model at the moment a homepage request arrives. Source: orders table in the warehouse, loaded nightly at 02:00 UTC with orders up to midnight; also an order-completed event stream with about 5 seconds lag. Orders can be cancelled up to 14 days later and the row is updated in place. Users are in many time zones. Serving currently reads a cache built from the nightly load. New users have no rows. Model team owns the feature, commerce data team owns orders."
+    },
+    {
+      "skill": "retraining-and-rollback-policy",
+      "input": "Policy for our card fraud model. Scores every transaction, blocks above a threshold. False negatives cost money; false positives block real customers and generate complaints. Labels arrive as chargebacks over up to 90 days, most within 30. We retrain monthly by habit, each takes a day and an analyst's review. Monitoring today: a dashboard of block rate nobody watches. Last year a merchant category code change upstream shifted a feature and block rate doubled for 6 hours before anyone noticed. Deploy is a config switch, we can shadow-score. On call is the payments platform team, model owned by fraud analytics. We keep only the latest model artefact."
+    },
+    {
+      "skill": "compute-request-justification",
+      "input": "Compute request. We want to fine-tune our document classifier on the new 2.1 million document corpus. Pilot: 1 epoch on 100,000 documents took 42 minutes on one of our cloud GPU instances, finance says we pay 2.40 an hour for that instance type. Plan: 3 epochs on full data, 5 seeds for the final, and a hyperparameter search of 30 trials. Evaluation about 20 minutes per model. Storage for checkpoints maybe 200 GB. I have not tried tuning on a subset. The result decides whether we replace the vendor API that costs us 11,000 a month. Need results by end of January."
+    },
+    {
+      "skill": "ml-reproducibility-checklist",
+      "input": "Audit before handover. Result: 0.431 NDCG@10 for the two-tower model, in our internal report. Code in the team repo, I ran it from my branch with some uncommitted changes to the sampler. Data: snapshot table 2026-10-01 in the warehouse, I exported to parquet on my workstation, then ran a notebook to filter bots (manual cell order matters). Split by a random seed I think was 42. Environment: my conda env, no lock file, one GPU. 3 seeds for the final model. Tuning 40 trials, logs in the tracking server. Metric uses our internal eval library, version unknown. Test set was looked at a few times. I leave in two weeks."
+    },
+    {
+      "skill": "app-review-rejection-response",
+      "input": "Rejected last night. Message: 'Guideline 5.1.1 - Legal - Privacy - Data Collection and Storage. We noticed your app requires users to register with personal information that is not directly relevant to the app's core functionality. Specifically, the app requires date of birth and phone number before users can browse content.' Our app: a recipe app. Sign-up wall on first launch asks email, date of birth (marketing wanted it for birthday offers), phone (for SMS login option). You cannot see any recipe without an account. We gave review a demo account but the reviewer evidently tried registering. Need to ship before 19 December for a campaign."
+    },
+    {
+      "skill": "phased-rollout-plan",
+      "input": "Rollout plan for version 6.2 of our recipe app, iOS and Android. Riskiest change: new offline sync engine replacing the old one, behind a remote flag. Also a redesigned home screen (no flag). Baselines from 6.1: crash-free sessions 99.6 percent, cold start 1.9 seconds median on our mid-range test device, recipe save success 99.2 percent. We use the stores' staged rollout tools. Team of 6, nobody works weekends, marketing campaign starts 19 December and wants 100 percent by then. Today is 9 December. Support team of 3."
+    },
+    {
+      "skill": "mobile-crash-triage",
+      "input": "Triage. Version 6.2 at 5 percent rollout, 14 hours in. Group A: 212 users, NullPointerException in SyncEngine.mergeLocalChanges at SyncEngine.kt:148, called from SyncWorker.doWork, only Android, 80 percent on Android 12, happens in background shortly after update, breadcrumb shows 'migration v5 to v6 started'. Group B: 31 users, crash on launch, IllegalStateException 'Fragment HomeFragment not attached to a context' in HomeFragment.onRecipesLoaded, all Android versions, breadcrumb: app opened from a push notification. Group C: 540 events but 12 users, out of memory in image decoding, existed in 6.1 at the same rate. iOS has one new group: 8 users, crash in the sync merge function when the device language is Arabic. Sync engine is behind a remote flag; the home redesign is not."
+    },
+    {
+      "skill": "permission-request-rationale",
+      "input": "Permission plan for the recipe app. Today we ask on first launch for notifications, camera, photos (full library) and precise location, all in a row. Uses: notifications for timers while cooking and a weekly recipe email-style push; camera to photograph your finished dish; photos to pick an existing picture; location to show 'in season near you' produce and nearby shops. If someone declines notifications, timers silently do not fire. Grant rates: notifications 38 percent, location 22 percent. iOS and Android. Privacy policy says location is used to personalise content."
+    },
+    {
+      "skill": "push-notification-strategy",
+      "input": "Push strategy for the recipe app. Today: cooking timer done (transactional, about 3 a week for active cooks); 'your weekly picks' Monday 9 am server time to everyone; 'X liked your photo' each time; 'new recipes added' daily; shopping list reminder if a list has been open 2 days; promotional partner offers twice a week; 'we miss you' at 3, 7, 14 and 30 days inactive. Some users get 15 a week. Opt-out went from 41 to 55 percent this year. Settings has one switch: notifications on or off. Users in 9 time zones. Growth team's goal is weekly active users."
+    },
+    {
+      "skill": "deep-link-map",
+      "input": "Map our links. Recipe app. Today: custom scheme recipes://recipe?id=123 used in push; web links like oursite.example.com/r/123 that open the app on iOS but not reliably on Android; email links go through a tracking redirect and land on the home screen; a QR code on packaging should open a partner recipe collection. Screens we want linkable: recipe, collection, shopping list (private), profile, weekly picks, a promo code redemption screen. Signed-out users currently lose the target after login. No deferred deep linking. Web has pages for recipes and collections only."
+    },
+    {
+      "skill": "offline-sync-behaviour-spec",
+      "input": "Spec for the recipe app. Users save recipes, write private notes on a recipe, build shopping lists, and tick items off in the shop (often no signal). Shopping lists can be shared with a partner, both edit. Must work offline: viewing saved recipes, timers, ticking list items, adding list items, editing notes. Cannot: search the full catalogue, publishing photos. Current engine is last write wins on the whole list object, so when two people tick items offline one person's ticks vanish; that is our top complaint. Notes are per user. Photos queue but fail silently after a day. New engine is in 6.2 behind a flag."
+    },
+    {
+      "skill": "performance-regression-writeup",
+      "input": "Write-up. Cold start on our mid-range Android test device went from 1.9 s median in 6.1 to 2.6 s in 6.2 (10 runs each, release build, range about plus or minus 0.15). Field data from the 5 percent rollout shows p50 startup up about 30 percent on Android, iOS flat. Changes in 6.2: new sync engine initialised in Application.onCreate, home redesign with a larger hero image, analytics SDK upgraded two major versions, a new font family (4 weights). I disabled the sync engine init by flag: 2.3 s. Deferred analytics init to after first frame: 2.0 s with sync also off. Have not tested the fonts or the image. A trace shows 310 ms in database migration check on the main thread inside sync init."
+    },
+    {
+      "skill": "os-version-support-decision",
+      "input": "Decision memo: should the recipe app drop Android 8 and 9 and raise the minimum to 10 in version 6.4 (February)? Analytics, last 30 days: Android 8: 1.1 percent of active users, Android 9: 2.9 percent, together 4.0 percent, down from 7.5 a year ago; they are 2.2 percent of subscription revenue. 60 percent of those users are in two countries where we launched this year. Cost of keeping: 14 version-conditional code paths, the new sync engine needs a workaround on 8 and 9 that caused a third of sync bugs last quarter, two test devices in the lab, our image library's next version requires 10. The new minimum lets us remove the storage permission workaround entirely."
+    },
+    {
+      "skill": "se-inkomstdeklaration-check",
+      "input": "Check my deklaration. Pre-filled: lön 512,000, preliminär skatt 148,300, ränteinkomster 1,240, ränteutgifter 31,800 (bolån). My own records: same salary on my December payslip; I sold fund units in May for 86,000 that I bought for 61,000; I commute by car 48 km each way because the train does not fit my shift; I rented out my flat for 3 months for 9,500 a month while working in Oslo, where I was paid by a Norwegian employer for those months. I also have a savings account in Germany."
+    },
+    {
+      "skill": "se-foraldrapenning-plan",
+      "input": "Plan our föräldraledighet. Baby due 14 March. I (mother) am a nurse on a collective agreement; my partner is an engineer at a private firm. Mina sidor will show balances after the birth; for now we want a plan structure. I want to be home from March to end of January, 5 days a week at first then 4. He wants February to August the following year, and two weeks together right after the birth. Preschool from late August. We heard some days are 'reserved' and some at a lower level, not sure how many."
+    },
+    {
+      "skill": "se-andrahand-uthyrning-check",
+      "input": "I want to sublet my hyresrätt in Gothenburg, 2 rooms, for 10 months from 1 September while I work in Copenhagen on a fixed-term contract. My rent is 7,900 a month. I would leave it furnished and include broadband and electricity, thinking 9,500. A colleague's cousin wants it. I have not asked the landlord yet. I want to come back to the flat afterwards."
+    },
+    {
+      "skill": "no-skattemelding-check",
+      "input": "Check my skattemelding. Pre-filled: lønn 684,000; skattetrekk 201,500; bankinnskudd 92,000; gjeld 2,350,000 with renter 118,000; bolig: my flat in Bergen; foreldrefradrag blank; reisefradrag blank. My records: salary matches; we paid 38,000 for barnehage for our 3 year old; I commute 34 km each way; I pay 480 a month to my union; I have a flat in Poland I rent out and a Polish bank account; I sold some shares in a Norwegian company at a loss. I moved to Norway in 2021."
+    },
+    {
+      "skill": "no-nav-soknad-prep",
+      "input": "NAV prep. I was made redundant from an oil service company in Stavanger, last working day 31 October after 3 months' notice, I have the termination letter. Worked there 4 years full time. I got a severance payment of 2 months' salary. I am registered as living in Norway since 2019, Polish citizen. I have applied for nothing yet. I may take a 3 week temporary contract in December. I want to apply for dagpenger and understand what I must do every two weeks."
+    },
+    {
+      "skill": "dk-arsopgorelse-forskud-check",
+      "input": "Check my årsopgørelse and fix my forskud. Årsopgørelse shows lønindkomst 498,000, renteudgifter 41,200, fagligt kontingent 5,100, befordring 0, restskat 11,800. My records: I changed job in August with a pay rise from 38,000 to 44,500 a month and never updated the forskud; I commute 31 km each way since August, 4 days a week; we took a larger mortgage in May; I had a small second job in the autumn where they used my hovedkort. I have an old pension account in Germany."
+    },
+    {
+      "skill": "dk-a-kasse-dagpenge-prep",
+      "input": "Dagpenge prep. I am a member of an a-kasse since March 2022, full time. I was a logistics coordinator in Aarhus, dismissed due to cutbacks, notice ends 30 November, I have been released from duties since 1 October but paid until the end. They pay 1 month's severance. I worked in Sweden for 8 months in 2023. I have 9 days of holiday left that will be paid out. I am planning a week in Spain over Christmas."
+    },
+    {
+      "skill": "fi-verokortti-kela-prep",
+      "input": "Verokortti and Kela. I moved to Tampere from Estonia on 1 March with a permanent contract as a software tester, 3,600 a month. My tax card was made in March with an estimate of 30,000 for the year, limit printed 30,000, rate 17 percent then 38 over the limit. From September I got a raise to 4,100 and a 2,000 bonus in November. Tax withheld to October about 4,900. I commute 22 km by bus. I rent a flat for 780. I applied for nothing at Kela and I am not sure if I am covered; I want to ask about housing allowance."
+    },
+    {
+      "skill": "nordic-move-in-registration-checklist",
+      "input": "Checklist. I am Indian, moving to Copenhagen on 5 January for a job at a pharma company, 3 year contract, my employer applied for my work permit and it is approved. My wife and 6 year old daughter come with me. We have a temporary flat for 2 months through the company. I need to know the order: CPR number, MitID, bank, tax card, doctor, school. I arrive on a Sunday and start work on the Wednesday."
+    },
+    {
+      "skill": "photo-shot-list",
+      "input": "Shot list for a half-day shoot at a small bakery for their new website and social. Deliverables: 1 wide hero banner landscape, 6 product shots on white-ish background, 4 lifestyle shots of the counter and customers, 3 portraits of the owner and two bakers, 10 square crops for social, 1 vertical for a poster. Time: 7 am to 11 am, bread comes out at 7.30, shop opens at 8, busiest 8.30 to 9.30. Window light from the east. Just me and an assistant. Owner hates posed photos. References she liked: warm, flour in the air, hands at work."
+    },
+    {
+      "skill": "shoot-call-sheet",
+      "input": "Call sheet. Corporate film for a furniture workshop, Thursday. Crew: me (director and camera), Jo (sound), Lee (assistant). On screen: the founder Anna and two makers. Location 1: workshop, Unit 4 Canal Yard, loading bay at the back, park in bays marked visitor. Location 2: showroom in town, 20 minutes away, on-street parking only. Plan: arrive 8, set up, interviews with Anna 9 to 10.30, makers at work 10.30 to 12.30, lunch, showroom 2 to 4, golden hour exterior of the workshop if clear. Recce notes: machines loud until 9.30, dust, no open-toed shoes, forklift in the yard. Client's marketing manager Priya will be there in the morning."
+    },
+    {
+      "skill": "location-recce-report",
+      "input": "Recce write-up. Furniture workshop, Unit 4 Canal Yard, visited Monday 2 pm, overcast, with the founder Anna. Main workshop: 15 by 9 metres, north-light roof windows, even soft light, fluorescent tubes that flicker on camera at some shutter speeds. Table saw and extractor very loud, they can stop the extractor for 20 minutes at a time. Good interview spot by the timber racks. Showroom corner upstairs is quiet but small, 3 by 4 m, west window, Anna says sun comes in about 4 pm. Power: plenty of sockets, some on the machine circuit. Yard is shared with a brewery, their forklift runs most mornings and a train passes behind every 30 minutes or so. Brewery's logo is on the wall opposite the door. Landlord owns the yard."
+    },
+    {
+      "skill": "release-form-checklist",
+      "input": "Release checklist for the workshop film. Use: the client's website, social media and paid online adverts, 3 years. Appearing: founder Anna, makers Dev and Sara, a 16 year old apprentice Kit, the client's marketing manager may walk through, customers possibly in the showroom. In frame: the brewery's logo across the yard, a painting by a local artist in the showroom, power tools with brand names. Our model release says: grants the production company and its client the right to use the person's image and voice in the film and related promotion worldwide in all media for 5 years, no payment, no right to approve the edit. No location release yet; landlord owns the yard."
+    },
+    {
+      "skill": "photography-quote-and-licence",
+      "input": "Quote for the bakery. Half day shoot 450, assistant 120, editing 25 final images 300, travel 30. She wants them for the website, social media and a poster in the window. I am happy to include those for 3 years in this country. Not included: paid adverts, packaging, passing them to the flour brand she works with. If she wants packaging later I would charge about 50 percent of the original fee again; ads I would quote case by case. Deposit 30 percent to book, balance before delivery. Delivery 10 working days. One round of changes. I keep copyright and want a credit on the website. I do not hand over raw files. Not tax registered."
+    },
+    {
+      "skill": "image-delivery-notes",
+      "input": "Delivery note for the bakery. Sending 25 finals from about 600 frames. Two folders: 'web' (2,000 pixels long edge, sRGB JPEG) and 'print' (full size JPEG, good to A2), plus 10 square crops in 'social'. Names like bakery_014_hands-dough_web.jpg, numbers follow the shot list. Link expires in 30 days. One round of changes included, I would like requests within 2 weeks. Licence: website, social, window poster, 3 years, this country, credit on the website. I keep files 1 year. She asked last time 'can I just have all of them'."
+    },
+    {
+      "skill": "documentary-interview-plan",
+      "input": "Interview plan. Three minute film for the furniture workshop's website. Interview with Anna, the founder, 45 minutes, in the workshop by the timber racks, my voice will not be in the film. Story: she left an office job at 38 to retrain, nearly closed in 2022, now employs four people including an apprentice. The edit needs: why she left, one specific moment she nearly gave up, what she feels when a piece leaves the workshop, something about teaching Kit. She is nervous on camera and tends to give short answers. The client does not want the financial detail of 2022 mentioned, Anna has agreed to talk about 'a hard winter'."
+    },
+    {
+      "skill": "production-budget-top-sheet",
+      "input": "Budget for the workshop film. One shoot day. Me director and camera 550, sound recordist 320, assistant 150. My own camera kit, I charge 150 a day for it; hire a second lens set 85. Travel 60 miles return at 45p, lunch for 5. Edit: 3 days at 300, one 3 minute film plus three 20 second social cuts. Client gets 2 rounds of changes. Music: a library track, licence about 60 for online use. Colour grade I do myself, half a day. Subtitles for the social cuts. Client said 'around 2,500'. Have not thought about insurance or drives."
+    },
+    {
+      "skill": "post-production-handover",
+      "input": "Handover to my editor for the workshop film. Shot Thursday. Card A: interview with Anna, two angles, clips A001 to A014, best answers in A006 (why she left, from about 2 min in), A009 (the hard winter, she gets emotional at about 4.30), A012 (teaching Kit). Card B: makers at work, B001 to B088, slow motion in B040 to B055 at 100 frames. Card C: showroom and exterior, the sunset exterior is C021. Sound: recorder files synced by clap, lav on channel 1, boom on 2. 25 frames, 4K, log profile. Extractor noise under some of the workshop shots. Brewery logo visible in C003 to C008. Kit's release is not signed yet. Want 3 minutes plus three 20 second vertical cuts with subtitles. Two drives, one with me, one going to the editor. Client liked a calm pace, no fast cuts."
+    },
+    {
+      "skill": "podcast-show-concept",
+      "input": "Show concept. I am a retired district nurse and I want to make a podcast where I talk to people who care for a relative at home, practical not sentimental. I picture someone listening while driving to or from a parent's house, tired, wanting one useful thing and to feel less alone. Interview format, maybe 30 minutes. I have a decent USB microphone and about 6 hours a week. I have never edited audio. I know a lot of carers, community nurses and a couple of occupational therapists. Success: 500 regular listeners and some of them writing in."
+    },
+    {
+      "skill": "podcast-season-plan",
+      "input": "Season 1 plan for my carers podcast, 8 episodes, fortnightly from 3 March. Ideas: getting a diagnosis and nobody tells you what happens next (a daughter I know); the hospital discharge (a discharge nurse, not asked yet); making the house work (an occupational therapist, said yes); money and forms (someone from a carers' charity, not asked); nights; when your relative refuses help; looking after yourself without the cliché; and one where I answer listeners' questions. I can record on Tuesdays and edit on Thursdays, editing takes me about 5 hours an episode. Away for two weeks in April."
+    },
+    {
+      "skill": "podcast-episode-outline",
+      "input": "Outline for episode 3, 'Making the house work', 30 minutes, guest is Farah, an occupational therapist with 20 years in community practice. Takeaway I want: you do not need a full adaptation to make tomorrow easier; three small changes and how to ask for an assessment. Material: Farah's story about a man who could not get out of his chair until they raised it on blocks; my own story about a commode nobody wanted; listeners sent 4 questions. No sponsor. Call to action: send me your question by voice note. Listener is driving, tired."
+    },
+    {
+      "skill": "podcast-guest-pitch",
+      "input": "Pitch to a hospital discharge coordinator, Mr Okafor, whom I heard speak at a carers' event in the autumn about 'the first 72 hours at home'. I want him for episode 2. My show: new, launches 3 March, for people caring for a relative at home, no listeners yet but I have 140 people on a mailing list from my years as a district nurse. Angles: what families are not told at discharge; the three questions to ask before leaving the ward; what to do when the equipment has not arrived. 40 minutes on a video call, any Tuesday in February, he can hear the edit before it goes out. I have not met him."
+    },
+    {
+      "skill": "podcast-guest-prep-brief",
+      "input": "Prep for Farah, occupational therapist. From her bio: 20 years in community practice, now runs a small independent assessment service, wrote a short guide called 'Small Changes' for a carers' charity. From my notes of our phone call: she says the biggest mistake is waiting for the 'proper' equipment; she has a story about chair raisers and another about a family who removed all the rugs and the father stopped going into the lounge because it no longer looked like his home; she does not want to discuss costs of her private service. 30 minute episode. Listener: tired carer in the car."
+    },
+    {
+      "skill": "podcast-trailer-script",
+      "input": "Trailer, 60 seconds, for my carers podcast 'The Night Shift at Home'. Launches 3 March, fortnightly. I have recorded episode 3 already: clip of Farah saying 'he could not get out of his chair, and all it took was four blocks of wood', and one of me saying 'nobody tells you what happens the day after the ward'. For people caring for a relative at home. Each episode: one person who has been there or does the job, one thing to try this week. My tone is dry and warm. No music yet."
+    },
+    {
+      "skill": "podcast-edit-notes",
+      "input": "Edit notes. Raw recording with Farah 52 minutes, target 30. Timestamps from my notes: 00:00 to 04:10 chat and sound check; 04:10 her background (long); 09:30 chair raisers story, great; 14:00 I ramble a question about my own patients for 2 minutes; 16:20 three small changes: lighting on the route to the toilet, a chair with arms, removing one trip hazard not all rugs; 24:00 the rugs story, best moment; 29:15 she mentions a named local supplier and prices; 31:00 how to ask for an assessment; 37:40 dog barks, we restart; 38:10 listener questions, 4 of them, the third is weak; 47:00 what she wishes people asked; 50:30 goodbyes. At 33:20 she says a waiting time figure she later asked me to remove. Takeaway: three small changes and how to ask for an assessment."
+    },
+    {
+      "skill": "listener-survey-and-sponsor-package",
+      "input": "After season 1. Host dashboard says: 8 episodes, about 420 downloads per episode within 30 days, 71 percent listen past the halfway mark, mailing list 390. I want a survey to learn who is listening and what they need. Then a sponsor one-pager: I would offer one host-read message per episode and a line in the newsletter. I would only take sponsors useful to carers; no funeral plans, no gambling, no miracle supplements. I am thinking 60 per episode or 400 for the season of 8. A local mobility equipment shop has asked."
+    },
+    {
+      "skill": "episode-retrospective",
+      "input": "Season 1 retrospective. 30-day downloads: ep1 diagnosis 510, ep2 discharge 470, ep3 house 455, ep4 money and forms 380, ep5 nights 440, ep6 refusing help 465, ep7 looking after yourself 350, ep8 listener questions 300 (only out 12 days). Retention: most hold about 70 percent to halfway; ep4 drops to 48 percent by minute 9, which is where the charity guest read out a list of benefit names; ep7 drops at minute 3 during my 4 minute intro. Messages: 23 emails, 9 about ep6, 5 asking for an episode on dementia, 3 said episodes are a bit long for the drive. Ep4 took me 11 hours because of re-recording; others about 6."
+    },
+    {
+      "skill": "social-work-assessment-writeup",
+      "input": "Assessment write-up. Referral from school 20 Nov: K, aged 7, arriving hungry, twice in same clothes all week, told teacher mum sleeps all day. Home visit 25 Nov: mum (L) present, flat cold, little food in cupboards, K's room tidy with bedding. L says she lost her job in October, benefits not started, feels low, GP gave tablets. Dad not involved, lives away. Maternal gran visits weekly, brings shopping, I spoke to her 27 Nov, she is worried L is not opening post. School says attendance 96 percent, K is bright and chatty. K told me she likes it when gran comes because there are crumpets, and that mum cries. Health visitor: no previous concerns. Our framework uses child's needs, parenting capacity, family and environment."
+    },
+    {
+      "skill": "case-chronology-builder",
+      "input": "Chronology for review, 2026 only. Notes: 14 Jan police notification, argument at home, child present, no injuries. 3 Feb health visitor, baby weight fine. 20 Feb missed dental. March sometime, mum moved in with new partner (mum told school). 2 Apr school: K late 6 times this term. 18 Apr missed paediatric appointment. 9 May police notification, neighbour reported shouting, partner left before arrival. May to September no social work contact, case closed 30 May. 20 Nov school referral, hungry. 25 Nov home visit. School email says partner left in August but mum told me October."
+    },
+    {
+      "skill": "social-work-case-note",
+      "input": "Case note. Home visit Tuesday 2 Dec 3.45 pm unannounced. Mum L answered in dressing gown, seemed flat, slow to answer. K back from school, eating toast. Flat warmer than last time, heater on in lounge. Fridge: milk, eggs, a pizza. Post piled unopened by door, maybe 20 letters. L said benefits claim still not sorted, she has not phoned them, says what is the point. Taking tablets most days. Saw K alone in her room 10 min, she showed me a drawing of gran's house, said mum made dinner yesterday, pasta. K said she does not like it when mum is in bed when she gets home. Gran due Thursday. I think low mood is the main driver, not unwillingness. I will ask welfare rights to call L, and speak to GP with consent, L agreed."
+    },
+    {
+      "skill": "court-report-structure",
+      "input": "Structure my statement. Our legal team says the court is being asked for a supervision order, not removal, and has given me the template headings: background, chronology summary, assessment of parenting, child's wishes and feelings, options, plan. Child K, 7, lives with mum L. Evidence: two police notifications 2025, school referral Nov 2026, my assessment, GP letter confirming depression and that L is now engaging, gran's statement offering to have K two nights a week. Options I see: no order with a child in need plan; supervision order; K living with gran. L says she will work with us but hates the idea of court. K says she wants to stay with mum and see gran more."
+    },
+    {
+      "skill": "plain-language-care-plan",
+      "input": "Rewrite in plain language. Current plan says: Outcome 1, parent to engage with mental health services and comply with medication. Outcome 2, home conditions to be maintained to an acceptable standard. Outcome 3, child's basic care needs to be consistently met. Outcome 4, financial stability to be achieved. Monitoring by social worker. Reality: L has agreed to see the GP monthly and take tablets; welfare rights officer Sam will help her with the benefits claim on 11 Dec; gran will have K Tuesdays and Thursdays after school and do a shop on Thursdays; school will give K breakfast club free; I visit fortnightly. Review 20 January. If no improvement we would hold a strategy meeting."
+    },
+    {
+      "skill": "multi-agency-meeting-minutes",
+      "input": "Minutes for core group 4 Dec, I chaired. Present: me, class teacher Mrs O, health visitor J, mum L, gran. Apologies GP (sent letter), welfare rights. School: K attendance 97 percent, eating breakfast club, brighter, one day in same jumper as before. HV: nothing new. GP letter: L attended 28 Nov, medication continued, review 4 weeks. L: says she is trying, finds letters overwhelming, wants me to stop coming unannounced. Gran: happy to keep Tuesdays and Thursdays, worried about Christmas holidays. I said unannounced visits stay for now, L unhappy with that. Agreed: school to offer holiday club place, gran to open post with L on Thursdays, I chase welfare rights. Not agreed: whether to step down in January, HV thinks yes, I think too soon. Next 15 Jan."
+    },
+    {
+      "skill": "social-work-supervision-prep",
+      "input": "Supervision Friday, 90 minutes. Caseload 27 children across 14 families. Worrying: K family, disagreement with health visitor about stepping down in January, I want manager's view. M family, dad released from prison next week, no licence conditions shared with us yet, I need to chase probation and may need a strategy meeting. B siblings, foster placement wobbling, carer gave 28 days notice informally. Routine: 6 assessments, 2 overdue by a week because of sickness cover. From last time: I was to complete the M chronology, half done. I need sign-off to close the T case. I worked 3 late evenings this fortnight and I am behind on recording."
+    },
+    {
+      "skill": "case-closure-summary",
+      "input": "Closure summary, stepping down to early help. K family, open 20 Nov to 28 Feb. Involved because K was hungry and unkempt, mum L depressed after job loss. Did: assessment, child in need plan, fortnightly visits, welfare rights referral, GP liaison. Now: benefits in payment since 9 Jan, L seeing GP monthly, mood better by her account and gran's, food in house on last 5 visits, K at breakfast club, attendance 98 percent. Remaining: L's mood dips when post piles up; gran is the main support and is 74. School and GP aware. Early help family worker Asha has accepted from 1 March. L says she is relieved but nervous. K says can gran still come Thursdays."
+    },
+    {
+      "skill": "decision-letter-to-family",
+      "input": "Letter to L please. Decision at the review on 20 Feb, chaired by my manager: children's social care will close on 28 Feb and the family will have an early help worker, Asha, from 1 March. Reasons: benefits sorted, L seeing GP, food and heating consistently ok, K doing well at school. Asha will visit every 3 weeks to start, mainly to help with post and budgeting. Gran continues Tuesdays and Thursdays. If L disagrees she can ask my manager to look again or use the council complaints process, I will add the details. L reads fine but gets overwhelmed by long letters, she asked for short. My number stays live until 28 Feb."
+    },
+    {
+      "skill": "network-maintenance-change-request",
+      "input": "Change request. Software upgrade on the two core aggregation routers at the Northgate exchange, AGG1 and AGG2, from version 7.2 to 7.4 to fix a memory leak that caused a reload in October. They are a redundant pair carrying broadband for about 38,000 homes and 210 business circuits. Plan: Tuesday 16 Dec 01:00 to 05:00. Do AGG2 first: drain traffic by raising routing cost, confirm traffic moved, upgrade (about 35 min including reboot), restore, soak 20 min, then AGG1 the same. During each upgrade there is no redundancy. Tests: all neighbours up, subscriber session count back within 2 percent of baseline, no new alarms. Back-out is boot the previous image, about 20 min per router. Engineer on site Wen, remote support from the vendor booked."
+    },
+    {
+      "skill": "telecom-major-incident-report",
+      "input": "Incident report. Mobile data and voice lost across the Eastfield area on 3 December. 06:12 a planned software patch on the packet core node EF-PGW2 completed; 06:14 sessions began dropping; first alarm 06:15 but classed minor; first customer calls 06:25; social media noise by 06:40; incident declared 07:05; cause narrowed to a licence file not carried over by the patch at 07:50; rollback started 07:55; data restored 08:30; voice restored 08:42; closed 11:00. About 214,000 mobile customers, 2G fallback worked for voice in some cells. We think emergency calls roamed to other networks but have not confirmed. Status page updated 07:20, SMS apology sent 12:00. The patch had been tested in the lab on a different licence model."
+    },
+    {
+      "skill": "plan-change-notification",
+      "input": "Price change notice. Home broadband. From 1 April, all out-of-contract customers on Fibre 100 go from 32 to 35 a month, Fibre 500 from 45 to 48. In-contract customers are not affected. Reason we want to give: wholesale and energy costs. Options: stay (nothing to do); re-contract for 18 months and keep the old price; move down to Fibre 50 at 27; leave. Regulatory team says: out-of-contract customers can leave any time with 30 days notice and no fee, we must notify at least one month before, and must mention the social tariff (Essential 50 at 15 a month for people on certain benefits). About 61,000 customers. Send by email, SMS where no email."
+    },
+    {
+      "skill": "wayleave-request-letter",
+      "input": "Wayleave letter to the freeholder of Albion Court, a block of 24 flats, via their managing agent. We want to bring full fibre into the building: one 20 mm duct through the existing cable entry in the basement plant room, a wall box about 30 by 40 cm in the plant room, then small white cable up the existing risers to a connection point on each of 4 floors. 3 residents have ordered. Work takes 2 days, 8 am to 5 pm, some drilling in the plant room only. We make good any holes and fire-stop the risers. No cost to the freeholder; estates say no payment is offered for multi-dwelling installs and the document is our standard MDU wayleave. First letter sent 20 October, no reply. Contact is our wayleave officer Imran."
+    },
+    {
+      "skill": "number-porting-dispute-response",
+      "input": "Complaint from a hairdresser: she moved her business mobile to us on 24 November to keep the number she has had for 11 years, it is on her shop sign. She says the number has been dead for 9 days and she is losing bookings. Log: 24 Nov 10:02 order placed with port code. 24 Nov 10:05 port request sent. 25 Nov 09:30 rejected by losing provider, reason recorded as account name mismatch. 25 Nov 09:31 automated SMS sent to customer's NEW temporary number asking her to contact us. No further action until she called 4 Dec. 4 Dec agent resubmitted with corrected business name. 5 Dec accepted, port date 8 Dec. Meanwhile losing provider disconnected her old SIM on 30 Nov when her contract ended. Today is 6 Dec. We can offer a credit, amount at my discretion up to 100."
+    },
+    {
+      "skill": "cell-capacity-planning-note",
+      "input": "Capacity note for site WEST-0412, 3 sectors, 4G on two bands plus 5G on one, fibre backhaul 1 Gbps. Sector 2 faces a new housing estate. Busy-hour resource utilisation sector 2 lower band, monthly average: Jun 61 percent, Jul 64, Aug 66, Sep 70, Oct 73, Nov 76. Our planning trigger is 80 percent for 4 consecutive weeks. User throughput at busy hour fell from 14 to 8 Mbps over the same months. Sectors 1 and 3 are under 45 percent. Estate has 220 homes occupied of 600 planned, rest complete by end of next year. Options the RF team mentioned: retilt and load-balance to the higher band (2 weeks), add a second carrier on sector 2 (4 months), new small cell in the estate (9 to 12 months)."
+    },
+    {
+      "skill": "interconnect-agreement-decoder",
+      "input": "Decode for our operations and finance leads. We are a small mobile virtual operator buying wholesale from a host network. Key terms from the contract: 3 years from 1 March, auto-renews 12 months unless 6 months notice. Data 1.90 per GB first year, falling 8 percent each anniversary; voice 0.6p a minute rounded up per minute; SMS 0.4p. Minimum annual spend 2.4 million, shortfall payable in full. We must give a 12 month rolling forecast quarterly, and if actual exceeds forecast by more than 20 percent host may throttle. Invoices monthly, pay in 30 days, disputes within 21 days of invoice or deemed accepted. Network availability 99.5 percent monthly, credits of 2 percent of monthly charges per 0.1 percent below, must be claimed in 30 days. We currently run about 95,000 GB a month."
+    },
+    {
+      "skill": "field-engineer-job-pack",
+      "input": "Job pack. Business fibre install for a dental practice, order BF-88213, appointment Thursday 11 Dec 8 to 12, customer told by email. Address: first floor, 14 to 16 Market Row, above a bakery, entrance at the rear via Cooper's Yard. Practice manager is Lin, opens at 8.30. Survey notes from October: fibre to be brought from pole DP 44 across the yard to a bracket on the rear wall at first floor height, through the wall by the comms cupboard next to reception. Landlord consent received for drilling. Ladder work, yard has delivery vans until 9. Asbestos register not seen. Install ONT and router, hand over working service 500 Mbps, static IP. Need: 60 m drop cable, wall bracket, ONT, router, 8 mm masonry bit. Close-out needs speed test screenshot and photo of the wall entry sealed."
+    },
+    {
+      "skill": "retention-offer-rules",
+      "input": "Retention rules for our broadband cancellation line. Reasons we log: price about 45 percent, moving home 20, slow or unreliable service 20, better offer elsewhere 10, other 5. Segments we use: in-contract, out-of-contract under 2 years, out-of-contract over 2 years. Offers we can fund: plan downgrade, up to 6 pounds a month off for 12 months, free router upgrade, a free engineer visit, home-move with no fee. Agents can do up to 3 pounds, team leaders 6. Problem: average discount has crept to 5.40 and customers post online that you have to threaten to leave. Regulatory team says we must process a cancellation on request without making the customer call back, and must mention the social tariff to anyone who cites affordability."
+    },
+    {
+      "skill": "therapy-intake-summary",
+      "input": "Intake write-up. Client F, 29, self-referred. Says she cannot switch off, lies awake replaying conversations, has started avoiding team meetings since a presentation went badly in September. Promoted in June. Says I feel like a fraud. Sleep 4 to 5 hours. Drinks 2 glasses of wine most nights to wind down, up from weekends only. Lives with partner, supportive. Mum was very critical growing up, she said that unprompted. One previous course of counselling at university, did not find it useful, too vague. Asked about self-harm and suicidal thoughts: none now, fleeting thoughts at 19, no plan then. Wants to stop dreading work. I work in CBT. Did not get to physical health or medication."
+    },
+    {
+      "skill": "therapy-session-note",
+      "input": "DAP note please. Session 5 of 12, 50 min, in person. F arrived late, said nearly did not come. Did the thought record twice not daily. Presented in team meeting Tuesday, heart racing, but did it. Boss said good job, she thinks he was just being nice. We looked at evidence for and against I am a fraud, she came up with 3 for and 7 against. Tearful talking about mum reading her school reports aloud. Sleep still 5 hours. Wine down to weekends, she says. No thoughts of self harm, I asked. Agreed: one behavioural experiment, ask one question in Thursday's meeting. Next session 16 December 4 pm. I felt quite protective of her today."
+    },
+    {
+      "skill": "therapy-treatment-plan",
+      "input": "Treatment plan for client F from my intake. 12 sessions weekly, CBT. Her words: I want to stop dreading work, I want to sleep, I want to stop feeling like a fraud. She avoids speaking in meetings (0 contributions last month by her count), sleeps 4 to 5 hours, drinks most nights. I use a weekly anxiety questionnaire and a 0 to 10 dread rating. I plan psychoeducation, thought records, behavioural experiments around speaking up, sleep routine work, and later some work on the critical-parent rules. She is keen but perfectionistic about homework."
+    },
+    {
+      "skill": "therapy-safety-plan-record",
+      "input": "Need to write this up tonight. Client T, 41, session 3, told me that since his redundancy he has had thoughts most evenings that his family would be better off without him. I asked about plan, means, intent and what stops him. No plan, no intent, says his kids stop him and he would never. Has old painkillers in the house, agreed his wife will take them to the pharmacy. Warning signs he named: being alone after 9 pm, scrolling job sites. Helps: walking the dog, calling his brother Sam, the football podcast. He agreed I can write to his GP. I gave him our service's crisis card. I assessed as low immediate risk. Next session moved up to Friday. Our policy says inform supervisor within 24 hours."
+    },
+    {
+      "skill": "therapy-referrer-letter",
+      "input": "Letter to GP please. Client T, the one from Friday. He consented verbally in session on 9 December, I noted it, to me telling the GP about the low mood and the thoughts, and asking for a review. He does not want the redundancy details or anything about his marriage in it. Started with me 25 November, weekly, counselling through the employee scheme, 8 sessions. Thoughts of family being better off, no plan or intent, safety plan made, wife removed old medication. He has not seen the GP in 2 years and is not on anything. I would like the GP to review him. I am a counsellor at an agency, contact via the office line."
+    },
+    {
+      "skill": "clinical-supervision-prep",
+      "input": "Supervision Thursday, 60 minutes, my supervisor likes me to bring a question not a story. Caseload 14. Worrying me: T (disclosed thoughts last week, safety plan done, GP letter sent, I keep checking my phone). F, going well but I notice I want to rescue her and I gave her an extra 10 minutes twice. R, 9 sessions, nothing shifts, I dread the hour, he talks about his ex the whole time. New referral B, 17 years old, parents paying, mum emailed me asking how it is going. From last time: I was to re-read the agency's policy on contact with parents, not done."
+    },
+    {
+      "skill": "therapy-ending-summary",
+      "input": "Closing summary and a letter for F. 12 sessions, 4 November to 3 February planned, she attended 11, missed one with flu. Came with dread of work, poor sleep, feeling a fraud. Goals: speak in meetings, sleep 6.5 hours, drink only at weekends. Now: contributes in most meetings, led one. Sleep around 6 to 7 hours. Wine weekends only since week 6. Anxiety questionnaire 15 at start, 6 at end. Dread rating 8 to 3. What she said helped: the evidence list, and saying the fraud thought out loud. Early signs she named: rewriting emails more than twice, skipping lunch. Planned ending. No risk. Can self-refer again through the same service."
+    },
+    {
+      "skill": "therapy-practice-policies",
+      "input": "Write my working agreement. I am a counsellor in private practice, sessions 50 minutes weekly, in person at a rented room and online. Fee 60 pounds, pay by bank transfer by the day before. 48 hours notice to cancel or the full fee is due, I waive it once a year for illness. If I cancel, no charge and I offer another slot. Late arrivals: session still ends on time. Between sessions: email for scheduling only, I reply within 2 working days, I do not offer crisis support. I keep brief notes, stored encrypted. I am a member of a professional body and have insurance. I do not accept friend requests. I ask for 2 sessions notice to end."
+    },
+    {
+      "skill": "therapy-enquiry-replies",
+      "input": "Templates please, and triage this one that came in at 11 pm: Hi, I found you online. My sister died in March and I am not coping, I cannot stop crying at work and my manager has said something. Do you have any evening slots? I do not really know how this works. Thanks, Dee. About me: I see adults for anxiety, low mood and work stress, CBT based, Tuesday and Thursday evenings online, currently full with a wait of about 6 weeks. I do not specialise in bereavement but there is a local bereavement charity I signpost to, and I use the national crisis line and 999 for emergencies. First session is 50 minutes, 60 pounds."
+    },
+    {
+      "skill": "uk-self-assessment-records-prep",
+      "input": "Help me get ready for Self Assessment. I am employed (I have a P60 showing my pay and tax) and I started freelance illustration on the side in June; invoices total 8,400, paid into my personal account. Expenses I noted: software 310, a tablet 720, part of my phone bill, train fares to two clients 96, a desk. I also rent out a room to a lodger for 450 a month. I paid into a personal pension. I have never filed a return and do not have a UTR. I had some bank interest too."
+    },
+    {
+      "skill": "uk-payslip-tax-code-decoder",
+      "input": "Explain this payslip. Tax code 1100L M1. Basic pay 2,916.67. Overtime 180.00. PAYE tax 512.40. NI 221.33. Pension EE 145.83. Student loan 61.00. 'BIK medical' 38.50 shown in a separate box. Net pay 2,156.11. Last month my net was 2,297 with the same basic pay and no overtime. I started a company medical insurance scheme two months ago. I only have this one job. My contract says 35,000 a year."
+    },
+    {
+      "skill": "uk-tenancy-deposit-dispute-prep",
+      "input": "Deposit dispute. I rented a one-bed flat in Leeds for 2 years 3 months, deposit 1,150, protected with one of the schemes. Landlord wants to deduct: professional clean 220, carpet replacement in the bedroom 480 ('stained'), repainting the hall 150 ('scuffs'), a missing key 25. Check-in inventory says carpets 'fair, some marks', hall walls 'freshly painted', property 'professionally cleaned'. Check-out report has photos of a wine stain by the bed and scuffs at suitcase height. I cleaned it myself for a day and have photos. I did lose a key. The carpet was not new when I moved in."
+    },
+    {
+      "skill": "uk-council-tax-query-letter",
+      "input": "Council tax letter. My partner moved out on 3 August and I have lived alone since, but the bill is still for two adults. I think I should get the single occupier discount from that date. Account ending 4471. I have her new tenancy agreement showing her address from 3 August and my bank statements. I have also had a reminder notice for an instalment I missed in October because money was tight; I can pay 60 a month extra to catch up. Council is in England."
+    },
+    {
+      "skill": "uk-nhs-complaint-letter",
+      "input": "Complaint about my mother's care, I have her consent. England. She is 81. On 4 March she fell at home, ambulance took her to the hospital emergency department, discharged at 2 am on 5 March with no X-ray of her hip, told it was bruising. She could not weight bear. On 7 March our GP sent her back; X-ray showed a fractured hip, operated on 8 March. On the ward her hearing aids were lost and nobody told us she had a fall on the ward on 10 March until we saw a bruise. I raised it verbally with the ward sister on 11 March, nothing since. I want to know why no X-ray was done, an apology, and the aids replaced."
+    },
+    {
+      "skill": "uk-subject-access-request",
+      "input": "Subject access request to my former employer, a retail chain. I worked at the Derby store from 2021 to September this year and was dismissed after a disciplinary. I want my HR file, the investigation notes and witness statements about me, emails between my store manager and the area manager mentioning me between June and September, my rota and clocking records, and CCTV from the stockroom on 14 August between 2 and 4 pm. Employee number 60318. I would like it by email. I have not asked before."
+    },
+    {
+      "skill": "uk-flexible-working-request",
+      "input": "Flexible working request. I am a payroll administrator, full time Monday to Friday 9 to 5.30 in the office, team of four. I want to work 8 to 4 and from home on Tuesdays and Thursdays from 6 January, because my father now needs help in the late afternoons. Payroll cut-off is the 20th each month and the week before is busy; I would be in the office every day that week. Phones are covered by rota until 5.30. My manager worries about 'setting a precedent'. I have not made a request before. England."
+    },
+    {
+      "skill": "uk-school-admission-appeal",
+      "input": "Appeal for a Year 7 place. My daughter was refused her first choice secondary, refused on distance (we are 0.3 miles beyond the last place offered), allocated a school 4 miles away with two buses. She has type 1 diabetes diagnosed last year, her specialist nurse is based at the clinic 5 minutes from the first choice school and has offered to write. The first choice school has a full-time medical room and staff trained on insulin pumps (on their website). Her older brother left that school last year. Her primary friends are going there. The letter says appeal within 20 school days. England."
+    },
+    {
+      "skill": "uk-letter-before-claim",
+      "input": "Small claim prep. I paid a builder, trading as a limited company, a 2,400 deposit on 12 May for a garden wall, written quote for 4,800, start date 2 June. They dug a trench on 3 June and never came back. I have messages promising to return on four dates, the last on 28 July. On 15 August I told them in writing I was cancelling and wanted the deposit back less 300 for the trench. No reply since. Another builder has quoted 5,600 for the same wall. I paid by bank transfer. England."
     }
   ]
 }
