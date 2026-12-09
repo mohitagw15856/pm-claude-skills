@@ -1,0 +1,22 @@
+{
+  "name": "pm-telecoms",
+  "displayName": "PM Skills: Telecoms",
+  "version": "1.0.0",
+  "description": "Telecom operators and ISPs: maintenance change requests, major incident reports, plan-change notices, wayleave letters, porting disputes, cell capacity notes, interconnect terms, field job packs and retention rules.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "telecoms",
+    "network",
+    "isp",
+    "mobile",
+    "operations"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

@@ -10,6 +10,8 @@ meant," late or withheld payment — traces to a vague SOW. This skill writes a 
 in (and explicitly *out*), how each deliverable is accepted, when money changes hands, and how changes are
 handled — so both sides are protected.
 
+> **Not quite this?** Use `fit-for-work-statement` when a clinician needs to word a fit note or sick note about what a patient can do at work.
+
 ## Required Inputs
 
 Ask for these only if they aren't already provided:
@@ -71,5 +73,5 @@ Statement-of-work / contracting practice — explicit scope + exclusions, accept
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/statement-of-work.html
 
-<!-- pm-claude-skills v86.0.0 | skill: statement-of-work | source: skills/statement-of-work/SKILL.md | sha256: f6356847c71b460b9a584effa574d7ace68016277b86f96290b46621783a4e49 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: statement-of-work | source: skills/statement-of-work/SKILL.md | sha256: 52d85325ceeb466af0d447ab8a5533b111ee428c6570856d4a59ac608f45d9eb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

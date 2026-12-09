@@ -1,0 +1,22 @@
+{
+  "name": "pm-aviation",
+  "displayName": "PM Skills: Aviation",
+  "version": "1.0.0",
+  "description": "Airline, airport and ground-handling teams: safety reports, disruption notices, recovery briefs, turnaround debriefs, control-centre handovers, audit responses, briefing sheets and baggage replies.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "aviation",
+    "airline",
+    "airport",
+    "ground-ops",
+    "safety"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

@@ -9,6 +9,8 @@ A complaint gets resolved when it's specific, reasonable, and makes the desired 
 angry. This skill writes a letter that lays out the facts, states exactly what you want, and gives a clear
 deadline, in a firm professional tone that a customer-service team can actually action.
 
+> **Not quite this?** Use `uk-nhs-complaint-letter` when the complaint is about NHS care or a GP practice in the UK.
+
 ## Working from a brief
 
 Given "complain about a flight that was cancelled and they won't refund me", **write the full letter anyway** —

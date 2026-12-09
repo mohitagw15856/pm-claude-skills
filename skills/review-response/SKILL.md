@@ -10,6 +10,8 @@ at once. A good response thanks genuinely, takes ownership without being defensi
 channel, and shows future shoppers you're a business that cares. This skill writes that reply for the review in
 front of you, and gives you templates for next time.
 
+> **Not quite this?** Use `app-review-rejection-response` when an app store has rejected your build and you need to answer the reviewer.
+
 ## Working from a brief
 
 Given a review (or just "reply to a 1-star about late delivery"), **write the full response anyway** — infer a

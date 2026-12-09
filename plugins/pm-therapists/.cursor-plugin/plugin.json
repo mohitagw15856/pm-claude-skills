@@ -1,0 +1,22 @@
+{
+  "name": "pm-therapists",
+  "displayName": "PM Skills: Therapists",
+  "version": "1.0.0",
+  "description": "Therapists and counsellors: intake summaries, session notes, treatment plans, safety plan records, referrer letters, supervision prep, endings and practice policies.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "therapy",
+    "counselling",
+    "mental-health",
+    "practice",
+    "notes"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

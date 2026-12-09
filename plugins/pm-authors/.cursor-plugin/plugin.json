@@ -1,0 +1,22 @@
+{
+  "name": "pm-authors",
+  "displayName": "PM Skills: Authors",
+  "version": "1.0.0",
+  "description": "Authors of fiction and non-fiction: query letters, synopses, non-fiction proposals, chapter outlines, beta reader briefs, revision plans from editorial notes, cover copy, series bibles and self-publishing launch plans.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "authors",
+    "writing",
+    "publishing",
+    "books",
+    "self-publishing"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}
