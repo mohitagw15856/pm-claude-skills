@@ -10,11 +10,17 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 ## [Unreleased]
 
 ### Added
+- **`scripts/bundle-from-spec.mjs`:** builds a whole bundle from one spec file (every `SKILL.md` in the house layout, the bundle wiring and an eval case per skill), and refuses a name that is taken or that is an existing name reordered.
+- **Gap finder:** the hosted server counts `search_skills` queries that match nothing (short keyword queries only, nothing about the caller), shows them at `/stats/gaps`, and `scripts/gap-report.mjs` ranks them with open skill requests (`docs/TELEMETRY.md`).
 - **Sponsors:** a text row under the main sponsor logos (four places), a topic-page placement and a supported-provider placement; a price table in `SPONSORS.md` and the media kit, written from `sponsors.json`; an optional click counter (`/go/<id>` on the hosted Worker, one number per sponsor per month, nothing about the visitor); clicks, most-run skills and a PDF option in the monthly sponsor report; a "supported by" line for release notes and the weekly post; a Chinese sponsor guide (`docs/zh/sponsor.md`).
 - **`compatible` model provider:** any OpenAI-compatible service can be used by the commands that call a model, by setting three environment variables (`docs/PROVIDERS.md`).
 - **Pages:** ten animated skill clips (`clips.html`), six topic pages (`topic/`), eleven more profession pages (`for/`), and comparisons with custom GPTs, Anthropic's official skills and MCP servers.
 - **"Works with PM Skills" badge** (`docs/BADGE.md`).
 - **Scripts:** `release-create.mjs` attaches the offline bundle before a release is published; `add-tested-report.mjs` records a tester report; `usage-summary.mjs` lists the most-run skills from opt-in pings.
+
+### Changed
+- **The catalogue is read in parts.** Every page and the hosted server now load `skills-index.json` and one `skills-body/<bundle>.json` at a time, through a shared loader (`web/skills-data.js`), instead of the single `skills.json`. The single file is still published for tools that want everything at once, but no visitor downloads it, so the library can grow past the old 3 MB limit. A check (`tests/checks/skills-split.mjs`) keeps pages off it, and `web-budget.json` records the reason for each new limit.
+- **Hosted server memory:** it no longer holds every skill body; a body is fetched with its bundle when a skill is asked for.
 
 ### Fixed
 - The Release assets workflow no longer fails on a release that already has its bundle.

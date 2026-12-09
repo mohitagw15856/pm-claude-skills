@@ -145,7 +145,7 @@ function render(query) {
   }).join('');
 }
 
-fetch('skills.json').then((r) => r.json()).then((j) => {
+fetch('skills-index.json').then((r) => r.json()).then((j) => {
   SKILLS = Array.isArray(j) ? j : (j.skills || []);
   document.getElementById('total').textContent = SKILLS.length.toLocaleString();
   const inp = document.getElementById('q');

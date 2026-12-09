@@ -1,9 +1,9 @@
 {
   "_comment": "Page-weight budget for web/. Text limits are gzipped — what a visitor actually downloads. Binaries are measured raw. Enforced by scripts/check-web-weight.mjs; raise a limit deliberately, with a reason in the commit.",
   "files": {
-    "skills-index.json": 0.75,
-    "skills.json": 3.0,
-    "llms-full.txt": 2.0,
+    "skills-index.json": 1.0,
+    "skills.json": 6.0,
+    "llms-full.txt": 4.0,
     "app.js": 0.15,
     "index.html": 0.06,
     "campus/talk.html": 0.03,
@@ -14,8 +14,15 @@
     "docs-assets": 40,
     "offline": 41,
     "releases": 10,
-    "skills-body": 8
+    "skills-body": 12
   },
   "maxSingleAssetMb": 3,
-  "totalMb": 100
+  "totalMb": 130,
+  "_why": {
+    "skills.json": "The whole catalogue in one file, for tools that want everything at once (the update and review actions, the Obsidian plugin, older CLI versions). No page and no part of the hosted server reads it since the split; tests/checks/skills-split.mjs enforces that. Its size is therefore not visitor weight, and the limit is set to leave room for about 2,900 skills.",
+    "skills-index.json": "What a page loads to list skills: every field except the body, about 0.45 KB gzipped per skill. 1.0 MB holds about 2,200 skills.",
+    "skills-body": "One file per bundle, fetched when a skill of that bundle is opened. The directory total grows with the library; the per-asset cap still applies to each file.",
+    "llms-full.txt": "Read by crawlers and agents, never by a page.",
+    "totalMb": "Each skill adds about 53 KB across its page, share image, card, ZIP and catalogue entries. 130 MB holds about 2,200 skills; GitHub Pages allows 1 GB."
+  }
 }

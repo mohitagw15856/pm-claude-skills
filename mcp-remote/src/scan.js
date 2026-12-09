@@ -157,3 +157,39 @@ export async function handleSponsorStats(env, jsonResponse) {
   }
   return jsonResponse({ months, note: 'Clicks through /go/<id>, one counter per sponsor per month. Includes automated visits; nothing about a visitor is stored.' });
 }
+
+// ── Gap finder: searches that found nothing ──────────────────────────────────
+// When the search_skills tool returns no match, the query is counted so the
+// library can grow towards what people look for. Only a short keyword query is
+// kept: lower-cased, letters, digits, spaces and hyphens, at most four words and
+// forty characters. Anything longer, or with a long run of digits, reads like a
+// sentence or a reference number and is dropped. Nothing about the caller is kept.
+export function missKey(query) {
+  const q = String(query || '').toLowerCase().replace(/[^a-z0-9\u00c0-\uffff -]+/g, ' ').replace(/\s+/g, ' ').trim();
+  if (q.length < 3 || q.length > 40) return null;
+  if (q.split(' ').length > 4) return null;
+  if (/\d{5,}/.test(q)) return null;
+  return q;
+}
+
+export function recordMiss(query, env, ctx) {
+  const q = missKey(query);
+  if (!q || !env || !env.TRY_KV) return;
+  const key = `miss:${new Date().toISOString().slice(0, 7)}:${q}`;
+  const add = (async () => { try { await env.TRY_KV.put(key, String(+((await env.TRY_KV.get(key)) || 0) + 1)); } catch { /* counting must never break a search */ } })();
+  if (ctx && typeof ctx.waitUntil === 'function') ctx.waitUntil(add);
+}
+
+// GET /stats/gaps: the counted queries per month, most frequent first, public.
+export async function handleGapStats(env, jsonResponse) {
+  if (!env.TRY_KV) return jsonResponse({ months: {}, note: 'gap counting not configured' });
+  const list = await env.TRY_KV.list({ prefix: 'miss:', limit: 1000 });
+  const months = {};
+  for (const k of list.keys) {
+    const m = k.name.match(/^miss:(\d{4}-\d{2}):(.+)$/);
+    if (!m) continue;
+    (months[m[1]] ||= []).push({ query: m[2], count: +((await env.TRY_KV.get(k.name)) || 0) });
+  }
+  for (const rows of Object.values(months)) rows.sort((a, b) => b.count - a.count);
+  return jsonResponse({ months, note: 'search_skills queries that matched no skill. Short keyword queries only; nothing about the caller is stored.' });
+}

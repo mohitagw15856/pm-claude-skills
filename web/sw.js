@@ -12,7 +12,7 @@ const CORE = [
   './find.html', './listen.html', './offline.html', './capture.html',
   './handbook.html', './academy.html', './campaign.html',
   './reckoning.html', './daily.html', './spaced-review.js', './export-doc.js',
-  './workspace.js', './skills.json', './manifest.json',
+  './workspace.js', './skills-index.json', './skills-data.js', './manifest.json',
   './assets/product-notes.jpg', './assets/icon-192.png', './assets/icon-512.png',
 ];
 self.addEventListener('install', (e) => {

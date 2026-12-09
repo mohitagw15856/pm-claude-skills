@@ -9,6 +9,7 @@
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js" integrity="sha384-NNQgBjjuhtXzPmmy4gurS5X7P4uTt1DThyevz4Ua0IVK5+kazYQI1W27JHjbbxQz" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.9/dist/purify.min.js" integrity="sha384-3HPB1XT51W3gGRxAmZ+qbZwRpRlFQL632y8x+adAqCr4Wp3TaWwCLSTAJJKbyWEK" crossorigin="anonymous"></script>
 <script src="providers.js"></script>
+<script src="skills-data.js"></script>
 <script src="brandkit.js"></script>
 <script src="export-doc.js"></script>
 <style>
@@ -169,7 +170,7 @@ async function init(){
   el('saveBrand').addEventListener('click',saveBrand);
   el('clearBrand').addEventListener('click',()=>{PMBrand.clear();loadBrandForm();renderBrandPrev();setBrandStatus('Cleared.');});
   el('bLogo').addEventListener('change',async(e)=>{ const d=await PMBrand.readLogo(e.target.files[0]); PMBrand.set({logo:d}); renderBrandPrev(); });
-  try{ SKILLS=(await (await fetch('skills.json')).json()).skills; }catch(e){ setStatus('Could not load skills.',true); }
+  try{ SKILLS=(await (await fetch('skills-index.json')).json()).skills; }catch(e){ setStatus('Could not load skills.',true); }
   SKILLS.sort((a,b)=>a.title.localeCompare(b.title));
   for(const s of SKILLS){ const o=document.createElement('option'); o.value=s.name; o.textContent=s.title; el('skillSelect').appendChild(o); }
   const want=new URLSearchParams(location.search).get('skill');
@@ -184,6 +185,7 @@ function sysFor(s){ return s.instructions; }
 async function run(){
   const key=el('apiKey').value.trim(); if(!key) return setStatus('Enter your provider key first.',true);
   const s=skillByName(el('skillSelect').value); if(!s) return;
+  await PMSkillsData.body(s);
   const brief=el('brief').value.trim(); if(!brief) return setStatus('Add a brief so the artifact is about something.',true);
   if(window.pmTrack) pmTrack('make/'+s.name);
   el('outCard').hidden=false; const out=el('out'); out.innerHTML=''; out.dataset.raw='';
@@ -229,6 +231,7 @@ async function buildPacket(){
   try{
     for(const [name,formats] of items){
       const s=skillByName(name); const pg=el('pg-'+name);
+      await PMSkillsData.body(s);
       pg.innerHTML=`<span class="run">▶</span> ${s.title} — writing…`;
       const md=await PMProviders.stream({key,model:el('model').value,system:sysFor(s),userMessage:brief,signal:controller.signal});
       results.push({ md, title:s.title, formats, model:formats.includes('xlsx') });
