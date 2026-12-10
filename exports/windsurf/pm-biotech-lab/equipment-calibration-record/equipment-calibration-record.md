@@ -84,5 +84,5 @@ Text for the instrument label: ID, last calibrated, next due, restrictions.
 - "Summarise this calibration history for the audit"
 - "What evidence are we missing?"
 
-<!-- pm-claude-skills v86.0.0 | skill: equipment-calibration-record | source: skills/equipment-calibration-record/SKILL.md | sha256: 2f235d034c292319de6498b16388956cf10b09fc7dd233314a0f67205d809223 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: equipment-calibration-record | source: skills/equipment-calibration-record/SKILL.md | sha256: 2f235d034c292319de6498b16388956cf10b09fc7dd233314a0f67205d809223 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -68,5 +68,5 @@ Ask for (if not already provided), else infer and label:
 - "朋友圈怎么写"
 - "一周朋友圈怎么安排"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-moments-copy | source: skills/cn-moments-copy/SKILL.md | sha256: fbe9d227f1ed1598045382acbd932939a8ff482ea014542ad6b2f1d8621870de | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-moments-copy | source: skills/cn-moments-copy/SKILL.md | sha256: fbe9d227f1ed1598045382acbd932939a8ff482ea014542ad6b2f1d8621870de | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

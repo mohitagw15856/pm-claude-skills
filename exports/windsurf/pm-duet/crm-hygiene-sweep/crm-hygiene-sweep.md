@@ -65,5 +65,5 @@ Given only the CRM, **write the full sweep anyway** with default rules: no next 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/crm-hygiene-sweep.html
 
-<!-- pm-claude-skills v86.0.0 | skill: crm-hygiene-sweep | source: skills/crm-hygiene-sweep/SKILL.md | sha256: b62be80a7db0dafd44920207fd343910db8367f2da016861b0e105e43cb1000b | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: crm-hygiene-sweep | source: skills/crm-hygiene-sweep/SKILL.md | sha256: b62be80a7db0dafd44920207fd343910db8367f2da016861b0e105e43cb1000b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

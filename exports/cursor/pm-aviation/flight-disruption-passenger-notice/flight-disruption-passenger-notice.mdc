@@ -85,5 +85,5 @@ Each sentence touching compensation, refunds or care entitlements, for confirmat
 - "Tell passengers about the diversion"
 - "What can gate staff say right now?"
 
-<!-- pm-claude-skills v86.0.0 | skill: flight-disruption-passenger-notice | source: skills/flight-disruption-passenger-notice/SKILL.md | sha256: 86055ad6e0d15a1810385d745e341279487831676e1670dccadeebc7d6a917d8 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: flight-disruption-passenger-notice | source: skills/flight-disruption-passenger-notice/SKILL.md | sha256: 86055ad6e0d15a1810385d745e341279487831676e1670dccadeebc7d6a917d8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

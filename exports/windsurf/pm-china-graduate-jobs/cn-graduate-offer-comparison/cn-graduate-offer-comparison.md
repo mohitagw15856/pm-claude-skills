@@ -72,5 +72,5 @@ Ask for (if not already provided), else infer and label:
 - "大厂还是国企"
 - "总包怎么算"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-graduate-offer-comparison | source: skills/cn-graduate-offer-comparison/SKILL.md | sha256: 2d13ad1fac84f44b8b649b869c4bf09d97e908f31b319b4acb90348a73f3221c | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-graduate-offer-comparison | source: skills/cn-graduate-offer-comparison/SKILL.md | sha256: 2d13ad1fac84f44b8b649b869c4bf09d97e908f31b319b4acb90348a73f3221c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

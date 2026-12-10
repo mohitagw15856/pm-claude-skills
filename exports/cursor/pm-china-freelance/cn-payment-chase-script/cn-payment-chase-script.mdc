@@ -69,5 +69,5 @@ Ask for (if not already provided), else infer and label:
 - "甲方不给钱怎么办"
 - "尾款要不回来"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-payment-chase-script | source: skills/cn-payment-chase-script/SKILL.md | sha256: 4b6cc42c16cd16760e601c57a6dff05d8a7672d24228a03bc683009abb654e2d | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-payment-chase-script | source: skills/cn-payment-chase-script/SKILL.md | sha256: 4b6cc42c16cd16760e601c57a6dff05d8a7672d24228a03bc683009abb654e2d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

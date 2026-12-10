@@ -83,5 +83,5 @@ Which messages are automatic, which personal, and the times of day they go out.
 - "Set up appointment reminders"
 - "Word my cancellation policy plainly"
 
-<!-- pm-claude-skills v86.0.0 | skill: booking-confirmation-and-reminders | source: skills/booking-confirmation-and-reminders/SKILL.md | sha256: 14aba98e8393e99c2c7d7f8a0954132ba3151cccee0d87d875af457158e3b89a | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: booking-confirmation-and-reminders | source: skills/booking-confirmation-and-reminders/SKILL.md | sha256: 14aba98e8393e99c2c7d7f8a0954132ba3151cccee0d87d875af457158e3b89a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

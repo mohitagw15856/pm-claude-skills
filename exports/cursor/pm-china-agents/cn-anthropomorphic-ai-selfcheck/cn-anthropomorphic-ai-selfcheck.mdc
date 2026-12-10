@@ -76,5 +76,5 @@ Anything the team asked about that the supplied text does not cover.
 - "用户自建智能体功能要不要下线？按官方文本逐条看一下"
 - "给我一份拟人化互动服务合规自查表的做法"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-anthropomorphic-ai-selfcheck | source: skills/cn-anthropomorphic-ai-selfcheck/SKILL.md | sha256: 0e1e47449a82ff862a333c5a3990809f7fd725ae7602111721c6016410497cb3 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-anthropomorphic-ai-selfcheck | source: skills/cn-anthropomorphic-ai-selfcheck/SKILL.md | sha256: 0e1e47449a82ff862a333c5a3990809f7fd725ae7602111721c6016410497cb3 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

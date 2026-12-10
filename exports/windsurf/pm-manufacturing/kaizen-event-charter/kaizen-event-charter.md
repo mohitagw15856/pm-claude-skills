@@ -75,5 +75,5 @@ Thirty-day follow-up: open actions with owners, the measure tracked weekly, who 
 - "What pre-work do we need before the event?"
 - "Set a target for this workshop"
 
-<!-- pm-claude-skills v86.0.0 | skill: kaizen-event-charter | source: skills/kaizen-event-charter/SKILL.md | sha256: 6d837c2a607487cdd690ab66b6097a3fd7ace4757683b49b6291b0b1564743c4 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: kaizen-event-charter | source: skills/kaizen-event-charter/SKILL.md | sha256: 6d837c2a607487cdd690ab66b6097a3fd7ace4757683b49b6291b0b1564743c4 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -85,5 +85,5 @@ Versioning: a changed definition is a new feature name or version, and models ar
 - "Write the contract between data and ML for these features"
 - "Work an example of this feature by hand"
 
-<!-- pm-claude-skills v86.0.0 | skill: feature-definition-spec | source: skills/feature-definition-spec/SKILL.md | sha256: 8949898420230985494f38eb4fd2f969c4ce32d445d72541b6d28436974ef27a | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: feature-definition-spec | source: skills/feature-definition-spec/SKILL.md | sha256: 8949898420230985494f38eb4fd2f969c4ce32d445d72541b6d28436974ef27a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

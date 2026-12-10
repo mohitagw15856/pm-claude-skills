@@ -78,5 +78,5 @@ Five lines covering fees, cancellation and contact.
 - "Set out my rules on contact between sessions"
 - "Give me a short version of my policies for my website"
 
-<!-- pm-claude-skills v86.0.0 | skill: therapy-practice-policies | source: skills/therapy-practice-policies/SKILL.md | sha256: b711de701a4ffde4efecd205aae53073889dc4879caace5694e23ba636195a1e | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: therapy-practice-policies | source: skills/therapy-practice-policies/SKILL.md | sha256: b711de701a4ffde4efecd205aae53073889dc4879caace5694e23ba636195a1e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

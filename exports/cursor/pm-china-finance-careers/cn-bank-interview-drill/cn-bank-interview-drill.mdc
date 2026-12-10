@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "银行客户经理面试"
 - "银行面试自我介绍"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-bank-interview-drill | source: skills/cn-bank-interview-drill/SKILL.md | sha256: f72d2182ece38ee003eb71f19952fd8b9e1bf9571ec6a78fec9e09b3d123f54a | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-bank-interview-drill | source: skills/cn-bank-interview-drill/SKILL.md | sha256: f72d2182ece38ee003eb71f19952fd8b9e1bf9571ec6a78fec9e09b3d123f54a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

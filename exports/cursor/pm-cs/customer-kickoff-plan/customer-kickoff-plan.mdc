@@ -104,5 +104,5 @@ Do not invent a commitment, a date or a success measure. If sales promised somet
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/customer-kickoff-plan.html
 
-<!-- pm-claude-skills v86.0.0 | skill: customer-kickoff-plan | source: skills/customer-kickoff-plan/SKILL.md | sha256: 84e22025e21c12c9f2ecca9e19a69d00a7398b36c5c1d8c69494bec2a4588129 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: customer-kickoff-plan | source: skills/customer-kickoff-plan/SKILL.md | sha256: 84e22025e21c12c9f2ecca9e19a69d00a7398b36c5c1d8c69494bec2a4588129 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

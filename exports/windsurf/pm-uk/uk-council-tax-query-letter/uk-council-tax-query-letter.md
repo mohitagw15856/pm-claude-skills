@@ -83,5 +83,5 @@ Eligibility conditions, any backdating limit, and whether a band challenge can l
 - "Query this council tax bill"
 - "Ask the council for a payment plan"
 
-<!-- pm-claude-skills v86.0.0 | skill: uk-council-tax-query-letter | source: skills/uk-council-tax-query-letter/SKILL.md | sha256: b7dfe1672ba35241b300f94e6f571563c38857dcc04a733b6ce78a81dc0b9060 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: uk-council-tax-query-letter | source: skills/uk-council-tax-query-letter/SKILL.md | sha256: b7dfe1672ba35241b300f94e6f571563c38857dcc04a733b6ce78a81dc0b9060 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -80,5 +80,5 @@ Any step involving guarding, isolation, hazardous substances or a critical chara
 - "Document this job for new starters"
 - "Rewrite our SOP in step, key point, reason format"
 
-<!-- pm-claude-skills v86.0.0 | skill: standard-work-instruction | source: skills/standard-work-instruction/SKILL.md | sha256: c347b6d611fb02cf2c4ca226778c6a0e83a3c7c6d9f02494362ae4f25341f101 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: standard-work-instruction | source: skills/standard-work-instruction/SKILL.md | sha256: c347b6d611fb02cf2c4ca226778c6a0e83a3c7c6d9f02494362ae4f25341f101 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

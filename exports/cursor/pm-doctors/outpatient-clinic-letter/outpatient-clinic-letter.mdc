@@ -74,5 +74,5 @@ Anything in the notes that was ambiguous, with the question to the clinician.
 - "Draft my clinic letter with a clear GP actions box"
 - "Tidy this outpatient letter"
 
-<!-- pm-claude-skills v86.0.0 | skill: outpatient-clinic-letter | source: skills/outpatient-clinic-letter/SKILL.md | sha256: b420d52b61b13726ebe2c7ae9acfb0d8439ba9eb0f59bee82d8c6fbb7bf81815 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: outpatient-clinic-letter | source: skills/outpatient-clinic-letter/SKILL.md | sha256: b420d52b61b13726ebe2c7ae9acfb0d8439ba9eb0f59bee82d8c6fbb7bf81815 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

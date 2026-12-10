@@ -91,5 +91,5 @@ Ask for these if not provided:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/xiaohongshu-note.html
 
-<!-- pm-claude-skills v86.0.0 | skill: xiaohongshu-note | source: skills/xiaohongshu-note/SKILL.md | sha256: 4c6c78803ecede74290bb0c1761ea1b9add780f322ad328c2cb519d7644252eb | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: xiaohongshu-note | source: skills/xiaohongshu-note/SKILL.md | sha256: 4c6c78803ecede74290bb0c1761ea1b9add780f322ad328c2cb519d7644252eb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

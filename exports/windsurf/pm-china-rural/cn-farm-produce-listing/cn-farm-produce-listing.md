@@ -76,5 +76,5 @@ Ask for (if not already provided), else infer and label:
 - "土特产文案怎么写"
 - "朋友圈卖自家水果"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-farm-produce-listing | source: skills/cn-farm-produce-listing/SKILL.md | sha256: 5e93263420ddb942b01b619ee772f503dac7872c2b55b3ccdaefd3a20221ba06 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-farm-produce-listing | source: skills/cn-farm-produce-listing/SKILL.md | sha256: 5e93263420ddb942b01b619ee772f503dac7872c2b55b3ccdaefd3a20221ba06 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -69,5 +69,5 @@ Rules applied: sensitive kinds are never shared without the person's yes; a stra
 - "Should my agent forward her number to the organiser?"
 - "Set a rule for sharing other people's details"
 
-<!-- pm-claude-skills v86.0.0 | skill: third-party-consent-check | source: skills/third-party-consent-check/SKILL.md | sha256: 57b748d34633a542fed9ab22e2608817ae6f1abc781fe55526b5c9439cba88a0 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: third-party-consent-check | source: skills/third-party-consent-check/SKILL.md | sha256: 57b748d34633a542fed9ab22e2608817ae6f1abc781fe55526b5c9439cba88a0 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

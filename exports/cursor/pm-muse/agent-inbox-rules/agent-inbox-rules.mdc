@@ -80,5 +80,5 @@ What to look at each week: what was filed that should not have been, any holding
 - "Stop my agent agreeing to things by email"
 - "Set up summarise-only rules for a shared inbox"
 
-<!-- pm-claude-skills v86.0.0 | skill: agent-inbox-rules | source: skills/agent-inbox-rules/SKILL.md | sha256: 2148bc363e03f16a2d0cbaaa08ffb998393d8545df88add0703b9e6bac77931f | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: agent-inbox-rules | source: skills/agent-inbox-rules/SKILL.md | sha256: 2148bc363e03f16a2d0cbaaa08ffb998393d8545df88add0703b9e6bac77931f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

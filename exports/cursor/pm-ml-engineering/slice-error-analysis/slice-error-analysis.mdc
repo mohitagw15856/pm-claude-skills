@@ -84,5 +84,5 @@ Slices too small, with the sample needed to judge them.
 - "Break down accuracy by device and language"
 - "Are these slice gaps real or noise?"
 
-<!-- pm-claude-skills v86.0.0 | skill: slice-error-analysis | source: skills/slice-error-analysis/SKILL.md | sha256: 749d457e2c4a06f8d6b3bf3903b1918b12365ca8b3ede5a4d791bfdabb1db2e8 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: slice-error-analysis | source: skills/slice-error-analysis/SKILL.md | sha256: 749d457e2c4a06f8d6b3bf3903b1918b12365ca8b3ede5a4d791bfdabb1db2e8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

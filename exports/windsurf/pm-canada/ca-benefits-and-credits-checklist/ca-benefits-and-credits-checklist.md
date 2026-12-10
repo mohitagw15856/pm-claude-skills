@@ -79,5 +79,5 @@ Free tax clinics and settlement or community services, to look up locally.
 - "What do I update with the CRA after separating?"
 - "Are we missing any credits?"
 
-<!-- pm-claude-skills v86.0.0 | skill: ca-benefits-and-credits-checklist | source: skills/ca-benefits-and-credits-checklist/SKILL.md | sha256: fdba027ccb3411dfa8eade767decd48838317d044e4a7ccf3f0ce2c6d80fe37e | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: ca-benefits-and-credits-checklist | source: skills/ca-benefits-and-credits-checklist/SKILL.md | sha256: fdba027ccb3411dfa8eade767decd48838317d044e4a7ccf3f0ce2c6d80fe37e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

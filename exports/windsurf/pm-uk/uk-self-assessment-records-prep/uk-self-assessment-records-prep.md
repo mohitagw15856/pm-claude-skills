@@ -85,5 +85,5 @@ Which records to retain and where, with the retention period to confirm on GOV.U
 - "Organise my records for my accountant"
 - "What am I missing for my tax return?"
 
-<!-- pm-claude-skills v86.0.0 | skill: uk-self-assessment-records-prep | source: skills/uk-self-assessment-records-prep/SKILL.md | sha256: d7e2a7cf7d5868e1901599f35f4cc92bbd96cd1d875f1416def88ac7b4d4d101 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: uk-self-assessment-records-prep | source: skills/uk-self-assessment-records-prep/SKILL.md | sha256: d7e2a7cf7d5868e1901599f35f4cc92bbd96cd1d875f1416def88ac7b4d4d101 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

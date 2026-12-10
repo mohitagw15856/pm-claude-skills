@@ -70,5 +70,5 @@ A posting split by pillar per week, and the one number to watch for each.
 - "Are my pillars still right?"
 - "What should I post less of?"
 
-<!-- pm-claude-skills v86.0.0 | skill: content-pillar-audit | source: skills/content-pillar-audit/SKILL.md | sha256: 0e6ac72e3f4aec0686879cc7243446f113d4267928f0a67cf427829305d0302e | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: content-pillar-audit | source: skills/content-pillar-audit/SKILL.md | sha256: 0e6ac72e3f4aec0686879cc7243446f113d4267928f0a67cf427829305d0302e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

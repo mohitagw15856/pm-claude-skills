@@ -86,5 +86,5 @@ Sample size justification, and anything safety-related in the referenced protoco
 - "What would each outcome mean?"
 - "Write an experimental plan for my supervisor"
 
-<!-- pm-claude-skills v86.0.0 | skill: experiment-plan-with-controls | source: skills/experiment-plan-with-controls/SKILL.md | sha256: 34ca3b0a39d152d7f3eea08c8788f359a75b60161583b4c3ec77386cd20c77b6 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: experiment-plan-with-controls | source: skills/experiment-plan-with-controls/SKILL.md | sha256: 34ca3b0a39d152d7f3eea08c8788f359a75b60161583b4c3ec77386cd20c77b6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -99,5 +99,5 @@ Payslips should be kept; the period to confirm on service-public.fr.
 - "Explain my French payslip"
 - "Write to payroll about this line"
 
-<!-- pm-claude-skills v86.0.0 | skill: fr-bulletin-de-paie-decoder | source: skills/fr-bulletin-de-paie-decoder/SKILL.md | sha256: 3fe455718b393ea2da1db92b3ecf2bb4052fea51900df2ff82fd52a80da3fa58 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: fr-bulletin-de-paie-decoder | source: skills/fr-bulletin-de-paie-decoder/SKILL.md | sha256: 3fe455718b393ea2da1db92b3ecf2bb4052fea51900df2ff82fd52a80da3fa58 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

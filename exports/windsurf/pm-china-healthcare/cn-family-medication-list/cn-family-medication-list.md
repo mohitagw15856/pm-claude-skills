@@ -68,5 +68,5 @@ Ask for (if not already provided), else infer and label:
 - "做一张用药清单"
 - "爸妈吃的药有没有重复"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-family-medication-list | source: skills/cn-family-medication-list/SKILL.md | sha256: 34736967c00c170a16a3da4a8ff70630543a459daacef780b2092dd9b27ef610 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-family-medication-list | source: skills/cn-family-medication-list/SKILL.md | sha256: 34736967c00c170a16a3da4a8ff70630543a459daacef780b2092dd9b27ef610 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

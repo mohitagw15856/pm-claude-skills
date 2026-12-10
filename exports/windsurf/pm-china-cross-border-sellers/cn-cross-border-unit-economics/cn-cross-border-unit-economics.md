@@ -75,5 +75,5 @@ Ask for (if not already provided), else infer and label:
 - "定价多少才不亏"
 - "跨境利润怎么算"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-cross-border-unit-economics | source: skills/cn-cross-border-unit-economics/SKILL.md | sha256: 134fe02fdd53efcb4cba7d1ebfe3cfa3bbdfab12c214e89a6516417e5b41ed6b | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-cross-border-unit-economics | source: skills/cn-cross-border-unit-economics/SKILL.md | sha256: 134fe02fdd53efcb4cba7d1ebfe3cfa3bbdfab12c214e89a6516417e5b41ed6b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

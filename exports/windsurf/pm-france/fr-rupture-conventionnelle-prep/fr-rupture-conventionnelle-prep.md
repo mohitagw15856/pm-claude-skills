@@ -86,5 +86,5 @@ Resign or stop working before approval.
 - "Get ready for the entretien"
 - "What should the agreement cover?"
 
-<!-- pm-claude-skills v86.0.0 | skill: fr-rupture-conventionnelle-prep | source: skills/fr-rupture-conventionnelle-prep/SKILL.md | sha256: 66ccb10476b3fe624f62b2de67d639181b78bb1d3b87c3661192487d5c915624 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: fr-rupture-conventionnelle-prep | source: skills/fr-rupture-conventionnelle-prep/SKILL.md | sha256: 66ccb10476b3fe624f62b2de67d639181b78bb1d3b87c3661192487d5c915624 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

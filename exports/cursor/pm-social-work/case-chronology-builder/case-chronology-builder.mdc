@@ -72,5 +72,5 @@ A note of what was left out as routine, so the reader knows the selection rule.
 - "What patterns does this timeline show?"
 - "Update the chronology for the review"
 
-<!-- pm-claude-skills v86.0.0 | skill: case-chronology-builder | source: skills/case-chronology-builder/SKILL.md | sha256: 278f9124aefbb7ca719061e35ef536b9be050fc8498a2991252d40c1ce70bfa2 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: case-chronology-builder | source: skills/case-chronology-builder/SKILL.md | sha256: 278f9124aefbb7ca719061e35ef536b9be050fc8498a2991252d40c1ce70bfa2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

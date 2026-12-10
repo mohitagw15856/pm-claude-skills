@@ -72,5 +72,5 @@ Each detail that could identify a patient or colleague, and how it has been gene
 - "Help me reflect on this patient feedback"
 - "Tidy my portfolio entry"
 
-<!-- pm-claude-skills v86.0.0 | skill: doctor-appraisal-reflection | source: skills/doctor-appraisal-reflection/SKILL.md | sha256: dfe2e3fcfac6aae22454475ad089bfd5d827030f50a33022db7c12a31646e104 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: doctor-appraisal-reflection | source: skills/doctor-appraisal-reflection/SKILL.md | sha256: dfe2e3fcfac6aae22454475ad089bfd5d827030f50a33022db7c12a31646e104 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

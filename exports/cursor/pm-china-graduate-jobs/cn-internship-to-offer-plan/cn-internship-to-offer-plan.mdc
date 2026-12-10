@@ -75,5 +75,5 @@ Ask for (if not already provided), else infer and label:
 - "转正答辩怎么准备"
 - "暑期实习想留下来"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-internship-to-offer-plan | source: skills/cn-internship-to-offer-plan/SKILL.md | sha256: 73e0f5beb200ffb6aced1d8a612740bfd8c67ded9ed5916a7500f50d556015f8 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-internship-to-offer-plan | source: skills/cn-internship-to-offer-plan/SKILL.md | sha256: 73e0f5beb200ffb6aced1d8a612740bfd8c67ded9ed5916a7500f50d556015f8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

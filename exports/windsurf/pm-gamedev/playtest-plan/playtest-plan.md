@@ -87,5 +87,5 @@ How notes are combined, what counts as a pattern, and when decisions are made.
 - "What should we test first?"
 - "Make an observation sheet for these questions"
 
-<!-- pm-claude-skills v86.0.0 | skill: playtest-plan | source: skills/playtest-plan/SKILL.md | sha256: 643d3adfead46ab07022d26679f338060813a17d26f3e02483cc4f68a0418a5d | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: playtest-plan | source: skills/playtest-plan/SKILL.md | sha256: 643d3adfead46ab07022d26679f338060813a17d26f3e02483cc4f68a0418a5d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

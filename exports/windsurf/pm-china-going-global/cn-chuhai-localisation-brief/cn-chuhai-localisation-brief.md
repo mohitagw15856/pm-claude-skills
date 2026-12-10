@@ -63,5 +63,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我写本地化需求"
 - "App出海本地化"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-chuhai-localisation-brief | source: skills/cn-chuhai-localisation-brief/SKILL.md | sha256: 5bb307bec3ff1abf35acc657952dbf859a11182944fdaae80ac99e057f02ae34 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-chuhai-localisation-brief | source: skills/cn-chuhai-localisation-brief/SKILL.md | sha256: 5bb307bec3ff1abf35acc657952dbf859a11182944fdaae80ac99e057f02ae34 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -84,5 +84,5 @@ Questions for the lender, and terms for the registrar, insurer or legal adviser.
 - "Do our galleries meet the lender's conditions?"
 - "Prepare the loan file checklist"
 
-<!-- pm-claude-skills v86.0.0 | skill: loan-agreement-checklist | source: skills/loan-agreement-checklist/SKILL.md | sha256: 96d1333d1769407908d7e331e4749c872b9847dc591821ca40e15b2f43f74ac2 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: loan-agreement-checklist | source: skills/loan-agreement-checklist/SKILL.md | sha256: 96d1333d1769407908d7e331e4749c872b9847dc591821ca40e15b2f43f74ac2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

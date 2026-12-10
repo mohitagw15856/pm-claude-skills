@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "引流款利润款怎么搭配"
 - "直播间上什么品"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-livestream-product-lineup | source: skills/cn-livestream-product-lineup/SKILL.md | sha256: 5f3c30c65c8bb80957614005e67df7e7d785e958d81f63cae4cec592983f1fe7 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-livestream-product-lineup | source: skills/cn-livestream-product-lineup/SKILL.md | sha256: 5f3c30c65c8bb80957614005e67df7e7d785e958d81f63cae4cec592983f1fe7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

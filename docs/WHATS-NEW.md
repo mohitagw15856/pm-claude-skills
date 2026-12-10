@@ -2,6 +2,19 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Professions, regions and China (v87.0.0)
+
+Forty-one new bundles, a way to build a bundle from one spec file, and a much larger set of tools for Chinese-speaking users.
+
+- **Twenty-six bundles for professions and regions**, nine skills in each, from doctors, therapists and social work to manufacturing, telecoms and aviation. The full list is in the [changelog](../CHANGELOG.md).
+- **Fifteen bundles for China**, six skills in each: healthcare, property, elder care, freelance work, livestream selling, short video, Xiaohongshu, WeChat operations, going global, cross-border selling, finance careers, graduate jobs, rural work, [foreigners in China](../plugins/pm-china-foreigners/) (answers in English) and [Hong Kong, Taiwan and Macau](../plugins/pm-greater-china/).
+- **Pages in Chinese:** [what to use at this time of year](https://mohitagw15856.github.io/pm-claude-skills/cn-now.html), [paths by role](https://mohitagw15856.github.io/pm-claude-skills/cn-paths.html) and [entry points that work from the mainland](https://mohitagw15856.github.io/pm-claude-skills/china-mirrors.html).
+- **Group robot push** for Feishu, DingTalk and WeCom, a mainland model table with a runner, listing kits for agent stores, and browse by bundle in the WeChat mini-programme. The guide is [CHINA.md](CHINA.md).
+- **`scripts/bundle-from-spec.mjs`** builds a whole bundle from one spec file, and a gap finder ranks the searches that matched nothing.
+- **The catalogue is read in parts**, so pages and the hosted server load one bundle at a time.
+
+None of the China skills has been reviewed by a practitioner, and the webhook push, the model runner and the store kits have not been tested live. Chinese routing on the larger test set is 72 to 75 per cent top-1, lower than before. The full notes are in [RELEASE_NOTES.md](RELEASE_NOTES.md).
+
 ## Every agent app (v86.0.0)
 
 One command for seventeen agent apps, a paste card for every skill, and forty-three new skills, most of them for agents that act and pay.

@@ -79,5 +79,5 @@ Date, who attends, and that closed items are verified on site, not by message.
 - "Which of these are variations, not snags?"
 - "Draft the client note on snagging"
 
-<!-- pm-claude-skills v86.0.0 | skill: fit-out-snag-list | source: skills/fit-out-snag-list/SKILL.md | sha256: d24e0452e9819a40c0d3cf3b8ea0c565c596c960b1a219dc1456ac89f7e439e0 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: fit-out-snag-list | source: skills/fit-out-snag-list/SKILL.md | sha256: d24e0452e9819a40c0d3cf3b8ea0c565c596c960b1a219dc1456ac89f7e439e0 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

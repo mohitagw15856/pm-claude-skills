@@ -76,5 +76,5 @@ Definitions, reporting rules and precedent to confirm.
 - "Build a claims and evidence table for this section"
 - "Which statements here need assurance?"
 
-<!-- pm-claude-skills v86.0.0 | skill: regulatory-submission-narrative | source: skills/regulatory-submission-narrative/SKILL.md | sha256: bdf7521d687d7292b5928dae077b866f8298aeae3aa9add5c455267cf9d5a8be | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: regulatory-submission-narrative | source: skills/regulatory-submission-narrative/SKILL.md | sha256: bdf7521d687d7292b5928dae077b866f8298aeae3aa9add5c455267cf9d5a8be | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

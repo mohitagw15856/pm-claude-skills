@@ -75,5 +75,5 @@ Readings that look out of sequence, rates not supplied, and any rule on back-bil
 - "Reconstruct this account from the readings"
 - "Is this bill right?"
 
-<!-- pm-claude-skills v86.0.0 | skill: billing-dispute-response | source: skills/billing-dispute-response/SKILL.md | sha256: d39629ab867aad2aca0a96fa92a9ffd7030f277cb9aa8f980b771f44deb08064 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: billing-dispute-response | source: skills/billing-dispute-response/SKILL.md | sha256: d39629ab867aad2aca0a96fa92a9ffd7030f277cb9aa8f980b771f44deb08064 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -76,5 +76,5 @@ If someone else is taking over: who is visited, how often, what matters to each,
 - "What did I promise and to whom?"
 - "Write a handover of my visiting for the next person"
 
-<!-- pm-claude-skills v86.0.0 | skill: pastoral-visit-notes | source: skills/pastoral-visit-notes/SKILL.md | sha256: ff582f07e11c4d3b9893c48a8e5dcb8b26b5f5f331ef222d4c10163cad51e796 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: pastoral-visit-notes | source: skills/pastoral-visit-notes/SKILL.md | sha256: ff582f07e11c4d3b9893c48a8e5dcb8b26b5f5f331ef222d4c10163cad51e796 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

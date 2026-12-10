@@ -82,5 +82,5 @@ Word count of the letter.
 - "Tighten this query"
 - "Does this query follow the agent's guidelines?"
 
-<!-- pm-claude-skills v86.0.0 | skill: agent-query-letter | source: skills/agent-query-letter/SKILL.md | sha256: a6bb29303665649d3436fc48fa2f5f35cfae7d41c7159076490c022bd0a88550 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: agent-query-letter | source: skills/agent-query-letter/SKILL.md | sha256: a6bb29303665649d3436fc48fa2f5f35cfae7d41c7159076490c022bd0a88550 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

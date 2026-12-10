@@ -337,5 +337,5 @@ Run structured tests — change one variable at a time:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/social-ad-campaign.html
 
-<!-- pm-claude-skills v86.0.0 | skill: social-ad-campaign | source: skills/social-ad-campaign/SKILL.md | sha256: b069d84fb57cd52a51c7c39a358b7c982d1c63057e328b3da800f0f2f98e1f50 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: social-ad-campaign | source: skills/social-ad-campaign/SKILL.md | sha256: b069d84fb57cd52a51c7c39a358b7c982d1c63057e328b3da800f0f2f98e1f50 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

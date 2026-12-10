@@ -76,5 +76,5 @@ Patients with no stated escalation plan or a job with no time, as questions to s
 - "Make a jobs list for the next doctor"
 - "Who on this list has no escalation plan?"
 
-<!-- pm-claude-skills v86.0.0 | skill: doctor-on-call-handover | source: skills/doctor-on-call-handover/SKILL.md | sha256: df2e421b1660d490900875d24ce63aa3f3228279cfdf55817ca9bc81feff5da6 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: doctor-on-call-handover | source: skills/doctor-on-call-handover/SKILL.md | sha256: df2e421b1660d490900875d24ce63aa3f3228279cfdf55817ca9bc81feff5da6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

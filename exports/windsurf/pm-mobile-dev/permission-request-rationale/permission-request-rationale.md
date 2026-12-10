@@ -82,5 +82,5 @@ Platform guidance on purpose strings and on tracking or background access, and t
 - "What should the app do if location is denied?"
 - "Do we even need this permission?"
 
-<!-- pm-claude-skills v86.0.0 | skill: permission-request-rationale | source: skills/permission-request-rationale/SKILL.md | sha256: be20e42bc884626624721eac1d957e5c4105c77d7dda5a83cff607416dfd09a3 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: permission-request-rationale | source: skills/permission-request-rationale/SKILL.md | sha256: be20e42bc884626624721eac1d957e5c4105c77d7dda5a83cff607416dfd09a3 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -79,5 +79,5 @@ What staff must not promise, and when to hand to emergency services.
 - "Who do we contact first?"
 - "What happens when a vulnerable customer does not answer?"
 
-<!-- pm-claude-skills v86.0.0 | skill: vulnerable-customer-contact-plan | source: skills/vulnerable-customer-contact-plan/SKILL.md | sha256: b1aa1609ea029309a7d01a9f022ae8009d351ecb906c521272d72bd19c87f540 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: vulnerable-customer-contact-plan | source: skills/vulnerable-customer-contact-plan/SKILL.md | sha256: b1aa1609ea029309a7d01a9f022ae8009d351ecb906c521272d72bd19c87f540 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

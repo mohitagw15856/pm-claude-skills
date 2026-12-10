@@ -77,5 +77,5 @@ Any statement about switching rules, timescales or automatic compensation to be 
 - "Write to a customer whose switch was delayed"
 - "Reconstruct this port from the order log"
 
-<!-- pm-claude-skills v86.0.0 | skill: number-porting-dispute-response | source: skills/number-porting-dispute-response/SKILL.md | sha256: 8f208830dbc87ecb336ad8dbec818a32a6b4e103ab19b8f85f8831976b1c83eb | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: number-porting-dispute-response | source: skills/number-porting-dispute-response/SKILL.md | sha256: 8f208830dbc87ecb336ad8dbec818a32a6b4e103ab19b8f85f8831976b1c83eb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

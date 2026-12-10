@@ -80,5 +80,5 @@ A **Triage Report** artifact:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/inbox-triage-live.html
 
-<!-- pm-claude-skills v86.0.0 | skill: inbox-triage-live | source: skills/inbox-triage-live/SKILL.md | sha256: e68fb7127284299735765b4f827063b5112897c8b61df80bdec26eaf7a589091 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: inbox-triage-live | source: skills/inbox-triage-live/SKILL.md | sha256: e68fb7127284299735765b4f827063b5112897c8b61df80bdec26eaf7a589091 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

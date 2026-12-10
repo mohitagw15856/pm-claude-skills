@@ -82,5 +82,5 @@ The bond authority's process when one party claims and the other objects, the ti
 - "Prepare me for the tribunal hearing"
 - "Write a settlement offer about the bond"
 
-<!-- pm-claude-skills v86.0.0 | skill: au-rental-bond-dispute-prep | source: skills/au-rental-bond-dispute-prep/SKILL.md | sha256: c244c89eca145a153ba5fec279500b1c593a81d5d7f85eae0020230a06d48c1b | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: au-rental-bond-dispute-prep | source: skills/au-rental-bond-dispute-prep/SKILL.md | sha256: c244c89eca145a153ba5fec279500b1c593a81d5d7f85eae0020230a06d48c1b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

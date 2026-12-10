@@ -87,5 +87,5 @@ What the studio will return to look at and when, how to report a problem.
 - "Put together the handover pack"
 - "Write a care sheet from these maker instructions"
 
-<!-- pm-claude-skills v86.0.0 | skill: variation-and-handover-pack | source: skills/variation-and-handover-pack/SKILL.md | sha256: 02b5c6cbc1abc1e6d71575b1f1311b92070ac6c03ef8e5f8c9b5ee9501a837da | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: variation-and-handover-pack | source: skills/variation-and-handover-pack/SKILL.md | sha256: 02b5c6cbc1abc1e6d71575b1f1311b92070ac6c03ef8e5f8c9b5ee9501a837da | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

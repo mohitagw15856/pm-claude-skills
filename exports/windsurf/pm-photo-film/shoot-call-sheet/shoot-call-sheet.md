@@ -88,5 +88,5 @@ Addresses checked, every person has a call time, contact numbers present, schedu
 - "What is missing from this call sheet?"
 - "Send the crew the plan"
 
-<!-- pm-claude-skills v86.0.0 | skill: shoot-call-sheet | source: skills/shoot-call-sheet/SKILL.md | sha256: 94ceb840c062bbe8c8215578242a56b83f2c14df9ee27355d535c361ad71a5ac | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: shoot-call-sheet | source: skills/shoot-call-sheet/SKILL.md | sha256: 94ceb840c062bbe8c8215578242a56b83f2c14df9ee27355d535c361ad71a5ac | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

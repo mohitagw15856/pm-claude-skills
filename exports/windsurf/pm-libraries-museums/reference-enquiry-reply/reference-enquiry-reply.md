@@ -84,5 +84,5 @@ A courteous letter built from the above, under 300 words, with the tables attach
 - "Tell this enquirer what we did and did not find"
 - "Draft a reply with a search log"
 
-<!-- pm-claude-skills v86.0.0 | skill: reference-enquiry-reply | source: skills/reference-enquiry-reply/SKILL.md | sha256: 4a47626d2ce75c53102ffc5030d2dea57a8f9add8d27a7bdd0f4a433200768d9 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: reference-enquiry-reply | source: skills/reference-enquiry-reply/SKILL.md | sha256: 4a47626d2ce75c53102ffc5030d2dea57a8f9add8d27a7bdd0f4a433200768d9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

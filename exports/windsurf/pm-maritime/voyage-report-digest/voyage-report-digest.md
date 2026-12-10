@@ -86,5 +86,5 @@ This is a tabulation of reported figures. A performance claim needs independent 
 - "What should I query with the master?"
 - "Prepare a voyage summary for the charterer"
 
-<!-- pm-claude-skills v86.0.0 | skill: voyage-report-digest | source: skills/voyage-report-digest/SKILL.md | sha256: b00f58af492141d1320f66395c6edfe986e7582ca5048ec3e6649c75c993fc51 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: voyage-report-digest | source: skills/voyage-report-digest/SKILL.md | sha256: b00f58af492141d1320f66395c6edfe986e7582ca5048ec3e6649c75c993fc51 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

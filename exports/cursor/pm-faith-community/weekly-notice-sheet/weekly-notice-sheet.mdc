@@ -79,5 +79,5 @@ Items dropped for length or because they have passed, so the editor can restore 
 - "Write the bulletin from these emails"
 - "Give me a version to read out on the day"
 
-<!-- pm-claude-skills v86.0.0 | skill: weekly-notice-sheet | source: skills/weekly-notice-sheet/SKILL.md | sha256: f38a0d58158b531dc3ef6d64a372da2b425a82dbee2f66e8428a15c9c8231699 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: weekly-notice-sheet | source: skills/weekly-notice-sheet/SKILL.md | sha256: f38a0d58158b531dc3ef6d64a372da2b425a82dbee2f66e8428a15c9c8231699 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
