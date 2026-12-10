@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我想几个标题和封面"
 - "笔记点击率低"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-xhs-cover-title-test | source: skills/cn-xhs-cover-title-test/SKILL.md | sha256: 1e4abdc33ee56a91c16a2363ef5613b81002501df67e9c2c5dc1fc3599abb4a2 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-xhs-cover-title-test | source: skills/cn-xhs-cover-title-test/SKILL.md | sha256: 1e4abdc33ee56a91c16a2363ef5613b81002501df67e9c2c5dc1fc3599abb4a2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

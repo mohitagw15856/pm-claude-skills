@@ -91,5 +91,5 @@ Names, links and resources mentioned, with timestamps after the edit to be confi
 - "Mark up this transcript for the edit"
 - "What pickups do I need to record?"
 
-<!-- pm-claude-skills v86.0.0 | skill: podcast-edit-notes | source: skills/podcast-edit-notes/SKILL.md | sha256: 43cb8c6525f2ec0875e69da17ef159904f538012e2cbbeed09ebca3138ea77a1 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: podcast-edit-notes | source: skills/podcast-edit-notes/SKILL.md | sha256: 43cb8c6525f2ec0875e69da17ef159904f538012e2cbbeed09ebca3138ea77a1 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

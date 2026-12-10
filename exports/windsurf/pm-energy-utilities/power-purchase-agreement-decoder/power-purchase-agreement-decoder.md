@@ -83,5 +83,5 @@ Legal, tax, accounting treatment and market questions the document raises.
 - "Compare these two offtake offers"
 - "What does this heads of terms leave open?"
 
-<!-- pm-claude-skills v86.0.0 | skill: power-purchase-agreement-decoder | source: skills/power-purchase-agreement-decoder/SKILL.md | sha256: 21bf486bf9c45183b1f5aacdb744e22daeaec8e0ed5849562966c3a737df47d4 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: power-purchase-agreement-decoder | source: skills/power-purchase-agreement-decoder/SKILL.md | sha256: 21bf486bf9c45183b1f5aacdb744e22daeaec8e0ed5849562966c3a737df47d4 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

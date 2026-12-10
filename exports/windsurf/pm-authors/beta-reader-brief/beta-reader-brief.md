@@ -82,5 +82,5 @@ Issues ranked by number of readers and by how much of the book they touch.
 - "Collate this beta feedback"
 - "Which reader comments should I act on?"
 
-<!-- pm-claude-skills v86.0.0 | skill: beta-reader-brief | source: skills/beta-reader-brief/SKILL.md | sha256: a2149d8ac6600687c63ec57e1db0df46a4bc465f381de953bb667ea6be28e708 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: beta-reader-brief | source: skills/beta-reader-brief/SKILL.md | sha256: a2149d8ac6600687c63ec57e1db0df46a4bc465f381de953bb667ea6be28e708 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

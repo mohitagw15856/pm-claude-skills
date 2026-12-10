@@ -84,5 +84,5 @@ Anything the monitor thinks may need escalation, stated as a question. Classific
 - "Turn my notes into findings with actions"
 - "Which previous actions are still open?"
 
-<!-- pm-claude-skills v86.0.0 | skill: trial-monitoring-visit-report | source: skills/trial-monitoring-visit-report/SKILL.md | sha256: 967821c1a373bf78f8517a8eb1c3d3fa96de46c242fafb3364a7bebad3007df5 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: trial-monitoring-visit-report | source: skills/trial-monitoring-visit-report/SKILL.md | sha256: 967821c1a373bf78f8517a8eb1c3d3fa96de46c242fafb3364a7bebad3007df5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

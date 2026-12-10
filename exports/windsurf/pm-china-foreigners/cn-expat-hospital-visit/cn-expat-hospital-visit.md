@@ -71,5 +71,5 @@ Direct billing, pre-authorisation, which hospitals are in network, what receipts
 - "how does a Chinese hospital work"
 - "外国人在中国怎么看病"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-expat-hospital-visit | source: skills/cn-expat-hospital-visit/SKILL.md | sha256: 78bca8681ade11727083e4d3ab25f7ef25c8e6b5972d43018d81478e46416164 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-expat-hospital-visit | source: skills/cn-expat-hospital-visit/SKILL.md | sha256: 78bca8681ade11727083e4d3ab25f7ef25c8e6b5972d43018d81478e46416164 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

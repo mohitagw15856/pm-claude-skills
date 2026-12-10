@@ -88,5 +88,5 @@ Opening, submission deadline, extension and settlement (skatteoppgjør) timing o
 - "Check my Norwegian tax return"
 - "What deductions should I ask Skatteetaten about?"
 
-<!-- pm-claude-skills v86.0.0 | skill: no-skattemelding-check | source: skills/no-skattemelding-check/SKILL.md | sha256: f66383600e90154659ca1c986d3774aba9fd3e1fd023e9f6f54301164a3a9cdc | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: no-skattemelding-check | source: skills/no-skattemelding-check/SKILL.md | sha256: f66383600e90154659ca1c986d3774aba9fd3e1fd023e9f6f54301164a3a9cdc | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

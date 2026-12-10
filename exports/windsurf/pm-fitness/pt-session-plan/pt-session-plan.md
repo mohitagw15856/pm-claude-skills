@@ -90,5 +90,5 @@ One thing before the next session.
 - "Give me cues for these exercises"
 - "What do I swap in if the knee hurts?"
 
-<!-- pm-claude-skills v86.0.0 | skill: pt-session-plan | source: skills/pt-session-plan/SKILL.md | sha256: 4a1c211fad18d05d7c342e74432c4cc35205ddb25eae50e63c6ffa394130a39d | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: pt-session-plan | source: skills/pt-session-plan/SKILL.md | sha256: 4a1c211fad18d05d7c342e74432c4cc35205ddb25eae50e63c6ffa394130a39d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

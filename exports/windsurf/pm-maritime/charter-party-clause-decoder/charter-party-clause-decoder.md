@@ -83,5 +83,5 @@ Topics the documents do not address.
 - "Who pays for discharge under this fixture?"
 - "What should I ask the broker about this clause?"
 
-<!-- pm-claude-skills v86.0.0 | skill: charter-party-clause-decoder | source: skills/charter-party-clause-decoder/SKILL.md | sha256: 854d8bc2b8a4fe40494b2ed7c4cd9616d7bce7c26cf1706f0bb4ddba5bdebe44 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: charter-party-clause-decoder | source: skills/charter-party-clause-decoder/SKILL.md | sha256: 854d8bc2b8a4fe40494b2ed7c4cd9616d7bce7c26cf1706f0bb4ddba5bdebe44 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

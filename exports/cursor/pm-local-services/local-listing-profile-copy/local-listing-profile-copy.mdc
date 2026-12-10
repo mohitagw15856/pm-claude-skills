@@ -85,5 +85,5 @@ Registrations and memberships are named only if current; the owner confirms each
 - "Write plain service descriptions"
 - "Draft answers to common customer questions"
 
-<!-- pm-claude-skills v86.0.0 | skill: local-listing-profile-copy | source: skills/local-listing-profile-copy/SKILL.md | sha256: 8e8ae9f6f538aa048fec14d96d050122e3461030641c7708e7d99d846931f393 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: local-listing-profile-copy | source: skills/local-listing-profile-copy/SKILL.md | sha256: 8e8ae9f6f538aa048fec14d96d050122e3461030641c7708e7d99d846931f393 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -76,5 +76,5 @@ Subplots and characters omitted, and why the main line survives without them.
 - "Does my synopsis show cause and effect?"
 - "Turn this chapter summary into a synopsis"
 
-<!-- pm-claude-skills v86.0.0 | skill: novel-synopsis-writer | source: skills/novel-synopsis-writer/SKILL.md | sha256: 0a17da869f4a336aba1de9102b956dc8bd4a617ed56b8cae1842092bc7e85b59 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: novel-synopsis-writer | source: skills/novel-synopsis-writer/SKILL.md | sha256: 0a17da869f4a336aba1de9102b956dc8bd4a617ed56b8cae1842092bc7e85b59 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

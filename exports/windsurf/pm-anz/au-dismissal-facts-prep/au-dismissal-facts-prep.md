@@ -88,5 +88,5 @@ Copies of everything; do not sign a release without advice.
 - "Check my final pay after termination"
 - "What should I ask Fair Work?"
 
-<!-- pm-claude-skills v86.0.0 | skill: au-dismissal-facts-prep | source: skills/au-dismissal-facts-prep/SKILL.md | sha256: b618048379f66061617009095bbc6aa725a03f5680eab2f606bbbafcd4b2ec5a | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: au-dismissal-facts-prep | source: skills/au-dismissal-facts-prep/SKILL.md | sha256: b618048379f66061617009095bbc6aa725a03f5680eab2f606bbbafcd4b2ec5a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

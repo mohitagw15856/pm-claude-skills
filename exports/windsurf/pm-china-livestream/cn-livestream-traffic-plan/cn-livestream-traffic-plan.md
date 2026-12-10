@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "直播要不要投流"
 - "怎么给直播间引流"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-livestream-traffic-plan | source: skills/cn-livestream-traffic-plan/SKILL.md | sha256: aa0d5e8de6c07061891e85bc5e9e44e5dcd77f0fe6329d256fddb30f6793ad47 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-livestream-traffic-plan | source: skills/cn-livestream-traffic-plan/SKILL.md | sha256: aa0d5e8de6c07061891e85bc5e9e44e5dcd77f0fe6329d256fddb30f6793ad47 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

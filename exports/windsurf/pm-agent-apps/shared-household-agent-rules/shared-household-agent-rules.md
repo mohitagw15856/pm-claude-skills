@@ -83,5 +83,5 @@ The lines each person gives their own agent so the rules above hold.
 - "We share one agent as a family; who approves what?"
 - "Rules for agents on a shared card and shopping account"
 
-<!-- pm-claude-skills v86.0.0 | skill: shared-household-agent-rules | source: skills/shared-household-agent-rules/SKILL.md | sha256: 29631978a1c4f076a211509ddea96d7a19f08e7c11f688ad20dc849601a242c8 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: shared-household-agent-rules | source: skills/shared-household-agent-rules/SKILL.md | sha256: 29631978a1c4f076a211509ddea96d7a19f08e7c11f688ad20dc849601a242c8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

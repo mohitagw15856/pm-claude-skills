@@ -69,5 +69,5 @@ Ask for (if not already provided), else infer and label:
 - "完播率低怎么改"
 - "账号数据复盘"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-video-data-review | source: skills/cn-video-data-review/SKILL.md | sha256: 3c31bd5071fc4d8baf949b0bf67d8cdc374e16ea1a9d94b7e909532f104ae432 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-video-data-review | source: skills/cn-video-data-review/SKILL.md | sha256: 3c31bd5071fc4d8baf949b0bf67d8cdc374e16ea1a9d94b7e909532f104ae432 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

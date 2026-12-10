@@ -82,5 +82,5 @@ Clauses needing legal or engineering review before acceptance.
 - "Check our application before we submit"
 - "What should we ask the network operator?"
 
-<!-- pm-claude-skills v86.0.0 | skill: grid-connection-application-summary | source: skills/grid-connection-application-summary/SKILL.md | sha256: 9fbea5d0eb09e427b4603e3993f19dbf5b90f4db51556a5569d96fafcae283b7 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: grid-connection-application-summary | source: skills/grid-connection-application-summary/SKILL.md | sha256: 9fbea5d0eb09e427b4603e3993f19dbf5b90f4db51556a5569d96fafcae283b7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

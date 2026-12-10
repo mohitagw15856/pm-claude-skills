@@ -75,5 +75,5 @@ Caseload size and complexity as the worker describes it, hours, anything affecti
 - "Sort my caseload before supervision"
 - "What needs management sign-off this month?"
 
-<!-- pm-claude-skills v86.0.0 | skill: social-work-supervision-prep | source: skills/social-work-supervision-prep/SKILL.md | sha256: 16cc68faf746f3ceb08bab3d4549c7c551311ef156b91f549cca130ea9bddafd | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: social-work-supervision-prep | source: skills/social-work-supervision-prep/SKILL.md | sha256: 16cc68faf746f3ceb08bab3d4549c7c551311ef156b91f549cca130ea9bddafd | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

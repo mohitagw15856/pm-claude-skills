@@ -92,5 +92,5 @@ Rules that need a product owner's call.
 - "What should the user see when sync fails?"
 - "Write a test matrix for sync"
 
-<!-- pm-claude-skills v86.0.0 | skill: offline-sync-behaviour-spec | source: skills/offline-sync-behaviour-spec/SKILL.md | sha256: c0a20fb9027af9b3643820b4481823f725f133aaeb39dc63d66d31d26ca6bbdb | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: offline-sync-behaviour-spec | source: skills/offline-sync-behaviour-spec/SKILL.md | sha256: c0a20fb9027af9b3643820b4481823f725f133aaeb39dc63d66d31d26ca6bbdb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

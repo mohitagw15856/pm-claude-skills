@@ -84,5 +84,5 @@ Each with who can answer it.
 - "What do we not know about this site?"
 - "Turn this ticket into a one-page work order"
 
-<!-- pm-claude-skills v86.0.0 | skill: field-engineer-job-pack | source: skills/field-engineer-job-pack/SKILL.md | sha256: 19cc805bc0fa6c96a095bddefa0981bb3e6aeeaa6d4dc0d0c90bf339764eccd6 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: field-engineer-job-pack | source: skills/field-engineer-job-pack/SKILL.md | sha256: 19cc805bc0fa6c96a095bddefa0981bb3e6aeeaa6d4dc0d0c90bf339764eccd6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -82,5 +82,5 @@ A line advising the customer to contact the relevant emergency service or networ
 - "What should I ask before quoting this job?"
 - "Draft a follow-up for a quote request that went quiet"
 
-<!-- pm-claude-skills v86.0.0 | skill: service-enquiry-reply | source: skills/service-enquiry-reply/SKILL.md | sha256: f51242323848d1d1736110414f1449ef93952bc3da583e13501d55428f0d28a6 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: service-enquiry-reply | source: skills/service-enquiry-reply/SKILL.md | sha256: f51242323848d1d1736110414f1449ef93952bc3da583e13501d55428f0d28a6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

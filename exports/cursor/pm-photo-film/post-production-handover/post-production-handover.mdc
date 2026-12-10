@@ -91,5 +91,5 @@ Material excluded by agreement.
 - "Prepare the handover for grade and sound"
 - "Turn my shoot notes into a paper edit"
 
-<!-- pm-claude-skills v86.0.0 | skill: post-production-handover | source: skills/post-production-handover/SKILL.md | sha256: 551a7d89e5b82c71c095d954771c2fe755156d03b4a9d4c57a603704568b4cc2 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: post-production-handover | source: skills/post-production-handover/SKILL.md | sha256: 551a7d89e5b82c71c095d954771c2fe755156d03b4a9d4c57a603704568b4cc2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

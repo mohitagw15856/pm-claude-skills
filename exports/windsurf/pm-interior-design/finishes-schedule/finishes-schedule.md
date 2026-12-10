@@ -78,5 +78,5 @@ Suitability of a product for the substrate or location, fire or slip performance
 - "What is missing from my finishes schedule?"
 - "List the samples I still need approved"
 
-<!-- pm-claude-skills v86.0.0 | skill: finishes-schedule | source: skills/finishes-schedule/SKILL.md | sha256: 2ef963947db4bdf1e4f31823b73c51c482a9266ad27ba61da0e1568304b72bd4 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: finishes-schedule | source: skills/finishes-schedule/SKILL.md | sha256: 2ef963947db4bdf1e4f31823b73c51c482a9266ad27ba61da0e1568304b72bd4 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

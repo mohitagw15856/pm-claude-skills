@@ -191,12 +191,12 @@ def agents(c):
 
 def releases(c):
     W,H=920,340
-    rel=[("v84.1.0","27 Nov","Fieldwork and sponsors",["Fieldwork, SEO, investing","Document linter, calculators","Cursor plugins, sponsor kit"],c['muted']),
-         ("v84.2.0","29 Nov","Learning, teams and evidence",["Video, team, learning packs","Team init, Desktop bundle","Uplift ledger, evidence pack"],c['blue']),
-         ("v85.0.0","7 Dec","Agents that act and buy",["Muse cards, Muse Code","Purchase gate, receipts","Goals and a spend ledger"],c['purple']),
-         ("v86.0.0","7 Dec","Every agent app",["One agents command","Pocket and Chinese cards","Wallet, switching, families"],c['green'])]
+    rel=[("v84.2.0","29 Nov","Learning, teams and evidence",["Video, team, learning packs","Team init, Desktop bundle","Uplift ledger, evidence pack"],c['muted']),
+         ("v85.0.0","7 Dec","Agents that act and buy",["Muse cards, Muse Code","Purchase gate, receipts","Goals and a spend ledger"],c['blue']),
+         ("v86.0.0","7 Dec","Every agent app",["One agents command","Pocket and Chinese cards","Wallet, switching, families"],c['purple']),
+         ("v87.0.0","11 Dec","Professions, regions and China",["41 new bundles","Everyday life in China","Bundle scaffolder, gap finder"],c['green'])]
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
-       '<title>Recent releases: v84.1.0 Fieldwork and sponsors (27 November), v84.2.0 Learning, teams and evidence (29 November), v85.0.0 Agents that act and buy (7 December) and v86.0.0 Every agent app (7 December), the latest.</title>',
+       '<title>Recent releases: v84.2.0 Learning, teams and evidence (29 November), v85.0.0 Agents that act and buy (7 December), v86.0.0 Every agent app (7 December) and v87.0.0 Professions, regions and China (11 December), the latest.</title>',
        f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
        f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What\'s new, release by release</text>',
        f'<line x1="70" y1="96" x2="850" y2="96" stroke="{c["border"]}" stroke-width="4" stroke-linecap="round"/>']

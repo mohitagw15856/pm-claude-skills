@@ -85,5 +85,5 @@ Thanks, what will change, what the author would like to talk through, and the de
 - "What order should I do these edits in?"
 - "Draft a reply to my editor"
 
-<!-- pm-claude-skills v86.0.0 | skill: editorial-revision-plan | source: skills/editorial-revision-plan/SKILL.md | sha256: 1512827308460dc042e6c46a3320dc425ea9e12012b12de5f20784d28576b673 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: editorial-revision-plan | source: skills/editorial-revision-plan/SKILL.md | sha256: 1512827308460dc042e6c46a3320dc425ea9e12012b12de5f20784d28576b673 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

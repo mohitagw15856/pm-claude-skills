@@ -88,5 +88,5 @@ Who accepts, how feedback is returned and within how long.
 - "Scope the demo for the publisher"
 - "What should we cut if the date slips?"
 
-<!-- pm-claude-skills v86.0.0 | skill: vertical-slice-definition | source: skills/vertical-slice-definition/SKILL.md | sha256: eb24da178b6673b99305b76fb9199dd24bfc272d226bd362311c6864dd8626e6 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: vertical-slice-definition | source: skills/vertical-slice-definition/SKILL.md | sha256: eb24da178b6673b99305b76fb9199dd24bfc272d226bd362311c6864dd8626e6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

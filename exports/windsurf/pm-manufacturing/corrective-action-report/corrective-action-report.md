@@ -82,5 +82,5 @@ Evidence still missing before this can be signed off.
 - "Check my root cause chain"
 - "How do we show this fix was effective?"
 
-<!-- pm-claude-skills v86.0.0 | skill: corrective-action-report | source: skills/corrective-action-report/SKILL.md | sha256: 1c0fdf96a7aaae2863cde493208454ff8f9b7e48c7f1b93e9cdb4b5da99291fa | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: corrective-action-report | source: skills/corrective-action-report/SKILL.md | sha256: 1c0fdf96a7aaae2863cde493208454ff8f9b7e48c7f1b93e9cdb4b5da99291fa | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -67,5 +67,5 @@ Ask for (if not already provided), else infer and label:
 - "副业会不会违反劳动合同"
 - "下班后做点什么赚钱"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-side-income-plan | source: skills/cn-side-income-plan/SKILL.md | sha256: f6ee091bd03699987458acad7f7544508ef7a35ccab6b84e69cd1da282a831a2 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-side-income-plan | source: skills/cn-side-income-plan/SKILL.md | sha256: f6ee091bd03699987458acad7f7544508ef7a35ccab6b84e69cd1da282a831a2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

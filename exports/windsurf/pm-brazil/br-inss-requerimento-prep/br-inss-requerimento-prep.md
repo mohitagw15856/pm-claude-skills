@@ -87,5 +87,5 @@ Contribution and waiting requirements, medical examination procedure, and calcul
 - "Apply for salário-maternidade"
 - "Respond to this exigência from the INSS"
 
-<!-- pm-claude-skills v86.0.0 | skill: br-inss-requerimento-prep | source: skills/br-inss-requerimento-prep/SKILL.md | sha256: 0fc1a14f196a641f03fa878d240f773495cdf71ba53513e584dc630a7c10d8f7 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: br-inss-requerimento-prep | source: skills/br-inss-requerimento-prep/SKILL.md | sha256: 0fc1a14f196a641f03fa878d240f773495cdf71ba53513e584dc630a7c10d8f7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

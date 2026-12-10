@@ -1,72 +1,67 @@
-# v86.0.0: Every agent app
+# v87.0.0: Professions, regions and China
 
-**1,470 skills across 179 bundles** (from 1,427 across 176 in v85.0.0).
+**1,806 skills across 220 bundles** (from 1,470 across 179 in v86.0.0).
 
-v85 set the library up for Meta Muse. This release does the same for the other agent apps people are using: Tasks in Gemini, ChatGPT Dots, Perplexity Computer, agents you text, and four assistants in China. One command covers them all, every skill can now be pasted into an agent that has no skill upload, and forty-three new skills since v85.0.0 deal mostly with what goes wrong when an agent can act and pay.
+Forty-one new bundles in one release. Twenty-six cover professions and regions that had nothing; fifteen cover everyday life and work in China, with the tools to reach people there: group robots, the mini-programme, mainland models and pages in Chinese.
 
-**Honest status:** nothing here has been run on a named agent by the maintainer. Product facts are in `data/agents.json`, each with a source and the date it was read; most rest on one third-party source.
+**Honest status:** no skill in this release has been reviewed by a practitioner in its field. Skills about law, tax, health and public services state no rate, threshold or deadline as fact; each names the official body to confirm it with. The group robot push, the mainland model runner and the agent store kits have not been tested live.
 
-## One command
+## Professions and regions
 
-```bash
-npx pm-claude-skills agents                               # seventeen agents, and how a skill reaches each
-npx pm-claude-skills agents card prd-template --for dots  # a paste card for that agent
-npx pm-claude-skills agents card action-receipt --pocket  # under 1,500 characters
-npx pm-claude-skills agents pack first-week --pocket      # a starter pack
-npx pm-claude-skills agents watch --due                   # launches due for another look
-```
+Nine skills in each bundle.
 
-Card options: `--pocket`, `--chat`, `--glance` (glasses, a watch), `--drive` (heard in a car; no approvals until parked), `--zh` (a Chinese opening and the 微信长度 rules) and `--full`.
-
-## A paste card for every skill
-
-- Every skill page has a **Copy as paste card** button.
-- Every skill has a card at an address: `https://mohitagw15856.github.io/pm-claude-skills/card/<skill>.txt`.
-- 25 prebuilt cards, each with a QR code and a save-as-image button: [pocket cards](https://mohitagw15856.github.io/pm-claude-skills/cards.html). Twelve in Chinese: [中文技能卡](https://mohitagw15856.github.io/pm-claude-skills/cards-zh.html).
-- The hosted MCP server has a read-only `get_card` tool.
-
-## New bundles
-
-| Bundle | Skills |
+| Kind | Bundles |
 |---|---|
-| **pm-agent-apps** | agent-chooser, text-agent-setup, agent-wallet-setup, agent-switch-plan, agent-subscription-audit, long-task-handoff, parallel-agent-brief, agent-metrics-verifier, agent-to-agent-brief, live-translate-brief, shared-household-agent-rules, family-agent-rules, agent-impersonation-check, agent-mistake-recovery, vibe-app-prd, vibe-app-launch-audit |
-| **pm-china-agents** | cn-ai-assistant-setup, cn-agent-errand-brief, cn-agent-payment-limits, cn-parents-ai-assistant-guide, cn-anthropomorphic-ai-selfcheck |
-| **pm-agent-product** (new since v85.0.0; twelve skills) | agent-access-policy-writer, approval-ux-teardown, human-in-loop-disclosure-check, agent-traffic-metrics, usage-meter-design, action-feature-launch-gate, market-rollout-gate, agent-fleet-cost-review, agent-store-listing, agent-ads-guardrails, byo-agent-policy, agent-ready-business-page |
-
-Also since v85.0.0: six more skills in `pm-muse` (an agent inbox, phone calls, consent before sharing other people's details, desktop access, a usage budget, a live page teardown), four in `pm-creator`, Space templates and chat-sized cards.
-
-## What the new skills are for
-
-- **Before it pays:** `agent-wallet-setup` puts the limits on the payment method and at the bank, where instructions cannot be misread.
-- **Before it works alone:** `long-task-handoff` sets what done means, a budget, checkpoints and stop rules. `parallel-agent-brief` splits a job across several agents and shows where they disagree.
-- **When something looks wrong:** `agent-impersonation-check` tells a real approval request from a fake one. `agent-mistake-recovery` covers the first hour after an agent books or sends the wrong thing.
-- **At home:** `shared-household-agent-rules` and `family-agent-rules`.
-- **Choosing and leaving:** `agent-chooser`, `agent-switch-plan`, `agent-subscription-audit`.
-- **For businesses:** `agent-ready-business-page` (the facts page that stops assistants quoting wrong hours), `agent-ads-guardrails`, `byo-agent-policy`, `agent-fleet-cost-review`, `agent-store-listing`.
-- **Prompt-built apps:** `vibe-app-prd` and `vibe-app-launch-audit`.
+| Professions | `pm-doctors`, `pm-therapists`, `pm-social-work`, `pm-faith-community`, `pm-manufacturing`, `pm-energy-utilities`, `pm-telecoms`, `pm-ml-engineering`, `pm-aviation`, `pm-maritime`, `pm-biotech-lab`, `pm-libraries-museums`, `pm-gamedev`, `pm-mobile-dev`, `pm-interior-design`, `pm-photo-film`, `pm-authors`, `pm-podcasters`, `pm-fitness`, `pm-local-services` |
+| Regions | `pm-uk`, `pm-canada`, `pm-france`, `pm-nordics`, `pm-anz`, `pm-brazil` |
 
 ## China
 
-Doubao and Yuanbao opened personal assistants in late November 2026 (reported; see the registry). `pm-china-agents` covers setup and the order to grant access, a brief for errands in which verification codes, real-name checks and payment stay with the person, payment limits set in the payment app, a guide for ageing parents with a family code word against voice and face imitation, and a self-check against the rules on human-like AI interaction that works only from the official text you supply. Guide: [docs/zh/agent-apps.md](zh/agent-apps.md).
+Six skills in each bundle.
 
-## README and site
+| Bundle | For |
+|---|---|
+| `pm-china-healthcare` | Hospital visits, reports, second opinions, discharge, chronic follow-up |
+| `pm-china-property` | Renting, deposits, buying, mortgages, handover, renovation |
+| `pm-china-elder-care` | Care plans, family meetings, rotas, home safety, medication lists |
+| `pm-china-freelance` | Quotes, service contracts, invoices, chasing payment, side income |
+| `pm-china-livestream` | Product line-up, run sheets, claims check, traffic, review, host training |
+| `pm-china-short-video` | Positioning, series, hooks, shot lists, data review |
+| `pm-china-xiaohongshu` | Account positioning, keywords, note data review |
+| `pm-china-wechat-ops` | Official account calendar, communities, WeCom welcome flow, Moments |
+| `pm-china-going-global` | Compliance questions, localisation, launch plan, trade shows, first hires |
+| `pm-china-cross-border-sellers` | Profit per order, logistics, product compliance, returns |
+| `pm-china-finance-careers` | CVs, qualifications, bank tests and interviews, CPA, audit busy season |
+| `pm-china-graduate-jobs` | Recruitment calendar, group interviews, offers, the tripartite agreement |
+| `pm-china-rural` | Village notices, project applications, co-operatives, farm ledgers, produce listings |
+| `pm-china-foreigners` | Work permit papers, payment apps, arrival, renting, hospitals, leaving (answers in English) |
+| `pm-greater-china` | Hong Kong, Taiwan and Macau: tenancy, employment, tax filing, MPF (Traditional Chinese) |
 
-The README has a sharper opening, install near the top, one section for all agent apps and a questions section. New pages: [agents compared](https://mohitagw15856.github.io/pm-claude-skills/agents.html), a landing page per agent, and the card pages.
+### Reaching people in China
 
-## Removed
+- **Group robot push** for Feishu, DingTalk and WeCom, with no server: `integrations/cn-group-webhooks`.
+- **WeChat mini-programme:** browse by bundle, favourites and recently viewed.
+- **Mainland models:** a table of services and a runner, `docs/zh/models.md` and `integrations/cn-models`.
+- **Agent stores:** a listing kit for every skill that has a Chinese version, `integrations/cn-agent-stores`.
+- **Pages:** [这个时节用什么](https://mohitagw15856.github.io/pm-claude-skills/cn-now.html), [中文学习路径](https://mohitagw15856.github.io/pm-claude-skills/cn-paths.html), [国内访问入口](https://mohitagw15856.github.io/pm-claude-skills/china-mirrors.html).
+- **Quality:** a Chinese description for every new skill, four more full translations, a trigger audit, a reviewer programme in Chinese and a map of official sources.
 
-The Vercel deployment: `vercel.json`, the serverless function and the duplicate site. GitHub Pages serves everything. If a Vercel project is still connected, disconnect it in the Vercel dashboard.
+**Chinese routing:** on the test set, now 368 requests, the right skill comes first 72 to 75 per cent of the time and in the top three 87 to 89 per cent, depending on the method. The previous figures were 86 and 95 per cent on 200 requests. The set is larger and the catalogue has many more near neighbours.
 
-## Not included
+## Tools
 
-- No export for Microsoft Agent 365; no documented format was found.
-- The human-like interaction self-check contains no provisions and is not legal advice.
-- Chinese cards carry English instructions with Chinese output structure, as the `cn-` skills do.
+- **`scripts/bundle-from-spec.mjs`** builds a whole bundle from one spec file and refuses a name that is taken.
+- **Gap finder:** the hosted server counts searches that match nothing, and `scripts/gap-report.mjs` ranks them.
+- **`compatible` model provider:** any OpenAI-compatible service, set with three environment variables.
+- **The catalogue is read in parts:** pages and the hosted server load an index and one bundle at a time.
+- **Pages:** ten animated skill clips, six topic pages, eleven more profession pages, and comparisons with custom GPTs, Anthropic's official skills and MCP servers.
+- **Sponsors:** a text row, two more placements and a price table.
 
-## Upgrade
+## Install
 
 ```bash
-npx pm-claude-skills@latest add
+npx pm-claude-skills@latest add --agent claude-code
+npx --registry=https://registry.npmmirror.com pm-claude-skills add --agent trae   # from mainland China
 ```
 
-Full detail: [CHANGELOG.md](../CHANGELOG.md).
+Every change is in the [changelog](../CHANGELOG.md).

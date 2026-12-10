@@ -82,5 +82,5 @@ Permitted reasons, maximum periods, notice rules and security of tenure waivers.
 - "Sublet my flat in Stockholm"
 - "Is this sublet legitimate?"
 
-<!-- pm-claude-skills v86.0.0 | skill: se-andrahand-uthyrning-check | source: skills/se-andrahand-uthyrning-check/SKILL.md | sha256: 42df0bbb977a583504c70e6b456101fc162b607a0e64aed362cf7ceb643af60b | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: se-andrahand-uthyrning-check | source: skills/se-andrahand-uthyrning-check/SKILL.md | sha256: 42df0bbb977a583504c70e6b456101fc162b607a0e64aed362cf7ceb643af60b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -90,5 +90,5 @@ Reporter, date and time written.
 - "Complete an injury report"
 - "What should we change after this incident?"
 
-<!-- pm-claude-skills v86.0.0 | skill: gym-incident-report | source: skills/gym-incident-report/SKILL.md | sha256: 52418b09a8ec65c7d82951618053a2d8fa06714a4af743c620341fa410f43f72 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: gym-incident-report | source: skills/gym-incident-report/SKILL.md | sha256: 52418b09a8ec65c7d82951618053a2d8fa06714a4af743c620341fa410f43f72 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

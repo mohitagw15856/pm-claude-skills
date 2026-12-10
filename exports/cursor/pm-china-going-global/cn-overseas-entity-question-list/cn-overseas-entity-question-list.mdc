@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "ODI备案要准备什么"
 - "出海公司架构怎么搭"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-overseas-entity-question-list | source: skills/cn-overseas-entity-question-list/SKILL.md | sha256: b7090b507743437873dd8388a414da1776c5b80738a19de865d87e35bb86b9c9 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-overseas-entity-question-list | source: skills/cn-overseas-entity-question-list/SKILL.md | sha256: b7090b507743437873dd8388a414da1776c5b80738a19de865d87e35bb86b9c9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

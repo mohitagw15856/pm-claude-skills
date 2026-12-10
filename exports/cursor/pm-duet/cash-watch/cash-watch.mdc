@@ -72,5 +72,5 @@ Given only the apps, **write the full watch anyway**: default floor of six weeks
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/cash-watch.html
 
-<!-- pm-claude-skills v86.0.0 | skill: cash-watch | source: skills/cash-watch/SKILL.md | sha256: 9fd4afca39f80916143d684af8848618045e8928aa021b7f813377d2f691e38a | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cash-watch | source: skills/cash-watch/SKILL.md | sha256: 9fd4afca39f80916143d684af8848618045e8928aa021b7f813377d2f691e38a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

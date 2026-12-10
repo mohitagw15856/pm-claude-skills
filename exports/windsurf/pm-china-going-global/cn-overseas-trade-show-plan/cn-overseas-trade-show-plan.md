@@ -78,5 +78,5 @@ Ask for (if not already provided), else infer and label:
 - "展会后怎么跟进"
 - "出国参展计划"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-overseas-trade-show-plan | source: skills/cn-overseas-trade-show-plan/SKILL.md | sha256: 0811a982b4474cae4e40c106605c1ea708551d0a1ab881a6c76c62b6f0522a2c | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-overseas-trade-show-plan | source: skills/cn-overseas-trade-show-plan/SKILL.md | sha256: 0811a982b4474cae4e40c106605c1ea708551d0a1ab881a6c76c62b6f0522a2c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

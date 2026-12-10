@@ -85,5 +85,5 @@ Stated honestly using the common European scale if the user gave it.
 - "Write a cover letter for a job in France"
 - "Check the formules de politesse in my letter"
 
-<!-- pm-claude-skills v86.0.0 | skill: fr-lettre-de-motivation | source: skills/fr-lettre-de-motivation/SKILL.md | sha256: 9abb07dab90addeba13cd979e0dfaee9ecec1c6d919b2801e7fbc8e4374c89a6 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: fr-lettre-de-motivation | source: skills/fr-lettre-de-motivation/SKILL.md | sha256: 9abb07dab90addeba13cd979e0dfaee9ecec1c6d919b2801e7fbc8e4374c89a6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

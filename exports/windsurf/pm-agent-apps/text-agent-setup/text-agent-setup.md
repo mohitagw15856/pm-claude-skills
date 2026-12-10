@@ -78,5 +78,5 @@ Three things to look at after seven days: what it did unasked, what it remembere
 - "Rules for an AI I message over iMessage"
 - "Which accounts should I connect first, and how?"
 
-<!-- pm-claude-skills v86.0.0 | skill: text-agent-setup | source: skills/text-agent-setup/SKILL.md | sha256: 17c684a0974ba6152c79c98a6390027bc503bafc920f628d893a445634429280 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: text-agent-setup | source: skills/text-agent-setup/SKILL.md | sha256: 17c684a0974ba6152c79c98a6390027bc503bafc920f628d893a445634429280 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

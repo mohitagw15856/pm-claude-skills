@@ -66,5 +66,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我写几个钩子"
 - "视频开头没人看"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-video-hook-bank | source: skills/cn-video-hook-bank/SKILL.md | sha256: 0037b8740a0ad8d555028049bff1fb74a703b09609ab5aa5be088e63219c2c25 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-video-hook-bank | source: skills/cn-video-hook-bank/SKILL.md | sha256: 0037b8740a0ad8d555028049bff1fb74a703b09609ab5aa5be088e63219c2c25 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

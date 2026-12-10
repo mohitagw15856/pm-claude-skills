@@ -70,5 +70,5 @@ Matters for the complaints lead, and anything that should be discussed with the 
 - "Write an apology letter that is specific"
 - "Help me respond to a complaint about a delayed referral"
 
-<!-- pm-claude-skills v86.0.0 | skill: clinical-complaint-response | source: skills/clinical-complaint-response/SKILL.md | sha256: bf349ba94808154cffb646290dc52adcb76f5cccc05098aa484a54bf2b1f99b7 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: clinical-complaint-response | source: skills/clinical-complaint-response/SKILL.md | sha256: bf349ba94808154cffb646290dc52adcb76f5cccc05098aa484a54bf2b1f99b7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

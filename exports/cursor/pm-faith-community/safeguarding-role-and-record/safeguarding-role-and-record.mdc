@@ -80,5 +80,5 @@ Where to store records, who may see them, retention, and the external reporting 
 - "Help me write up what a volunteer told me"
 - "What is missing from our safeguarding paperwork?"
 
-<!-- pm-claude-skills v86.0.0 | skill: safeguarding-role-and-record | source: skills/safeguarding-role-and-record/SKILL.md | sha256: cca56590746c24d1a4520b17abbea70d31d7689a924cf69d2b704f441f86cc9c | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: safeguarding-role-and-record | source: skills/safeguarding-role-and-record/SKILL.md | sha256: cca56590746c24d1a4520b17abbea70d31d7689a924cf69d2b704f441f86cc9c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

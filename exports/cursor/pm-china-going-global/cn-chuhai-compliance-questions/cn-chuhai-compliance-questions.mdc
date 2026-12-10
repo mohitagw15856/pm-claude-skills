@@ -66,5 +66,5 @@ Ask for (if not already provided), else infer and label:
 - "产品卖到欧洲要什么认证"
 - "出海前要咨询律师什么"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-chuhai-compliance-questions | source: skills/cn-chuhai-compliance-questions/SKILL.md | sha256: 166493aae77888d6250d62d5c597f68474d6f4844f010eea6bcfca5deb5faf07 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-chuhai-compliance-questions | source: skills/cn-chuhai-compliance-questions/SKILL.md | sha256: 166493aae77888d6250d62d5c597f68474d6f4844f010eea6bcfca5deb5faf07 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

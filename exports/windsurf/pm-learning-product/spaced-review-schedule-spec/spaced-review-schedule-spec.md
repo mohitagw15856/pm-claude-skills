@@ -103,5 +103,5 @@ Do not state that a particular interval or algorithm is proven best. Describe th
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/spaced-review-schedule-spec.html
 
-<!-- pm-claude-skills v86.0.0 | skill: spaced-review-schedule-spec | source: skills/spaced-review-schedule-spec/SKILL.md | sha256: 6b665115de739bb15e12bd6b94cea44a0088ee3b82200699ccbf1f43a1a56257 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: spaced-review-schedule-spec | source: skills/spaced-review-schedule-spec/SKILL.md | sha256: 6b665115de739bb15e12bd6b94cea44a0088ee3b82200699ccbf1f43a1a56257 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

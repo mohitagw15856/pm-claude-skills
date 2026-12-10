@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "社群秒杀SOP"
 - "微信群搞活动"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-community-activity-sop | source: skills/cn-community-activity-sop/SKILL.md | sha256: e2858687f5ed274ede39f25ca179623175cdf78814e8e3a8261d521afaa1623a | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-community-activity-sop | source: skills/cn-community-activity-sop/SKILL.md | sha256: e2858687f5ed274ede39f25ca179623175cdf78814e8e3a8261d521afaa1623a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

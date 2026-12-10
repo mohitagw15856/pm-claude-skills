@@ -69,5 +69,5 @@ For each "High Priority" post, add one repurposing suggestion — e.g. "Turn thi
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/content-calendar.html
 
-<!-- pm-claude-skills v86.0.0 | skill: content-calendar | source: skills/content-calendar/SKILL.md | sha256: e7205f930d1e1e99b1bb5ede21a23645163f22c83a46bc7dc20cbb297cfae7f0 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: content-calendar | source: skills/content-calendar/SKILL.md | sha256: e7205f930d1e1e99b1bb5ede21a23645163f22c83a46bc7dc20cbb297cfae7f0 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -85,5 +85,5 @@ Ambiguities, liability and regulatory points.
 - "Build an obligations calendar from this roaming deal"
 - "Compare these two carrier offers"
 
-<!-- pm-claude-skills v86.0.0 | skill: interconnect-agreement-decoder | source: skills/interconnect-agreement-decoder/SKILL.md | sha256: 79cee65794c751fa62f3e27a40d828638d127410de386c8e9d144ad1b158fa7a | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: interconnect-agreement-decoder | source: skills/interconnect-agreement-decoder/SKILL.md | sha256: 79cee65794c751fa62f3e27a40d828638d127410de386c8e9d144ad1b158fa7a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -9,6 +9,8 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [87.0.0] - Professions, regions and China - 2026-12-11
+
 ### Added
 - **China expansion, 15 new bundles and 90 skills** (six in each): `pm-china-healthcare`, `pm-china-property`, `pm-china-elder-care`, `pm-china-freelance`, `pm-china-livestream`, `pm-china-short-video`, `pm-china-xiaohongshu`, `pm-china-wechat-ops`, `pm-china-going-global`, `pm-china-cross-border-sellers`, `pm-china-finance-careers`, `pm-china-graduate-jobs`, `pm-china-rural`, `pm-china-foreigners` (answers in English) and `pm-greater-china` (Hong Kong, Taiwan and Macau, Traditional Chinese). None has been reviewed by a practitioner; rules, rates and deadlines are left for the reader to confirm with the authority each skill names.
 - **Group robot push for Feishu, DingTalk and WeCom** (`integrations/cn-group-webhooks`): posts a skill card through a group's own webhook, with no server. Not yet sent to a live group.

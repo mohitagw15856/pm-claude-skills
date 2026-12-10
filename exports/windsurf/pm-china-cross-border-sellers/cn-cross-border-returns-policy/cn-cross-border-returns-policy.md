@@ -68,5 +68,5 @@ Ask for (if not already provided), else infer and label:
 - "海外买家要退货怎么办"
 - "跨境售后规则"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-cross-border-returns-policy | source: skills/cn-cross-border-returns-policy/SKILL.md | sha256: 65f076140e073d4d6dc47b513822fb4ee926f228ec461c58ad31486f2175b211 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-cross-border-returns-policy | source: skills/cn-cross-border-returns-policy/SKILL.md | sha256: 65f076140e073d4d6dc47b513822fb4ee926f228ec461c58ad31486f2175b211 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

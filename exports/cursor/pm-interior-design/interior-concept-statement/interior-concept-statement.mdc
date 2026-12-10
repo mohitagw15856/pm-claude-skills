@@ -86,5 +86,5 @@ Where their phrases have been used, so they hear themselves in it.
 - "Explain this concept for the client presentation"
 - "Write captions for the concept boards"
 
-<!-- pm-claude-skills v86.0.0 | skill: interior-concept-statement | source: skills/interior-concept-statement/SKILL.md | sha256: f5ecbffd241217b0e76242ed2c0039d301b9ed122caa19403c481ba3f58ab4db | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: interior-concept-statement | source: skills/interior-concept-statement/SKILL.md | sha256: f5ecbffd241217b0e76242ed2c0039d301b9ed122caa19403c481ba3f58ab4db | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

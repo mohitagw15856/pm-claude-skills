@@ -1,6 +1,6 @@
 {
   "$schema": "https://mohitagw15856.github.io/pm-claude-skills/schemas/pm-skills.schema.json",
-  "version": "86.x",
+  "version": "87.x",
   "agents": [
     "claude",
     "cursor"

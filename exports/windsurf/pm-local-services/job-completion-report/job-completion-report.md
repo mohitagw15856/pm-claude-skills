@@ -97,5 +97,5 @@ Three sentences with the invoice.
 - "Write aftercare notes for this job"
 - "Document what I found behind the panel"
 
-<!-- pm-claude-skills v86.0.0 | skill: job-completion-report | source: skills/job-completion-report/SKILL.md | sha256: 7e61edf161b7091828b40d74a8a7848e8a2c93daa440364ef6faf44e265940c5 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: job-completion-report | source: skills/job-completion-report/SKILL.md | sha256: 7e61edf161b7091828b40d74a8a7848e8a2c93daa440364ef6faf44e265940c5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

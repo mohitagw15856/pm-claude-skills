@@ -81,5 +81,5 @@ Changes to manuals or training that need approval through the organisation's own
 - "Is my root cause good enough for the auditor?"
 - "What evidence should I attach?"
 
-<!-- pm-claude-skills v86.0.0 | skill: audit-finding-response | source: skills/audit-finding-response/SKILL.md | sha256: 389d847dc38d6761dfbf695d8830adf43ef10763fe1e2198cb537d1afa73987a | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: audit-finding-response | source: skills/audit-finding-response/SKILL.md | sha256: 389d847dc38d6761dfbf695d8830adf43ef10763fe1e2198cb537d1afa73987a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

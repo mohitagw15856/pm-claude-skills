@@ -68,5 +68,5 @@ Ask for (if not already provided), else infer and label:
 - "应届生身份怎么保留"
 - "毕业后空窗期怎么安排"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-graduate-gap-year-plan | source: skills/cn-graduate-gap-year-plan/SKILL.md | sha256: 725ecc08a6a601c755076f451dc24d3be2d60ff756512970596554e865ad0f77 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-graduate-gap-year-plan | source: skills/cn-graduate-gap-year-plan/SKILL.md | sha256: 725ecc08a6a601c755076f451dc24d3be2d60ff756512970596554e865ad0f77 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -88,5 +88,5 @@ Time limits, extensions, fees in unusual cases and exemptions on the ICO website
 - "Request call recordings from this company"
 - "Chase an overdue SAR"
 
-<!-- pm-claude-skills v86.0.0 | skill: uk-subject-access-request | source: skills/uk-subject-access-request/SKILL.md | sha256: b96f4a0d5f626ea635d851c77be3c31792cc16ba0a31c62f222baceda66210ea | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: uk-subject-access-request | source: skills/uk-subject-access-request/SKILL.md | sha256: b96f4a0d5f626ea635d851c77be3c31792cc16ba0a31c62f222baceda66210ea | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -73,5 +73,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我写小程序介绍"
 - "小程序发布检查清单"
 
-<!-- pm-claude-skills v86.0.0 | skill: cn-miniprogram-launch-notes | source: skills/cn-miniprogram-launch-notes/SKILL.md | sha256: 9d213fd71136466f99b8136cb1abafead7161f2662fd266d6aa3fba396649515 | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: cn-miniprogram-launch-notes | source: skills/cn-miniprogram-launch-notes/SKILL.md | sha256: 9d213fd71136466f99b8136cb1abafead7161f2662fd266d6aa3fba396649515 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

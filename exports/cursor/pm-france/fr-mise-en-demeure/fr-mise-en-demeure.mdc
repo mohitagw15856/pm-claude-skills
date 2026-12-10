@@ -84,5 +84,5 @@ Proof of deposit and the receipt, which date the notice.
 - "Send a formal notice to a French company"
 - "What are the next steps after a mise en demeure?"
 
-<!-- pm-claude-skills v86.0.0 | skill: fr-mise-en-demeure | source: skills/fr-mise-en-demeure/SKILL.md | sha256: 1f88c953ecbab2b2c6a4c89dcdb619e6611f4ef699b5584ba31f3face887fddc | licence: MIT
+<!-- pm-claude-skills v87.0.0 | skill: fr-mise-en-demeure | source: skills/fr-mise-en-demeure/SKILL.md | sha256: 1f88c953ecbab2b2c6a4c89dcdb619e6611f4ef699b5584ba31f3face887fddc | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
