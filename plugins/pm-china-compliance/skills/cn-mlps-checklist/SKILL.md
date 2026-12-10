@@ -61,3 +61,5 @@ Gaps ordered by assessment risk and effort, with owners and dates that finish be
 - "Prepare our system for China's MLPS 2.0 assessment."
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/cn-mlps-checklist.html
+
+> **Confirm with the official source (官方核对渠道):** 公安机关（户政、网络安全）。Rules change: the official source's latest notice prevails over anything written here.

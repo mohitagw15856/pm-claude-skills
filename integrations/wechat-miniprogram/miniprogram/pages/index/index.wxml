@@ -11,6 +11,25 @@
     </view>
   </view>
 
+  <view wx:if="{{!query}}">
+    <navigator url="/pages/bundles/bundles" class="card">
+      <view class="title">按技能包浏览</view>
+      <view class="muted">职场、求职、电商、内容、生活事务等，中国本地化技能包排在前面。</view>
+    </navigator>
+    <view wx:if="{{favourites.length}}">
+      <view class="muted" style="margin: 8rpx 0 12rpx;">我的收藏</view>
+      <navigator wx:for="{{favourites}}" wx:key="n" url="/pages/skill/skill?name={{item.n}}" class="card">
+        <view class="title">{{item.t || item.n}}</view>
+      </navigator>
+    </view>
+    <view wx:if="{{recent.length}}">
+      <view class="muted" style="margin: 8rpx 0 12rpx;">最近看过</view>
+      <navigator wx:for="{{recent}}" wx:key="n" url="/pages/skill/skill?name={{item.n}}" class="card">
+        <view class="title">{{item.t || item.n}}</view>
+      </navigator>
+    </view>
+  </view>
+
   <view wx:if="{{query && !results.length}}" class="card muted">没有找到匹配的技能。换一种说法，或者用英文关键词再试一次。</view>
 
   <navigator wx:for="{{results}}" wx:key="n" url="/pages/skill/skill?name={{item.n}}" class="card">

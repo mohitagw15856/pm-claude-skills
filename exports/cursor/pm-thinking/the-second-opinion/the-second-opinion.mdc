@@ -8,7 +8,7 @@ alwaysApply: false
 
 Ask most people (and most AI) for a second opinion and you get the first one again, agreed with more enthusiastically. This is built to disagree: whatever you're leaning toward, it takes the other side and makes you earn your position. Not to be contrarian — to give you the genuine second opinion you can't generate for yourself because you're already inside your own view.
 
-> **Not quite this?** Use `second-opinion-request` when you need to request a second medical opinion.
+> **Not quite this?** Use `second-opinion-request` when you need to request a second medical opinion. Use `cn-second-opinion-brief` when you want a second doctor's opinion on a diagnosis or treatment plan in mainland China.
 
 ## What This Skill Produces
 
@@ -63,5 +63,5 @@ Ask for these if not provided:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/the-second-opinion.html
 
-<!-- pm-claude-skills v86.0.0 | skill: the-second-opinion | source: skills/the-second-opinion/SKILL.md | sha256: bcfdc95f45c3e09938c7679fe018364a626a7f89c67ea0212c026d596f6f2e10 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: the-second-opinion | source: skills/the-second-opinion/SKILL.md | sha256: 445fcd85d55172e61e875ba3118f44b80dd92c431727bc3d53a505f1c5fdca31 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

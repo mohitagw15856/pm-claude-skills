@@ -5,6 +5,8 @@ description: "Write a letter to dispute an incorrect charge, bill, or record. Us
 
 # Dispute Letter Skill
 
+> **Not quite this?** Use `cn-deposit-dispute-letter` when it is a rental deposit a landlord or agency in mainland China will not return.
+
 Disputes are won on a clear paper trail: state precisely what's wrong, attach the evidence, and request a
 specific correction in writing. This skill writes that letter so it's easy for the other side to verify and
 fix — and so you have a dated record if it escalates.
@@ -72,5 +74,5 @@ Consumer dispute practice — precise identification, evidence-backed reasoning,
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/dispute-letter.html
 
-<!-- pm-claude-skills v86.0.0 | skill: dispute-letter | source: skills/dispute-letter/SKILL.md | sha256: 8609c88b8a975ce5d1eb8ea91f8cc7b2f88e8934822a84c76ba07b3eff7f9b95 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: dispute-letter | source: skills/dispute-letter/SKILL.md | sha256: b7b073d23e5038f5b19f9246700f13fecc65d67e20d9ffe2bffc62827ed09f2c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 205,
-  "skills": 1682,
+  "bundles": 220,
+  "skills": 1772,
   "items": [
     {
       "bundle": "pm-2027",
@@ -1418,6 +1418,41 @@
       ]
     },
     {
+      "bundle": "pm-china-cross-border-sellers",
+      "description": "Cross-border e-commerce for Chinese sellers on Amazon, Temu, TikTok Shop, AliExpress or an own site: unit economics, returns policy, logistics comparison, review replies, compliance questions and an ad brief.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-cross-border-sellers@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-cross-border-sellers"
+      },
+      "skills": [
+        {
+          "name": "cn-cross-border-ad-brief",
+          "description": "Write an advertising test brief for a Chinese cross-border seller (跨境广告投放brief): the objective, the audience, creative angles in the destination language, a budget split for a first test and the numbers that decide whether to scale."
+        },
+        {
+          "name": "cn-cross-border-logistics-compare",
+          "description": "Compare shipping options for a Chinese cross-border seller (跨境物流方案对比): direct small parcel, dedicated line, sea or air freight to an overseas warehouse, and marketplace fulfilment, on landed cost, time, risk and cash tied up."
+        },
+        {
+          "name": "cn-cross-border-returns-policy",
+          "description": "Draft a returns and after-sales policy for a Chinese cross-border seller's own site or as an internal playbook for marketplace orders (跨境退货政策): what can be returned, who pays, where it goes, refund timing and the cost of each path."
+        },
+        {
+          "name": "cn-cross-border-review-reply",
+          "description": "Write replies to overseas buyer reviews and messages in the buyer's language for a Chinese cross-border seller (海外买家评价回复), with a Chinese gloss: negative reviews, product questions, delivery complaints and requests the marketplace does not allow."
+        },
+        {
+          "name": "cn-cross-border-unit-economics",
+          "description": "Work out the profit on one cross-border order for a Chinese seller (跨境单件利润核算): selling price down to net profit through product cost, first-leg and last-mile freight, marketplace fees, payment and currency costs, advertising, returns and tax, using the seller's own figures."
+        },
+        {
+          "name": "cn-product-compliance-question-list",
+          "description": "List the product compliance questions a Chinese cross-border seller should settle before listing in a destination market (跨境产品合规问题清单): safety standards, certification marks, labelling, the responsible person or importer role, and the documents a marketplace may request."
+        }
+      ]
+    },
+    {
       "bundle": "pm-china-ecommerce",
       "description": "国内电商运营：淘宝、天猫、拼多多、京东商品详情，1688 批发 listing，双 11 大促方案，客服话术。Chinese marketplace operations: listings for Taobao, Tmall, Pinduoduo and JD, 1688 wholesale listings, a Double 11 promotion plan and customer service scripts",
       "category": "productivity",
@@ -1441,6 +1476,41 @@
         {
           "name": "cn-ecommerce-listing",
           "description": "Write a product listing for a Chinese consumer marketplace (淘宝, 天猫, 拼多多 or 京东): a keyword-built title within the platform's length limit, selling points, main image and detail page copy, SKU naming, category attributes, and a check against advertising-law banned words."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-elder-care",
+      "description": "Caring for ageing parents in mainland China: a home care plan, care-home comparison, a family care rota, a hospital escort brief, a family care meeting and a home safety check.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-elder-care@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-elder-care"
+      },
+      "skills": [
+        {
+          "name": "cn-care-home-comparison",
+          "description": "Compare elder care institutions in China (养老院对比) on the things that matter after move-in: care level offered, staffing as observed, medical arrangements, contract and fee terms, and what a visit revealed."
+        },
+        {
+          "name": "cn-elder-care-plan",
+          "description": "Build a home care plan for an ageing parent in China (居家养老照护计划): daily needs, who helps with what, community services to ask about, costs to price and the signs that the plan needs changing."
+        },
+        {
+          "name": "cn-elder-home-safety-check",
+          "description": "Walk through an older person's home in China room by room and list fall and safety risks with low-cost fixes (居家适老化安全检查)."
+        },
+        {
+          "name": "cn-family-care-meeting",
+          "description": "Plan and run a family meeting about an ageing parent's care in China (家庭照护会议): the agenda, the facts to put on the table, how the parent takes part, decisions needed and the written record."
+        },
+        {
+          "name": "cn-family-care-rota",
+          "description": "Set up a shared care rota among siblings and relatives for an ageing parent in China (兄弟姐妹照护分工): tasks, time, money contributions, a handover note format and a fair way to settle imbalances."
+        },
+        {
+          "name": "cn-hospital-escort-brief",
+          "description": "Write a handover brief for whoever accompanies an older person to hospital in China (陪诊交接单): a relative, a neighbour or a paid 陪诊师."
         }
       ]
     },
@@ -1484,6 +1554,216 @@
         {
           "name": "cn-thesis-proposal",
           "description": "Use when asked 帮我写开题报告, 开题答辩怎么准备, 文献综述怎么写, 技术路线图, 研究内容和创新点, or write a thesis proposal for a Chinese university."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-finance-careers",
+      "description": "Finance careers in mainland China: a CPA study planner, a securities and fund qualification planner, bank interview and written-test prep, a finance CV and an audit busy-season plan.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-finance-careers@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-finance-careers"
+      },
+      "skills": [
+        {
+          "name": "cn-audit-busy-season-plan",
+          "description": "Plan a personal workload and recovery schedule for the audit busy season at a Chinese accounting firm (审计忙季个人计划): engagements and deadlines on one page, a weekly rhythm, hand-off notes, health minimums and a conversation with the manager when the load is impossible."
+        },
+        {
+          "name": "cn-bank-interview-drill",
+          "description": "Rehearse interviews for Chinese bank recruitment (银行面试演练): structured interview questions, a 半结构化 panel, role-play for a 柜员 or 客户经理 post and the questions about hometown, family and willingness to work in a branch."
+        },
+        {
+          "name": "cn-bank-written-test-plan",
+          "description": "Plan preparation for a Chinese bank recruitment written test (银行笔试备考计划) from the test notice: the sections announced, a diagnostic by section, a daily practice timetable and a time-allocation strategy for the paper."
+        },
+        {
+          "name": "cn-cpa-study-planner",
+          "description": "Build a study plan for the Chinese CPA examination (注册会计师考试备考计划) around the candidate's working hours: which subjects to sit this year, a weekly timetable, a revision cycle and a mock-exam schedule."
+        },
+        {
+          "name": "cn-finance-cv",
+          "description": "Write a one-page Chinese CV for finance roles (金融求职简历): 券商, 基金, 银行, 四大 or corporate finance, with achievements quantified from the candidate's real work and tailored to one job description."
+        },
+        {
+          "name": "cn-finance-qualification-planner",
+          "description": "Plan preparation for a Chinese finance practitioner qualification (证券从业, 基金从业, 银行从业 or 期货从业资格备考): which papers the target role needs, a short study schedule and a question-practice routine."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-foreigners",
+      "description": "For foreign nationals living in mainland China, in English with the Chinese terms: arrival setup, a work-permit document list, payments and apps, a rental guide, a hospital visit guide and a departure checklist.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-foreigners@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-foreigners"
+      },
+      "skills": [
+        {
+          "name": "cn-expat-arrival-setup",
+          "description": "Sequence the first month in mainland China for a newly arrived foreign national: accommodation registration, phone number, bank account, mobile payments, residence formalities and the apps that everything else depends on."
+        },
+        {
+          "name": "cn-expat-departure-checklist",
+          "description": "Plan a foreign national's departure from mainland China at the end of a job or posting: employment exit paperwork, permits, tax and social insurance questions, bank and payment accounts, the lease, belongings and what to keep for later."
+        },
+        {
+          "name": "cn-expat-hospital-visit",
+          "description": "Prepare a foreign national for a hospital or clinic visit in mainland China: choosing between a public hospital, its international department and a private clinic, how registration and payment usually flow, a bilingual symptom summary and questions for insurance."
+        },
+        {
+          "name": "cn-expat-payment-apps-setup",
+          "description": "Guide a foreign national through setting up everyday payments and essential apps in mainland China: mobile payment with an international or Chinese card, real-name verification, transport, maps, food delivery and translation, with a fallback for each."
+        },
+        {
+          "name": "cn-expat-rental-guide",
+          "description": "Help a foreign national rent a flat in mainland China: the search, viewing checks, a plain-English reading of the Chinese lease, the registration that follows and the questions for the landlord or agent, with Chinese phrases to use."
+        },
+        {
+          "name": "cn-work-permit-document-list",
+          "description": "Organise the paperwork for a foreign national's Chinese work permit and work-type residence permit from what the employer has asked for: a tracker of each document, its legalisation or translation status, who provides it and the questions to put to HR."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-freelance",
+      "description": "Freelance and side income in mainland China: a service contract, a quote, invoice and payment paperwork, a payment-chasing script, a side-income plan and a gig earnings review.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-freelance@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-freelance"
+      },
+      "skills": [
+        {
+          "name": "cn-freelance-invoice-request",
+          "description": "Prepare the invoicing and payment paperwork for a freelance job in China (开票与结算说明): what the client needs from you, the invoice route to ask the tax office about, a payment request note and a record for your own books."
+        },
+        {
+          "name": "cn-freelance-quote",
+          "description": "Build a freelance quote in Chinese (自由职业报价单) that shows the client what they are buying: scope, options at different prices, what is excluded, timeline and payment terms."
+        },
+        {
+          "name": "cn-freelance-service-contract",
+          "description": "Draft a plain Chinese service agreement for a freelance job (自由职业服务合同 or 劳务合同): scope, deliverables, revision limits, fee and payment stages, intellectual property, confidentiality and what happens if the client cancels."
+        },
+        {
+          "name": "cn-gig-earnings-review",
+          "description": "Review a month of platform gig earnings in China (灵活就业收入复盘) for a rider, driver, online seller or freelancer on a platform: gross income, platform deductions, real costs, hours and the true hourly figure."
+        },
+        {
+          "name": "cn-payment-chase-script",
+          "description": "Write a sequence of payment reminders in Chinese for an overdue freelance fee (催款话术): a friendly nudge, a firm reminder, a formal written demand and the record to keep."
+        },
+        {
+          "name": "cn-side-income-plan",
+          "description": "Plan a side income alongside a full-time job in China (副业计划): which skills to sell, the first offer, time budget, the employment-contract and tax questions to settle first, and a ninety-day test."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-going-global",
+      "description": "出海 for Chinese companies: an overseas trade show plan, a localisation brief, a compliance question list, an overseas entity question list, a go-to-market plan and a first overseas hires plan.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-going-global@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-going-global"
+      },
+      "skills": [
+        {
+          "name": "cn-chuhai-compliance-questions",
+          "description": "Assemble the compliance question list a Chinese company should take to advisers before entering an overseas market (出海合规问题清单): product, data, tax, employment, advertising and outbound-investment matters, each framed as a question with who should answer it."
+        },
+        {
+          "name": "cn-chuhai-first-hires-plan",
+          "description": "Plan the first overseas hires for a Chinese company (出海团队首批招聘计划): which role first, local hire or sent from headquarters, the employment route questions, the job brief and how headquarters will work with them."
+        },
+        {
+          "name": "cn-chuhai-gtm-plan",
+          "description": "Draft a first-market go-to-market plan for a Chinese company going overseas (出海首发计划): the beachhead customer, positioning in the local context, channels, pricing questions, launch sequence and a ninety-day scorecard."
+        },
+        {
+          "name": "cn-chuhai-localisation-brief",
+          "description": "Write a localisation brief for taking a Chinese product overseas (出海本地化方案): what must change in language, product, pricing display, payment, support and brand for one target market, and what stays."
+        },
+        {
+          "name": "cn-overseas-entity-question-list",
+          "description": "Prepare the questions and decision table for setting up an overseas entity from China (海外主体设立问题清单): whether an entity is needed yet, where, what form, and the home-side approvals, banking and tax questions to put to advisers."
+        },
+        {
+          "name": "cn-overseas-trade-show-plan",
+          "description": "Plan a Chinese company's participation in an overseas trade show (海外展会计划): goals, the booth message in the visitor's language, pre-show outreach, the lead capture sheet, staffing and the follow-up sequence after the show."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-graduate-jobs",
+      "description": "Graduate job hunting in mainland China, in depth: a recruitment-season calendar, group interview drills, offer comparison, 三方协议 questions, an internship-to-offer plan and a gap-year plan.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-graduate-jobs@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-graduate-jobs"
+      },
+      "skills": [
+        {
+          "name": "cn-graduate-gap-year-plan",
+          "description": "Plan a year after graduation without a job in hand in China (毕业后空窗期规划): whether to retake 考研 or 考公, look for work, or combine them, with the 应届生身份, 档案 and 社保 questions to settle and a monthly plan."
+        },
+        {
+          "name": "cn-graduate-offer-comparison",
+          "description": "Compare job offers for a Chinese graduate or early-career candidate (offer对比): total compensation broken into its parts, city cost, growth, stability, 户口 and the things each offer letter leaves unsaid."
+        },
+        {
+          "name": "cn-group-interview-drill",
+          "description": "Drill for a leaderless group discussion in Chinese recruitment (无领导小组讨论演练): a practice case, the roles worth taking, phrases for opening, steering, disagreeing and summarising, and a self-review sheet."
+        },
+        {
+          "name": "cn-internship-to-offer-plan",
+          "description": "Plan an internship in China so that it converts into a full-time offer (实习转正计划): what the team is really assessing, a week-by-week plan, visible deliverables, feedback requests and the conversion conversation."
+        },
+        {
+          "name": "cn-recruitment-season-calendar",
+          "description": "Build a personal calendar for a Chinese campus recruitment season (秋招春招时间表) from the notices of the employers you are targeting: opening and closing dates, written tests, interview rounds and a weekly task list."
+        },
+        {
+          "name": "cn-tripartite-agreement-questions",
+          "description": "Prepare the questions to settle before signing or breaking a 三方协议 (就业协议书) as a Chinese graduate: what the agreement binds, the 违约 process, how it relates to the labour contract, and what happens to 档案 and 户口."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-healthcare",
+      "description": "Seeing a doctor in mainland China: hospital visit prep, a plain-language reader for reports, chronic-illness follow-up notes, a second-opinion brief, a discharge plan and a family medication list.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-healthcare@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-healthcare"
+      },
+      "skills": [
+        {
+          "name": "cn-chronic-followup-notes",
+          "description": "Keep structured follow-up notes for a chronic condition in China (慢病复诊记录), such as 高血压 or 糖尿病: home readings, medicines taken, symptoms between visits and the summary to hand the doctor at each 复诊."
+        },
+        {
+          "name": "cn-discharge-care-plan",
+          "description": "Turn a Chinese hospital discharge summary (出院小结) and the doctor's instructions into a home care plan: medicines by time of day, wound or device care as instructed, warning signs given by the ward, follow-up dates and who in the family does what."
+        },
+        {
+          "name": "cn-family-medication-list",
+          "description": "Build a single family medication list in Chinese (家庭用药清单) for a person who takes several medicines from different hospitals or departments: every medicine with its prescriber, purpose as told, dose and timing, plus duplicates and questions for a pharmacist."
+        },
+        {
+          "name": "cn-hospital-visit-prep",
+          "description": "Prepare for an outpatient visit at a Chinese hospital (门诊就诊准备): which department to register with, a one-page symptom summary, the documents and past results to bring, and questions for the doctor in the few minutes available."
+        },
+        {
+          "name": "cn-medical-report-reader",
+          "description": "Turn a Chinese medical or health-check report (体检报告, 化验单, 影像报告) into a plain-language reading aid: what each flagged item measures, how it compares with the reference range printed on the report, what to ask the doctor and which items to recheck."
+        },
+        {
+          "name": "cn-second-opinion-brief",
+          "description": "Assemble a brief for a second medical opinion in China (第二诊疗意见, 异地会诊 or an 互联网医院 consultation): the case summary, the first opinion as given, the documents to send and the specific questions to put to the second doctor."
         }
       ]
     },
@@ -1539,6 +1819,41 @@
       ]
     },
     {
+      "bundle": "pm-china-livestream",
+      "description": "Live commerce in mainland China beyond the script: a session run sheet, product selection and line-up, a post-stream review, a claims check, host training and a traffic plan.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-livestream@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-livestream"
+      },
+      "skills": [
+        {
+          "name": "cn-livestream-claims-check",
+          "description": "Check a live-commerce script or product page in Chinese for risky claims before it goes on air (直播话术合规自查): absolute and superlative wording, efficacy and medical-sounding claims, price comparisons and guarantees that need evidence."
+        },
+        {
+          "name": "cn-livestream-host-training",
+          "description": "Design a short training plan for a new live-commerce host in China (主播培训计划): product knowledge drills, the rhythm of a selling segment, handling comments and silence, camera habits and a practice schedule with feedback."
+        },
+        {
+          "name": "cn-livestream-product-lineup",
+          "description": "Choose and order products for a live-commerce session in China (直播选品与排品): assign each a role such as 引流款, 福利款, 利润款 or 形象款, check margin from your own cost figures and sequence them across the session."
+        },
+        {
+          "name": "cn-livestream-review",
+          "description": "Review a finished live-commerce session in China from its data (直播复盘): the traffic funnel, retention by time block, product performance, what the team did at each drop and three changes for next time."
+        },
+        {
+          "name": "cn-livestream-run-sheet",
+          "description": "Build the operational run sheet for a live-commerce session in China (直播执行表): roles, the minute-by-minute cue sheet for host, assistant, 场控 and 运营, link and coupon timings, props and the contingency plan."
+        },
+        {
+          "name": "cn-livestream-traffic-plan",
+          "description": "Plan where a live-commerce session's viewers will come from (直播间流量计划): pre-stream short videos and notices, private-domain reminders, in-stream retention mechanics and a paid-traffic test with a budget cap."
+        }
+      ]
+    },
+    {
       "bundle": "pm-china-manufacturing",
       "description": "The Chinese manufacturing pack (制造业): bilingual 8D reports for customer complaints, 5S and 6S audit checklists with scoring and corrective-action tracking, product and batch traceability plans with a mock recall drill (质量追溯), and shop-floor work instructions (作业指导书 SOP), written in Chinese",
       "category": "productivity",
@@ -1589,6 +1904,111 @@
         {
           "name": "cn-school-entry",
           "description": "Use when asked 幼升小怎么准备, 小升初流程, 入学信息采集, 学区房和多校划片, 公民同招, 民办摇号, 随迁子女入学, 居住证入学材料, or plan a child's entry to primary or junior high school in mainland China."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-property",
+      "description": "Renting and buying a home in mainland China: rental contract decoder, home-buying checklist, renovation quote comparison, deposit dispute letter, handover inspection and mortgage questions.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-property@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-property"
+      },
+      "skills": [
+        {
+          "name": "cn-deposit-dispute-letter",
+          "description": "Draft a written demand in Chinese for the return of a rental deposit (押金退还函) when a landlord or agency withholds it: the facts, the contract clause relied on, the amount claimed, the evidence attached and the next steps if unpaid."
+        },
+        {
+          "name": "cn-home-buying-checklist",
+          "description": "Plan a home purchase in mainland China step by step (买房流程清单) for a new-build or a second-hand flat: eligibility questions, budget lines, viewing checks, documents to inspect, contract stages and handover."
+        },
+        {
+          "name": "cn-mortgage-question-list",
+          "description": "Prepare the questions and comparison table for a Chinese home loan (房贷咨询清单): 商业贷款, 公积金贷款 or 组合贷, repayment method, early repayment and what the bank will ask of you."
+        },
+        {
+          "name": "cn-property-handover-inspection",
+          "description": "Run a handover inspection of a new or newly renovated flat in China (收房验房清单): room-by-room checks, documents the developer should provide, a defect log with photos, and the written rectification request."
+        },
+        {
+          "name": "cn-renovation-quote-compare",
+          "description": "Compare renovation quotes from Chinese decoration companies (装修报价对比) line by line: what each includes, the unit and quantity basis, materials and brands specified, missing items likely to appear later as 增项, and payment stages."
+        },
+        {
+          "name": "cn-rental-contract-decoder",
+          "description": "Read a Chinese residential tenancy contract (房屋租赁合同) clause by clause in plain language: rent and deposit terms, who pays what, repairs, early termination, subletting and the clauses that favour the landlord or agency."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-rural",
+      "description": "Rural China: a farmers' cooperative plan, farm-produce online listings, a village project application, a 民宿 plan, a family farm ledger and a plain-language village notice.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-rural@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-rural"
+      },
+      "skills": [
+        {
+          "name": "cn-cooperative-plan",
+          "description": "Draft a working plan for a farmers' cooperative in China (农民专业合作社方案): what members do together, who contributes what, how surplus is shared, the rules for joining and leaving and the first-year budget."
+        },
+        {
+          "name": "cn-family-farm-ledger",
+          "description": "Set up a simple income and cost ledger for a family farm in China (家庭农场记账): costs by crop and season, sales by buyer, labour including the family's own, and a per-mu profit figure."
+        },
+        {
+          "name": "cn-farm-produce-listing",
+          "description": "Write online listings and short selling copy for farm produce in China (农产品电商文案) for a shop on 拼多多, 淘宝, 抖音 or a WeChat group: the product truth, specification and grading, how it ships, what happens if it arrives damaged, and claims that need a certificate."
+        },
+        {
+          "name": "cn-rural-homestay-plan",
+          "description": "Plan a rural guesthouse in China (乡村民宿经营计划) from an existing house: who it is for, what must be upgraded, the licences and safety questions to settle, costs and a break-even calculation from the owner's own figures."
+        },
+        {
+          "name": "cn-village-notice",
+          "description": "Write a clear village notice or broadcast script in Chinese (村务通知与广播稿): what is happening, who it affects, what to bring, when and where, and who to ask, in short sentences that work on a wall, in a WeChat group and over a loudspeaker."
+        },
+        {
+          "name": "cn-village-project-application",
+          "description": "Draft a project application for a village-level project in China (村级项目申报书), such as a road, an irrigation channel, a processing workshop or a collective-economy project: the need, the plan, the budget, who benefits and how it will be maintained."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-short-video",
+      "description": "Running a short-video account on Douyin, Kuaishou, Bilibili or 视频号: account positioning, a hook bank, a series plan, a shot list, a data review and comment replies.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-short-video@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-short-video"
+      },
+      "skills": [
+        {
+          "name": "cn-video-account-positioning",
+          "description": "Define the positioning of a Chinese short-video account (账号定位): who it is for, the one thing it promises, the persona on screen, content pillars and how it differs from similar accounts."
+        },
+        {
+          "name": "cn-video-comment-reply",
+          "description": "Write replies to short-video comments in Chinese (评论区回复): thanks, questions, disagreement, hostile remarks and sales enquiries, in the creator's voice, plus a pinned comment and a rule for what to ignore or report."
+        },
+        {
+          "name": "cn-video-data-review",
+          "description": "Review a short-video account's recent posts from its data (短视频数据复盘): completion, engagement and follower conversion per video, what the best and worst have in common, and a test plan for the next batch."
+        },
+        {
+          "name": "cn-video-hook-bank",
+          "description": "Write a bank of opening lines for Chinese short videos (开头钩子库) on a given topic: several hook types, each with the first three seconds of speech, the on-screen text and the promise the video must then keep."
+        },
+        {
+          "name": "cn-video-series-plan",
+          "description": "Plan a short-video series in Chinese (系列内容规划): the series premise, episode list, a repeatable episode structure, the production batch plan and how each episode points to the next."
+        },
+        {
+          "name": "cn-video-shot-list",
+          "description": "Turn a short-video script into a shot list and shooting plan in Chinese (分镜与拍摄清单): each shot's framing, action, line, on-screen text, sound and the props and locations needed."
         }
       ]
     },
@@ -1709,6 +2129,41 @@
       ]
     },
     {
+      "bundle": "pm-china-wechat-ops",
+      "description": "Operating on WeChat: a 私域 community plan, an official-account content calendar, 朋友圈 copy, a community activity SOP, a 企业微信 welcome flow and mini-programme launch notes.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-wechat-ops@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-wechat-ops"
+      },
+      "skills": [
+        {
+          "name": "cn-community-activity-sop",
+          "description": "Write the SOP for one WeChat group activity (社群活动SOP), such as a group-buy, a flash sale, a Q&A session or a check-in challenge: timeline, messages to send at each step, roles, and what to do when it goes quiet or goes wrong."
+        },
+        {
+          "name": "cn-miniprogram-launch-notes",
+          "description": "Prepare the launch pack for a WeChat mini-programme (小程序上线准备): the listing text, the review submission checklist, a test matrix, the launch-day plan and the first-week monitoring list."
+        },
+        {
+          "name": "cn-moments-copy",
+          "description": "Write 朋友圈 posts in Chinese for a small business owner or salesperson (朋友圈文案): a week of posts mixing product, proof, daily life and expertise so the feed reads like a person."
+        },
+        {
+          "name": "cn-official-account-content-calendar",
+          "description": "Plan a month of WeChat official-account content (公众号内容日历): columns, topics per slot, the purpose of each piece, material needed and how each article feeds 视频号, groups or the menu."
+        },
+        {
+          "name": "cn-private-domain-community-plan",
+          "description": "Plan a WeChat private-domain community (私域社群运营方案) for a shop or brand: who the group is for, what members get, the entry route, a weekly rhythm, group rules and how results are measured."
+        },
+        {
+          "name": "cn-wecom-customer-welcome-flow",
+          "description": "Design the first-week message flow for new customers added on 企业微信 (企业微信客户欢迎流程): the welcome message, a tagging scheme, the follow-up sequence and the rules for when a human takes over."
+        }
+      ]
+    },
+    {
       "bundle": "pm-china-work",
       "description": "The Chinese workplace pack: weekly and monthly reports (周报), the year-end review (述职 / 年终总结), the promotion defence (晋升答辩), the 复盘 project review, PRD reviews (需求评审), job-level comparison (职级对标), official documents to GB/T 9704 (公文), a jargon translator that turns 互联网黑话 into plain words (and back, for fun), and Feishu docs, DingTalk logs and WeCom announcements, written in Chinese to the conventions managers expect",
       "category": "productivity",
@@ -1760,6 +2215,41 @@
         {
           "name": "wecom-announcement",
           "description": "Write an internal announcement for WeCom (企业微信) or a company group chat: policy changes, office notices, system outages, holiday arrangements and organisational updates, in the clear, polite register Chinese staff expect."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-xiaohongshu",
+      "description": "Running a 小红书 account beyond a single note: account positioning, a keyword plan, a brand collaboration brief, cover and title tests, a note data review and comment and message replies.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-xiaohongshu@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-xiaohongshu"
+      },
+      "skills": [
+        {
+          "name": "cn-xhs-account-positioning",
+          "description": "Position a 小红书 account (小红书账号定位) for a creator or a brand: the reader, the niche, the note formats to repeat, the profile page and the first ten notes."
+        },
+        {
+          "name": "cn-xhs-brand-collab-brief",
+          "description": "Write a brand collaboration brief for 小红书 creators (小红书达人合作brief), or review one you have received as a creator: the product truth, what the note must and must not say, deliverables, disclosure, timeline and fee terms."
+        },
+        {
+          "name": "cn-xhs-comment-dm-scripts",
+          "description": "Write replies for 小红书 comments and private messages in Chinese (评论和私信回复话术): product questions, price and purchase enquiries, doubts, complaints and collaboration requests, within what the platform allows."
+        },
+        {
+          "name": "cn-xhs-cover-title-test",
+          "description": "Generate and test cover and title options for a 小红书 note (封面标题测试): several cover layouts and titles from different angles, a prediction of who each attracts and a simple way to test them with your own data."
+        },
+        {
+          "name": "cn-xhs-keyword-plan",
+          "description": "Build a keyword plan for 小红书 notes (小红书关键词布局): the terms a reader would search, grouped by intent, and where each belongs in the title, the opening, the body and the tags."
+        },
+        {
+          "name": "cn-xhs-note-data-review",
+          "description": "Review a 小红书 account's notes from their data (小红书笔记数据复盘): click-through, engagement, saves and follows per note, the traffic source mix, and the patterns worth repeating."
         }
       ]
     },
@@ -4833,6 +5323,41 @@
         {
           "name": "rfp-response",
           "description": "Write a compliant, competitive response to an RFP/RFQ/ITT (government or enterprise procurement)."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-greater-china",
+      "description": "Hong Kong, Taiwan and Macau everyday admin in Traditional Chinese with local terms: tenancy agreements, salaries tax and 綜所稅 prep, employment contracts and a Macau newcomer question list.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-greater-china@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-greater-china"
+      },
+      "skills": [
+        {
+          "name": "hk-employment-contract-decoder",
+          "description": "Read a Hong Kong employment contract in plain Traditional Chinese: wages and what counts towards them, probation and notice, working hours and overtime, leave, MPF, restrictive covenants and whether the engagement is employment or self-employment."
+        },
+        {
+          "name": "hk-salaries-tax-return-prep",
+          "description": "Organise an individual's records for the Hong Kong tax return (報稅表, BIR60): income by employer, items that may be deductible, allowances to claim and the documents behind each, checked against the employer's return."
+        },
+        {
+          "name": "hk-tenancy-agreement-decoder",
+          "description": "Read a Hong Kong residential tenancy agreement (租約) clause by clause in plain Traditional Chinese: rent and deposit, the fixed and break periods (死約 and 生約), repairs, stamping and what the agent's form leaves out."
+        },
+        {
+          "name": "mo-newcomer-admin-questions",
+          "description": "Build a question list and task order for someone newly living or working in Macau (澳門新來人士事務清單): identity documents, employment and the 僱員 status questions, 社會保障 contributions, tax, banking, housing and healthcare, each routed to the Macau office that can answer."
+        },
+        {
+          "name": "tw-income-tax-filing-prep",
+          "description": "Organise a household's records for Taiwan's annual individual income tax filing (綜合所得稅結算申報): income by category, exemptions and deductions to check, the choice between 標準扣除額 and 列舉扣除額, and the documents behind each."
+        },
+        {
+          "name": "tw-rental-contract-decoder",
+          "description": "Read a Taiwan residential lease (房屋租賃契約) clause by clause in plain Traditional Chinese: rent and 押金, repairs, early termination, what the landlord may not restrict and whether the form follows the government's standard contract terms."
         }
       ]
     },

@@ -48,4 +48,25 @@ function promptFor(skill, body) {
     '\n\n完整技能说明：https://gitee.com/mohitagw/pm-claude-skills/blob/main/skills/' + skill.n + '/SKILL.md\n\n我的任务：';
 }
 
-module.exports = { tokens, prepare, find, promptFor };
+// Skills grouped by bundle for the browse page. Bundles for Chinese users (pm-china-*,
+// pm-zh-*, pm-hk-tw, pm-greater-china) come first, then the rest by name.
+function isChina(p) { return /^pm-(china-|zh-|hk-tw$|greater-china$)/.test(p); }
+function bundles(index) {
+  const map = {};
+  index.forEach((s) => { const p = s.p || 'other'; (map[p] = map[p] || []).push(s); });
+  return Object.keys(map)
+    .sort((a, b) => (isChina(b) - isChina(a)) || (a < b ? -1 : 1))
+    .map((p) => ({ p, china: isChina(p), count: map[p].length, skills: map[p] }));
+}
+
+// A capped, most-recent-first list of skill names with no repeats: used for both
+// favourites and recently opened. Returns a new array; unknown names are dropped.
+const NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+function remember(list, name, cap) {
+  if (!NAME.test(String(name || ''))) return (list || []).slice();
+  const out = [name].concat((list || []).filter((n) => n !== name && NAME.test(n)));
+  return out.slice(0, Math.max(1, cap || 20));
+}
+function forget(list, name) { return (list || []).filter((n) => n !== name); }
+
+module.exports = { tokens, prepare, find, promptFor, bundles, remember, forget };

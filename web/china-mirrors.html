@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>国内访问入口 · 哪个打得开用哪个 | PM Skills</title>
+<meta name="description" content="本项目在国内能访问的各个入口：Gitee 镜像、魔搭在线试用、npm 国内镜像、离线包。点一下检测你的网络现在能打开哪些。" />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/china-mirrors.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .cn-wrap { max-width: 860px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  h3 { font-size: 15.5px; margin: 0 0 4px; }
+  .box { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 14px 18px; margin: 12px 0; }
+  .box.now { border-color: var(--accent); }
+  .box ul, .box ol { margin: 8px 0 0; padding-left: 22px; line-height: 1.8; font-size: 14.5px; }
+  .tag { display: inline-block; font-size: 12px; border: 1px solid var(--border); border-radius: 999px; padding: 1px 9px; margin-left: 8px; color: var(--muted); }
+  table { border-collapse: collapse; font-size: 14px; margin: 10px 0; width: 100%; }
+  td, th { border: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+  .btn { border: 1px solid var(--accent); background: var(--accent); color: #fff; border-radius: 10px; padding: 9px 16px; cursor: pointer; font-size: 14.5px; }
+  .ok { color: #1a7f37; } .bad { color: #cf222e; }
+  @media (prefers-color-scheme: dark) { .ok { color: #3fb950; } .bad { color: #f85149; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>国内访问入口</h1><p class="tagline">Entry points that work from mainland China, with a reachability check</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="cn-wrap">
+  <p class="lead">GitHub 和 GitHub Pages 在国内有时打不开。下面是这个项目的各个入口，哪个打得开就用哪个。内容是同一份。</p>
+
+  <p><button type="button" class="btn" id="run">检测我现在能打开哪些</button></p>
+  <p class="hint">点了按钮才会检测。检测时，你的浏览器会向下表里的每个地址各发一次请求，只看能不能连上、花了多久，不读取内容，也不会把结果发给任何人。 <span lang="en">The check runs only when you press the button, from your own browser, and reports nothing back.</span></p>
+
+  <table>
+    <caption class="hint">入口一览</caption>
+    <thead><tr><th scope="col">入口</th><th scope="col">用来做什么</th><th scope="col">检测结果</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="hint" id="summary" role="status" aria-live="polite"></p>
+
+  <h2>都打不开怎么办</h2>
+  <ul class="lead">
+    <li>在能上网的电脑上下载离线包，拷到内网电脑上解压即可使用，见<a href="https://gitee.com/mohitagw/pm-claude-skills/blob/main/docs/zh/offline.md">离线使用说明</a>。</li>
+    <li>用 npm 国内镜像安装：<code>npx --registry=https://registry.npmmirror.com pm-claude-skills add --agent trae</code></li>
+    <li>微信里可以用小程序版的技能查找（需自行部署，源码在仓库的 <code>integrations/wechat-miniprogram</code>）。</li>
+  </ul>
+  <p class="hint">GitCode 镜像和阿里云 OSS 网站镜像的同步脚本已经写好，但维护者还没有开通对应的账号和存储空间，所以没有列在表里。开通步骤见仓库的 <code>docs/CHINA.md</code> 和 <code>docs/zh/site-mirror.md</code>。</p>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+  var NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  function skillLink(name) {
+    var a = el('a', name);
+    if (NAME.test(name)) a.href = 'skill/' + name + '.html';
+    return a;
+  }
+  var ENTRIES = [
+    ['Gitee 镜像仓库', '看源码、提 Issue、下载', 'https://gitee.com/mohitagw/pm-claude-skills'],
+    ['魔搭 ModelScope 在线试用', '在浏览器里直接用技能', 'https://www.modelscope.ai/studios/mohitagw15856/pm-skills-playground'],
+    ['npm 国内镜像 npmmirror', '命令行安装', 'https://registry.npmmirror.com/pm-claude-skills'],
+    ['jsDelivr', '下载单个技能文件', 'https://cdn.jsdelivr.net/npm/pm-claude-skills/package.json'],
+    ['GitHub Pages（本站）', '在线试用和全部页面', 'https://mohitagw15856.github.io/pm-claude-skills/'],
+    ['GitHub 仓库', '源码和合并请求', 'https://github.com/mohitagw15856/pm-claude-skills']
+  ];
+  var rows = document.getElementById('rows');
+  var cells = ENTRIES.map(function (e) {
+    var tr = el('tr');
+    var td = el('td'); var a = el('a', e[0]); a.href = e[2]; a.rel = 'noopener'; td.appendChild(a); tr.appendChild(td);
+    tr.appendChild(el('td', e[1]));
+    var res = el('td', '未检测'); tr.appendChild(res);
+    rows.appendChild(tr);
+    return res;
+  });
+  // An opaque (no-cors) response is enough: it means the connection was made. A blocked
+  // or unreachable host rejects or runs into the timeout.
+  function probe(url) {
+    var started = Date.now();
+    var ctl = new AbortController();
+    var timer = setTimeout(function () { ctl.abort(); }, 8000);
+    return fetch(url, { mode: 'no-cors', cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer', signal: ctl.signal })
+      .then(function () { clearTimeout(timer); return Date.now() - started; })
+      .catch(function () { clearTimeout(timer); return -1; });
+  }
+  var button = document.getElementById('run');
+  button.addEventListener('click', function () {
+    button.disabled = true;
+    document.getElementById('summary').textContent = '检测中…';
+    cells.forEach(function (c) { c.textContent = '检测中…'; c.className = ''; });
+    Promise.all(ENTRIES.map(function (e, i) {
+      return probe(e[2]).then(function (ms) {
+        cells[i].textContent = ms < 0 ? '打不开或超时' : '能打开，约 ' + ms + ' 毫秒';
+        cells[i].className = ms < 0 ? 'bad' : 'ok';
+        return ms >= 0;
+      });
+    })).then(function (ok) {
+      var n = ok.filter(Boolean).length;
+      document.getElementById('summary').textContent = '检测完成：' + n + ' 个能打开，' + (ok.length - n) + ' 个打不开。结果只反映你此刻的网络。';
+      button.disabled = false;
+    });
+  });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

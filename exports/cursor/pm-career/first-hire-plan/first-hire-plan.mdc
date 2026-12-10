@@ -6,6 +6,8 @@ alwaysApply: false
 
 # First-Hire Plan
 
+> **Not quite this?** Use `cn-chuhai-first-hires-plan` when a Chinese company is hiring its first people in an overseas market.
+
 Your first hire is a big, nervy step — get the role wrong or the classification wrong and it's costly. This helps you decide whether you're ready, what to hand off first, and whether a contractor or employee fits — then gives a simple, fair hiring process for someone who's never done it, plus the obligations to know about. It flags that employment, tax, and legal rules are local and this isn't legal advice.
 
 ## What This Skill Produces
@@ -71,5 +73,5 @@ Ask for these if not provided:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/first-hire-plan.html
 
-<!-- pm-claude-skills v86.0.0 | skill: first-hire-plan | source: skills/first-hire-plan/SKILL.md | sha256: 4c529a16266e9e9b36ccf88bce69515cb7e1713753fc286550cb6e8d5e6c6621 | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: first-hire-plan | source: skills/first-hire-plan/SKILL.md | sha256: febb763b28aa84ecc4ff7f0b97e8fd26338878ac13b84750d370693b89c32a05 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-china-short-video",
+  "version": "1.0.0",
+  "description": "Running a short-video account on Douyin, Kuaishou, Bilibili or 视频号: account positioning, a hook bank, a series plan, a shot list, a data review and comment replies.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "short-video",
+    "douyin",
+    "kuaishou",
+    "creator"
+  ]
+}

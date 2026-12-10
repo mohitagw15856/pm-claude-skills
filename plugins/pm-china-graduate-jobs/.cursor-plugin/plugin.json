@@ -1,0 +1,22 @@
+{
+  "name": "pm-china-graduate-jobs",
+  "displayName": "PM Skills: China Graduate Jobs",
+  "version": "1.0.0",
+  "description": "Graduate job hunting in mainland China, in depth: a recruitment-season calendar, group interview drills, offer comparison, 三方协议 questions, an internship-to-offer plan and a gap-year plan.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "graduates",
+    "campus-recruitment",
+    "job-search",
+    "offers"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

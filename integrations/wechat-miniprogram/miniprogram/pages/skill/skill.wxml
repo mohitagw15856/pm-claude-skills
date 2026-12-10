@@ -10,6 +10,7 @@
     <view class="muted">{{hasBody ? '已内置完整的中文技能说明，复制后粘贴到通义、Kimi、豆包、DeepSeek 等对话框，再写上你的任务。' : '这个技能只内置了简介。复制的提示词里带有技能要求和完整说明的链接。'}}</view>
     <button class="btn" bindtap="copyPrompt">复制提示词</button>
     <button class="btn secondary" bindtap="copyInstall">复制安装命令（编程工具用）</button>
+    <button class="btn secondary" bindtap="toggleFav">{{fav ? '取消收藏' : '收藏这个技能'}}</button>
   </view>
 
   <view class="card" wx:if="{{hasBody}}">

@@ -5,6 +5,8 @@ description: "Model the unit economics of a business — CAC, LTV, payback, cont
 
 # Unit Economics Skill
 
+> **Not quite this?** Use `cn-cross-border-unit-economics` when you sell across borders and need profit per order after freight, fees and returns.
+
 A business is only viable if each customer is worth more than it costs to acquire and serve. This skill
 computes the core unit economics — CAC, LTV, the LTV:CAC ratio, payback period, and contribution margin
 — from real numbers (not vibes), states a clear verdict against the rule-of-thumb benchmarks, and shows

@@ -1,5 +1,5 @@
 {
- "_comment": "200 Chinese requests, phrased the way people ask (not copied from skill trigger lines), each with the one skill a reviewer would expect. Scored by scripts/zh-routing-eval.mjs.",
+ "_comment": "368 Chinese requests, phrased the way people ask (not copied from skill trigger lines), each with the one skill a reviewer would expect. Scored by scripts/zh-routing-eval.mjs.",
  "cases": [
   {
    "prompt": "这周干了不少事但很零碎，帮我理成一份给老板看的周报",
@@ -800,6 +800,678 @@
   {
    "prompt": "直播间价格话术怎么说才合规",
    "expected": "livestream-sales-script"
+  },
+  {
+   "prompt": "明天带我妈去医院，她头晕一个月了，我该提前准备些什么",
+   "expected": "cn-hospital-visit-prep"
+  },
+  {
+   "prompt": "第一次去三甲医院门诊，不知道挂什么科、带什么材料",
+   "expected": "cn-hospital-visit-prep"
+  },
+  {
+   "prompt": "单位体检结果出来了好几项带箭头，看不懂",
+   "expected": "cn-medical-report-reader"
+  },
+  {
+   "prompt": "化验单上转氨酶和尿酸偏高，帮我解释一下这些指标",
+   "expected": "cn-medical-report-reader"
+  },
+  {
+   "prompt": "我爸糖尿病要定期复诊，想把他的血糖和吃药情况记下来给医生看",
+   "expected": "cn-chronic-followup-notes"
+  },
+  {
+   "prompt": "高血压每天量血压，怎么做一份随访记录",
+   "expected": "cn-chronic-followup-notes"
+  },
+  {
+   "prompt": "医生让我做手术，我想再找一家医院的专家问问，需要整理哪些材料",
+   "expected": "cn-second-opinion-brief"
+  },
+  {
+   "prompt": "准备带着片子和病理去外地会诊",
+   "expected": "cn-second-opinion-brief"
+  },
+  {
+   "prompt": "我爸刚做完手术出院，回家以后每天该怎么护理",
+   "expected": "cn-discharge-care-plan"
+  },
+  {
+   "prompt": "出院小结上的医嘱太乱，帮我排成一张回家后的安排表",
+   "expected": "cn-discharge-care-plan"
+  },
+  {
+   "prompt": "奶奶在好几个科室都开了药，想整理成一张表防止吃重",
+   "expected": "cn-family-medication-list"
+  },
+  {
+   "prompt": "给老人做一张早中晚吃什么药的大字卡片",
+   "expected": "cn-family-medication-list"
+  },
+  {
+   "prompt": "明天要签租房合同了，中介给的模板我有点不放心",
+   "expected": "cn-rental-contract-decoder"
+  },
+  {
+   "prompt": "租房合同里的违约金和维修责任条款帮我看看有没有问题",
+   "expected": "cn-rental-contract-decoder"
+  },
+  {
+   "prompt": "准备买人生第一套房，整个流程和要查的东西给我列一下",
+   "expected": "cn-home-buying-checklist"
+  },
+  {
+   "prompt": "看中一套二手房，中介催我交定金，交之前要核实哪些事",
+   "expected": "cn-home-buying-checklist"
+  },
+  {
+   "prompt": "三家装修公司的报价差好几万，不知道差在哪",
+   "expected": "cn-renovation-quote-compare"
+  },
+  {
+   "prompt": "装修报价单里很多“按实际发生”，怎么防止后面加钱",
+   "expected": "cn-renovation-quote-compare"
+  },
+  {
+   "prompt": "退租一个月了房东还扣着我的押金不还",
+   "expected": "cn-deposit-dispute-letter"
+  },
+  {
+   "prompt": "想给中介发一份正式的书面要求把押金要回来",
+   "expected": "cn-deposit-dispute-letter"
+  },
+  {
+   "prompt": "新房下周交付，不请验房师自己怎么验",
+   "expected": "cn-property-handover-inspection"
+  },
+  {
+   "prompt": "开发商让先签字再看房，交房当天我应该按什么顺序来",
+   "expected": "cn-property-handover-inspection"
+  },
+  {
+   "prompt": "要去银行谈房贷了，应该问客户经理哪些问题",
+   "expected": "cn-mortgage-question-list"
+  },
+  {
+   "prompt": "公积金和商贷组合怎么比较，月供和总利息怎么对比",
+   "expected": "cn-mortgage-question-list"
+  },
+  {
+   "prompt": "我妈一个人住老家，我在外地工作，想给她安排一下日常照顾",
+   "expected": "cn-elder-care-plan"
+  },
+  {
+   "prompt": "父母年纪大了生活开始吃力，想做个居家养老的安排",
+   "expected": "cn-elder-care-plan"
+  },
+  {
+   "prompt": "看了三家养老机构，不知道该选哪家",
+   "expected": "cn-care-home-comparison"
+  },
+  {
+   "prompt": "养老院要交一大笔会员费，签之前应该问清楚什么",
+   "expected": "cn-care-home-comparison"
+  },
+  {
+   "prompt": "我们姐弟几个轮流照顾住院的妈妈，总是为谁出力多吵架",
+   "expected": "cn-family-care-rota"
+  },
+  {
+   "prompt": "想把照顾老人的时间和花的钱做成一张大家都能看的表",
+   "expected": "cn-family-care-rota"
+  },
+  {
+   "prompt": "我在外地，约了陪诊师带我妈去复查，要交代些什么",
+   "expected": "cn-hospital-escort-brief"
+  },
+  {
+   "prompt": "请邻居帮忙带我爸去医院，写一份注意事项给她",
+   "expected": "cn-hospital-escort-brief"
+  },
+  {
+   "prompt": "爸爸骨折了，兄弟姐妹周末要开会商量谁来照顾",
+   "expected": "cn-family-care-meeting"
+  },
+  {
+   "prompt": "想和家里人坐下来谈父母养老和费用，不知道怎么开口",
+   "expected": "cn-family-care-meeting"
+  },
+  {
+   "prompt": "爸妈家卫生间很滑，想回去帮他们改一改防止摔倒",
+   "expected": "cn-elder-home-safety-check"
+  },
+  {
+   "prompt": "老人家里有哪些地方容易出危险，给我一份检查表",
+   "expected": "cn-elder-home-safety-check"
+  },
+  {
+   "prompt": "接了个设计的私活，对方说先做合同后补，我想自己先拟一份",
+   "expected": "cn-freelance-service-contract"
+  },
+  {
+   "prompt": "做外包项目怎么在合同里写清楚改稿次数和版权",
+   "expected": "cn-freelance-service-contract"
+  },
+  {
+   "prompt": "客户问我做一个官网多少钱，我该怎么报",
+   "expected": "cn-freelance-quote"
+  },
+  {
+   "prompt": "自由职业接单，想做一份分档的报价给客户选",
+   "expected": "cn-freelance-quote"
+  },
+  {
+   "prompt": "公司客户说没有发票付不了款，可我只是个人",
+   "expected": "cn-freelance-invoice-request"
+  },
+  {
+   "prompt": "兼职写稿的稿费对方说要按劳务报酬扣税，我该怎么处理",
+   "expected": "cn-freelance-invoice-request"
+  },
+  {
+   "prompt": "项目做完三个月了甲方一直说财务在走流程",
+   "expected": "cn-payment-chase-script"
+  },
+  {
+   "prompt": "想催客户付尾款又不想把关系搞僵，帮我写几条消息",
+   "expected": "cn-payment-chase-script"
+  },
+  {
+   "prompt": "我是财务，下班后想靠自己的技能赚点外快，从哪开始",
+   "expected": "cn-side-income-plan"
+  },
+  {
+   "prompt": "想做副业但又怕公司不允许",
+   "expected": "cn-side-income-plan"
+  },
+  {
+   "prompt": "我全职跑网约车，想算算扣掉租车和充电后到底挣多少",
+   "expected": "cn-gig-earnings-review"
+  },
+  {
+   "prompt": "送外卖一个月流水不少，实际每小时赚多少",
+   "expected": "cn-gig-earnings-review"
+  },
+  {
+   "prompt": "周六的直播四个人怎么配合，谁负责上链接谁改价",
+   "expected": "cn-livestream-run-sheet"
+  },
+  {
+   "prompt": "上次直播优惠券设错了，这次想把每个时间点的操作写清楚",
+   "expected": "cn-livestream-run-sheet"
+  },
+  {
+   "prompt": "这场直播有五个产品，哪个用来引流哪个用来赚钱",
+   "expected": "cn-livestream-product-lineup"
+  },
+  {
+   "prompt": "直播间产品的先后顺序和价格怎么安排",
+   "expected": "cn-livestream-product-lineup"
+  },
+  {
+   "prompt": "昨晚直播场观一万多但成交很少，帮我分析问题出在哪",
+   "expected": "cn-livestream-review"
+  },
+  {
+   "prompt": "直播讲到贵的那款时在线人数掉了一大半，怎么总结",
+   "expected": "cn-livestream-review"
+  },
+  {
+   "prompt": "主播说“全网最低价”“喝了年轻五岁”，这些话会不会出问题",
+   "expected": "cn-livestream-claims-check"
+  },
+  {
+   "prompt": "开播前想把话术过一遍，看看哪些说法有风险",
+   "expected": "cn-livestream-claims-check"
+  },
+  {
+   "prompt": "新招的主播一没人说话就卡住，怎么带她练",
+   "expected": "cn-livestream-host-training"
+  },
+  {
+   "prompt": "给没播过的新人做一个两周的上岗训练",
+   "expected": "cn-livestream-host-training"
+  },
+  {
+   "prompt": "直播间每场只有几百人看，周年庆那场怎么多拉点人进来",
+   "expected": "cn-livestream-traffic-plan"
+  },
+  {
+   "prompt": "老板给了一千五的投流预算，第一次投该怎么试",
+   "expected": "cn-livestream-traffic-plan"
+  },
+  {
+   "prompt": "我是营养科医生想做抖音，不知道账号该讲什么",
+   "expected": "cn-video-account-positioning"
+  },
+  {
+   "prompt": "想做个人IP，账号的方向和人设怎么确定",
+   "expected": "cn-video-account-positioning"
+  },
+  {
+   "prompt": "我的视频开头总是留不住人，帮我多写几种开场",
+   "expected": "cn-video-hook-bank"
+  },
+  {
+   "prompt": "讲卫生间装修避坑的视频，第一句话怎么说才有人看下去",
+   "expected": "cn-video-hook-bank"
+  },
+  {
+   "prompt": "想做一个能连续更新三个月的栏目，帮我排选题",
+   "expected": "cn-video-series-plan"
+  },
+  {
+   "prompt": "每天想选题太累，能不能规划成一个系列批量拍",
+   "expected": "cn-video-series-plan"
+  },
+  {
+   "prompt": "脚本写好了，不知道每个镜头怎么拍",
+   "expected": "cn-video-shot-list"
+  },
+  {
+   "prompt": "我一个人一部手机拍探店，帮我把镜头和拍摄顺序列出来",
+   "expected": "cn-video-shot-list"
+  },
+  {
+   "prompt": "最近五条视频有的两万播放有的几百，想找找规律",
+   "expected": "cn-video-data-review"
+  },
+  {
+   "prompt": "账号完播率和涨粉都不稳定，下一步该怎么调整",
+   "expected": "cn-video-data-review"
+  },
+  {
+   "prompt": "视频火了以后评论区有人抬杠有人问问题，我该怎么回",
+   "expected": "cn-video-comment-reply"
+  },
+  {
+   "prompt": "有人在我视频下面说我不专业，要不要理",
+   "expected": "cn-video-comment-reply"
+  },
+  {
+   "prompt": "想在小红书从零开始做一个产后恢复的号",
+   "expected": "cn-xhs-account-positioning"
+  },
+  {
+   "prompt": "我们品牌要开小红书官方号，内容方向怎么定",
+   "expected": "cn-xhs-account-positioning"
+  },
+  {
+   "prompt": "我的小红书笔记搜不到，标题和标签应该放哪些词",
+   "expected": "cn-xhs-keyword-plan"
+  },
+  {
+   "prompt": "卖手工皂想靠小红书搜索带流量，词怎么选怎么放",
+   "expected": "cn-xhs-keyword-plan"
+  },
+  {
+   "prompt": "要找二十个护肤博主种草新品，给博主的要求怎么写",
+   "expected": "cn-xhs-brand-collab-brief"
+  },
+  {
+   "prompt": "有品牌找我发合作笔记，他们给的要求我该注意什么",
+   "expected": "cn-xhs-brand-collab-brief"
+  },
+  {
+   "prompt": "出租屋改造的笔记，封面和题目怎么做才有人点",
+   "expected": "cn-xhs-cover-title-test"
+  },
+  {
+   "prompt": "同一篇笔记想多准备几个标题和封面试试哪个好",
+   "expected": "cn-xhs-cover-title-test"
+  },
+  {
+   "prompt": "小红书发了六篇，有两篇收藏很高其他没人看",
+   "expected": "cn-xhs-note-data-review"
+  },
+  {
+   "prompt": "想看看我的笔记哪些值得继续做哪些该放弃",
+   "expected": "cn-xhs-note-data-review"
+  },
+  {
+   "prompt": "小红书上很多人私信问价格和在哪买，我怎么回比较好",
+   "expected": "cn-xhs-comment-dm-scripts"
+  },
+  {
+   "prompt": "有人在笔记下面说东西质量差，还有人要售后",
+   "expected": "cn-xhs-comment-dm-scripts"
+  },
+  {
+   "prompt": "店里的顾客群九百多人但死气沉沉，每周都有人退群",
+   "expected": "cn-private-domain-community-plan"
+  },
+  {
+   "prompt": "想把老顾客拉到微信里长期维护，提高回头率",
+   "expected": "cn-private-domain-community-plan"
+  },
+  {
+   "prompt": "我们公司的公众号想到什么发什么，想排一个月的选题",
+   "expected": "cn-official-account-content-calendar"
+  },
+  {
+   "prompt": "公众号每周两篇，栏目和发布日期怎么规划",
+   "expected": "cn-official-account-content-calendar"
+  },
+  {
+   "prompt": "我开茶叶店，天天在朋友圈发产品图感觉被屏蔽了",
+   "expected": "cn-moments-copy"
+  },
+  {
+   "prompt": "帮我安排一周的朋友圈，不要全是广告",
+   "expected": "cn-moments-copy"
+  },
+  {
+   "prompt": "想在小区群里搞一次水蜜桃团购接龙，流程怎么走",
+   "expected": "cn-community-activity-sop"
+  },
+  {
+   "prompt": "群里做限时秒杀，每一步该发什么消息",
+   "expected": "cn-community-activity-sop"
+  },
+  {
+   "prompt": "患者加了我们诊所的企业微信之后就没下文了",
+   "expected": "cn-wecom-customer-welcome-flow"
+  },
+  {
+   "prompt": "客户扫码加好友后第一句话发什么，后面一周怎么跟",
+   "expected": "cn-wecom-customer-welcome-flow"
+  },
+  {
+   "prompt": "我们做的约课小程序下下周要发布，提审前要检查什么",
+   "expected": "cn-miniprogram-launch-notes"
+  },
+  {
+   "prompt": "小程序因为隐私指引被打回来了，重新提交前怎么准备",
+   "expected": "cn-miniprogram-launch-notes"
+  },
+  {
+   "prompt": "我们的App要进印尼，除了翻译还要改哪些东西",
+   "expected": "cn-chuhai-localisation-brief"
+  },
+  {
+   "prompt": "产品出海，支付、文案、客服要怎么适配当地",
+   "expected": "cn-chuhai-localisation-brief"
+  },
+  {
+   "prompt": "产品要卖到德国法国，去找律师之前想先理一下要问的问题",
+   "expected": "cn-chuhai-compliance-questions"
+  },
+  {
+   "prompt": "做海外业务在数据、税务、认证方面有哪些风险要提前问清楚",
+   "expected": "cn-chuhai-compliance-questions"
+  },
+  {
+   "prompt": "海外客户想和境外公司签约，我们要不要去新加坡注册一个",
+   "expected": "cn-overseas-entity-question-list"
+  },
+  {
+   "prompt": "投资人让搭海外架构，设立公司前要搞清楚哪些事",
+   "expected": "cn-overseas-entity-question-list"
+  },
+  {
+   "prompt": "喂食器要进美国市场，头三个月怎么打开局面",
+   "expected": "cn-chuhai-gtm-plan"
+  },
+  {
+   "prompt": "在国外没人知道我们的品牌，第一批客户怎么找",
+   "expected": "cn-chuhai-gtm-plan"
+  },
+  {
+   "prompt": "想在德国放一个销售，是从国内派人还是当地招",
+   "expected": "cn-chuhai-first-hires-plan"
+  },
+  {
+   "prompt": "海外没有公司，怎么雇当地员工",
+   "expected": "cn-chuhai-first-hires-plan"
+  },
+  {
+   "prompt": "独立站卖衣服到欧美，买家退货寄回中国太贵怎么办",
+   "expected": "cn-cross-border-returns-policy"
+  },
+  {
+   "prompt": "想定一个海外订单什么情况直接退款不用退货的规则",
+   "expected": "cn-cross-border-returns-policy"
+  },
+  {
+   "prompt": "现在小包直发太慢，货代推荐海外仓，不知道划不划算",
+   "expected": "cn-cross-border-logistics-compare"
+  },
+  {
+   "prompt": "带电池的产品发德国，几种运输方式的成本怎么比",
+   "expected": "cn-cross-border-logistics-compare"
+  },
+  {
+   "prompt": "亚马逊上有买家给了一星说有异味，英文怎么回",
+   "expected": "cn-cross-border-review-reply"
+  },
+  {
+   "prompt": "外国客户留言说货到时破了，帮我用英语回复",
+   "expected": "cn-cross-border-review-reply"
+  },
+  {
+   "prompt": "儿童夜灯想卖到美国和德国，平台让交合规文件",
+   "expected": "cn-product-compliance-question-list"
+  },
+  {
+   "prompt": "供应商给的检测报告是两年前的，还能不能用，要补哪些",
+   "expected": "cn-product-compliance-question-list"
+  },
+  {
+   "prompt": "独立站想在美国投社交媒体广告，三千美元怎么测试",
+   "expected": "cn-cross-border-ad-brief"
+  },
+  {
+   "prompt": "第一次做海外广告，怎么算投多少才不亏",
+   "expected": "cn-cross-border-ad-brief"
+  },
+  {
+   "prompt": "一边上班一边考注会，今年该报哪几科，时间怎么排",
+   "expected": "cn-cpa-study-planner"
+  },
+  {
+   "prompt": "去年过了会计和税法，接下来的CPA复习怎么安排",
+   "expected": "cn-cpa-study-planner"
+  },
+  {
+   "prompt": "进券商实习要先考从业资格，五周时间怎么复习",
+   "expected": "cn-finance-qualification-planner"
+  },
+  {
+   "prompt": "想考基金从业，不知道要考哪几科怎么准备",
+   "expected": "cn-finance-qualification-planner"
+  },
+  {
+   "prompt": "下周国有大行面试柜员岗，想提前练练会被问什么",
+   "expected": "cn-bank-interview-drill"
+  },
+  {
+   "prompt": "银行面试问“愿不愿意去县支行”“能不能完成营销任务”怎么答",
+   "expected": "cn-bank-interview-drill"
+  },
+  {
+   "prompt": "收到银行秋招的线上考试通知，三周怎么突击",
+   "expected": "cn-bank-written-test-plan"
+  },
+  {
+   "prompt": "银行招聘考试有行测、经济金融和英语，我金融零基础怎么分配时间",
+   "expected": "cn-bank-written-test-plan"
+  },
+  {
+   "prompt": "想投券商研究所实习，简历上的经历写得太虚",
+   "expected": "cn-finance-cv"
+  },
+  {
+   "prompt": "四大和基金公司的简历怎么突出实习里做的分析",
+   "expected": "cn-finance-cv"
+  },
+  {
+   "prompt": "事务所年审同时排了三个项目，实在忙不过来",
+   "expected": "cn-audit-busy-season-plan"
+  },
+  {
+   "prompt": "一到四月天天加班到半夜，想把几个项目的时间理清楚",
+   "expected": "cn-audit-busy-season-plan"
+  },
+  {
+   "prompt": "秋招投了十几家，每家截止和笔试时间都不一样，怕漏掉",
+   "expected": "cn-recruitment-season-calendar"
+  },
+  {
+   "prompt": "把各公司网申、笔试、面试的日期排成一张表",
+   "expected": "cn-recruitment-season-calendar"
+  },
+  {
+   "prompt": "下周管培生群面，我性格慢热总插不上话",
+   "expected": "cn-group-interview-drill"
+  },
+  {
+   "prompt": "八个人一组讨论的那种面试，想练一下怎么发言和总结",
+   "expected": "cn-group-interview-drill"
+  },
+  {
+   "prompt": "深圳互联网和老家国企两个offer，不知道选哪个",
+   "expected": "cn-graduate-offer-comparison"
+  },
+  {
+   "prompt": "一个月薪高一个有户口，想把两份工作的待遇拆开来比",
+   "expected": "cn-graduate-offer-comparison"
+  },
+  {
+   "prompt": "已经签了三方，现在拿到更好的单位想换",
+   "expected": "cn-tripartite-agreement-questions"
+  },
+  {
+   "prompt": "就业协议书备注栏写了违约金，签之前要问清楚什么",
+   "expected": "cn-tripartite-agreement-questions"
+  },
+  {
+   "prompt": "暑期实习才第三周，想争取留用该怎么做",
+   "expected": "cn-internship-to-offer-plan"
+  },
+  {
+   "prompt": "导师只让我整理资料，怎么让领导看到我的工作",
+   "expected": "cn-internship-to-offer-plan"
+  },
+  {
+   "prompt": "考研没上春招也没找到工作，接下来一年怎么办",
+   "expected": "cn-graduate-gap-year-plan"
+  },
+  {
+   "prompt": "毕业后想再考一年，又担心档案和应届身份的问题",
+   "expected": "cn-graduate-gap-year-plan"
+  },
+  {
+   "prompt": "村里几户想一起种蓝莓统一卖，钱怎么分规矩怎么定",
+   "expected": "cn-cooperative-plan"
+  },
+  {
+   "prompt": "想牵头成立一个种植合作社，方案怎么写",
+   "expected": "cn-cooperative-plan"
+  },
+  {
+   "prompt": "家里的苹果想在拼多多上卖，商品介绍怎么写",
+   "expected": "cn-farm-produce-listing"
+  },
+  {
+   "prompt": "自家种的水果发朋友圈卖，规格和坏果赔付怎么说清楚",
+   "expected": "cn-farm-produce-listing"
+  },
+  {
+   "prompt": "村里想申请资金硬化一条产业路，材料怎么写",
+   "expected": "cn-village-project-application"
+  },
+  {
+   "prompt": "我是村干部，要给县里报一个集体经济项目",
+   "expected": "cn-village-project-application"
+  },
+  {
+   "prompt": "老家景区附近有栋自建房，想辞职回去开客栈",
+   "expected": "cn-rural-homestay-plan"
+  },
+  {
+   "prompt": "八间房改造成住宿要投多少钱，多久能回本",
+   "expected": "cn-rural-homestay-plan"
+  },
+  {
+   "prompt": "种了四十亩地，想算算小麦玉米大蒜各赚了多少",
+   "expected": "cn-family-farm-ledger"
+  },
+  {
+   "prompt": "家里种地的花销和收入想记个账",
+   "expected": "cn-family-farm-ledger"
+  },
+  {
+   "prompt": "要通知全村交明年的医保，怎么写老人也能看懂",
+   "expected": "cn-village-notice"
+  },
+  {
+   "prompt": "村里大喇叭要播的通知帮我写成口语的稿子",
+   "expected": "cn-village-notice"
+  },
+  {
+   "prompt": "喺旺角租樓，代理畀咗份標準租約，想知有冇伏",
+   "expected": "hk-tenancy-agreement-decoder"
+  },
+  {
+   "prompt": "香港租屋合約一年死約一年生約，簽之前要留意什麼",
+   "expected": "hk-tenancy-agreement-decoder"
+  },
+  {
+   "prompt": "收到稅局綠色信封，去年轉過工，唔知點填",
+   "expected": "hk-salaries-tax-return-prep"
+  },
+  {
+   "prompt": "香港打工第一年交稅，進修開支和強積金可以扣嗎，資料怎樣整理",
+   "expected": "hk-salaries-tax-return-prep"
+  },
+  {
+   "prompt": "新公司份合約寫試用期可以即時解僱，仲有競業條款",
+   "expected": "hk-employment-contract-decoder"
+  },
+  {
+   "prompt": "香港公司的聘書工時寫「按公司需要」，年假沒有寫，怎麼辦",
+   "expected": "hk-employment-contract-decoder"
+  },
+  {
+   "prompt": "台北租套房，房東說不能遷戶籍也不能報稅",
+   "expected": "tw-rental-contract-decoder"
+  },
+  {
+   "prompt": "房東用文具店的租賃契約，電費一度六塊，合理嗎",
+   "expected": "tw-rental-contract-decoder"
+  },
+  {
+   "prompt": "五月要報所得稅了，今年有接案收入又有扶養爸爸",
+   "expected": "tw-income-tax-filing-prep"
+  },
+  {
+   "prompt": "不知道今年該用列舉還是標準扣除額，單據怎麼整理",
+   "expected": "tw-income-tax-filing-prep"
+  },
+  {
+   "prompt": "下個月去澳門酒店上班，住珠海每天過關，要辦哪些證件",
+   "expected": "mo-newcomer-admin-questions"
+  },
+  {
+   "prompt": "到澳門做外僱，社保、稅和看病的安排要問誰",
+   "expected": "mo-newcomer-admin-questions"
+  },
+  {
+   "prompt": "亚马逊卖得不少但账上没钱，想把一单的各项扣费算清楚",
+   "expected": "cn-cross-border-unit-economics"
+  },
+  {
+   "prompt": "这个售价扣掉运费佣金广告以后还剩多少，保本价是多少",
+   "expected": "cn-cross-border-unit-economics"
+  },
+  {
+   "prompt": "明年去德国参加行业展，四个人去，怎么准备才能找到经销商",
+   "expected": "cn-overseas-trade-show-plan"
+  },
+  {
+   "prompt": "每次参展收一堆名片回来就没下文，这次想把展前展后都计划好",
+   "expected": "cn-overseas-trade-show-plan"
   }
  ]
 }

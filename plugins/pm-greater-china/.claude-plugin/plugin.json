@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-greater-china",
+  "version": "1.0.0",
+  "description": "Hong Kong, Taiwan and Macau everyday admin in Traditional Chinese with local terms: tenancy agreements, salaries tax and 綜所稅 prep, employment contracts and a Macau newcomer question list.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "hong-kong",
+    "taiwan",
+    "macau",
+    "traditional-chinese",
+    "life-admin"
+  ]
+}

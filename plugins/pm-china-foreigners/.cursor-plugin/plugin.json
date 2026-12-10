@@ -1,0 +1,22 @@
+{
+  "name": "pm-china-foreigners",
+  "displayName": "PM Skills: China Foreigners",
+  "version": "1.0.0",
+  "description": "For foreign nationals living in mainland China, in English with the Chinese terms: arrival setup, a work-permit document list, payments and apps, a rental guide, a hospital visit guide and a departure checklist.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "expat",
+    "foreigners",
+    "relocation",
+    "work-permit"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

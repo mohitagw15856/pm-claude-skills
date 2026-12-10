@@ -5,6 +5,8 @@ description: "Write a 小红书 (Xiaohongshu, RED) note that reads like a real p
 
 # 小红书 Note
 
+> **Not quite this?** Use `cn-xhs-note-data-review` when the notes are already published and you want to read their numbers.
+
 小红书 rewards notes that feel like a trusted friend's honest experience: specific, visual, useful. It punishes, through low reach or removal, notes that read as ads, use restricted absolute claims, or hide a commercial relationship. This skill writes in the platform's style and checks the compliance points.
 
 Write in Simplified Chinese.
@@ -88,5 +90,5 @@ Ask for these if not provided:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/xiaohongshu-note.html
 
-<!-- pm-claude-skills v86.0.0 | skill: xiaohongshu-note | source: skills/xiaohongshu-note/SKILL.md | sha256: 674abaf60d3b99b4a02bfe762ecd85f7beecbd90c14c373720082e586bcd44ac | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: xiaohongshu-note | source: skills/xiaohongshu-note/SKILL.md | sha256: 4c6c78803ecede74290bb0c1761ea1b9add780f322ad328c2cb519d7644252eb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
