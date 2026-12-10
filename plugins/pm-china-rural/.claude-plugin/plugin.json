@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-china-rural",
+  "version": "1.0.0",
+  "description": "Rural China: a farmers' cooperative plan, farm-produce online listings, a village project application, a 民宿 plan, a family farm ledger and a plain-language village notice.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "rural",
+    "agriculture",
+    "cooperative",
+    "village"
+  ]
+}

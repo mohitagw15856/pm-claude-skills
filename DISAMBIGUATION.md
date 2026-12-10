@@ -1,7 +1,7 @@
 # 🧭 Disambiguation — you want *this* one, not that one
 
 > **Generated — do not edit.** Run `node scripts/build-disambiguation.mjs`.
-> 1704 live skills across 205 bundles, plus 12 retired names that still resolve.
+> 1794 live skills across 220 bundles, plus 12 retired names that still resolve.
 
 At this size the hard part is not finding *a* skill — it is telling two similar ones apart, and
 knowing whether the thing you are about to write already exists under a different noun.
@@ -39,8 +39,16 @@ choosing between them.
 | Car Lease Decoder / Lease Decoder | `car-lease-decoder` | `lease-decoder` | Name collision only: a car lease's money factor and cap cost vs a residential tenancy agreement. |
 | Car Lease Decoder / Used Car Decoder | `car-lease-decoder` | `used-car-decoder` | Leasing terms vs reading a used-car listing before viewing it. |
 | Care-Decision Family Meeting / Decision Meeting Format | `care-decision-family-meeting` | `decision-meeting-format` | A family care decision with its own emotional dynamics vs a general decision-meeting format. |
+| 出海首批招聘计划 (First Overseas Hires Plan) / First-Hire Plan | `cn-chuhai-first-hires-plan` | `first-hire-plan` | A Chinese company's first employees in an overseas market (employer of record or entity, local lead or expatriate), vs a small business deciding whether and how to make its first hire at all. |
+| 跨境单件利润核算 (Cross-Border Unit Economics) / Unit Economics | `cn-cross-border-unit-economics` | `unit-economics` | Profit per order for a cross-border seller (landed cost, platform fees, freight, returns, exchange rate), vs CAC, LTV and payback for a business model. |
+| 押金退还函 (Deposit Dispute Letter) / Dispute Letter | `cn-deposit-dispute-letter` | `dispute-letter` | A demand to a mainland China landlord or agency for a rental deposit, with the 12345 and mediation route, vs a letter disputing a charge, bill or credit-record error. |
+| Offer 对比 (Graduate Offer Comparison) / Offer Comparison | `cn-graduate-offer-comparison` | `offer-comparison` | A fresh graduate's offers in mainland China (hukou, five insurances and housing fund, probation, the tripartite agreement), vs a four-year total-compensation model with equity vesting and 401(k). |
 | Medical Insurance Claims (医保报销) / Insurance Claim | `cn-medical-insurance-claim` | `insurance-claim` | China's public basic medical insurance (医保): scheme, local deductible and cap, cross-region registration and manual reimbursement, vs filing and escalating a claim with a private insurer. |
+| 公众号内容日历 (Official Account Content Calendar) / Official Document (公文) | `cn-official-account-content-calendar` | `cn-official-document` | Name overlap on the word official only: a WeChat official account topic schedule, vs a formal government-style document (公文) laid out to GB/T 9704. |
+| 公众号内容日历 (Official Account Content Calendar) / Content Calendar | `cn-official-account-content-calendar` | `content-calendar` | A topic schedule for one WeChat official account (push slots, headline and secondary articles, menu and keyword replies), vs a multi-channel content calendar for any brand. |
+| 第二诊疗意见准备 (Second Opinion Brief) / The Second Opinion | `cn-second-opinion-brief` | `the-second-opinion` | Name collision only: a brief for a second doctor's opinion at a Chinese hospital, vs a debate partner that argues against your own leaning. |
 | Work Instruction (作业指导书 / SOP) / SOP Writer | `cn-sop-writer` | `sop-writer` | A one-station shop-floor work instruction (作业指导书) for a Chinese factory, with key points and reasons, control-plan checks and photo placeholders, vs a formal business or office SOP. |
+| 小红书笔记数据复盘 (Xiaohongshu Note Data Review) / 小红书 Note | `cn-xhs-note-data-review` | `xiaohongshu-note` | Reviewing how published Xiaohongshu notes performed and what to change, vs writing a new note. |
 | Chinese Year-End Review (述职报告 / 年终总结) / Year in Review | `cn-year-end-review` | `year-in-review` | A Chinese employer's formal annual self-review (述职报告 / 年终总结) scored against OKR or KPI, vs a personal reflection on the year. |
 | Code Review Checklist / Code Review Guide | `code-review-checklist` | `code-review-guide` | Generating a checklist tailored to a change vs conducting the review with senior judgment. |
 | Code Review Guide / Infrastructure-as-Code Review | `code-review-guide` | `infra-as-code-review` | Terraform/CloudFormation review is a different risk surface from application-code review. |

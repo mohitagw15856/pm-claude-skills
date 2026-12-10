@@ -1,0 +1,22 @@
+{
+  "name": "pm-china-going-global",
+  "displayName": "PM Skills: China Going Global",
+  "version": "1.0.0",
+  "description": "出海 for Chinese companies: an overseas trade show plan, a localisation brief, a compliance question list, an overseas entity question list, a go-to-market plan and a first overseas hires plan.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "chuhai",
+    "going-global",
+    "overseas",
+    "localisation"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

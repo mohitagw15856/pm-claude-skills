@@ -5,6 +5,8 @@ description: "Model the unit economics of a business — CAC, LTV, payback, cont
 
 # Unit Economics Skill
 
+> **Not quite this?** Use `cn-cross-border-unit-economics` when you sell across borders and need profit per order after freight, fees and returns.
+
 A business is only viable if each customer is worth more than it costs to acquire and serve. This skill
 computes the core unit economics — CAC, LTV, the LTV:CAC ratio, payback period, and contribution margin
 — from real numbers (not vibes), states a clear verdict against the rule-of-thumb benchmarks, and shows
@@ -79,5 +81,5 @@ SaaS unit-economics practice (David Skok / for Entrepreneurs) — margin-based L
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/unit-economics.html
 
-<!-- pm-claude-skills v86.0.0 | skill: unit-economics | source: skills/unit-economics/SKILL.md | sha256: cb64a7333a34b2eaca5fd3596c0f3160cef2daaceb3e55ae2d50e9674f3c10db | licence: MIT
+<!-- pm-claude-skills v86.0.0 | skill: unit-economics | source: skills/unit-economics/SKILL.md | sha256: a8621412472c262fbd43f803a859473da3f7d6c347ad757f76e619f2f2bf05a7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

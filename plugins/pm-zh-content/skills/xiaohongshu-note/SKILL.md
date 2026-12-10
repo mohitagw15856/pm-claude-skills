@@ -6,6 +6,8 @@ version: 1.0.0
 
 # 小红书 Note
 
+> **Not quite this?** Use `cn-xhs-note-data-review` when the notes are already published and you want to read their numbers.
+
 小红书 rewards notes that feel like a trusted friend's honest experience: specific, visual, useful. It punishes, through low reach or removal, notes that read as ads, use restricted absolute claims, or hide a commercial relationship. This skill writes in the platform's style and checks the compliance points.
 
 Write in Simplified Chinese.

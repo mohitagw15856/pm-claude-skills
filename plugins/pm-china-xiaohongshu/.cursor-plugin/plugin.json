@@ -1,0 +1,22 @@
+{
+  "name": "pm-china-xiaohongshu",
+  "displayName": "PM Skills: China Xiaohongshu",
+  "version": "1.0.0",
+  "description": "Running a 小红书 account beyond a single note: account positioning, a keyword plan, a brand collaboration brief, cover and title tests, a note data review and comment and message replies.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "xiaohongshu",
+    "red",
+    "creator",
+    "social-media"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

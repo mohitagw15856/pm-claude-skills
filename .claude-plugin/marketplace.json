@@ -9,6 +9,126 @@
   },
   "plugins": [
     {
+      "name": "pm-greater-china",
+      "description": "Hong Kong, Taiwan and Macau everyday admin in Traditional Chinese with local terms: tenancy agreements, salaries tax and 綜所稅 prep, employment contracts and a Macau newcomer question list.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-greater-china",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-xiaohongshu",
+      "description": "Running a 小红书 account beyond a single note: account positioning, a keyword plan, a brand collaboration brief, cover and title tests, a note data review and comment and message replies.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-xiaohongshu",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-wechat-ops",
+      "description": "Operating on WeChat: a 私域 community plan, an official-account content calendar, 朋友圈 copy, a community activity SOP, a 企业微信 welcome flow and mini-programme launch notes.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-wechat-ops",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-short-video",
+      "description": "Running a short-video account on Douyin, Kuaishou, Bilibili or 视频号: account positioning, a hook bank, a series plan, a shot list, a data review and comment replies.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-short-video",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-rural",
+      "description": "Rural China: a farmers' cooperative plan, farm-produce online listings, a village project application, a 民宿 plan, a family farm ledger and a plain-language village notice.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-rural",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-property",
+      "description": "Renting and buying a home in mainland China: rental contract decoder, home-buying checklist, renovation quote comparison, deposit dispute letter, handover inspection and mortgage questions.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-property",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-livestream",
+      "description": "Live commerce in mainland China beyond the script: a session run sheet, product selection and line-up, a post-stream review, a claims check, host training and a traffic plan.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-livestream",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-healthcare",
+      "description": "Seeing a doctor in mainland China: hospital visit prep, a plain-language reader for reports, chronic-illness follow-up notes, a second-opinion brief, a discharge plan and a family medication list.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-healthcare",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-graduate-jobs",
+      "description": "Graduate job hunting in mainland China, in depth: a recruitment-season calendar, group interview drills, offer comparison, 三方协议 questions, an internship-to-offer plan and a gap-year plan.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-graduate-jobs",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-going-global",
+      "description": "出海 for Chinese companies: an overseas trade show plan, a localisation brief, a compliance question list, an overseas entity question list, a go-to-market plan and a first overseas hires plan.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-going-global",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-freelance",
+      "description": "Freelance and side income in mainland China: a service contract, a quote, invoice and payment paperwork, a payment-chasing script, a side-income plan and a gig earnings review.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-freelance",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-foreigners",
+      "description": "For foreign nationals living in mainland China, in English with the Chinese terms: arrival setup, a work-permit document list, payments and apps, a rental guide, a hospital visit guide and a departure checklist.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-foreigners",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-finance-careers",
+      "description": "Finance careers in mainland China: a CPA study planner, a securities and fund qualification planner, bank interview and written-test prep, a finance CV and an audit busy-season plan.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-finance-careers",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-elder-care",
+      "description": "Caring for ageing parents in mainland China: a home care plan, care-home comparison, a family care rota, a hospital escort brief, a family care meeting and a home safety check.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-elder-care",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-china-cross-border-sellers",
+      "description": "Cross-border e-commerce for Chinese sellers on Amazon, Temu, TikTok Shop, AliExpress or an own site: unit economics, returns policy, logistics comparison, review replies, compliance questions and an ad brief.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-china-cross-border-sellers",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
       "name": "pm-uk",
       "description": "United Kingdom everyday admin: Self Assessment records, payslips and tax codes, deposit disputes, council tax, NHS complaints, subject access requests, flexible working, school appeals and money claims.",
       "version": "1.0.0",

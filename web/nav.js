@@ -131,6 +131,7 @@
       ['modelbench.html', '🤖 Model rankings'],
       ['status.html', '📈 Vitals'],
       ['china-usage.html', '🇨🇳 Mainland usage'],
+      ['china-mirrors.html', '🇨🇳 国内访问入口 (mirrors)'],
       ['growth.html', '📈 Growth'],
     ] },
     { group: '🗺 Explore', items: [
@@ -138,6 +139,8 @@
       ['listen.html', '🔊 听一听 (Mandarin demos)'],
       ['compare-lang.html', '🔀 Side by side · 双语对照'],
       ['card.html', '📕 小红书分享卡 (share cards)'],
+      ['cn-now.html', '🗓 这个时节用什么 (by season)'],
+      ['cn-paths.html', '🧭 中文学习路径 (paths)'],
       ['bainian.html', '🧧 拜年语生成器'],
       ['zhufu.html', '💌 祝福语生成器 (greetings)'],
       ['nianzhong.html', '📋 年终总结提纲 (year-end outline)'],

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-china-property",
+  "version": "1.0.0",
+  "description": "Renting and buying a home in mainland China: rental contract decoder, home-buying checklist, renovation quote comparison, deposit dispute letter, handover inspection and mortgage questions.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "housing",
+    "rental",
+    "home-buying",
+    "renovation"
+  ]
+}

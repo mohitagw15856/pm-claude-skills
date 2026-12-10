@@ -40,6 +40,12 @@ export const GENERATORS = [
   'scripts/build-model-guidance.mjs',
   'scripts/build-trust-numbers.mjs',
   'scripts/build-readme-onboarding.mjs',
+  // The pages for Chinese-speaking users that derive from the catalogue.
+  'scripts/build-cn-model-table.mjs',
+  'scripts/build-cn-agent-listings.mjs',
+  'scripts/check-cn-sources.mjs',
+  'scripts/cn-review-board.mjs',
+  'scripts/zh-trigger-audit.mjs',
 ];
 
 function main() {

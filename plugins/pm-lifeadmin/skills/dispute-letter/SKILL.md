@@ -5,6 +5,8 @@ description: "Write a letter to dispute an incorrect charge, bill, or record. Us
 
 # Dispute Letter Skill
 
+> **Not quite this?** Use `cn-deposit-dispute-letter` when it is a rental deposit a landlord or agency in mainland China will not return.
+
 Disputes are won on a clear paper trail: state precisely what's wrong, attach the evidence, and request a
 specific correction in writing. This skill writes that letter so it's easy for the other side to verify and
 fix — and so you have a dated record if it escalates.

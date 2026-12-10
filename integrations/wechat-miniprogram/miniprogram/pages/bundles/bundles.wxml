@@ -1,0 +1,13 @@
+<view class="wrap">
+  <view class="muted" style="margin: 8rpx 0 16rpx;">共 {{bundles.length}} 个技能包。点一下展开。</view>
+  <view wx:for="{{bundles}}" wx:key="p" class="card">
+    <view data-p="{{item.p}}" bindtap="onToggle">
+      <text class="title">{{item.p}}</text>
+      <text class="count">{{item.china ? '中国本地化 · ' : ''}}{{item.count}} 个技能</text>
+    </view>
+    <navigator wx:for="{{item.skills}}" wx:for-item="s" wx:key="n" url="/pages/skill/skill?name={{s.n}}" class="row">
+      <view>{{s.t || s.n}}</view>
+      <view class="muted">{{s.z || s.d}}</view>
+    </navigator>
+  </view>
+</view>

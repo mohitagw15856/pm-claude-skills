@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-china-cross-border-sellers",
+  "version": "1.0.0",
+  "description": "Cross-border e-commerce for Chinese sellers on Amazon, Temu, TikTok Shop, AliExpress or an own site: unit economics, returns policy, logistics comparison, review replies, compliance questions and an ad brief.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "cross-border",
+    "ecommerce",
+    "amazon",
+    "export"
+  ]
+}

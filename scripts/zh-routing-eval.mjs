@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Scores how well three routers send 200 real-world Chinese requests (evals/zh-routing.json)
+// Scores how well three routers send the real-world Chinese requests in evals/zh-routing.json
 // to the skill a reviewer expects:
 //   find      the CLI's `npx pm-claude-skills find` (what users run)
 //   keyword   the decision layer's keywordRank (integrations/jev/catalog.mjs; MCP and hooks)

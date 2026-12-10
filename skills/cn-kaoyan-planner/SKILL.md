@@ -82,3 +82,5 @@ Ask for these if not provided:
 - "Plan my kaoyan preparation for an economics master's."
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/cn-kaoyan-planner.html
+
+> **Confirm with the official source (官方核对渠道):** 教育行政部门和省级教育考试院。Rules change: the official source's latest notice prevails over anything written here.

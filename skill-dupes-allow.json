@@ -305,6 +305,46 @@
       "a": "app-review-rejection-response",
       "b": "review-response",
       "reason": "Name overlap only: replying to an app store reviewer who rejected a build, vs replying to a customer's public review of a business."
+    },
+    {
+      "a": "cn-deposit-dispute-letter",
+      "b": "dispute-letter",
+      "reason": "A demand to a mainland China landlord or agency for a rental deposit, with the 12345 and mediation route, vs a letter disputing a charge, bill or credit-record error."
+    },
+    {
+      "a": "cn-graduate-offer-comparison",
+      "b": "offer-comparison",
+      "reason": "A fresh graduate's offers in mainland China (hukou, five insurances and housing fund, probation, the tripartite agreement), vs a four-year total-compensation model with equity vesting and 401(k)."
+    },
+    {
+      "a": "cn-second-opinion-brief",
+      "b": "the-second-opinion",
+      "reason": "Name collision only: a brief for a second doctor's opinion at a Chinese hospital, vs a debate partner that argues against your own leaning."
+    },
+    {
+      "a": "cn-official-account-content-calendar",
+      "b": "content-calendar",
+      "reason": "A topic schedule for one WeChat official account (push slots, headline and secondary articles, menu and keyword replies), vs a multi-channel content calendar for any brand."
+    },
+    {
+      "a": "cn-chuhai-first-hires-plan",
+      "b": "first-hire-plan",
+      "reason": "A Chinese company's first employees in an overseas market (employer of record or entity, local lead or expatriate), vs a small business deciding whether and how to make its first hire at all."
+    },
+    {
+      "a": "cn-cross-border-unit-economics",
+      "b": "unit-economics",
+      "reason": "Profit per order for a cross-border seller (landed cost, platform fees, freight, returns, exchange rate), vs CAC, LTV and payback for a business model."
+    },
+    {
+      "a": "cn-official-account-content-calendar",
+      "b": "cn-official-document",
+      "reason": "Name overlap on the word official only: a WeChat official account topic schedule, vs a formal government-style document (公文) laid out to GB/T 9704."
+    },
+    {
+      "a": "cn-xhs-note-data-review",
+      "b": "xiaohongshu-note",
+      "reason": "Reviewing how published Xiaohongshu notes performed and what to change, vs writing a new note."
     }
   ]
 }

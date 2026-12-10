@@ -1,4 +1,4 @@
-# 🗂️ All 1704 Skills — full catalog
+# 🗂️ All 1794 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -734,7 +734,7 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (1231 skills)
+## 🌍 Industries & Public Sector (1321 skills)
 
 ### `other` — 22 skills · 12 eval-scored
 
@@ -1062,6 +1062,17 @@
 | **MLPS 2.0 Checklist (等保 2.0)** (`cn-mlps-checklist`) | Use when asked 等保怎么做, 等保 2.0 定级, 等保备案和测评流程, 等保三级要求, 我们的系统需要过等保吗, or prepare an information system for China's Multi-Level Protection Scheme (MLPS… | ✅ 3.8/5 |
 | **PIPL Impact Assessment (个人信息保护影响评估)** (`cn-pipl-pia`) | Use when asked 个人信息保护影响评估怎么做, 写一份 PIA, 处理敏感个人信息要评估吗, 自动化决策评估, PIPL 第五十五条, or assess a processing activity under China's Personal Information… | ✅ 4.8/5 |
 
+### `pm-china-cross-border-sellers` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **跨境广告投放 Brief (Cross-Border Ad Brief)** (`cn-cross-border-ad-brief`) | Write an advertising test brief for a Chinese cross-border seller (跨境广告投放brief): the objective, the audience, creative angles in the destination… | — |
+| **跨境物流方案对比 (Cross-Border Logistics Comparison)** (`cn-cross-border-logistics-compare`) | Compare shipping options for a Chinese cross-border seller (跨境物流方案对比): direct small parcel, dedicated line, sea or air freight to an overseas… | — |
+| **跨境退货政策 (Cross-Border Returns Policy)** (`cn-cross-border-returns-policy`) | Draft a returns and after-sales policy for a Chinese cross-border seller's own site or as an internal playbook for marketplace orders (跨境退货政策)… | — |
+| **海外买家评价回复 (Overseas Review Replies)** (`cn-cross-border-review-reply`) | Write replies to overseas buyer reviews and messages in the buyer's language for a Chinese cross-border seller (海外买家评价回复), with a Chinese gloss… | — |
+| **跨境单件利润核算 (Cross-Border Unit Economics)** (`cn-cross-border-unit-economics`) | Work out the profit on one cross-border order for a Chinese seller (跨境单件利润核算): selling price down to net profit through product cost, first-leg… | — |
+| **跨境产品合规问题清单 (Product Compliance Questions)** (`cn-product-compliance-question-list`) | List the product compliance questions a Chinese cross-border seller should settle before listing in a destination market (跨境产品合规问题清单): safety… | — |
+
 ### `pm-china-ecommerce` — 4 skills
 
 | Skill | What it does | Eval |
@@ -1070,6 +1081,17 @@
 | **电商客服话术** (`cn-customer-service-scripts`) | Write customer service scripts (客服话术) for a Chinese online shop: pre-sale answers, payment reminders, order and logistics replies, returns and… | — |
 | **大促方案（双 11 / 618）** (`cn-double11-promotion-plan`) | Plan a shop's 双 11, 618 or other major platform promotion in China: targets broken down by product, the pricing and discount stack checked against… | — |
 | **国内电商商品 Listing** (`cn-ecommerce-listing`) | Write a product listing for a Chinese consumer marketplace (淘宝, 天猫, 拼多多 or 京东): a keyword-built title within the platform's length limit, selling… | — |
+
+### `pm-china-elder-care` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **养老院对比 (Care Home Comparison)** (`cn-care-home-comparison`) | Compare elder care institutions in China (养老院对比) on the things that matter after move-in: care level offered, staffing as observed, medical… | — |
+| **居家养老照护计划 (Elder Care Plan)** (`cn-elder-care-plan`) | Build a home care plan for an ageing parent in China (居家养老照护计划): daily needs, who helps with what, community services to ask about, costs to price… | — |
+| **居家适老化安全检查 (Elder Home Safety Check)** (`cn-elder-home-safety-check`) | Walk through an older person's home in China room by room and list fall and safety risks with low-cost fixes (居家适老化安全检查). | — |
+| **家庭照护会议 (Family Care Meeting)** (`cn-family-care-meeting`) | Plan and run a family meeting about an ageing parent's care in China (家庭照护会议): the agenda, the facts to put on the table, how the parent takes… | — |
+| **家庭照护分工排班 (Family Care Rota)** (`cn-family-care-rota`) | Set up a shared care rota among siblings and relatives for an ageing parent in China (兄弟姐妹照护分工): tasks, time, money contributions, a handover note… | — |
+| **陪诊交接单 (Hospital Escort Brief)** (`cn-hospital-escort-brief`) | Write a handover brief for whoever accompanies an older person to hospital in China (陪诊交接单): a relative, a neighbour or a paid 陪诊师. | — |
 
 ### `pm-china-exams` — 8 skills · 8 eval-scored
 
@@ -1083,6 +1105,72 @@
 | **State-Owned Enterprise Interview (国企面试)** (`cn-soe-interview`) | Prepare for recruitment at a Chinese state-owned enterprise (国企 / 央企), including its written test and interview: what these employers assess, the… | ✅ 3.8/5 |
 | **Tech Interview Drill (大厂技术面试)** (`cn-tech-interview-drill`) | Use when asked 帮我准备大厂技术面试, 八股文怎么背, 模拟一面二面, 系统设计面试题, 项目深挖怎么答, 手撕算法, or run a mock technical interview for a Chinese internet company. Produces a… | ✅ 4.5/5 |
 | **Thesis Proposal (开题报告)** (`cn-thesis-proposal`) | Use when asked 帮我写开题报告, 开题答辩怎么准备, 文献综述怎么写, 技术路线图, 研究内容和创新点, or write a thesis proposal for a Chinese university. Produces a 开题报告 in the section… | ✅ 3.5/5 |
+
+### `pm-china-finance-careers` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **审计忙季个人计划 (Audit Busy Season Plan)** (`cn-audit-busy-season-plan`) | Plan a personal workload and recovery schedule for the audit busy season at a Chinese accounting firm (审计忙季个人计划): engagements and deadlines on one… | — |
+| **银行面试演练 (Bank Interview Drill)** (`cn-bank-interview-drill`) | Rehearse interviews for Chinese bank recruitment (银行面试演练): structured interview questions, a 半结构化 panel, role-play for a 柜员 or 客户经理 post and the… | — |
+| **银行笔试备考计划 (Bank Written Test Plan)** (`cn-bank-written-test-plan`) | Plan preparation for a Chinese bank recruitment written test (银行笔试备考计划) from the test notice: the sections announced, a diagnostic by section, a… | — |
+| **注册会计师备考计划 (CPA Study Planner)** (`cn-cpa-study-planner`) | Build a study plan for the Chinese CPA examination (注册会计师考试备考计划) around the candidate's working hours: which subjects to sit this year, a weekly… | — |
+| **金融求职简历 (Finance CV)** (`cn-finance-cv`) | Write a one-page Chinese CV for finance roles (金融求职简历): 券商, 基金, 银行, 四大 or corporate finance, with achievements quantified from the candidate's… | — |
+| **金融从业资格备考 (Finance Qualification Planner)** (`cn-finance-qualification-planner`) | Plan preparation for a Chinese finance practitioner qualification (证券从业, 基金从业, 银行从业 or 期货从业资格备考): which papers the target role needs, a short… | — |
+
+### `pm-china-foreigners` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **China Arrival Setup for Foreign Nationals** (`cn-expat-arrival-setup`) | Sequence the first month in mainland China for a newly arrived foreign national: accommodation registration, phone number, bank account, mobile… | — |
+| **Leaving China Checklist for Foreign Nationals** (`cn-expat-departure-checklist`) | Plan a foreign national's departure from mainland China at the end of a job or posting: employment exit paperwork, permits, tax and social… | — |
+| **Seeing a Doctor in China as a Foreign National** (`cn-expat-hospital-visit`) | Prepare a foreign national for a hospital or clinic visit in mainland China: choosing between a public hospital, its international department and… | — |
+| **Payments and Apps in China for Foreign Nationals** (`cn-expat-payment-apps-setup`) | Guide a foreign national through setting up everyday payments and essential apps in mainland China: mobile payment with an international or… | — |
+| **Renting in China as a Foreign National** (`cn-expat-rental-guide`) | Help a foreign national rent a flat in mainland China: the search, viewing checks, a plain-English reading of the Chinese lease, the registration… | — |
+| **China Work Permit Document List** (`cn-work-permit-document-list`) | Organise the paperwork for a foreign national's Chinese work permit and work-type residence permit from what the employer has asked for: a tracker… | — |
+
+### `pm-china-freelance` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **个人开票与结算 (Freelance Invoicing)** (`cn-freelance-invoice-request`) | Prepare the invoicing and payment paperwork for a freelance job in China (开票与结算说明): what the client needs from you, the invoice route to ask the… | — |
+| **自由职业报价单 (Freelance Quote)** (`cn-freelance-quote`) | Build a freelance quote in Chinese (自由职业报价单) that shows the client what they are buying: scope, options at different prices, what is excluded… | — |
+| **自由职业服务合同 (Freelance Service Contract)** (`cn-freelance-service-contract`) | Draft a plain Chinese service agreement for a freelance job (自由职业服务合同 or 劳务合同): scope, deliverables, revision limits, fee and payment stages… | — |
+| **灵活就业收入复盘 (Gig Earnings Review)** (`cn-gig-earnings-review`) | Review a month of platform gig earnings in China (灵活就业收入复盘) for a rider, driver, online seller or freelancer on a platform: gross income, platform… | — |
+| **催款话术 (Payment Chase Script)** (`cn-payment-chase-script`) | Write a sequence of payment reminders in Chinese for an overdue freelance fee (催款话术): a friendly nudge, a firm reminder, a formal written demand… | — |
+| **副业计划 (Side Income Plan)** (`cn-side-income-plan`) | Plan a side income alongside a full-time job in China (副业计划): which skills to sell, the first offer, time budget, the employment-contract and tax… | — |
+
+### `pm-china-going-global` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **出海合规问题清单 (Going-Global Compliance Questions)** (`cn-chuhai-compliance-questions`) | Assemble the compliance question list a Chinese company should take to advisers before entering an overseas market (出海合规问题清单): product, data, tax… | — |
+| **出海首批招聘计划 (First Overseas Hires Plan)** (`cn-chuhai-first-hires-plan`) | Plan the first overseas hires for a Chinese company (出海团队首批招聘计划): which role first, local hire or sent from headquarters, the employment route… | — |
+| **出海首发计划 (Overseas Launch Plan)** (`cn-chuhai-gtm-plan`) | Draft a first-market go-to-market plan for a Chinese company going overseas (出海首发计划): the beachhead customer, positioning in the local context… | — |
+| **出海本地化方案 (Localisation Brief)** (`cn-chuhai-localisation-brief`) | Write a localisation brief for taking a Chinese product overseas (出海本地化方案): what must change in language, product, pricing display, payment… | — |
+| **海外主体设立问题清单 (Overseas Entity Questions)** (`cn-overseas-entity-question-list`) | Prepare the questions and decision table for setting up an overseas entity from China (海外主体设立问题清单): whether an entity is needed yet, where, what… | — |
+| **海外展会计划 (Overseas Trade Show Plan)** (`cn-overseas-trade-show-plan`) | Plan a Chinese company's participation in an overseas trade show (海外展会计划): goals, the booth message in the visitor's language, pre-show outreach… | — |
+
+### `pm-china-graduate-jobs` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **毕业后空窗期规划 (Graduate Gap Year Plan)** (`cn-graduate-gap-year-plan`) | Plan a year after graduation without a job in hand in China (毕业后空窗期规划): whether to retake 考研 or 考公, look for work, or combine them, with the… | — |
+| **Offer 对比 (Graduate Offer Comparison)** (`cn-graduate-offer-comparison`) | Compare job offers for a Chinese graduate or early-career candidate (offer对比): total compensation broken into its parts, city cost, growth… | — |
+| **无领导小组讨论演练 (Group Interview Drill)** (`cn-group-interview-drill`) | Drill for a leaderless group discussion in Chinese recruitment (无领导小组讨论演练): a practice case, the roles worth taking, phrases for opening… | — |
+| **实习转正计划 (Internship to Offer Plan)** (`cn-internship-to-offer-plan`) | Plan an internship in China so that it converts into a full-time offer (实习转正计划): what the team is really assessing, a week-by-week plan, visible… | — |
+| **秋招春招时间表 (Recruitment Season Calendar)** (`cn-recruitment-season-calendar`) | Build a personal calendar for a Chinese campus recruitment season (秋招春招时间表) from the notices of the employers you are targeting: opening and… | — |
+| **三方协议问题清单 (Tripartite Agreement Questions)** (`cn-tripartite-agreement-questions`) | Prepare the questions to settle before signing or breaking a 三方协议 (就业协议书) as a Chinese graduate: what the agreement binds, the 违约 process, how it… | — |
+
+### `pm-china-healthcare` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **慢病复诊记录 (Chronic Illness Follow-up Notes)** (`cn-chronic-followup-notes`) | Keep structured follow-up notes for a chronic condition in China (慢病复诊记录), such as 高血压 or 糖尿病: home readings, medicines taken, symptoms between… | — |
+| **出院后护理计划 (Discharge Care Plan)** (`cn-discharge-care-plan`) | Turn a Chinese hospital discharge summary (出院小结) and the doctor's instructions into a home care plan: medicines by time of day, wound or device… | — |
+| **家庭用药清单 (Family Medication List)** (`cn-family-medication-list`) | Build a single family medication list in Chinese (家庭用药清单) for a person who takes several medicines from different hospitals or departments: every… | — |
+| **门诊就诊准备 (Hospital Visit Prep)** (`cn-hospital-visit-prep`) | Prepare for an outpatient visit at a Chinese hospital (门诊就诊准备): which department to register with, a one-page symptom summary, the documents and… | — |
+| **体检报告和化验单解读 (Medical Report Reader)** (`cn-medical-report-reader`) | Turn a Chinese medical or health-check report (体检报告, 化验单, 影像报告) into a plain-language reading aid: what each flagged item measures, how it… | — |
+| **第二诊疗意见准备 (Second Opinion Brief)** (`cn-second-opinion-brief`) | Assemble a brief for a second medical opinion in China (第二诊疗意见, 异地会诊 or an 互联网医院 consultation): the case summary, the first opinion as given, the… | — |
 
 ### `pm-china-life` — 10 skills · 10 eval-scored
 
@@ -1098,6 +1186,17 @@
 | **China Severance Calculator (经济补偿金)** (`cn-severance-calculator`) | Estimate economic compensation (经济补偿金) when employment ends in mainland China: N, N+1 or 2N under the Labour Contract Law, with the high-earner… | ✅ 4.8/5 |
 | **Small Business Tax (个体户与小微企业税务)** (`cn-small-business-tax`) | Use when asked 个体户怎么报税, 小规模纳税人增值税怎么算, 小微企业所得税优惠, 经营所得汇算, 开票超过免税额怎么办, or plan taxes for a sole trader (个体工商户) or small company in China. Produces… | ✅ 5/5 |
 | **China Social Insurance Explainer (五险一金)** (`cn-social-insurance-explainer`) | Explain China's social insurance and housing fund (五险一金) for a specific person and city: what each part covers, what they and their employer pay… | ✅ 4.8/5 |
+
+### `pm-china-livestream` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **直播话术合规自查 (Livestream Claims Check)** (`cn-livestream-claims-check`) | Check a live-commerce script or product page in Chinese for risky claims before it goes on air (直播话术合规自查): absolute and superlative wording… | — |
+| **主播培训计划 (Livestream Host Training)** (`cn-livestream-host-training`) | Design a short training plan for a new live-commerce host in China (主播培训计划): product knowledge drills, the rhythm of a selling segment, handling… | — |
+| **直播选品与排品 (Livestream Product Line-up)** (`cn-livestream-product-lineup`) | Choose and order products for a live-commerce session in China (直播选品与排品): assign each a role such as 引流款, 福利款, 利润款 or 形象款, check margin from your… | — |
+| **直播复盘 (Livestream Review)** (`cn-livestream-review`) | Review a finished live-commerce session in China from its data (直播复盘): the traffic funnel, retention by time block, product performance, what the… | — |
+| **直播执行表 (Livestream Run Sheet)** (`cn-livestream-run-sheet`) | Build the operational run sheet for a live-commerce session in China (直播执行表): roles, the minute-by-minute cue sheet for host, assistant, 场控 and… | — |
+| **直播间流量计划 (Livestream Traffic Plan)** (`cn-livestream-traffic-plan`) | Plan where a live-commerce session's viewers will come from (直播间流量计划): pre-stream short videos and notices, private-domain reminders, in-stream… | — |
 
 ### `pm-china-manufacturing` — 4 skills · 4 eval-scored
 
@@ -1116,6 +1215,39 @@
 | **Home-School Messages (家校沟通)** (`cn-home-school-comms`) | Use when asked 怎么给老师发消息, 跟班主任沟通, 孩子在学校被欺负怎么跟老师说, 对老师的做法有意见, 请假怎么写, 家长群里怎么说话, or write a message from a parent to a teacher in China. Produces a… | ✅ 5/5 |
 | **Homework Guide for Parents (家长辅导作业)** (`cn-homework-helper-parent`) | Use when asked 孩子这道题不会怎么教, 辅导作业总发火, 怎么给孩子讲应用题, 陪写作业, 作业太多写到很晚, or help a parent guide (not do) a child's homework in China. Produces, for the… | ✅ 4.8/5 |
 | **School Entry Planner (幼升小 / 小升初)** (`cn-school-entry`) | Use when asked 幼升小怎么准备, 小升初流程, 入学信息采集, 学区房和多校划片, 公民同招, 民办摇号, 随迁子女入学, 居住证入学材料, or plan a child's entry to primary or junior high school in mainland… | ✅ 4.5/5 |
+
+### `pm-china-property` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **押金退还函 (Deposit Dispute Letter)** (`cn-deposit-dispute-letter`) | Draft a written demand in Chinese for the return of a rental deposit (押金退还函) when a landlord or agency withholds it: the facts, the contract… | — |
+| **买房流程清单 (Home Buying Checklist)** (`cn-home-buying-checklist`) | Plan a home purchase in mainland China step by step (买房流程清单) for a new-build or a second-hand flat: eligibility questions, budget lines, viewing… | — |
+| **房贷咨询清单 (Mortgage Question List)** (`cn-mortgage-question-list`) | Prepare the questions and comparison table for a Chinese home loan (房贷咨询清单): 商业贷款, 公积金贷款 or 组合贷, repayment method, early repayment and what the… | — |
+| **收房验房清单 (Property Handover Inspection)** (`cn-property-handover-inspection`) | Run a handover inspection of a new or newly renovated flat in China (收房验房清单): room-by-room checks, documents the developer should provide, a… | — |
+| **装修报价对比 (Renovation Quote Comparison)** (`cn-renovation-quote-compare`) | Compare renovation quotes from Chinese decoration companies (装修报价对比) line by line: what each includes, the unit and quantity basis, materials and… | — |
+| **租房合同解读 (Rental Contract Decoder)** (`cn-rental-contract-decoder`) | Read a Chinese residential tenancy contract (房屋租赁合同) clause by clause in plain language: rent and deposit terms, who pays what, repairs, early… | — |
+
+### `pm-china-rural` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **农民专业合作社方案 (Farmers' Cooperative Plan)** (`cn-cooperative-plan`) | Draft a working plan for a farmers' cooperative in China (农民专业合作社方案): what members do together, who contributes what, how surplus is shared, the… | — |
+| **家庭农场记账 (Family Farm Ledger)** (`cn-family-farm-ledger`) | Set up a simple income and cost ledger for a family farm in China (家庭农场记账): costs by crop and season, sales by buyer, labour including the… | — |
+| **农产品电商文案 (Farm Produce Listing)** (`cn-farm-produce-listing`) | Write online listings and short selling copy for farm produce in China (农产品电商文案) for a shop on 拼多多, 淘宝, 抖音 or a WeChat group: the product truth… | — |
+| **乡村民宿经营计划 (Rural Homestay Plan)** (`cn-rural-homestay-plan`) | Plan a rural guesthouse in China (乡村民宿经营计划) from an existing house: who it is for, what must be upgraded, the licences and safety questions to… | — |
+| **村务通知与广播稿 (Village Notice)** (`cn-village-notice`) | Write a clear village notice or broadcast script in Chinese (村务通知与广播稿): what is happening, who it affects, what to bring, when and where, and who… | — |
+| **村级项目申报书 (Village Project Application)** (`cn-village-project-application`) | Draft a project application for a village-level project in China (村级项目申报书), such as a road, an irrigation channel, a processing workshop or a… | — |
+
+### `pm-china-short-video` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **短视频账号定位 (Video Account Positioning)** (`cn-video-account-positioning`) | Define the positioning of a Chinese short-video account (账号定位): who it is for, the one thing it promises, the persona on screen, content pillars… | — |
+| **视频评论区回复 (Video Comment Replies)** (`cn-video-comment-reply`) | Write replies to short-video comments in Chinese (评论区回复): thanks, questions, disagreement, hostile remarks and sales enquiries, in the creator's… | — |
+| **短视频数据复盘 (Video Data Review)** (`cn-video-data-review`) | Review a short-video account's recent posts from its data (短视频数据复盘): completion, engagement and follower conversion per video, what the best and… | — |
+| **短视频开头钩子库 (Video Hook Bank)** (`cn-video-hook-bank`) | Write a bank of opening lines for Chinese short videos (开头钩子库) on a given topic: several hook types, each with the first three seconds of speech… | — |
+| **系列视频规划 (Video Series Plan)** (`cn-video-series-plan`) | Plan a short-video series in Chinese (系列内容规划): the series premise, episode list, a repeatable episode structure, the production batch plan and how… | — |
+| **分镜与拍摄清单 (Video Shot List)** (`cn-video-shot-list`) | Turn a short-video script into a shot list and shooting plan in Chinese (分镜与拍摄清单): each shot's framing, action, line, on-screen text, sound and… | — |
 
 ### `pm-china-startup` — 6 skills
 
@@ -1155,6 +1287,17 @@
 | **Letter of Credit Check (信用证审证与审单)** (`cn-letter-of-credit-check`) | Use when asked 信用证审证, 信用证审单, 审核信用证条款, 单证不符点, L/C 软条款, 交单前检查, or check a letter of credit or a set of export documents against it for a Chinese… | ✅ 4.5/5 |
 | **Export Quotation (外贸报价单与成本核算)** (`cn-trade-quotation`) | Use when asked 做一份外贸报价单, FOB 和 CIF 怎么报价, 出口报价核算, 报价怎么算利润, 退税怎么算进报价, quotation sheet for an export order, or price an export quotation from China.… | ✅ 4.8/5 |
 
+### `pm-china-wechat-ops` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **社群活动 SOP (Community Activity SOP)** (`cn-community-activity-sop`) | Write the SOP for one WeChat group activity (社群活动SOP), such as a group-buy, a flash sale, a Q&A session or a check-in challenge: timeline… | — |
+| **小程序上线准备 (Mini-Programme Launch Notes)** (`cn-miniprogram-launch-notes`) | Prepare the launch pack for a WeChat mini-programme (小程序上线准备): the listing text, the review submission checklist, a test matrix, the launch-day… | — |
+| **朋友圈文案 (WeChat Moments Copy)** (`cn-moments-copy`) | Write 朋友圈 posts in Chinese for a small business owner or salesperson (朋友圈文案): a week of posts mixing product, proof, daily life and expertise so… | — |
+| **公众号内容日历 (Official Account Content Calendar)** (`cn-official-account-content-calendar`) | Plan a month of WeChat official-account content (公众号内容日历): columns, topics per slot, the purpose of each piece, material needed and how each… | — |
+| **私域社群运营方案 (Private-Domain Community Plan)** (`cn-private-domain-community-plan`) | Plan a WeChat private-domain community (私域社群运营方案) for a shop or brand: who the group is for, what members get, the entry route, a weekly rhythm… | — |
+| **企业微信客户欢迎流程 (WeCom Welcome Flow)** (`cn-wecom-customer-welcome-flow`) | Design the first-week message flow for new customers added on 企业微信 (企业微信客户欢迎流程): the welcome message, a tagging scheme, the follow-up sequence and… | — |
+
 ### `pm-china-work` — 10 skills · 10 eval-scored
 
 | Skill | What it does | Eval |
@@ -1169,6 +1312,17 @@
 | **DingTalk Work Log (钉钉日志)** (`dingtalk-work-log`) | Write a DingTalk work log (钉钉日志): the daily report (日报), weekly report (周报) or monthly report (月报) in the fields DingTalk's built-in log templates… | ✅ 5/5 |
 | **Feishu Doc Writer (飞书文档)** (`feishu-doc-writer`) | Write a document for Feishu / Lark Docs (飞书文档) in the shape Feishu readers expect: a summary callout at the top, headed sections that work with… | ✅ 5/5 |
 | **WeCom Announcement (企业微信公告)** (`wecom-announcement`) | Write an internal announcement for WeCom (企业微信) or a company group chat: policy changes, office notices, system outages, holiday arrangements and… | ✅ 5/5 |
+
+### `pm-china-xiaohongshu` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **小红书账号定位 (Xiaohongshu Account Positioning)** (`cn-xhs-account-positioning`) | Position a 小红书 account (小红书账号定位) for a creator or a brand: the reader, the niche, the note formats to repeat, the profile page and the first ten… | — |
+| **小红书达人合作 Brief (Xiaohongshu Collaboration Brief)** (`cn-xhs-brand-collab-brief`) | Write a brand collaboration brief for 小红书 creators (小红书达人合作brief), or review one you have received as a creator: the product truth, what the note… | — |
+| **小红书评论私信话术 (Xiaohongshu Comment and DM Scripts)** (`cn-xhs-comment-dm-scripts`) | Write replies for 小红书 comments and private messages in Chinese (评论和私信回复话术): product questions, price and purchase enquiries, doubts, complaints… | — |
+| **小红书封面标题测试 (Xiaohongshu Cover and Title Test)** (`cn-xhs-cover-title-test`) | Generate and test cover and title options for a 小红书 note (封面标题测试): several cover layouts and titles from different angles, a prediction of who… | — |
+| **小红书关键词布局 (Xiaohongshu Keyword Plan)** (`cn-xhs-keyword-plan`) | Build a keyword plan for 小红书 notes (小红书关键词布局): the terms a reader would search, grouped by intent, and where each belongs in the title, the… | — |
+| **小红书笔记数据复盘 (Xiaohongshu Note Data Review)** (`cn-xhs-note-data-review`) | Review a 小红书 account's notes from their data (小红书笔记数据复盘): click-through, engagement, saves and follows per note, the traffic source mix, and the… | — |
 
 ### `pm-china-yearend` — 4 skills · 4 eval-scored
 
@@ -1775,6 +1929,17 @@
 | **Policy Memo** (`policy-memo`) | Write a decision-ready policy memo that frames an issue and recommends an option. | — |
 | **Public Comment** (`public-comment`) | Draft a persuasive public comment on a proposed rule, regulation, or plan. | — |
 | **Regulatory Impact Analysis** (`regulatory-impact-analysis`) | Produce a regulatory impact analysis (RIA) weighing the costs, benefits, and alternatives of a proposed rule. | — |
+
+### `pm-greater-china` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **香港僱傭合約解讀 (Hong Kong Employment Contract Decoder)** (`hk-employment-contract-decoder`) | Read a Hong Kong employment contract in plain Traditional Chinese: wages and what counts towards them, probation and notice, working hours and… | — |
+| **香港報稅表準備 (Hong Kong Tax Return Prep)** (`hk-salaries-tax-return-prep`) | Organise an individual's records for the Hong Kong tax return (報稅表, BIR60): income by employer, items that may be deductible, allowances to claim… | — |
+| **香港租約解讀 (Hong Kong Tenancy Agreement Decoder)** (`hk-tenancy-agreement-decoder`) | Read a Hong Kong residential tenancy agreement (租約) clause by clause in plain Traditional Chinese: rent and deposit, the fixed and break periods… | — |
+| **澳門新來人士事務清單 (Macau Newcomer Admin Questions)** (`mo-newcomer-admin-questions`) | Build a question list and task order for someone newly living or working in Macau (澳門新來人士事務清單): identity documents, employment and the 僱員 status… | — |
+| **台灣綜合所得稅申報準備 (Taiwan Income Tax Filing Prep)** (`tw-income-tax-filing-prep`) | Organise a household's records for Taiwan's annual individual income tax filing (綜合所得稅結算申報): income by category, exemptions and deductions to… | — |
+| **台灣租賃契約解讀 (Taiwan Rental Contract Decoder)** (`tw-rental-contract-decoder`) | Read a Taiwan residential lease (房屋租賃契約) clause by clause in plain Traditional Chinese: rent and 押金, repairs, early termination, what the landlord… | — |
 
 ### `pm-grief` — 5 skills
 
@@ -2759,4 +2924,4 @@
 
 ---
 
-_1704 skills across 205 bundles · 399 eval-scored (23%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1794 skills across 220 bundles · 399 eval-scored (22%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

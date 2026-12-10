@@ -5,6 +5,8 @@ description: "Plan your first hire — whether to hire at all yet, contractor vs
 
 # First-Hire Plan
 
+> **Not quite this?** Use `cn-chuhai-first-hires-plan` when a Chinese company is hiring its first people in an overseas market.
+
 Your first hire is a big, nervy step — get the role wrong or the classification wrong and it's costly. This helps you decide whether you're ready, what to hand off first, and whether a contractor or employee fits — then gives a simple, fair hiring process for someone who's never done it, plus the obligations to know about. It flags that employment, tax, and legal rules are local and this isn't legal advice.
 
 ## What This Skill Produces
