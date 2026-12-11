@@ -85,5 +85,5 @@ A written summary in both languages of every decision, number and date, sent the
 - "How do I avoid mistakes in a translated negotiation?"
 - "Brief for a supplier call through an AI interpreter"
 
-<!-- pm-claude-skills v87.0.0 | skill: live-translate-brief | source: skills/live-translate-brief/SKILL.md | sha256: f61a5122e76d0317246cdd96049c131597e2dbb9eeb2a1838f0ff83a6afc52bf | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: live-translate-brief | source: skills/live-translate-brief/SKILL.md | sha256: f61a5122e76d0317246cdd96049c131597e2dbb9eeb2a1838f0ff83a6afc52bf | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

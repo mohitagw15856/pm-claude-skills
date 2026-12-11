@@ -87,5 +87,5 @@ Deterministic. Cadences: weekly/monthly/quarterly/yearly; output ranks by annual
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/subscription-audit.html
 
-<!-- pm-claude-skills v87.0.0 | skill: subscription-audit | source: skills/subscription-audit/SKILL.md | sha256: f0610c374baa3c6e770181d800bda683bbd65d295995f724ad7059bee8e27633 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: subscription-audit | source: skills/subscription-audit/SKILL.md | sha256: f0610c374baa3c6e770181d800bda683bbd65d295995f724ad7059bee8e27633 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

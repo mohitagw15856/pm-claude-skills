@@ -345,6 +345,11 @@
       "a": "cn-xhs-note-data-review",
       "b": "xiaohongshu-note",
       "reason": "Reviewing how published Xiaohongshu notes performed and what to change, vs writing a new note."
+    },
+    {
+      "a": "cn-official-document",
+      "b": "cn-official-meeting-minutes",
+      "reason": "Laying out any formal document (通知, 请示, 报告, 函) to the format standard, vs turning a meeting's discussion into minutes that state decisions, owners and deadlines."
     }
   ]
 }

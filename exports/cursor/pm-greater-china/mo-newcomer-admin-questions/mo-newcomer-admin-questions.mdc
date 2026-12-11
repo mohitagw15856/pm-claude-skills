@@ -72,5 +72,5 @@ Ask for (if not already provided), else infer and label:
 - "剛到澳門生活要辦什麼"
 - "what do I need to set up in Macau"
 
-<!-- pm-claude-skills v87.0.0 | skill: mo-newcomer-admin-questions | source: skills/mo-newcomer-admin-questions/SKILL.md | sha256: 5f3b230ad0111f823e9bacd81fa1f9dda56861272f5bdb331f88e60a58517e90 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: mo-newcomer-admin-questions | source: skills/mo-newcomer-admin-questions/SKILL.md | sha256: 5f3b230ad0111f823e9bacd81fa1f9dda56861272f5bdb331f88e60a58517e90 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

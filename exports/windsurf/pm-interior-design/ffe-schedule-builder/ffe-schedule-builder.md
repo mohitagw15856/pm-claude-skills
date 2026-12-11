@@ -86,5 +86,5 @@ Dimensions against the room and the access route are flagged as checks for the d
 - "Which items must be ordered first?"
 - "What is missing from this schedule?"
 
-<!-- pm-claude-skills v87.0.0 | skill: ffe-schedule-builder | source: skills/ffe-schedule-builder/SKILL.md | sha256: 1bb41353bae73aa38658bc28134791ae3db255702a689611db9da0272e79e3bf | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: ffe-schedule-builder | source: skills/ffe-schedule-builder/SKILL.md | sha256: 1bb41353bae73aa38658bc28134791ae3db255702a689611db9da0272e79e3bf | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

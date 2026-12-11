@@ -109,5 +109,5 @@ If there is no data on what happens after a streak breaks, say so and make measu
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/streak-mechanic-design.html
 
-<!-- pm-claude-skills v87.0.0 | skill: streak-mechanic-design | source: skills/streak-mechanic-design/SKILL.md | sha256: 030d6f694f4e9802e31cf35d6f5128276df3ae71ddec5cd93659548fa510cb9e | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: streak-mechanic-design | source: skills/streak-mechanic-design/SKILL.md | sha256: 030d6f694f4e9802e31cf35d6f5128276df3ae71ddec5cd93659548fa510cb9e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

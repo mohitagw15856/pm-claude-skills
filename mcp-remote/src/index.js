@@ -8,7 +8,7 @@
 
 import { WIDGETS, UI_TOOLS, runUiTool } from './widgets.js';
 import { STYLE_RULES, pocketFrom, wrapCard } from '../../bin/lib/card.mjs';
-import { handleScan, handlePing, handleStats, handleGo, handleSponsorStats, recordMiss, handleGapStats } from './scan.js';
+import { handleScan, handlePing, handleStats, handleGo, handleSponsorStats, recordMiss, handleGapStats, sponsorBackend, runSponsor, countSponsorRun } from './scan.js';
 import { SPONSOR_LINKS } from './sponsor-links.js';
 
 import { jevConfigured, jevMethod, jevLastProvider, jevProviders, routeSkill, guardInput } from './jev.js';
@@ -523,7 +523,7 @@ async function geoJson(env) {
 // the sponsor's Anthropic credit untouched by default.
 const TRY_FREE_MODEL = '@cf/meta/llama-3.1-8b-instruct-fast';
 const tryUsesClaude = (env) => !!(env && env.ALLOW_API_SPEND === 'true' && env.ANTHROPIC_API_KEY);
-function tryConfigured(env) { return !!(env && env.TRY_KV && env.TRY_ENABLED !== 'false' && (tryUsesClaude(env) || (env.AI && typeof env.AI.run === 'function'))); }
+function tryConfigured(env) { return !!(env && env.TRY_KV && env.TRY_ENABLED !== 'false' && (sponsorBackend(env, SPONSOR_LINKS) || tryUsesClaude(env) || (env.AI && typeof env.AI.run === 'function'))); }
 // GET /try/stats — public runs-served counter (counts only, never content).
 // Default: shields.io endpoint JSON for a README badge; ?format=json for raw.
 async function tryStats(url, env) {
@@ -535,6 +535,8 @@ async function tryStats(url, env) {
     { headers: { 'content-type': 'application/json', 'cache-control': 'public, s-maxage=300, max-age=300', ...CORS } });
 }
 function tryStatus(env) {
+  const sponsored = sponsorBackend(env, SPONSOR_LINKS);
+  if (sponsored && tryConfigured(env)) return jsonResponse({ enabled: true, perIpPerDay: TRY.perIpPerDay, model: sponsored.model, provider: 'sponsor', poweredBy: sponsored.id, note: 'A few free runs per day, on a sponsor\'s model credits. Bring your own key for unlimited use.' });
   const claude = tryUsesClaude(env);
   return jsonResponse({ enabled: tryConfigured(env), perIpPerDay: TRY.perIpPerDay, model: claude ? 'Claude Haiku' : 'Llama 3.1 8B (Cloudflare Workers AI)', provider: claude ? 'anthropic' : 'workers-ai', note: tryConfigured(env) ? 'A few free runs per day. Bring your own key for more, or fund runs for everyone: https://github.com/sponsors/mohitagw15856' : 'Free trial not configured on this deployment.' });
 }
@@ -568,6 +570,14 @@ async function handleTry(request, env) {
 
   await bumpGeo(env, request);
   const remaining = Math.max(0, TRY.perIpPerDay - (+(ipN || 0) + 1));
+  // A sponsor's own model credits come first when they are configured (see scan.js).
+  const sponsor = sponsorBackend(env, SPONSOR_LINKS);
+  if (sponsor) {
+    const out = await runSponsor(sponsor, { system, prompt, maxTokens: TRY.maxTokens });
+    if (out.text) { await countSponsorRun(env, sponsor.id); return jsonResponse({ text: out.text, model: sponsor.model, poweredBy: sponsor.id, remaining }); }
+    if (out.error === 'paused') return jsonResponse({ error: 'paused', message: 'The free answers are paused: the sponsor-funded allowance has run out for now. Use your own key.' }, 503);
+    return jsonResponse({ error: 'upstream', message: 'The free model is busy. Try again in a minute, or use your own key.' }, 502);
+  }
   if (!tryUsesClaude(env)) {
     try {
       const out = await env.AI.run(TRY_FREE_MODEL, { messages: [...(system ? [{ role: 'system', content: system }] : []), { role: 'user', content: prompt }], max_tokens: TRY.maxTokens });

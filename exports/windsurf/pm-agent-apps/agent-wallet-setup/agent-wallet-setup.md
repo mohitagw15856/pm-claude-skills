@@ -84,5 +84,5 @@ A date in one month to compare what was spent with what was expected, and to low
 - "Limit what my agent's card can spend"
 - "Make agent payments safe before I switch them on"
 
-<!-- pm-claude-skills v87.0.0 | skill: agent-wallet-setup | source: skills/agent-wallet-setup/SKILL.md | sha256: 7404aee9a1a94e8cd74391869cf49af2b13b98f0a980225673b8fb5055e809a6 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: agent-wallet-setup | source: skills/agent-wallet-setup/SKILL.md | sha256: 7404aee9a1a94e8cd74391869cf49af2b13b98f0a980225673b8fb5055e809a6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

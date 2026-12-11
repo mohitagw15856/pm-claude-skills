@@ -67,5 +67,5 @@ What it did without being asked; what it remembered; whether any confirmation wa
 - "帮我给AI助理立几条规矩，不要它乱发消息乱花钱"
 - "AI助理能看到我的哪些信息？怎么收回授权？"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-ai-assistant-setup | source: skills/cn-ai-assistant-setup/SKILL.md | sha256: b2002edeced6676e619872658be0014657a1fa259a880547f8fc10a4c04741ae | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-ai-assistant-setup | source: skills/cn-ai-assistant-setup/SKILL.md | sha256: b2002edeced6676e619872658be0014657a1fa259a880547f8fc10a4c04741ae | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

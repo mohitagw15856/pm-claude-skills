@@ -84,5 +84,5 @@ The three assumptions about pacing that need a playtest, with what to measure.
 - "When should each system unlock?"
 - "Where will players stall?"
 
-<!-- pm-claude-skills v87.0.0 | skill: core-loop-and-progression-spec | source: skills/core-loop-and-progression-spec/SKILL.md | sha256: d21111b160c20a3dea2f025b332de538498602f259a63f09e3e693d68a4e4c91 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: core-loop-and-progression-spec | source: skills/core-loop-and-progression-spec/SKILL.md | sha256: d21111b160c20a3dea2f025b332de538498602f259a63f09e3e693d68a4e4c91 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

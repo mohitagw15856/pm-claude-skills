@@ -1,0 +1,22 @@
+{
+  "name": "pm-china-factory-floor",
+  "displayName": "PM Skills: China Factory Floor",
+  "version": "1.0.0",
+  "description": "The Chinese factory floor: shift handover, a production daily report, supplier delivery chasers, equipment checks, the pre-shift safety talk and first article inspection.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "manufacturing",
+    "factory",
+    "shift",
+    "production"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

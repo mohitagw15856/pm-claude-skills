@@ -100,5 +100,5 @@ Work from the guidance the applicant supplies. Do not state a criterion, a docum
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/global-talent-evidence-map.html
 
-<!-- pm-claude-skills v87.0.0 | skill: global-talent-evidence-map | source: skills/global-talent-evidence-map/SKILL.md | sha256: 26fade7939f37118d17416362abaf981b1800c263a00d4677bf4cdc182fa6864 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: global-talent-evidence-map | source: skills/global-talent-evidence-map/SKILL.md | sha256: 26fade7939f37118d17416362abaf981b1800c263a00d4677bf4cdc182fa6864 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

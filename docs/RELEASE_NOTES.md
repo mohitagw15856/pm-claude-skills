@@ -1,67 +1,45 @@
-# v87.0.0: Professions, regions and China
+# v88.0.0: Proof and China
 
-**1,806 skills across 220 bundles** (from 1,470 across 179 in v86.0.0).
+**1,819 skills across 225 bundles** (from 1,794 across 220 in v87.0.0).
 
-Forty-one new bundles in one release. Twenty-six cover professions and regions that had nothing; fifteen cover everyday life and work in China, with the tools to reach people there: group robots, the mini-programme, mainland models and pages in Chinese.
+This release adds less and checks more. Every skill now shows what stands behind it, the skills with nothing behind them are listed, and the Chinese side gains four packs for people who do not sit at a desk all day.
 
-**Honest status:** no skill in this release has been reviewed by a practitioner in its field. Skills about law, tax, health and public services state no rate, threshold or deadline as fact; each names the official body to confirm it with. The group robot push, the mainland model runner and the agent store kits have not been tested live.
+**Honest status:** no skill has been reviewed by a practitioner in its field. Nothing that talks to an outside service was run against that service: the search and page-reading runner, the provider presets, the sponsor-credit backend, the WeCom sidebar and the store kits are built to public documentation and tested offline. The hosted Worker needs a redeploy before its changes are live.
 
-## Professions and regions
+## Proof
 
-Nine skills in each bundle.
-
-| Kind | Bundles |
-|---|---|
-| Professions | `pm-doctors`, `pm-therapists`, `pm-social-work`, `pm-faith-community`, `pm-manufacturing`, `pm-energy-utilities`, `pm-telecoms`, `pm-ml-engineering`, `pm-aviation`, `pm-maritime`, `pm-biotech-lab`, `pm-libraries-museums`, `pm-gamedev`, `pm-mobile-dev`, `pm-interior-design`, `pm-photo-film`, `pm-authors`, `pm-podcasters`, `pm-fitness`, `pm-local-services` |
-| Regions | `pm-uk`, `pm-canada`, `pm-france`, `pm-nordics`, `pm-anz`, `pm-brazil` |
+- **[Proof page](https://mohitagw15856.github.io/pm-claude-skills/proof.html):** look up any skill and see what is on file: an eval case, a with-and-without measurement, a tester report, a practitioner review. 968 skills have an eval case, 3 have a measurement, none has a review, and 851 have no check at all.
+- **[Verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html):** empty, on purpose, until a practitioner signs one off.
+- **[Retirement candidates](RETIREMENT-CANDIDATES.md):** 806 skills with nothing behind them, grouped by bundle. The usual answer is an eval case, not removal.
+- **`npx pm-claude-skills team report`:** your team's agreed skills against the same evidence, read locally.
+- **`pm-top-50`:** fifty production-ready skills with eval cases, small enough for plugin directories that cap the file count.
 
 ## China
 
-Six skills in each bundle.
+- **Four packs, six skills each:** factory floor (shift handover, supplier chasing, daily report, maintenance log, safety briefing, first-article inspection), small shop (review replies, group-buying offers, rota, takings, opening plan, member messages), public sector (minutes, work summary, rectification report, speech draft, bulletin, field research) and parents (zhongkao planning, screen time, holiday study, the results talk, parent-group etiquette, study habits). Plus a register switch skill.
+- **Pages:** a [voice page for older users](https://mohitagw15856.github.io/pm-claude-skills/cn-voice.html), [long-image posters](https://mohitagw15856.github.io/pm-claude-skills/cn-long-image.html) and a WeCom sidebar skill finder.
+- **Finding the right skill in Chinese:** on 418 everyday requests, `find` puts the right skill first 82% of the time (72% before) and in the top three 95%. The hosted router is unchanged at 72%. The synonym list was written after reading earlier misses, so this is not a clean measure.
+- **Translations:** a ranked queue of two hundred, and two new translations. The other 198 are still to do.
+- **Tools:** store kits cut to a platform's limits, weekly post drafts, provider presets (`PM_SKILLS_COMPAT_PRESET=deepseek`), ten demo clips in Chinese.
+- **[China edition of the annual report](reports/china-2026.md):** what exists, what was checked, what is not known.
 
-| Bundle | For |
-|---|---|
-| `pm-china-healthcare` | Hospital visits, reports, second opinions, discharge, chronic follow-up |
-| `pm-china-property` | Renting, deposits, buying, mortgages, handover, renovation |
-| `pm-china-elder-care` | Care plans, family meetings, rotas, home safety, medication lists |
-| `pm-china-freelance` | Quotes, service contracts, invoices, chasing payment, side income |
-| `pm-china-livestream` | Product line-up, run sheets, claims check, traffic, review, host training |
-| `pm-china-short-video` | Positioning, series, hooks, shot lists, data review |
-| `pm-china-xiaohongshu` | Account positioning, keywords, note data review |
-| `pm-china-wechat-ops` | Official account calendar, communities, WeCom welcome flow, Moments |
-| `pm-china-going-global` | Compliance questions, localisation, launch plan, trade shows, first hires |
-| `pm-china-cross-border-sellers` | Profit per order, logistics, product compliance, returns |
-| `pm-china-finance-careers` | CVs, qualifications, bank tests and interviews, CPA, audit busy season |
-| `pm-china-graduate-jobs` | Recruitment calendar, group interviews, offers, the tripartite agreement |
-| `pm-china-rural` | Village notices, project applications, co-operatives, farm ledgers, produce listings |
-| `pm-china-foreigners` | Work permit papers, payment apps, arrival, renting, hospitals, leaving (answers in English) |
-| `pm-greater-china` | Hong Kong, Taiwan and Macau: tenancy, employment, tax filing, MPF (Traditional Chinese) |
+## Learned from the companies that write in
 
-### Reaching people in China
+- **Skills that look first:** `integrations/live-data` gives a skill search results or a page's text before it writes, with your own key.
+- **Free runs on a sponsor's credits**, named under each answer and counted in public.
+- **A free route beside every sponsored skill**, enforced by a check.
+- **[Sponsor statistics](https://mohitagw15856.github.io/pm-claude-skills/sponsor-stats.html)** and a **[works-with directory](https://mohitagw15856.github.io/pm-claude-skills/works-with.html)** of 44 tools, none yet marked as run against the live service.
 
-- **Group robot push** for Feishu, DingTalk and WeCom, with no server: `integrations/cn-group-webhooks`.
-- **WeChat mini-programme:** browse by bundle, favourites and recently viewed.
-- **Mainland models:** a table of services and a runner, `docs/zh/models.md` and `integrations/cn-models`.
-- **Agent stores:** a listing kit for every skill that has a Chinese version, `integrations/cn-agent-stores`.
-- **Pages:** [这个时节用什么](https://mohitagw15856.github.io/pm-claude-skills/cn-now.html), [中文学习路径](https://mohitagw15856.github.io/pm-claude-skills/cn-paths.html), [国内访问入口](https://mohitagw15856.github.io/pm-claude-skills/china-mirrors.html).
-- **Quality:** a Chinese description for every new skill, four more full translations, a trigger audit, a reviewer programme in Chinese and a map of official sources.
+## The long run
 
-**Chinese routing:** on the test set, now 368 requests, the right skill comes first 72 to 75 per cent of the time and in the top three 87 to 89 per cent, depending on the method. The previous figures were 86 and 95 per cent on 200 requests. The set is larger and the catalogue has many more near neighbours.
+- **Learning paths run as chains**, and `--prompt` makes one prompt for any assistant with no key.
+- **[Local-first pack](LOCAL-FIRST.md):** sixty short skills for small local models. Chosen by size; none measured locally yet.
+- **[Requests board](https://mohitagw15856.github.io/pm-claude-skills/requests.html)**, **[regional maintainers](REGIONAL-MAINTAINERS.md)** (two open seats) and a **[team edition proposal](TEAM-EDITION.md)** (nothing on sale).
 
-## Tools
-
-- **`scripts/bundle-from-spec.mjs`** builds a whole bundle from one spec file and refuses a name that is taken.
-- **Gap finder:** the hosted server counts searches that match nothing, and `scripts/gap-report.mjs` ranks them.
-- **`compatible` model provider:** any OpenAI-compatible service, set with three environment variables.
-- **The catalogue is read in parts:** pages and the hosted server load an index and one bundle at a time.
-- **Pages:** ten animated skill clips, six topic pages, eleven more profession pages, and comparisons with custom GPTs, Anthropic's official skills and MCP servers.
-- **Sponsors:** a text row, two more placements and a price table.
-
-## Install
+## Upgrade
 
 ```bash
-npx pm-claude-skills@latest add --agent claude-code
-npx --registry=https://registry.npmmirror.com pm-claude-skills add --agent trae   # from mainland China
+npx pm-claude-skills@latest update
 ```
 
-Every change is in the [changelog](../CHANGELOG.md).
+Full list: [CHANGELOG.md](../CHANGELOG.md).

@@ -69,5 +69,5 @@ Ask for (if not already provided), else infer and label:
 - "跨境产品合规怎么查"
 - "出口产品认证清单"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-product-compliance-question-list | source: skills/cn-product-compliance-question-list/SKILL.md | sha256: 5101500153f26d073ebb7f923897c9f25e668ed276b5c02766335f4c93b89958 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-product-compliance-question-list | source: skills/cn-product-compliance-question-list/SKILL.md | sha256: 5101500153f26d073ebb7f923897c9f25e668ed276b5c02766335f4c93b89958 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

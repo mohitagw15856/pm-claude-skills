@@ -73,5 +73,5 @@ Ask for (if not already provided), else infer and label:
 - "人设怎么立"
 - "抖音号不知道发什么"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-video-account-positioning | source: skills/cn-video-account-positioning/SKILL.md | sha256: 341aadbae0a9a53c451d4acad7aaafceeb030db3c6334edcecfc3ccf84ea0790 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-video-account-positioning | source: skills/cn-video-account-positioning/SKILL.md | sha256: 341aadbae0a9a53c451d4acad7aaafceeb030db3c6334edcecfc3ccf84ea0790 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

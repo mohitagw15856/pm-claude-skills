@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "半包和全包哪个划算"
 - "装修增项怎么避免"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-renovation-quote-compare | source: skills/cn-renovation-quote-compare/SKILL.md | sha256: 41a487d8e31c53e14e07434bb33310de7f94cc438d9b643b383554e52837083e | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-renovation-quote-compare | source: skills/cn-renovation-quote-compare/SKILL.md | sha256: 41a487d8e31c53e14e07434bb33310de7f94cc438d9b643b383554e52837083e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

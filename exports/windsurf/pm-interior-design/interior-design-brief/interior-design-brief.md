@@ -87,5 +87,5 @@ A line for the client to confirm this reflects what was discussed.
 - "Write a brief for client sign-off"
 - "Make a room-by-room requirements table"
 
-<!-- pm-claude-skills v87.0.0 | skill: interior-design-brief | source: skills/interior-design-brief/SKILL.md | sha256: 32f1cd1b58d243cf546010208ee1178379eb24ce63c362f37a71f096f0ac2dc0 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: interior-design-brief | source: skills/interior-design-brief/SKILL.md | sha256: 32f1cd1b58d243cf546010208ee1178379eb24ce63c362f37a71f096f0ac2dc0 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

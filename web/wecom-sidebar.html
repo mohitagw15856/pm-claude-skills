@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>企业微信侧边栏 · 技能查找 | PM Skills</title>
+<meta name="description" content="放在企业微信聊天侧边栏里的技能查找页：输入要做的事，找到对应技能，一键复制提示语发给 AI 助手。" />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/wecom-sidebar.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .cn-wrap { max-width: 860px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  .btn { border: 1px solid var(--accent); background: var(--accent); color: #fff; border-radius: 10px; padding: 9px 16px; cursor: pointer; font-size: 14.5px; }
+  .btn.ghost { background: transparent; color: var(--text); border-color: var(--border); }
+  body { margin: 0; }
+  .cn-wrap { max-width: 420px; padding: 10px 12px 40px; }
+  .side-head { padding: 12px 12px 0; max-width: 420px; margin: 0 auto; }
+  .side-head h1 { font-size: 18px; margin: 0; }
+  input[type=search] { width: 100%; box-sizing: border-box; font-size: 15px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  .res { list-style: none; margin: 10px 0; padding: 0; }
+  .res li { border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin: 8px 0; background: var(--panel); }
+  .res h2 { font-size: 15.5px; margin: 0 0 4px; }
+  .res p { font-size: 13px; line-height: 1.6; margin: 0 0 8px; color: var(--muted); }
+  .btn { font-size: 13.5px; padding: 6px 12px; margin-right: 6px; }
+  .res a { font-size: 13px; }
+</style>
+</head>
+<body>
+<header class="side-head"><h1>技能查找</h1><p class="hint">企业微信侧边栏版 · sidebar skill finder</p></header>
+
+<main class="cn-wrap">
+  <label for="q" class="hint">想做什么？例如：周报、催款、会议纪要</label>
+  <input type="search" id="q" autocomplete="off" placeholder="输入要做的事" />
+  <p class="hint" id="count" role="status" aria-live="polite"></p>
+  <ul class="res" id="res"></ul>
+  <p class="hint">在这里只是查找和复制，不会读取你的聊天内容，也不会把你输入的字发到任何地方。 <span lang="en">Search runs in this page; nothing you type leaves it. Setup: docs/zh/wecom-sidebar.md.</span></p>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+  var NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  function load() { return fetch('cn-lite.json').then(function (r) { return r.json(); }).then(function (d) { return (d.skills || []).filter(function (s) { return s && NAME.test(s.name); }); }); }
+  function copy(text, button) {
+    var done = function () { var old = button.textContent; button.textContent = '已复制'; setTimeout(function () { button.textContent = old; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { button.textContent = '复制失败，请长按文字手动复制'; });
+    else button.textContent = '请长按文字手动复制';
+  }
+  var skills = [], q = document.getElementById('q'), res = document.getElementById('res'), count = document.getElementById('count');
+  // Two-character pieces of the query, so 写周报 finds 周报.
+  function pieces(text) {
+    var out = [], zh = String(text).replace(/[^\u4e00-\u9fff]/g, '');
+    for (var i = 0; i < zh.length - 1; i++) out.push(zh.slice(i, i + 2));
+    String(text).toLowerCase().split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 1) out.push(w); });
+    return out;
+  }
+  function score(s, ps) {
+    var n = 0, title = s.title.toLowerCase(), words = (s.words || []).join(' ').toLowerCase(), rest = (s.first + ' ' + s.says.join(' ') + ' ' + s.name).toLowerCase();
+    ps.forEach(function (p) { if (title.indexOf(p) !== -1) n += 3; else if (words.indexOf(p) !== -1) n += 2; else if (rest.indexOf(p) !== -1) n += 1; });
+    return n;
+  }
+  function prompt(s) { return '请使用「' + s.title + '」这个技能（' + s.name + '）帮我完成下面的事。先按技能的要求向我要缺少的信息，没有的先合理假设并标注“待确认”。\n\n我的情况：'; }
+  function show() {
+    var ps = pieces(q.value), list;
+    if (!ps.length) list = skills.slice(0, 8);
+    else list = skills.map(function (s) { return [score(s, ps), s]; }).filter(function (x) { return x[0] > 0; }).sort(function (a, b) { return b[0] - a[0] || a[1].name.localeCompare(b[1].name); }).slice(0, 8).map(function (x) { return x[1]; });
+    res.textContent = '';
+    count.textContent = ps.length ? (list.length ? '找到 ' + list.length + ' 个' : '没有找到，换个说法试试') : '常用技能';
+    list.forEach(function (s) {
+      var li = el('li');
+      li.appendChild(el('h2', s.title));
+      li.appendChild(el('p', s.first + '。'));
+      var b = el('button', '复制提示语', 'btn'); b.type = 'button';
+      b.addEventListener('click', function () { copy(prompt(s), b); });
+      li.appendChild(b);
+      var a = el('a', '查看说明'); a.href = 'skill/' + s.name + '.html'; a.target = '_blank'; a.rel = 'noopener';
+      li.appendChild(a);
+      res.appendChild(li);
+    });
+  }
+  load().then(function (list) {
+    var first = ['cn-weekly-report', 'cn-fupan', 'wecom-announcement', 'cn-jargon-translator', 'cn-payment-chase-script', 'cn-register-switch', 'cn-year-end-review', 'cn-prd-review'];
+    skills = list.slice().sort(function (a, b) { var x = first.indexOf(a.name), y = first.indexOf(b.name); return (x === -1 ? 99 : x) - (y === -1 ? 99 : y) || a.name.localeCompare(b.name); });
+    show();
+  }).catch(function () { count.textContent = '技能列表没有加载出来。'; });
+  q.addEventListener('input', show);
+})();
+</script>
+</body>
+</html>

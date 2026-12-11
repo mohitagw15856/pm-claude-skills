@@ -5,7 +5,7 @@ description: "Use when asked 帮我写公文, 写一份请示, 写通知 / 报�
 
 # Official Document (公文)
 
-> **Not quite this?** Use `cn-official-account-content-calendar` when you are planning topics for a WeChat official account (公众号).
+> **Not quite this?** Use `cn-official-account-content-calendar` when you are planning topics for a WeChat official account (公众号). Use `cn-official-meeting-minutes` when the document is the minutes of a meeting (会议纪要) and you need the decisions, owners and deadlines drawn out of the discussion.
 
 Government bodies, public institutions and state-owned enterprises in China write official documents to a national standard: the document type follows the 党政机关公文处理工作条例 (2012), and the layout follows GB/T 9704-2012 党政机关公文格式. Readers notice a wrong type, a missing element or a 请示 that asks for two things before they read the content. This skill picks the right type, drafts the text in the expected register, and lays it out to the standard.
 
@@ -69,5 +69,5 @@ A table for Word or WPS: A4 paper; 标题 in 2号小标宋体; 正文 in 3号仿
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/cn-official-document.html
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-official-document | source: skills/cn-official-document/SKILL.md | sha256: 25e00421cbe265d8e5dd3beecee5c636099dbee7532c7c06ecba62d636ab4fd2 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-official-document | source: skills/cn-official-document/SKILL.md | sha256: c90ae4970c747cdb9584228dd832963a76ec099a9d4c0061e312ae78d934ee0a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

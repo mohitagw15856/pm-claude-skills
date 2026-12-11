@@ -15,7 +15,7 @@
 //
 // It only creates files. Installing is still `npx pm-claude-skills sync`, and pinning
 // versions is still `npx pm-claude-skills lock`. No dependencies.
-import { writeFileSync, existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { writeFileSync, existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
@@ -26,6 +26,7 @@ import { lint } from './doclint.mjs';
 const NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 // The agents the CLI can install for. Kept equal to cli.mjs by a self-test, which reads that file.
 const AGENTS = new Set(['claude', 'hermes', 'codex', 'openclaw', 'copilot', 'gemini', 'qwen', 'iflow', 'kimi', 'muse', 'cursor', 'windsurf', 'aider', 'kilocode', 'trae', 'qoder', 'lingma', 'codebuddy']);
+const PKG_FOR_REPORT = dirname(dirname(fileURLToPath(import.meta.url)));
 const VERSION = (() => { try { return createRequire(import.meta.url)('../package.json').version; } catch { return '0.0.0'; } })();
 
 const list = (value, fallback) => (value === undefined ? fallback : String(value).split(',').map((s) => s.trim()).filter(Boolean));
@@ -160,6 +161,41 @@ export function check(dir, opts = {}) {
   return results;
 }
 
+// `team report`: what stands behind the skills this team agreed on. It reads the team's
+// .pm-skills.json, resolves its bundles to skills, and sets each against the evidence file
+// shipped with the package (web/skill-proof.json): which have an eval case, which have
+// been measured, which a practitioner has reviewed, and which touch high-stakes topics.
+// Nothing is sent anywhere; it is a local read.
+export function report(dir, { pkg = PKG_FOR_REPORT, date = new Date().toISOString().slice(0, 10) } = {}) {
+  const cfg = loadConfig(join(dir, '.pm-skills.json'), [...AGENTS]);
+  const readJson = (p, d) => { try { return JSON.parse(readFileSync(join(pkg, p), 'utf8')); } catch { return d; } };
+  const index = (readJson('web/skills-index.json', { skills: [] }).skills || []).filter((s) => !s.deprecated);
+  const known = new Set(index.map((s) => s.name));
+  const names = new Set((cfg.skills || []).filter((n) => NAME.test(n)));
+  const unknownBundles = [];
+  for (const b of cfg.bundles || []) {
+    const bundleDir = join(pkg, 'plugins', b, 'skills');
+    const inBundle = existsSync(bundleDir) ? readdirSync(bundleDir).filter((s) => existsSync(join(bundleDir, s, 'SKILL.md'))) : index.filter((s) => s.plugin === b).map((s) => s.name);
+    if (!inBundle.length) unknownBundles.push(b);
+    for (const s of inBundle) names.add(s);
+  }
+  const proof = readJson('web/skill-proof.json', { skills: {} }).skills || {};
+  const risk = readJson('web/risk-tiers.json', {});
+  const high = new Set(Object.entries(risk.skills || risk.tiers || {}).filter(([, v]) => /high/i.test(String(typeof v === 'string' ? v : v && (v.tier || v.level || '')))).map(([k]) => k));
+  const rows = [...names].sort().map((n) => { const e = Object.prototype.hasOwnProperty.call(proof, n) ? proof[n] : {}; return { name: n, known: known.has(n), eval: !!e.eval, measured: !!e.uplift, reviewed: e.reviewed || '', high: high.has(n) }; });
+  const count = (f) => rows.filter(f).length;
+  const lines = [`# Skills report`, '', `Generated ${date} from .pm-skills.json (${(cfg.bundles || []).length} bundle(s), ${(cfg.skills || []).length} extra skill(s)). Read locally; nothing was sent anywhere.`, '',
+    `- Skills in the agreed set: ${rows.length}`, `- With an eval case: ${count((r) => r.eval)}`, `- Measured with and without: ${count((r) => r.measured)}`, `- Reviewed by a practitioner: ${count((r) => r.reviewed)}`, `- On high-stakes topics: ${count((r) => r.high)}, of which reviewed: ${count((r) => r.high && r.reviewed)}`, ''];
+  const unproven = rows.filter((r) => r.known && !r.eval && !r.measured && !r.reviewed);
+  const risky = rows.filter((r) => r.high && !r.reviewed);
+  const missing = rows.filter((r) => !r.known);
+  if (risky.length) lines.push('## Check before relying on these', '', 'High-stakes topics (law, money, health, safety) with no practitioner review on file. Have someone qualified read the output.', '', ...risky.map((r) => `- ${r.name}`), '');
+  if (unproven.length) lines.push('## Nothing on file', '', 'No eval case, measurement or review. They may be fine; nobody has checked.', '', ...unproven.map((r) => `- ${r.name}`), '');
+  if (missing.length || unknownBundles.length) lines.push('## Not found in this version', '', ...unknownBundles.map((b) => `- bundle ${b}`), ...missing.map((r) => `- ${r.name}`), '');
+  lines.push('## All skills', '', '| Skill | Eval case | Measured | Reviewed | High-stakes |', '|---|---|---|---|---|', ...rows.map((r) => `| ${r.name} | ${r.eval ? 'yes' : 'no'} | ${r.measured ? 'yes' : 'no'} | ${r.reviewed || 'no'} | ${r.high ? 'yes' : ''} |`), '');
+  return { rows, text: lines.join('\n'), risky: risky.length, unproven: unproven.length };
+}
+
 function selftest() {
   let fails = 0;
   const eq = (label, got, want) => { if (JSON.stringify(got) !== JSON.stringify(want)) { fails++; console.error(`  ✗ ${label}\n      got  ${JSON.stringify(got)}\n      want ${JSON.stringify(want)}`); } };
@@ -214,8 +250,15 @@ export function run(argv = process.argv.slice(2)) {
     console.log(failed ? `\n${failed} thing(s) to fix.` : '\nThe team setup is in good shape. To confirm each laptop matches it: npx pm-claude-skills sync --check');
     return failed ? 1 : 0;
   }
+  if (sub === 'report' && !argv.includes('--help')) {
+    let r;
+    try { r = report(resolve('.')); } catch (e) { console.error(`Error: ${e.message}\nRun this in the folder that holds the team's .pm-skills.json (npx pm-claude-skills team init).`); return 2; }
+    const out = opt('--out');
+    if (out) { writeFileSync(resolve(out), r.text); console.log(`Wrote ${out}: ${r.rows.length} skill(s), ${r.risky} high-stakes without a review, ${r.unproven} with nothing on file.`); } else console.log(r.text);
+    return 0;
+  }
   if (sub !== 'init' || argv.includes('--help')) {
-    console.log('Usage: pm-claude-skills team init [--name "Team name"] [--agents claude,cursor] [--bundles pm-daily-ten,pm-team-setup] [--dry-run]\n       pm-claude-skills team check\n\ninit creates .pm-skills.json, CONTEXT.md and TEAM-ONBOARDING.md in the current folder. Existing files are left alone.\ncheck reports whether the config is valid, the context file is filled in and owned, and this install matches the agreed version.');
+    console.log('Usage: pm-claude-skills team init [--name "Team name"] [--agents claude,cursor] [--bundles pm-daily-ten,pm-team-setup] [--dry-run]\n       pm-claude-skills team check\n       pm-claude-skills team report [--out skills-report.md]\n\ninit creates .pm-skills.json, CONTEXT.md and TEAM-ONBOARDING.md in the current folder. Existing files are left alone.\ncheck reports whether the config is valid, the context file is filled in and owned, and this install matches the agreed version.');
     return sub === 'init' || argv.includes('--help') ? 0 : 2;
   }
   let result;

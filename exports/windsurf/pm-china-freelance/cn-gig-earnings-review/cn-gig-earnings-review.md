@@ -67,5 +67,5 @@ Ask for (if not already provided), else infer and label:
 - "平台抽成后还剩多少"
 - "灵活就业收入怎么复盘"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-gig-earnings-review | source: skills/cn-gig-earnings-review/SKILL.md | sha256: f5166a174f41bf0419cafbf346e3da937ec007aa41584a2e4bd23cfc8b261b5b | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-gig-earnings-review | source: skills/cn-gig-earnings-review/SKILL.md | sha256: f5166a174f41bf0419cafbf346e3da937ec007aa41584a2e4bd23cfc8b261b5b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

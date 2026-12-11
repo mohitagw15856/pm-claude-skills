@@ -84,5 +84,5 @@ When the statement is released, correction deadlines and restskat payment dates:
 - "Why do I owe restskat?"
 - "Check my Danish tax statement"
 
-<!-- pm-claude-skills v87.0.0 | skill: dk-arsopgorelse-forskud-check | source: skills/dk-arsopgorelse-forskud-check/SKILL.md | sha256: 3fd871f3a37bc7a7f7d73e78a7f59b3bb62962ef692deca6f0c31a3783584736 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: dk-arsopgorelse-forskud-check | source: skills/dk-arsopgorelse-forskud-check/SKILL.md | sha256: 3fd871f3a37bc7a7f7d73e78a7f59b3bb62962ef692deca6f0c31a3783584736 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

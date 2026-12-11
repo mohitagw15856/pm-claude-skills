@@ -88,5 +88,5 @@ What agents ask for, and that bonds are lodged with the official body.
 - "How do I get my TFN or IRD number?"
 - "Plan my first month after arriving"
 
-<!-- pm-claude-skills v87.0.0 | skill: anz-arrival-setup-checklist | source: skills/anz-arrival-setup-checklist/SKILL.md | sha256: 3b773835c916163d0f8127bc82a477a84d57d84e60a1de31972c6449f7621250 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: anz-arrival-setup-checklist | source: skills/anz-arrival-setup-checklist/SKILL.md | sha256: 3b773835c916163d0f8127bc82a477a84d57d84e60a1de31972c6449f7621250 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -87,5 +87,5 @@ Supporting documents, for the period Skatteverket states.
 - "Check my Swedish tax return before I approve it"
 - "What do I need to add to my deklaration?"
 
-<!-- pm-claude-skills v87.0.0 | skill: se-inkomstdeklaration-check | source: skills/se-inkomstdeklaration-check/SKILL.md | sha256: 153865e09f0e893f146990144ae486771e6606f94c84ca75e835e1fb03edbda8 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: se-inkomstdeklaration-check | source: skills/se-inkomstdeklaration-check/SKILL.md | sha256: 153865e09f0e893f146990144ae486771e6606f94c84ca75e835e1fb03edbda8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

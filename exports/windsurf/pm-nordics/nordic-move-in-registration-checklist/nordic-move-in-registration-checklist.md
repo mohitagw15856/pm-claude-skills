@@ -86,5 +86,5 @@ Deregistration and tax on departure, as a note for the future.
 - "What do I do first when I move to Sweden?"
 - "Plan my first month in Finland"
 
-<!-- pm-claude-skills v87.0.0 | skill: nordic-move-in-registration-checklist | source: skills/nordic-move-in-registration-checklist/SKILL.md | sha256: 6157a44d98c31c5ffd3850a0223657292569461053a28bc0611594cecbddd278 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: nordic-move-in-registration-checklist | source: skills/nordic-move-in-registration-checklist/SKILL.md | sha256: 6157a44d98c31c5ffd3850a0223657292569461053a28bc0611594cecbddd278 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

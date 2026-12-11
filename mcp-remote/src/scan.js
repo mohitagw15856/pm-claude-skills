@@ -155,7 +155,15 @@ export async function handleSponsorStats(env, jsonResponse) {
     if (!id || !month) continue;
     (months[month] ||= {})[id] = +((await env.TRY_KV.get(k.name)) || 0);
   }
-  return jsonResponse({ months, note: 'Clicks through /go/<id>, one counter per sponsor per month. Includes automated visits; nothing about a visitor is stored.' });
+  // Answers served on a sponsor's model credits, where that is switched on.
+  const runs = {};
+  const runList = await env.TRY_KV.list({ prefix: 'run:', limit: 1000 });
+  for (const k of runList.keys) {
+    const [, id, month] = k.name.split(':');
+    if (!id || !month) continue;
+    (runs[month] ||= {})[id] = +((await env.TRY_KV.get(k.name)) || 0);
+  }
+  return jsonResponse({ months, runs, note: 'months: clicks through /go/<id>, one counter per sponsor per month, automated visits included. runs: free answers served on a sponsor\'s own model credits. Nothing about a visitor is stored.' });
 }
 
 // ── Gap finder: searches that found nothing ──────────────────────────────────
@@ -192,4 +200,53 @@ export async function handleGapStats(env, jsonResponse) {
   }
   for (const rows of Object.values(months)) rows.sort((a, b) => b.count - a.count);
   return jsonResponse({ months, note: 'search_skills queries that matched no skill. Short keyword queries only; nothing about the caller is stored.' });
+}
+
+// ── Free runs on a sponsor's own model credits ────────────────────────────────
+// A sponsor that sells model access can pay for the free answers in kind: the Worker
+// sends /try requests to the sponsor's OpenAI-compatible endpoint with a key the
+// sponsor issued, and every answer says who it was powered by. It is off unless four
+// secrets are all set, the id is one of the sponsors in sponsor-links.js and the
+// address is https. The caps on /try (per visitor and per day) apply unchanged, so a
+// sponsor's worst-case daily cost is the global cap times the token limit.
+//   SPONSOR_RUN_ID     the sponsor's id in sponsors.json
+//   SPONSOR_RUN_BASE   https://…/v1
+//   SPONSOR_RUN_KEY    a key the sponsor issued for this purpose
+//   SPONSOR_RUN_MODEL  the model name that endpoint expects
+export function sponsorBackend(env, links) {
+  if (!env) return null;
+  const id = String(env.SPONSOR_RUN_ID || '');
+  const base = String(env.SPONSOR_RUN_BASE || '').trim().replace(/\/+$/, '');
+  const key = String(env.SPONSOR_RUN_KEY || '');
+  const model = String(env.SPONSOR_RUN_MODEL || '');
+  if (!id || !base || !key || !model) return null;
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id) || !Object.prototype.hasOwnProperty.call(links || {}, id)) return null;
+  let u; try { u = new URL(base); } catch { return null; }
+  if (u.protocol !== 'https:' || u.username || u.password) return null;
+  return { id, base, key, model };
+}
+
+// One chat completion on the sponsor's endpoint. Returns { text } or { error }.
+// The sponsor's error text is not passed on: it can name the key or the account.
+export async function runSponsor(cfg, { system, prompt, maxTokens }, fetchImpl = fetch) {
+  let res;
+  try {
+    res = await fetchImpl(`${cfg.base}/chat/completions`, {
+      method: 'POST',
+      headers: { authorization: `Bearer ${cfg.key}`, 'content-type': 'application/json' },
+      body: JSON.stringify({ model: cfg.model, max_tokens: maxTokens, messages: [...(system ? [{ role: 'system', content: system }] : []), { role: 'user', content: prompt }] }),
+      redirect: 'error',
+    });
+  } catch { return { error: 'unreachable' }; }
+  if (!res.ok) return { error: res.status === 401 || res.status === 402 || res.status === 403 || res.status === 429 ? 'paused' : 'upstream' };
+  let data; try { data = await res.json(); } catch { return { error: 'upstream' }; }
+  const text = data && data.choices && data.choices[0] && data.choices[0].message && typeof data.choices[0].message.content === 'string' ? data.choices[0].message.content : '';
+  return text ? { text } : { error: 'upstream' };
+}
+
+// One counter per sponsor per month for answers served on their credits.
+export async function countSponsorRun(env, id) {
+  if (!env.TRY_KV) return;
+  const key = `run:${id}:${new Date().toISOString().slice(0, 7)}`;
+  try { await env.TRY_KV.put(key, String(+((await env.TRY_KV.get(key)) || 0) + 1)); } catch { /* a count must never fail an answer */ }
 }

@@ -80,5 +80,5 @@ What the forecast does not settle, and when the next update is due.
 - "Where are our resource gaps for the weekend?"
 - "Draft the decision timeline for this storm"
 
-<!-- pm-claude-skills v87.0.0 | skill: storm-readiness-briefing | source: skills/storm-readiness-briefing/SKILL.md | sha256: babedeab30f175703c8bcd1e721e53e9067289f36d302494456208d629ffad04 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: storm-readiness-briefing | source: skills/storm-readiness-briefing/SKILL.md | sha256: babedeab30f175703c8bcd1e721e53e9067289f36d302494456208d629ffad04 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

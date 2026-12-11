@@ -1,4 +1,4 @@
-# 🗂️ All 1794 Skills — full catalog
+# 🗂️ All 1819 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -734,9 +734,9 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (1321 skills)
+## 🌍 Industries & Public Sector (1346 skills)
 
-### `other` — 22 skills · 12 eval-scored
+### `other` — 21 skills · 11 eval-scored
 
 | Skill | What it does | Eval |
 |---|---|---|
@@ -752,7 +752,6 @@
 | **Make Friends as an Adult** (`make-friends-as-an-adult`) | Build a real plan to make friends as an adult — where to meet people you'd actually click with, how to turn acquaintances into friends, and past… | — |
 | **Mechanic Quote Decoder** (`mechanic-quote-decoder`) | Read a garage quote or invoice like someone who can't be padded — which line items connect to your actual symptom, which are while-we're-in-there… | ✅ 5/5 |
 | **Networking for Introverts** (`networking-for-introverts`) | Network in a way that actually works for introverts — depth over breadth, one-on-one over rooms, and energy managed — instead of forcing yourself… | — |
-| **Pixel GIF Maker** (`pixel-gif-maker`) | Generate retro pixel-text animated GIFs for Slack, Teams, or a PR comment — scrolling marquees, heartbeat pulses, confetti parties, twinkling… | ✅ 3.3/5 |
 | **Rabbit Hole Rescue** (`rabbit-hole-rescue`) | Talk to a family member or friend who's gone down a conspiracy, misinformation, or extremism rabbit hole — without blowing up the relationship or… | ✅ 5/5 |
 | **Read the Room** (`read-the-room`) | Figure out the real social dynamics of a situation — the unspoken mood, who holds influence, what's actually going on beneath the surface — so you… | — |
 | **Reconnect With Someone** (`reconnect-with-someone`) | Reach back out to a friend or person you've lost touch with — past the awkwardness of the gap — with a message that reopens the door warmly. | — |
@@ -1106,6 +1105,28 @@
 | **Tech Interview Drill (大厂技术面试)** (`cn-tech-interview-drill`) | Use when asked 帮我准备大厂技术面试, 八股文怎么背, 模拟一面二面, 系统设计面试题, 项目深挖怎么答, 手撕算法, or run a mock technical interview for a Chinese internet company. Produces a… | ✅ 4.5/5 |
 | **Thesis Proposal (开题报告)** (`cn-thesis-proposal`) | Use when asked 帮我写开题报告, 开题答辩怎么准备, 文献综述怎么写, 技术路线图, 研究内容和创新点, or write a thesis proposal for a Chinese university. Produces a 开题报告 in the section… | ✅ 3.5/5 |
 
+### `pm-china-factory-floor` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **设备点检与保养记录 (Equipment Maintenance Log)** (`cn-equipment-maintenance-log`) | Set up a daily equipment check sheet and maintenance log for a Chinese workshop (设备点检表与保养记录): what the operator checks each shift, what counts as… | — |
+| **车间交接班记录 (Factory Shift Handover)** (`cn-factory-shift-handover`) | Write a shift handover record for a Chinese factory line (交接班记录): output against plan, quality problems, equipment state, material shortages… | — |
+| **首件检验记录 (First Article Inspection)** (`cn-first-article-inspection`) | Set up a first article inspection record for a Chinese factory (首件检验记录): what is checked on the first piece after a start-up, changeover or… | — |
+| **生产日报 (Production Daily Report)** (`cn-production-daily-report`) | Write a production daily report for a Chinese factory (生产日报): output against plan by line, first-pass yield, downtime with causes, staffing… | — |
+| **供应商催交货 (Supplier Delivery Chaser)** (`cn-supplier-delivery-chaser`) | Write messages that chase a supplier for late or at-risk deliveries in China (催交货): a first reminder, a firm follow-up and an escalation, each… | — |
+| **班前安全会 (Workshop Safety Briefing)** (`cn-workshop-safety-briefing`) | Write a five-minute pre-shift safety talk for a Chinese workshop (班前会安全讲话): today's work and its specific hazards, one recent incident or near… | — |
+
+### `pm-china-family-learning` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **考后谈话 (After-exam Talk)** (`cn-exam-results-talk`) | Prepare a parent's conversation with a child after exam results in China (考后谈话): what to say first, how to read the paper together for causes… | — |
+| **寒暑假学习计划 (Holiday Study Plan)** (`cn-holiday-study-plan`) | Make a winter or summer holiday plan for a school child in China (寒暑假计划): homework spread across the weeks, one or two things to catch up or get… | — |
+| **家长群沟通 (Parent Group Messages)** (`cn-parent-group-etiquette`) | Write and reply to messages in a Chinese class parent group (家长群): replying to the teacher's notices, raising a concern without starting a… | — |
+| **手机使用约定 (Screen-time Agreement)** (`cn-screen-time-agreement`) | Write a family agreement on phone and game use for a child in China (手机使用约定): when and where the phone is used, what for, what happens when the… | — |
+| **学习习惯养成计划 (Study Habit Plan)** (`cn-study-habit-plan`) | Build one study habit with a primary or junior high child in China (学习习惯养成): starting homework without a fight, checking work, packing the bag… | — |
+| **中考规划 (Zhongkao Planner)** (`cn-zhongkao-planner`) | Plan the years before the senior high school entrance exam in China (中考规划): where the child stands, the routes after junior high (普通高中, 职业高中, 中专… | — |
+
 ### `pm-china-finance-careers` — 6 skills
 
 | Skill | What it does | Eval |
@@ -1227,6 +1248,17 @@
 | **装修报价对比 (Renovation Quote Comparison)** (`cn-renovation-quote-compare`) | Compare renovation quotes from Chinese decoration companies (装修报价对比) line by line: what each includes, the unit and quantity basis, materials and… | — |
 | **租房合同解读 (Rental Contract Decoder)** (`cn-rental-contract-decoder`) | Read a Chinese residential tenancy contract (房屋租赁合同) clause by clause in plain language: rent and deposit terms, who pays what, repairs, early… | — |
 
+### `pm-china-public-sector` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **调研报告 (Field Research Report)** (`cn-field-research-report`) | Write a field research report for a Chinese government body, public institution or enterprise (调研报告): what was studied and how, what was found… | — |
+| **领导讲话稿 (Speech Draft for a Leader)** (`cn-leader-speech-draft`) | Draft a speech for a leader in a Chinese government body, public institution or enterprise (领导讲话稿): an opening that fits the occasion, three or… | — |
+| **机关会议纪要 (Official Meeting Minutes)** (`cn-official-meeting-minutes`) | Write the minutes of a meeting inside a Chinese government body, public institution or state-owned enterprise (会议纪要): who met, what was decided… | — |
+| **整改报告 (Rectification Report)** (`cn-rectification-report`) | Write a rectification report in reply to an inspection, audit or supervision finding in a Chinese public body or enterprise (整改报告): each finding… | — |
+| **单位工作总结 (Work Summary for a Public Body)** (`cn-unit-work-summary`) | Write a work summary for a department in a Chinese government body or public institution (单位工作总结): the year's or half-year's work grouped under a… | — |
+| **工作简报与信息报送 (Work Bulletin)** (`cn-work-bulletin`) | Write a work bulletin or information submission for a Chinese government body or public institution (工作简报、信息报送): one event or practice reported in… | — |
+
 ### `pm-china-rural` — 6 skills
 
 | Skill | What it does | Eval |
@@ -1248,6 +1280,17 @@
 | **短视频开头钩子库 (Video Hook Bank)** (`cn-video-hook-bank`) | Write a bank of opening lines for Chinese short videos (开头钩子库) on a given topic: several hook types, each with the first three seconds of speech… | — |
 | **系列视频规划 (Video Series Plan)** (`cn-video-series-plan`) | Plan a short-video series in Chinese (系列内容规划): the series premise, episode list, a repeatable episode structure, the production batch plan and how… | — |
 | **分镜与拍摄清单 (Video Shot List)** (`cn-video-shot-list`) | Turn a short-video script into a shot list and shooting plan in Chinese (分镜与拍摄清单): each shot's framing, action, line, on-screen text, sound and… | — |
+
+### `pm-china-small-shop` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **团购套餐设计 (Group-buying Offer)** (`cn-group-buying-offer`) | Design a group-buying set offer for a Chinese shop or restaurant on Meituan, Dianping or Douyin (团购套餐): what goes in the set, the price logic… | — |
+| **门店每日流水 (Shop Daily Takings)** (`cn-shop-daily-takings`) | Keep a daily takings sheet for a Chinese shop or restaurant (每日流水): income by channel (cash, WeChat, Alipay, platform orders), what was spent… | — |
+| **老顾客消息 (Messages to Regular Customers)** (`cn-shop-member-messages`) | Write messages from a Chinese shop to its regular customers (老顾客消息): a WeChat group or Moments notice for a new item, a quiet-day offer, a holiday… | — |
+| **开店筹备计划 (Shop Opening Plan)** (`cn-shop-opening-plan`) | Plan the opening of a small shop or restaurant in China (开店筹备计划): the licences and filings to ask about, fit-out, equipment, hiring, suppliers… | — |
+| **门店评价回复 (Shop Review Reply)** (`cn-shop-review-reply`) | Reply to customer reviews for a Chinese shop or restaurant on Meituan, Dianping or Douyin (评价回复): thanks that sound like a person, replies to bad… | — |
+| **门店排班表 (Shop Staff Rota)** (`cn-shop-staff-rota`) | Build a weekly staff rota for a Chinese shop or restaurant (排班表): cover for busy and quiet hours, rest days, part-timers and holidays, with the… | — |
 
 ### `pm-china-startup` — 6 skills
 
@@ -1298,7 +1341,7 @@
 | **私域社群运营方案 (Private-Domain Community Plan)** (`cn-private-domain-community-plan`) | Plan a WeChat private-domain community (私域社群运营方案) for a shop or brand: who the group is for, what members get, the entry route, a weekly rhythm… | — |
 | **企业微信客户欢迎流程 (WeCom Welcome Flow)** (`cn-wecom-customer-welcome-flow`) | Design the first-week message flow for new customers added on 企业微信 (企业微信客户欢迎流程): the welcome message, a tagging scheme, the follow-up sequence and… | — |
 
-### `pm-china-work` — 10 skills · 10 eval-scored
+### `pm-china-work` — 11 skills · 10 eval-scored
 
 | Skill | What it does | Eval |
 |---|---|---|
@@ -1308,6 +1351,7 @@
 | **Official Document (公文)** (`cn-official-document`) | Use when asked 帮我写公文, 写一份请示, 写通知 / 报告 / 函 / 纪要, 公文格式怎么排, check this document against GB/T 9704, or draft an official document for a Chinese… | ✅ 5/5 |
 | **PRD Review (需求评审)** (`cn-prd-review`) | Prepare for and run a product requirements review (需求评审 / PRD 评审会) the way Chinese internet teams do it: a pre-read the engineers, testers and… | ✅ 3.5/5 |
 | **Promotion Defence (晋升答辩)** (`cn-promotion-defence`) | Prepare a promotion defence (晋升答辩) for a level-based promotion process common at Chinese technology companies: the materials, the presentation… | ✅ 2.5/5 |
+| **语体转换 (Register Switch)** (`cn-register-switch`) | Rewrite a Chinese text in a different register (语体转换): formal written Chinese (书面语), everyday workplace tone, a warm WeChat message, a script to… | — |
 | **Chinese Weekly Report (周报)** (`cn-weekly-report`) | Write a Chinese workplace weekly or monthly report (周报 / 月报) for a manager: results with numbers, progress against goals, risks raised early, next… | ✅ 4.8/5 |
 | **DingTalk Work Log (钉钉日志)** (`dingtalk-work-log`) | Write a DingTalk work log (钉钉日志): the daily report (日报), weekly report (周报) or monthly report (月报) in the fields DingTalk's built-in log templates… | ✅ 5/5 |
 | **Feishu Doc Writer (飞书文档)** (`feishu-doc-writer`) | Write a document for Feishu / Lark Docs (飞书文档) in the shape Feishu readers expect: a summary callout at the top, headed sections that work with… | ✅ 5/5 |
@@ -2810,6 +2854,12 @@
 | **Token Cost** (`token-cost`) | Measure before optimizing — estimate token counts locally with stated heuristics, price them at your model's rates, and quantify before/after… | — |
 | **Token Diet** (`token-diet`) | Cut LLM output tokens 40–70% by stripping grammatical scaffolding while preserving every fact — telegraphic output modes, when they pay… | — |
 
+### `pm-top-50` — 1 skill · 1 eval-scored
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Pixel GIF Maker** (`pixel-gif-maker`) | Generate retro pixel-text animated GIFs for Slack, Teams, or a PR comment — scrolling marquees, heartbeat pulses, confetti parties, twinkling… | ✅ 3.3/5 |
+
 ### `pm-trades` — 3 skills · 3 eval-scored
 
 | Skill | What it does | Eval |
@@ -2924,4 +2974,4 @@
 
 ---
 
-_1794 skills across 220 bundles · 399 eval-scored (22%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1819 skills across 225 bundles · 399 eval-scored (22%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

@@ -82,5 +82,5 @@ An arithmetical check on stated assumptions, not a legal view.
 - "Where do our figure and the charterer's differ?"
 - "Show the time sheet line by line"
 
-<!-- pm-claude-skills v87.0.0 | skill: laytime-statement-check | source: skills/laytime-statement-check/SKILL.md | sha256: 9c703ddc51c369560e748ddb7b7a0e7f50dc59a77edb15e9f0a581dc2a8d2565 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: laytime-statement-check | source: skills/laytime-statement-check/SKILL.md | sha256: 9c703ddc51c369560e748ddb7b7a0e7f50dc59a77edb15e9f0a581dc2a8d2565 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

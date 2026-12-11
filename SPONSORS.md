@@ -114,6 +114,7 @@ A sponsor may fund a skill or a bundle about its own product. To keep the librar
 3. **Same gates.** It passes the same SkillCheck, security audit and review as any other skill, and can be declined.
 4. **No bought results.** Sponsorship never buys eval scores, benchmark results, leaderboard position, or a mention inside an unsponsored skill.
 5. **Removable.** When the term ends the skill either becomes a normal community listing in [`COMMUNITY-SKILLS.md`](COMMUNITY-SKILLS.md), maintained by you, or is retired.
+6. **A free route is named.** Where a sponsored skill needs the sponsor's paid product, it also names a way to do the job without it, on a line that starts `> **Free alternative:**`. `scripts/check-sponsored-skills.mjs` enforces rules 1 and 6 for every skill that names a sponsor.
 
 ## Tiers for individuals
 

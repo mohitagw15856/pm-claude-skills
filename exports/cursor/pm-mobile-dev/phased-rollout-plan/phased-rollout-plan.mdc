@@ -90,5 +90,5 @@ Who is told at each stage: support, marketing, on-call.
 - "What do we do if crashes spike at five percent?"
 - "Write our release train process"
 
-<!-- pm-claude-skills v87.0.0 | skill: phased-rollout-plan | source: skills/phased-rollout-plan/SKILL.md | sha256: d73df8c6b9207dcd742cfea65a2b82f5e787681f03ff9acbf3f6535dad07f32e | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: phased-rollout-plan | source: skills/phased-rollout-plan/SKILL.md | sha256: d73df8c6b9207dcd742cfea65a2b82f5e787681f03ff9acbf3f6535dad07f32e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

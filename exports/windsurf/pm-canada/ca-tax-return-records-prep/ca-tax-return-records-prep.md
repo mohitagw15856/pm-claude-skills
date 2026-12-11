@@ -89,5 +89,5 @@ Records to retain, with the retention period to confirm.
 - "Organise my receipts for my preparer"
 - "What should I check in my CRA account?"
 
-<!-- pm-claude-skills v87.0.0 | skill: ca-tax-return-records-prep | source: skills/ca-tax-return-records-prep/SKILL.md | sha256: 7d832161af4424d179a2b4eb16b61c8b0d93711e59c78ee8c2e0d1580473b67d | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: ca-tax-return-records-prep | source: skills/ca-tax-return-records-prep/SKILL.md | sha256: 7d832161af4424d179a2b4eb16b61c8b0d93711e59c78ee8c2e0d1580473b67d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

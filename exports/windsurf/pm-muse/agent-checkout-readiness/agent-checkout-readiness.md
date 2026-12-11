@@ -75,5 +75,5 @@ Ordered by orders lost, each with owner, effort (small, medium, large) and how t
 - "Audit our product page and checkout for buying agents"
 - "Prepare our shop for agentic commerce"
 
-<!-- pm-claude-skills v87.0.0 | skill: agent-checkout-readiness | source: skills/agent-checkout-readiness/SKILL.md | sha256: 60332b68136c6e7d424c6ba02a9526bdaebd1908f55a91e6c80604dbc158899e | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: agent-checkout-readiness | source: skills/agent-checkout-readiness/SKILL.md | sha256: 60332b68136c6e7d424c6ba02a9526bdaebd1908f55a91e6c80604dbc158899e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -83,5 +83,5 @@ Where the plan can change and what must be re-notified.
 - "Plan our Swedish parental leave"
 - "Write the notice to my employer about parental leave"
 
-<!-- pm-claude-skills v87.0.0 | skill: se-foraldrapenning-plan | source: skills/se-foraldrapenning-plan/SKILL.md | sha256: 51f3b8d64ba8248513acbdd7931c53c7437bdc77bd176905efb53ea6c8942c80 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: se-foraldrapenning-plan | source: skills/se-foraldrapenning-plan/SKILL.md | sha256: 51f3b8d64ba8248513acbdd7931c53c7437bdc77bd176905efb53ea6c8942c80 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

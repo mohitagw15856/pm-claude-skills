@@ -95,5 +95,5 @@ Accept, decline, or defer pending [named checks], as the curator's recommendatio
 - "Prepare a deaccession report for the committee"
 - "What due diligence is outstanding on this offer?"
 
-<!-- pm-claude-skills v87.0.0 | skill: acquisition-proposal | source: skills/acquisition-proposal/SKILL.md | sha256: 50c392c4293533a039be3b0f3a56e6e6c66ed30a1ff8ca2318b1e37831beb300 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: acquisition-proposal | source: skills/acquisition-proposal/SKILL.md | sha256: 50c392c4293533a039be3b0f3a56e6e6c66ed30a1ff8ca2318b1e37831beb300 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -92,5 +92,5 @@ Terms an adviser should check.
 - "What should I charge extra for?"
 - "Put my terms in plain English"
 
-<!-- pm-claude-skills v87.0.0 | skill: photography-quote-and-licence | source: skills/photography-quote-and-licence/SKILL.md | sha256: 6dd10fea6c95c296f0f1be6dd49e476c1c24a740b74fb251b042f6d932819630 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: photography-quote-and-licence | source: skills/photography-quote-and-licence/SKILL.md | sha256: 6dd10fea6c95c296f0f1be6dd49e476c1c24a740b74fb251b042f6d932819630 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

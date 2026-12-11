@@ -84,5 +84,5 @@ Two or three facts that, if they turn out differently, change the choice.
 - "Do I need more than one agent?"
 - "Help me choose between two agent apps"
 
-<!-- pm-claude-skills v87.0.0 | skill: agent-chooser | source: skills/agent-chooser/SKILL.md | sha256: 2bc3c48df001ccab524a47a2c12de23aa81ef3dc4e7af42ed281383758643de5 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: agent-chooser | source: skills/agent-chooser/SKILL.md | sha256: 2bc3c48df001ccab524a47a2c12de23aa81ef3dc4e7af42ed281383758643de5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

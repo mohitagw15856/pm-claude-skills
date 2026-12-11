@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1806 skills exported. Copy a `.mdc rule` into the tool to use it.
+1831 skills exported. Copy a `.mdc rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -315,21 +315,26 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | 国内电商商品 Listing | `pm-china-ecommerce` | `pm-china-ecommerce/cn-ecommerce-listing/cn-ecommerce-listing.mdc` |
 | 居家养老照护计划 (Elder Care Plan) | `pm-china-elder-care` | `pm-china-elder-care/cn-elder-care-plan/cn-elder-care-plan.mdc` |
 | 居家适老化安全检查 (Elder Home Safety Check) | `pm-china-elder-care` | `pm-china-elder-care/cn-elder-home-safety-check/cn-elder-home-safety-check.mdc` |
+| 设备点检与保养记录 (Equipment Maintenance Log) | `pm-china-factory-floor` | `pm-china-factory-floor/cn-equipment-maintenance-log/cn-equipment-maintenance-log.mdc` |
 | 创始人股权分配 | `pm-china-startup` | `pm-china-startup/cn-equity-split/cn-equity-split.mdc` |
+| 考后谈话 (After-exam Talk) | `pm-china-family-learning` | `pm-china-family-learning/cn-exam-results-talk/cn-exam-results-talk.mdc` |
 | China Arrival Setup for Foreign Nationals | `pm-china-foreigners` | `pm-china-foreigners/cn-expat-arrival-setup/cn-expat-arrival-setup.mdc` |
 | Leaving China Checklist for Foreign Nationals | `pm-china-foreigners` | `pm-china-foreigners/cn-expat-departure-checklist/cn-expat-departure-checklist.mdc` |
 | Seeing a Doctor in China as a Foreign National | `pm-china-foreigners` | `pm-china-foreigners/cn-expat-hospital-visit/cn-expat-hospital-visit.mdc` |
 | Payments and Apps in China for Foreign Nationals | `pm-china-foreigners` | `pm-china-foreigners/cn-expat-payment-apps-setup/cn-expat-payment-apps-setup.mdc` |
 | Renting in China as a Foreign National | `pm-china-foreigners` | `pm-china-foreigners/cn-expat-rental-guide/cn-expat-rental-guide.mdc` |
 | Extracurricular Planner (兴趣班与课外安排) | `pm-china-parents` | `pm-china-parents/cn-extracurricular-plan/cn-extracurricular-plan.mdc` |
+| 车间交接班记录 (Factory Shift Handover) | `pm-china-factory-floor` | `pm-china-factory-floor/cn-factory-shift-handover/cn-factory-shift-handover.mdc` |
 | 家庭照护会议 (Family Care Meeting) | `pm-china-elder-care` | `pm-china-elder-care/cn-family-care-meeting/cn-family-care-meeting.mdc` |
 | 家庭照护分工排班 (Family Care Rota) | `pm-china-elder-care` | `pm-china-elder-care/cn-family-care-rota/cn-family-care-rota.mdc` |
 | 家庭农场记账 (Family Farm Ledger) | `pm-china-rural` | `pm-china-rural/cn-family-farm-ledger/cn-family-farm-ledger.mdc` |
 | 家庭用药清单 (Family Medication List) | `pm-china-healthcare` | `pm-china-healthcare/cn-family-medication-list/cn-family-medication-list.mdc` |
 | 农产品电商文案 (Farm Produce Listing) | `pm-china-rural` | `pm-china-rural/cn-farm-produce-listing/cn-farm-produce-listing.mdc` |
+| 调研报告 (Field Research Report) | `pm-china-public-sector` | `pm-china-public-sector/cn-field-research-report/cn-field-research-report.mdc` |
 | 金融求职简历 (Finance CV) | `pm-china-finance-careers` | `pm-china-finance-careers/cn-finance-cv/cn-finance-cv.mdc` |
 | 金融从业资格备考 (Finance Qualification Planner) | `pm-china-finance-careers` | `pm-china-finance-careers/cn-finance-qualification-planner/cn-finance-qualification-planner.mdc` |
 | 融资商业计划书（BP） | `pm-china-startup` | `pm-china-startup/cn-financing-bp/cn-financing-bp.mdc` |
+| 首件检验记录 (First Article Inspection) | `pm-china-factory-floor` | `pm-china-factory-floor/cn-first-article-inspection/cn-first-article-inspection.mdc` |
 | 个人开票与结算 (Freelance Invoicing) | `pm-china-freelance` | `pm-china-freelance/cn-freelance-invoice-request/cn-freelance-invoice-request.mdc` |
 | 自由职业报价单 (Freelance Quote) | `pm-china-freelance` | `pm-china-freelance/cn-freelance-quote/cn-freelance-quote.mdc` |
 | 自由职业服务合同 (Freelance Service Contract) | `pm-china-freelance` | `pm-china-freelance/cn-freelance-service-contract/cn-freelance-service-contract.mdc` |
@@ -339,9 +344,11 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | 灵活就业收入复盘 (Gig Earnings Review) | `pm-china-freelance` | `pm-china-freelance/cn-gig-earnings-review/cn-gig-earnings-review.mdc` |
 | 毕业后空窗期规划 (Graduate Gap Year Plan) | `pm-china-graduate-jobs` | `pm-china-graduate-jobs/cn-graduate-gap-year-plan/cn-graduate-gap-year-plan.mdc` |
 | Offer 对比 (Graduate Offer Comparison) | `pm-china-graduate-jobs` | `pm-china-graduate-jobs/cn-graduate-offer-comparison/cn-graduate-offer-comparison.mdc` |
+| 团购套餐设计 (Group-buying Offer) | `pm-china-small-shop` | `pm-china-small-shop/cn-group-buying-offer/cn-group-buying-offer.mdc` |
 | 无领导小组讨论演练 (Group Interview Drill) | `pm-china-graduate-jobs` | `pm-china-graduate-jobs/cn-group-interview-drill/cn-group-interview-drill.mdc` |
 | Helping Parents With Admin (帮爸妈办事) | `pm-china-life` | `pm-china-life/cn-help-parents-admin/cn-help-parents-admin.mdc` |
 | 高新技术企业认定申报 | `pm-china-startup` | `pm-china-startup/cn-high-tech-enterprise-application/cn-high-tech-enterprise-application.mdc` |
+| 寒暑假学习计划 (Holiday Study Plan) | `pm-china-family-learning` | `pm-china-family-learning/cn-holiday-study-plan/cn-holiday-study-plan.mdc` |
 | 买房流程清单 (Home Buying Checklist) | `pm-china-property` | `pm-china-property/cn-home-buying-checklist/cn-home-buying-checklist.mdc` |
 | Home-School Messages (家校沟通) | `pm-china-parents` | `pm-china-parents/cn-home-school-comms/cn-home-school-comms.mdc` |
 | Homework Guide for Parents (家长辅导作业) | `pm-china-parents` | `pm-china-parents/cn-homework-helper-parent/cn-homework-helper-parent.mdc` |
@@ -355,6 +362,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Chinese Internet Jargon Translator (互联网黑话翻译器) | `pm-china-work` | `pm-china-work/cn-jargon-translator/cn-jargon-translator.mdc` |
 | Kaoyan Planner (考研规划) | `pm-china-exams` | `pm-china-exams/cn-kaoyan-planner/cn-kaoyan-planner.mdc` |
 | China Labour Contract Decoder (劳动合同) | `pm-china-life` | `pm-china-life/cn-labour-contract-decoder/cn-labour-contract-decoder.mdc` |
+| 领导讲话稿 (Speech Draft for a Leader) | `pm-china-public-sector` | `pm-china-public-sector/cn-leader-speech-draft/cn-leader-speech-draft.mdc` |
 | Chinese Lesson Plan (教案 / 教学设计) | `pm-china-teachers` | `pm-china-teachers/cn-lesson-plan/cn-lesson-plan.mdc` |
 | Letter of Credit Check (信用证审证与审单) | `pm-china-trade` | `pm-china-trade/cn-letter-of-credit-check/cn-letter-of-credit-check.mdc` |
 | Level Mapper (职级对标) | `pm-china-work` | `pm-china-work/cn-level-mapper/cn-level-mapper.mdc` |
@@ -373,9 +381,11 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Next Year's OKR and Development Plan (明年个人 OKR 与个人发展计划) | `pm-china-yearend` | `pm-china-yearend/cn-next-year-plan/cn-next-year-plan.mdc` |
 | 公众号内容日历 (Official Account Content Calendar) | `pm-china-wechat-ops` | `pm-china-wechat-ops/cn-official-account-content-calendar/cn-official-account-content-calendar.mdc` |
 | Official Document (公文) | `pm-china-work` | `pm-china-work/cn-official-document/cn-official-document.mdc` |
+| 机关会议纪要 (Official Meeting Minutes) | `pm-china-public-sector` | `pm-china-public-sector/cn-official-meeting-minutes/cn-official-meeting-minutes.mdc` |
 | Open Class and Lesson Talk (公开课准备与说课稿) | `pm-china-teachers` | `pm-china-teachers/cn-open-class/cn-open-class.mdc` |
 | 海外主体设立问题清单 (Overseas Entity Questions) | `pm-china-going-global` | `pm-china-going-global/cn-overseas-entity-question-list/cn-overseas-entity-question-list.mdc` |
 | 海外展会计划 (Overseas Trade Show Plan) | `pm-china-going-global` | `pm-china-going-global/cn-overseas-trade-show-plan/cn-overseas-trade-show-plan.mdc` |
+| 家长群沟通 (Parent Group Messages) | `pm-china-family-learning` | `pm-china-family-learning/cn-parent-group-etiquette/cn-parent-group-etiquette.mdc` |
 | Parent Meeting Pack (家长会发言稿与材料) | `pm-china-teachers` | `pm-china-teachers/cn-parent-meeting/cn-parent-meeting.mdc` |
 | Helping Parents Use an AI Assistant Safely (帮爸妈用好 AI 助理) | `pm-china-agents` | `pm-china-agents/cn-parents-ai-assistant-guide/cn-parents-ai-assistant-guide.mdc` |
 | 催款话术 (Payment Chase Script) | `pm-china-freelance` | `pm-china-freelance/cn-payment-chase-script/cn-payment-chase-script.mdc` |
@@ -383,17 +393,26 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | PRD Review (需求评审) | `pm-china-work` | `pm-china-work/cn-prd-review/cn-prd-review.mdc` |
 | 私域社群运营方案 (Private-Domain Community Plan) | `pm-china-wechat-ops` | `pm-china-wechat-ops/cn-private-domain-community-plan/cn-private-domain-community-plan.mdc` |
 | 跨境产品合规问题清单 (Product Compliance Questions) | `pm-china-cross-border-sellers` | `pm-china-cross-border-sellers/cn-product-compliance-question-list/cn-product-compliance-question-list.mdc` |
+| 生产日报 (Production Daily Report) | `pm-china-factory-floor` | `pm-china-factory-floor/cn-production-daily-report/cn-production-daily-report.mdc` |
 | Promotion Defence (晋升答辩) | `pm-china-work` | `pm-china-work/cn-promotion-defence/cn-promotion-defence.mdc` |
 | 收房验房清单 (Property Handover Inspection) | `pm-china-property` | `pm-china-property/cn-property-handover-inspection/cn-property-handover-inspection.mdc` |
 | Quality Traceability Plan (质量追溯方案) | `pm-china-manufacturing` | `pm-china-manufacturing/cn-quality-traceability/cn-quality-traceability.mdc` |
 | 秋招春招时间表 (Recruitment Season Calendar) | `pm-china-graduate-jobs` | `pm-china-graduate-jobs/cn-recruitment-season-calendar/cn-recruitment-season-calendar.mdc` |
+| 整改报告 (Rectification Report) | `pm-china-public-sector` | `pm-china-public-sector/cn-rectification-report/cn-rectification-report.mdc` |
+| 语体转换 (Register Switch) | `pm-china-work` | `pm-china-work/cn-register-switch/cn-register-switch.mdc` |
 | 装修报价对比 (Renovation Quote Comparison) | `pm-china-property` | `pm-china-property/cn-renovation-quote-compare/cn-renovation-quote-compare.mdc` |
 | 租房合同解读 (Rental Contract Decoder) | `pm-china-property` | `pm-china-property/cn-rental-contract-decoder/cn-rental-contract-decoder.mdc` |
 | 海归求职 | `pm-china-study-abroad` | `pm-china-study-abroad/cn-returnee-job-search/cn-returnee-job-search.mdc` |
 | 乡村民宿经营计划 (Rural Homestay Plan) | `pm-china-rural` | `pm-china-rural/cn-rural-homestay-plan/cn-rural-homestay-plan.mdc` |
 | School Entry Planner (幼升小 / 小升初) | `pm-china-parents` | `pm-china-parents/cn-school-entry/cn-school-entry.mdc` |
+| 手机使用约定 (Screen-time Agreement) | `pm-china-family-learning` | `pm-china-family-learning/cn-screen-time-agreement/cn-screen-time-agreement.mdc` |
 | 第二诊疗意见准备 (Second Opinion Brief) | `pm-china-healthcare` | `pm-china-healthcare/cn-second-opinion-brief/cn-second-opinion-brief.mdc` |
 | China Severance Calculator (经济补偿金) | `pm-china-life` | `pm-china-life/cn-severance-calculator/cn-severance-calculator.mdc` |
+| 门店每日流水 (Shop Daily Takings) | `pm-china-small-shop` | `pm-china-small-shop/cn-shop-daily-takings/cn-shop-daily-takings.mdc` |
+| 老顾客消息 (Messages to Regular Customers) | `pm-china-small-shop` | `pm-china-small-shop/cn-shop-member-messages/cn-shop-member-messages.mdc` |
+| 开店筹备计划 (Shop Opening Plan) | `pm-china-small-shop` | `pm-china-small-shop/cn-shop-opening-plan/cn-shop-opening-plan.mdc` |
+| 门店评价回复 (Shop Review Reply) | `pm-china-small-shop` | `pm-china-small-shop/cn-shop-review-reply/cn-shop-review-reply.mdc` |
+| 门店排班表 (Shop Staff Rota) | `pm-china-small-shop` | `pm-china-small-shop/cn-shop-staff-rota/cn-shop-staff-rota.mdc` |
 | 述职 PPT Builder (述职 PPT 大纲与讲稿) | `pm-china-yearend` | `pm-china-yearend/cn-shuzhi-deck/cn-shuzhi-deck.mdc` |
 | 副业计划 (Side Income Plan) | `pm-china-freelance` | `pm-china-freelance/cn-side-income-plan/cn-side-income-plan.mdc` |
 | Small Business Tax (个体户与小微企业税务) | `pm-china-life` | `pm-china-life/cn-small-business-tax/cn-small-business-tax.mdc` |
@@ -401,13 +420,16 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | State-Owned Enterprise Interview (国企面试) | `pm-china-exams` | `pm-china-exams/cn-soe-interview/cn-soe-interview.mdc` |
 | Work Instruction (作业指导书 / SOP) | `pm-china-manufacturing` | `pm-china-manufacturing/cn-sop-writer/cn-sop-writer.mdc` |
 | 留学申请文书 | `pm-china-study-abroad` | `pm-china-study-abroad/cn-study-abroad-essay/cn-study-abroad-essay.mdc` |
+| 学习习惯养成计划 (Study Habit Plan) | `pm-china-family-learning` | `pm-china-family-learning/cn-study-habit-plan/cn-study-habit-plan.mdc` |
 | 留学签证准备 | `pm-china-study-abroad` | `pm-china-study-abroad/cn-study-visa-prep/cn-study-visa-prep.mdc` |
 | 补贴与政策申报 | `pm-china-startup` | `pm-china-startup/cn-subsidy-filing/cn-subsidy-filing.mdc` |
+| 供应商催交货 (Supplier Delivery Chaser) | `pm-china-factory-floor` | `pm-china-factory-floor/cn-supplier-delivery-chaser/cn-supplier-delivery-chaser.mdc` |
 | Tech Interview Drill (大厂技术面试) | `pm-china-exams` | `pm-china-exams/cn-tech-interview-drill/cn-tech-interview-drill.mdc` |
 | End-of-Term Comments (期末评语) | `pm-china-teachers` | `pm-china-teachers/cn-term-comments/cn-term-comments.mdc` |
 | Thesis Proposal (开题报告) | `pm-china-exams` | `pm-china-exams/cn-thesis-proposal/cn-thesis-proposal.mdc` |
 | Export Quotation (外贸报价单与成本核算) | `pm-china-trade` | `pm-china-trade/cn-trade-quotation/cn-trade-quotation.mdc` |
 | 三方协议问题清单 (Tripartite Agreement Questions) | `pm-china-graduate-jobs` | `pm-china-graduate-jobs/cn-tripartite-agreement-questions/cn-tripartite-agreement-questions.mdc` |
+| 单位工作总结 (Work Summary for a Public Body) | `pm-china-public-sector` | `pm-china-public-sector/cn-unit-work-summary/cn-unit-work-summary.mdc` |
 | 短视频账号定位 (Video Account Positioning) | `pm-china-short-video` | `pm-china-short-video/cn-video-account-positioning/cn-video-account-positioning.mdc` |
 | 视频评论区回复 (Video Comment Replies) | `pm-china-short-video` | `pm-china-short-video/cn-video-comment-reply/cn-video-comment-reply.mdc` |
 | 短视频数据复盘 (Video Data Review) | `pm-china-short-video` | `pm-china-short-video/cn-video-data-review/cn-video-data-review.mdc` |
@@ -418,7 +440,9 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | 村级项目申报书 (Village Project Application) | `pm-china-rural` | `pm-china-rural/cn-village-project-application/cn-village-project-application.mdc` |
 | 企业微信客户欢迎流程 (WeCom Welcome Flow) | `pm-china-wechat-ops` | `pm-china-wechat-ops/cn-wecom-customer-welcome-flow/cn-wecom-customer-welcome-flow.mdc` |
 | Chinese Weekly Report (周报) | `pm-china-work` | `pm-china-work/cn-weekly-report/cn-weekly-report.mdc` |
+| 工作简报与信息报送 (Work Bulletin) | `pm-china-public-sector` | `pm-china-public-sector/cn-work-bulletin/cn-work-bulletin.mdc` |
 | China Work Permit Document List | `pm-china-foreigners` | `pm-china-foreigners/cn-work-permit-document-list/cn-work-permit-document-list.mdc` |
+| 班前安全会 (Workshop Safety Briefing) | `pm-china-factory-floor` | `pm-china-factory-floor/cn-workshop-safety-briefing/cn-workshop-safety-briefing.mdc` |
 | 小红书账号定位 (Xiaohongshu Account Positioning) | `pm-china-xiaohongshu` | `pm-china-xiaohongshu/cn-xhs-account-positioning/cn-xhs-account-positioning.mdc` |
 | 小红书达人合作 Brief (Xiaohongshu Collaboration Brief) | `pm-china-xiaohongshu` | `pm-china-xiaohongshu/cn-xhs-brand-collab-brief/cn-xhs-brand-collab-brief.mdc` |
 | 小红书评论私信话术 (Xiaohongshu Comment and DM Scripts) | `pm-china-xiaohongshu` | `pm-china-xiaohongshu/cn-xhs-comment-dm-scripts/cn-xhs-comment-dm-scripts.mdc` |
@@ -427,6 +451,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | 小红书笔记数据复盘 (Xiaohongshu Note Data Review) | `pm-china-xiaohongshu` | `pm-china-xiaohongshu/cn-xhs-note-data-review/cn-xhs-note-data-review.mdc` |
 | Year-End Bonus Clarifier (年终奖、13薪与个税) | `pm-china-yearend` | `pm-china-yearend/cn-year-end-bonus/cn-year-end-bonus.mdc` |
 | Chinese Year-End Review (述职报告 / 年终总结) | `pm-china-yearend` | `pm-china-yearend/cn-year-end-review/cn-year-end-review.mdc` |
+| 中考规划 (Zhongkao Planner) | `pm-china-family-learning` | `pm-china-family-learning/cn-zhongkao-planner/cn-zhongkao-planner.mdc` |
 | 专精特新申报 | `pm-china-startup` | `pm-china-startup/cn-zhuanjingtexin-application/cn-zhuanjingtexin-application.mdc` |
 | Co-Marketing | `pm-growth` | `pm-growth/co-marketing/co-marketing.mdc` |
 | Co-Parenting Messages | `pm-family` | `pm-family/co-parenting-messages/co-parenting-messages.mdc` |
@@ -1238,7 +1263,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | PIPL and GDPR Crosswalk | `pm-chuhai` | `pm-chuhai/pipl-gdpr-crosswalk/pipl-gdpr-crosswalk.mdc` |
 | Pitch Vs Teach | `pm-cowork` | `pm-cowork/pitch-vs-teach/pitch-vs-teach.mdc` |
 | Pivot Analysis Planner | `pm-cowork` | `pm-cowork/pivot-analysis-planner/pivot-analysis-planner.mdc` |
-| Pixel GIF Maker | `other` | `other/pixel-gif-maker/pixel-gif-maker.mdc` |
+| Pixel GIF Maker | `pm-top-50` | `pm-top-50/pixel-gif-maker/pixel-gif-maker.mdc` |
 | Placement Test Design | `pm-learning-product` | `pm-learning-product/placement-test-design/placement-test-design.mdc` |
 | Plain Language Care Plan | `pm-social-work` | `pm-social-work/plain-language-care-plan/plain-language-care-plan.mdc` |
 | Plain Language Rewrite | `pm-cowork` | `pm-cowork/plain-language-rewrite/plain-language-rewrite.mdc` |

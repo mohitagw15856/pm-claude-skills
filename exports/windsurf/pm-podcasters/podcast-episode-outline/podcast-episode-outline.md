@@ -86,5 +86,5 @@ Segments in order of expendability.
 - "Write the cold open and intro"
 - "Plan a solo episode on this topic"
 
-<!-- pm-claude-skills v87.0.0 | skill: podcast-episode-outline | source: skills/podcast-episode-outline/SKILL.md | sha256: abab3b6d528f7e19019d01e05a45a0e1398fc740b67c8d9feea4f22c035493da | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: podcast-episode-outline | source: skills/podcast-episode-outline/SKILL.md | sha256: abab3b6d528f7e19019d01e05a45a0e1398fc740b67c8d9feea4f22c035493da | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

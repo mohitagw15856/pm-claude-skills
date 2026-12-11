@@ -88,5 +88,5 @@ Notice periods and permitted reasons, time limits, the application fee, healthy 
 - "Respond to my landlord's application"
 - "What is my mediation position?"
 
-<!-- pm-claude-skills v87.0.0 | skill: nz-tenancy-tribunal-prep | source: skills/nz-tenancy-tribunal-prep/SKILL.md | sha256: 15860fcc5a644f1fe44dd0ec9a0f2a71ae31d5f7a1c86c5aa4e21293c6808467 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: nz-tenancy-tribunal-prep | source: skills/nz-tenancy-tribunal-prep/SKILL.md | sha256: 15860fcc5a644f1fe44dd0ec9a0f2a71ae31d5f7a1c86c5aa4e21293c6808467 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

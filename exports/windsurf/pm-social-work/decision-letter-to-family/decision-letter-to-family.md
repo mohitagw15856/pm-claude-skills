@@ -69,5 +69,5 @@ Details not supplied: dates, the exact review or complaints route, the named con
 - "Draft a letter telling them we are stepping down"
 - "Make this decision letter readable"
 
-<!-- pm-claude-skills v87.0.0 | skill: decision-letter-to-family | source: skills/decision-letter-to-family/SKILL.md | sha256: fee855c1ce16e7282c1fae62e226827f8dd6dc5e1b5aad7d72f9b629fa6b5170 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: decision-letter-to-family | source: skills/decision-letter-to-family/SKILL.md | sha256: fee855c1ce16e7282c1fae62e226827f8dd6dc5e1b5aad7d72f9b629fa6b5170 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

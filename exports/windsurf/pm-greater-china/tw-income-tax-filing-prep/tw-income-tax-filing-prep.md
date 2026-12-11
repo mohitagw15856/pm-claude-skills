@@ -78,5 +78,5 @@ Ask for (if not already provided), else infer and label:
 - "列舉扣除還是標準扣除"
 - "第一次報稅怎麼報"
 
-<!-- pm-claude-skills v87.0.0 | skill: tw-income-tax-filing-prep | source: skills/tw-income-tax-filing-prep/SKILL.md | sha256: 5f6df5829d089adb78bb6415d7a626831703ada6a8ed7cb52356b4ee04c85379 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: tw-income-tax-filing-prep | source: skills/tw-income-tax-filing-prep/SKILL.md | sha256: 5f6df5829d089adb78bb6415d7a626831703ada6a8ed7cb52356b4ee04c85379 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

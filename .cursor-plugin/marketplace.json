@@ -9,6 +9,26 @@
   },
   "plugins": [
     {
+      "name": "pm-china-family-learning",
+      "source": "plugins/pm-china-family-learning",
+      "description": "Chinese families and school: a 中考 plan, a screen-time agreement, a holiday study plan, the talk after exam results, parent-group messages and a study-habit plan."
+    },
+    {
+      "name": "pm-china-public-sector",
+      "source": "plugins/pm-china-public-sector",
+      "description": "Daily writing inside Chinese government bodies and public institutions: meeting minutes, work summaries, rectification reports, speech drafts, bulletins and field research reports."
+    },
+    {
+      "name": "pm-china-small-shop",
+      "source": "plugins/pm-china-small-shop",
+      "description": "The Chinese small shop and restaurant owner: review replies, group-buying offers, a staff rota, daily takings, an opening plan and messages to regulars."
+    },
+    {
+      "name": "pm-china-factory-floor",
+      "source": "plugins/pm-china-factory-floor",
+      "description": "The Chinese factory floor: shift handover, a production daily report, supplier delivery chasers, equipment checks, the pre-shift safety talk and first article inspection."
+    },
+    {
       "name": "pm-greater-china",
       "source": "plugins/pm-greater-china",
       "description": "Hong Kong, Taiwan and Macau everyday admin in Traditional Chinese with local terms: tenancy agreements, salaries tax and 綜所稅 prep, employment contracts and a Macau newcomer question list."
@@ -946,7 +966,7 @@
     {
       "name": "pm-essentials",
       "source": "plugins/pm-essentials",
-      "description": "Core PM skills: PRD Template, Meeting Notes, Stakeholder Update, User Research Synthesis, and Competitive Analysis. The 5 skills every PM needs first."
+      "description": "Core skills to start with: PRD template, meeting notes and action items, stakeholder update, user research synthesis, competitive analysis, a decision journal, voice notes to a document, tracked changes in Word, a writing style fingerprint, and which-skill to find the rest"
     },
     {
       "name": "pm-discovery",
@@ -1107,6 +1127,11 @@
       "name": "pm-veterinary",
       "source": "plugins/pm-veterinary",
       "description": "The veterinary practice pack: tiered treatment plans with honest owner estimates, the compassionate euthanasia conversation, plain-language discharge notes, and life-stage wellness plans"
+    },
+    {
+      "name": "pm-top-50",
+      "source": "plugins/pm-top-50",
+      "description": "Fifty skills with the most behind them: every one is production-ready and has an eval case kept with it. One small plugin to install first, and the one submitted to plugin directories that limit size"
     }
   ]
 }

@@ -90,5 +90,5 @@ Port restrictions, congestion, local holidays, tide or draft limits, costs.
 - "What should we ask the agent before arrival?"
 - "Appoint an agent for this discharge"
 
-<!-- pm-claude-skills v87.0.0 | skill: port-call-brief | source: skills/port-call-brief/SKILL.md | sha256: a3c84dffad700e5522096bf064b18ed8b1bd2be263e8d5c4a26ffc75f4093663 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: port-call-brief | source: skills/port-call-brief/SKILL.md | sha256: a3c84dffad700e5522096bf064b18ed8b1bd2be263e8d5c4a26ffc75f4093663 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

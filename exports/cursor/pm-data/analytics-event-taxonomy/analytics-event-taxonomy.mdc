@@ -95,5 +95,5 @@ If the team has not said what questions it needs answered, ask before listing ev
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/analytics-event-taxonomy.html
 
-<!-- pm-claude-skills v87.0.0 | skill: analytics-event-taxonomy | source: skills/analytics-event-taxonomy/SKILL.md | sha256: f187a199bb521657e453a9f9f98cf843b20584bcf2bd665bf6ba8856bfb51435 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: analytics-event-taxonomy | source: skills/analytics-event-taxonomy/SKILL.md | sha256: f187a199bb521657e453a9f9f98cf843b20584bcf2bd665bf6ba8856bfb51435 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

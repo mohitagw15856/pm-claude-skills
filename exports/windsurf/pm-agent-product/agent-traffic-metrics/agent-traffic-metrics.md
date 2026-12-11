@@ -82,5 +82,5 @@ One page after 30 days: volume by class with the error stated, the funnel, the t
 - "Set up analytics for agent visitors"
 - "Add an agent funnel to our dashboard"
 
-<!-- pm-claude-skills v87.0.0 | skill: agent-traffic-metrics | source: skills/agent-traffic-metrics/SKILL.md | sha256: 257845ec74fd9797dab18637c59aed05bc38a68ef1b66c729f329e80c703a99e | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: agent-traffic-metrics | source: skills/agent-traffic-metrics/SKILL.md | sha256: 257845ec74fd9797dab18637c59aed05bc38a68ef1b66c729f329e80c703a99e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

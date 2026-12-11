@@ -69,5 +69,5 @@ Ask for (if not already provided), else infer and label:
 - "养老院要看什么"
 - "公办和民办养老院区别"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-care-home-comparison | source: skills/cn-care-home-comparison/SKILL.md | sha256: 693a2f0127f9ebcdad2bc5c2af704b92dd77b12e94a2dcf51e89291a714900f8 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-care-home-comparison | source: skills/cn-care-home-comparison/SKILL.md | sha256: 693a2f0127f9ebcdad2bc5c2af704b92dd77b12e94a2dcf51e89291a714900f8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -75,5 +75,5 @@ Ask for (if not already provided), else infer and label:
 - "社群没人说话怎么办"
 - "帮我做社群运营方案"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-private-domain-community-plan | source: skills/cn-private-domain-community-plan/SKILL.md | sha256: 33b0c96d0f7148fa7c214c6937ba7103f33ec6f3e8a42956ff0cf68b3f25d941 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-private-domain-community-plan | source: skills/cn-private-domain-community-plan/SKILL.md | sha256: 33b0c96d0f7148fa7c214c6937ba7103f33ec6f3e8a42956ff0cf68b3f25d941 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

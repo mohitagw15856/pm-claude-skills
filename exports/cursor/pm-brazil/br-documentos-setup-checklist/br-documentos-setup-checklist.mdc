@@ -88,5 +88,5 @@ Paid intermediaries for free services; share the CPF number only where needed.
 - "Set up my gov.br account"
 - "Documents checklist for a foreigner in Brazil"
 
-<!-- pm-claude-skills v87.0.0 | skill: br-documentos-setup-checklist | source: skills/br-documentos-setup-checklist/SKILL.md | sha256: 701a45f7927e293370bf2106fb05f83dd1c02c5bf8276719c83ce13e1cfe3a67 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: br-documentos-setup-checklist | source: skills/br-documentos-setup-checklist/SKILL.md | sha256: 701a45f7927e293370bf2106fb05f83dd1c02c5bf8276719c83ce13e1cfe3a67 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

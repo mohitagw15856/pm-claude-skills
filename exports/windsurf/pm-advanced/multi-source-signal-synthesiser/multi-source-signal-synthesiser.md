@@ -79,5 +79,5 @@ Work from what is given. If any of these is missing, still produce the complete 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/multi-source-signal-synthesiser.html
 
-<!-- pm-claude-skills v87.0.0 | skill: multi-source-signal-synthesiser | source: skills/multi-source-signal-synthesiser/SKILL.md | sha256: 4c83fb787387e13395eb81e3350be76e5833fe015a14dc7ba5749ba44b81c0ff | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: multi-source-signal-synthesiser | source: skills/multi-source-signal-synthesiser/SKILL.md | sha256: 4c83fb787387e13395eb81e3350be76e5833fe015a14dc7ba5749ba44b81c0ff | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -14,6 +14,8 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://mohitagw15856.github.io/pm-claude-skills';
 export const CLIPS = ['prd-template', 'lease-decoder', 'user-interview-synthesis', 'stakeholder-update', 'launch-readiness', 'pricing-strategy', 'competitor-teardown', 'code-review-checklist', 'agent-wallet-setup', 'resume'];
+// Chinese clips, drawn from the Chinese translation of each skill.
+export const CLIPS_ZH = ['cn-weekly-report', 'cn-fupan', 'cn-year-end-review', 'cn-jargon-translator', 'cn-shuzhi-deck', 'cn-year-end-bonus', 'cn-next-year-plan', 'exam-study-plan', 'summarize-anything', 'cn-promotion-defence'];
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const clean = (s) => String(s).replace(/\[[^\]]*\]\([^)]*\)/g, '').replace(/[*_`#>]/g, '').replace(/\s+/g, ' ').trim();
 const cut = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/[\s,;:.]+$/, '') + '…' : s);
@@ -30,18 +32,19 @@ const section = (text, re) => {
 };
 
 // The request a person might type, and the sections the skill says it produces.
-export function clipData(name, text) {
+export function clipData(name, text, { zh = false } = {}) {
   const title = clean((text.match(/^# (.+)$/m) || [, name])[1]).replace(/ Skill$/, '');
-  const triggers = section(text, /^## Example Trigger/i).map((l) => (l.match(/^[-*]\s+["“]?(.+?)["”]?\s*$/) || [])[1]).filter(Boolean);
+  const triggers = section(text, /^## (Example Trigger|示例触发语)/i).map((l) => (l.match(/^[-*]\s+["“]?(.+?)["”]?\s*$/) || [])[1]).filter(Boolean);
   // Prefer a phrase with no [placeholder] in it, so the request reads as something a person typed.
   const trigger = triggers.find((x) => !/[\[\]]/.test(x)) || triggers[0];
-  const body = section(text, /^## (Output|Template Structure|Update Structure)/i);
+  const body = section(text, /^## (Output|Template Structure|Update Structure|输出)/i);
   let parts = body.filter((l) => /^#{2,4} /.test(l)).map((l) => clean(l));
   const bold = body.map((l) => (l.match(/^\*\*(?:\d+\.\s*)?([^*]+)\*\*/) || [])[1]).filter(Boolean).map(clean);
   if (parts.length < 3 && bold.length > parts.length) parts = bold;
   if (parts.length < 3) parts = [...parts, ...body.map((l) => (l.match(/^\|\s*([^|]+?)\s*\|/) || [])[1]).filter((c) => c && !/^[-:\s]+$/.test(c)).map(clean)];
-  parts = [...new Set(parts.map((p) => p.replace(/^\d+[.)]\s*/, '').replace(/\[.*$/, '').replace(/[:：]\s*$/, '').trim()).filter((p) => p.length > 2))].slice(0, 5).map((p) => cut(p, 44));
-  return { name, title, request: cut(clean(trigger || `Help me with ${title.toLowerCase()}.`), 58), parts };
+  parts = [...new Set(parts.map((p) => p.replace(/^\d+[.)]\s*/, '').replace(/\[.*$/, '').replace(/[:：]\s*$/, '').trim()).filter((p) => p.length > 2))].slice(0, 5).map((p) => cut(zh ? p.replace(/\s*[（(][^）)]*[A-Za-z][^）)]*[）)]\s*$/, '') : p, zh ? 24 : 44));
+  // Chinese characters are about twice as wide, so the limits are halved.
+  return { name, title: zh ? title.replace(/\s*[（(][^）)]*[）)]\s*$/, '') : title, request: cut(clean(trigger || (zh ? `帮我做一份${title}。` : `Help me with ${title.toLowerCase()}.`)), zh ? 30 : 58), parts };
 }
 
 export function clipSvg({ name, title, request, parts }) {
@@ -76,6 +79,13 @@ export function clipSvg({ name, title, request, parts }) {
 export function build() {
   const clips = CLIPS.map((name) => clipData(name, readFileSync(join(root, 'skills', name, 'SKILL.md'), 'utf8')));
   const files = new Map(clips.map((c) => [join('web', 'clips', `${c.name}.svg`), clipSvg(c)]));
+  const zhClips = CLIPS_ZH.filter((name) => existsSync(join(root, 'skills-i18n', 'zh', name, 'SKILL.md'))).map((name) => clipData(name, readFileSync(join(root, 'skills-i18n', 'zh', name, 'SKILL.md'), 'utf8'), { zh: true })).filter((c) => c.parts.length >= 2);
+  for (const c of zhClips) files.set(join('web', 'clips', `zh-${c.name}.svg`), clipSvg(c));
+  const zhCards = zhClips.map((c) => `  <section class="dm" lang="zh-CN">
+    <h2>${esc(c.title)}</h2>
+    <img src="clips/zh-${c.name}.svg" width="640" height="${150 + c.parts.length * 30}" loading="lazy" alt="${esc(`一句请求“${c.request}”调用 ${c.name} 技能，产出：${c.parts.join('；')}。`)}" />
+    <p><a href="index.html?skill=${c.name}">▶ 在线试用</a> · <a href="skill/${c.name}.html">查看技能</a></p>
+  </section>`);
   const cards = clips.map((c) => `  <section class="dm">
     <h2>${esc(c.title)}</h2>
     <img src="clips/${c.name}.svg" width="640" height="${150 + c.parts.length * 30}" loading="lazy" alt="${esc(`A request, "${c.request}", loads the ${c.name} skill, which produces: ${c.parts.join('; ')}.`)}" />
@@ -107,6 +117,9 @@ export function build() {
   <p class="lead">A plain request, the skill it loads, and the sections that come back. One clip for each of ten skills people start with.</p>
   <div class="note"><b>What these are:</b> illustrations built from each skill's own text: the request is one of its trigger phrases and the ticks are the headings of its output section. They are not recordings of a model run. To see real output, run the skill in the playground, or watch the recorded <a href="demos.html">demo videos</a>.</div>
 ${cards.join('\n')}
+  <h2 id="zh" lang="zh-CN">中文技能</h2>
+  <p class="lead" lang="zh-CN">同样的画法，文字来自每个技能的中文版。</p>
+${zhCards.join('\n')}
   <p class="lead">Embed a clip in your own page or README: <code>${SITE}/clips/&lt;skill&gt;.svg</code>.</p>
 </main>
 <script src="nav.js" defer></script>
@@ -117,14 +130,26 @@ ${cards.join('\n')}
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  // One clip for any skill, on demand: --skill <name> [--zh] [--out file.svg]. Prints the SVG without --out.
+  const at = process.argv.indexOf('--skill');
+  if (at !== -1) {
+    const name = String(process.argv[at + 1] || '');
+    const zh = process.argv.includes('--zh');
+    const file = zh ? join(root, 'skills-i18n', 'zh', name, 'SKILL.md') : join(root, 'skills', name, 'SKILL.md');
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(name) || !existsSync(file)) { console.error(`No ${zh ? 'Chinese version of a ' : ''}skill named ${name}.`); process.exit(1); }
+    const svg = clipSvg(clipData(name, readFileSync(file, 'utf8'), { zh }));
+    const outAt = process.argv.indexOf('--out');
+    if (outAt !== -1 && process.argv[outAt + 1]) { writeFileSync(process.argv[outAt + 1], svg); console.log(`Wrote ${process.argv[outAt + 1]}`); } else process.stdout.write(svg);
+    process.exit(0);
+  }
   const files = build();
   const stale = [...files].filter(([f, text]) => !existsSync(join(root, f)) || readFileSync(join(root, f), 'utf8') !== text).map(([f]) => f);
   if (process.argv.includes('--check')) {
     if (stale.length) { console.error(`Demo clips out of date: ${stale.join(', ')}. Run: node scripts/build-demo-clips.mjs`); process.exit(1); }
-    console.log(`Demo clips: ${CLIPS.length} clips and the page match the skills. ✓`);
+    console.log(`Demo clips: ${files.size - 1} clips and the page match the skills. ✓`);
   } else {
     mkdirSync(join(root, 'web', 'clips'), { recursive: true });
     for (const [f, text] of files) writeFileSync(join(root, f), text);
-    console.log(`Wrote ${CLIPS.length} demo clips and web/clips.html (${stale.length} changed).`);
+    console.log(`Wrote ${files.size - 1} demo clips and web/clips.html (${stale.length} changed).`);
   }
 }

@@ -89,5 +89,5 @@ Ask for (if not already provided):
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/delta-briefing.html
 
-<!-- pm-claude-skills v87.0.0 | skill: delta-briefing | source: skills/delta-briefing/SKILL.md | sha256: 4c3e92bce798d63a9901f75cbe56414e09d95687d73571b9f7754236f9b1476d | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: delta-briefing | source: skills/delta-briefing/SKILL.md | sha256: 4c3e92bce798d63a9901f75cbe56414e09d95687d73571b9f7754236f9b1476d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -83,5 +83,5 @@ How long the photographer keeps the files, as supplied, and a recommendation to 
 - "Explain which file is for what"
 - "How do I explain my selection to the client?"
 
-<!-- pm-claude-skills v87.0.0 | skill: image-delivery-notes | source: skills/image-delivery-notes/SKILL.md | sha256: a9a7212b0578a56d71e40ac68904e1ed596a6b726328d23339faeb641c2cd356 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: image-delivery-notes | source: skills/image-delivery-notes/SKILL.md | sha256: a9a7212b0578a56d71e40ac68904e1ed596a6b726328d23339faeb641c2cd356 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

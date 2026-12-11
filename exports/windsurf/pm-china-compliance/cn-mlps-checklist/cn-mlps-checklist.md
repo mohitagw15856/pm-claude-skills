@@ -63,5 +63,5 @@ Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills
 
 > **Confirm with the official source (官方核对渠道):** 公安机关（户政、网络安全）。Rules change: the official source's latest notice prevails over anything written here.
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-mlps-checklist | source: skills/cn-mlps-checklist/SKILL.md | sha256: 35608be90a851fd4fdc814a613a074798f7597a24a5e0b4df262226856adce40 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-mlps-checklist | source: skills/cn-mlps-checklist/SKILL.md | sha256: 35608be90a851fd4fdc814a613a074798f7597a24a5e0b4df262226856adce40 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

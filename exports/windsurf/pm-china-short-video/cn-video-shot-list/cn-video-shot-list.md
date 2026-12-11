@@ -64,5 +64,5 @@ Ask for (if not already provided), else infer and label:
 - "给我一份拍摄清单"
 - "一个人怎么拍短视频"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-video-shot-list | source: skills/cn-video-shot-list/SKILL.md | sha256: 5c4fcab303700ebe12d80611ac9fa7f33bf2b65338c9a70d8ead2fa8c976dc67 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-video-shot-list | source: skills/cn-video-shot-list/SKILL.md | sha256: 5c4fcab303700ebe12d80611ac9fa7f33bf2b65338c9a70d8ead2fa8c976dc67 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

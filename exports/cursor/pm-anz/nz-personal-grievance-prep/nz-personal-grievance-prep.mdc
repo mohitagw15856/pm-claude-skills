@@ -88,5 +88,5 @@ Employment New Zealand's mediation service, community law centres, a union, an e
 - "Prepare me for employment mediation"
 - "Organise my facts after being dismissed"
 
-<!-- pm-claude-skills v87.0.0 | skill: nz-personal-grievance-prep | source: skills/nz-personal-grievance-prep/SKILL.md | sha256: 011a9d821a4cee916791d84970d1fe748d8f0373fe9fdedca544eb98d33e10c9 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: nz-personal-grievance-prep | source: skills/nz-personal-grievance-prep/SKILL.md | sha256: 011a9d821a4cee916791d84970d1fe748d8f0373fe9fdedca544eb98d33e10c9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -132,7 +132,7 @@ const readme = [
   '## 如实说明',
   '',
   '- 维护者没有在任何平台实际提交过这些资料，不保证能通过审核。',
-  '- 名称、简介的字数上限各平台不同，超出时请自行删减。',
+  '- 名称、简介的字数上限各平台不同。`node integrations/cn-agent-stores/fit.mjs --skill <名称> --store <平台>` 可以按上限裁剪，但各平台的上限我们没有核实过（`data/cn-agent-stores.json` 里都是空的），请照着平台表单上的数字用 `--name-max`、`--intro-max` 等参数填。',
   '- 涉及法律、税务、医疗、金融的技能，平台可能要求资质或限制公开发布，以平台规则为准。技能本身只帮用户整理信息和问题，不构成专业意见，发布时建议在简介里写明。',
   '- 资料页由脚本从中文技能生成，技能更新后重新运行 `node scripts/build-cn-agent-listings.mjs` 即可。',
   '- 只想复制技能全文、不需要上架资料的，见 [integrations/coze-yuanqi](../coze-yuanqi/README.md)。',

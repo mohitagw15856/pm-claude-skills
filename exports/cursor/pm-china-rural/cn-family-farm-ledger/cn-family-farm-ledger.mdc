@@ -72,5 +72,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我算算一亩地的成本"
 - "农场成本利润表"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-family-farm-ledger | source: skills/cn-family-farm-ledger/SKILL.md | sha256: 47a12567bfdf40035cf99f334d04f0d9d99cd46e22e23cfc3743772e46589a2f | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-family-farm-ledger | source: skills/cn-family-farm-ledger/SKILL.md | sha256: 47a12567bfdf40035cf99f334d04f0d9d99cd46e22e23cfc3743772e46589a2f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

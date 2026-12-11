@@ -74,5 +74,5 @@ Date, times, room, cost, deposit, key collection, the person to ring on the day,
 - "Write a booking confirmation"
 - "What should I ask before accepting this party booking?"
 
-<!-- pm-claude-skills v87.0.0 | skill: hall-hire-booking-reply | source: skills/hall-hire-booking-reply/SKILL.md | sha256: dd56bc131a54e5b3d7c598205f6bac8a6d799590a6797de4b06afdb1b015d226 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: hall-hire-booking-reply | source: skills/hall-hire-booking-reply/SKILL.md | sha256: dd56bc131a54e5b3d7c598205f6bac8a6d799590a6797de4b06afdb1b015d226 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

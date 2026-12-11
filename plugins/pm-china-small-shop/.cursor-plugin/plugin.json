@@ -1,0 +1,22 @@
+{
+  "name": "pm-china-small-shop",
+  "displayName": "PM Skills: China Small Shop",
+  "version": "1.0.0",
+  "description": "The Chinese small shop and restaurant owner: review replies, group-buying offers, a staff rota, daily takings, an opening plan and messages to regulars.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "small-business",
+    "restaurant",
+    "retail",
+    "meituan"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}
