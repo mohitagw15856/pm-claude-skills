@@ -76,5 +76,5 @@ Points where the English was ambiguous or the note assumes facts not given.
 - "给客户业务部门写个白话说明"
 - "Summarise our memo for the Chinese side"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-client-explainer-zh | source: skills/law-client-explainer-zh/SKILL.md | sha256: f504ec6a1873b2c1699553cb2cdc1cd5550caec3b2587605b337e895dfdab240 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-client-explainer-zh | source: skills/law-client-explainer-zh/SKILL.md | sha256: f504ec6a1873b2c1699553cb2cdc1cd5550caec3b2587605b337e895dfdab240 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

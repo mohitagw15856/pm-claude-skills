@@ -87,5 +87,5 @@ Second-visit rate, visits per member per week, 90-day survival of new joiners, r
 - "Write a message for members who have stopped coming"
 - "Why are members leaving?"
 
-<!-- pm-claude-skills v89.0.0 | skill: member-retention-plan | source: skills/member-retention-plan/SKILL.md | sha256: 9f00e87a5a468c5ea88c4268d0a19290e0417a2705009a3a79a266f127b4427c | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: member-retention-plan | source: skills/member-retention-plan/SKILL.md | sha256: 9f00e87a5a468c5ea88c4268d0a19290e0417a2705009a3a79a266f127b4427c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -70,5 +70,5 @@ Any place where the interpretation or next step was not supplied and has been le
 - "Draft a letter saying the scan was normal but we will repeat bloods"
 - "Make this results letter easier to read"
 
-<!-- pm-claude-skills v89.0.0 | skill: patient-results-letter | source: skills/patient-results-letter/SKILL.md | sha256: f8a6a8102b2bd2b60f0dddacf8919e1c6b4c48755d62a8075c01f09b9e0712a4 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: patient-results-letter | source: skills/patient-results-letter/SKILL.md | sha256: f8a6a8102b2bd2b60f0dddacf8919e1c6b4c48755d62a8075c01f09b9e0712a4 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

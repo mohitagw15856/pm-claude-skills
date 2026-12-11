@@ -87,5 +87,5 @@ Can the goal be seen early? Is the new mechanic safe on first use? Is there a re
 - "Design this encounter on paper"
 - "What should the blockout prove?"
 
-<!-- pm-claude-skills v89.0.0 | skill: level-design-brief | source: skills/level-design-brief/SKILL.md | sha256: a398cffce7c0a94451dd91f09e08c47e86093e7547e3d85a245ad85cad9b3054 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: level-design-brief | source: skills/level-design-brief/SKILL.md | sha256: a398cffce7c0a94451dd91f09e08c47e86093e7547e3d85a245ad85cad9b3054 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

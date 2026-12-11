@@ -87,5 +87,5 @@ Anything that warrants a clinician's review before progressing.
 - "How do I explain this plateau?"
 - "Prepare questions for the review session"
 
-<!-- pm-claude-skills v89.0.0 | skill: client-progress-review | source: skills/client-progress-review/SKILL.md | sha256: da6089b288551c1e718a5537eee67179d0b4af552d8267b80f8af58e2522f102 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: client-progress-review | source: skills/client-progress-review/SKILL.md | sha256: da6089b288551c1e718a5537eee67179d0b4af552d8267b80f8af58e2522f102 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

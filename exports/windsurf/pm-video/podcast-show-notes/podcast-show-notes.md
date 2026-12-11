@@ -90,5 +90,5 @@ Work only from the transcript. If it has no timestamps, write the chapter titles
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/podcast-show-notes.html
 
-<!-- pm-claude-skills v89.0.0 | skill: podcast-show-notes | source: skills/podcast-show-notes/SKILL.md | sha256: fb67eceb4dea9ab31034834c34006d836a8fc28ab6150010dc8d12a2a30b0863 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: podcast-show-notes | source: skills/podcast-show-notes/SKILL.md | sha256: fb67eceb4dea9ab31034834c34006d836a8fc28ab6150010dc8d12a2a30b0863 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

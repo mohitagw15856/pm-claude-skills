@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">
-<title>Recent releases: v86.0.0 Every agent app (7 December), v87.0.0 Professions, regions and China (11 December), v88.0.0 Proof and China (11 December) and v89.0.0 Cross-border law (11 December), the latest.</title>
+<title>Recent releases: v87.0.0 Professions, regions and China (11 December), v88.0.0 Proof and China (11 December), v89.0.0 Cross-border law (11 December) and v90.0.0 Construction and investment law (12 December), the latest.</title>
 <rect width="920" height="340" rx="16" fill="#0d1117"/>
 <text x="460" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#e6edf3">What's new, release by release</text>
 <line x1="70" y1="96" x2="850" y2="96" stroke="#30363d" stroke-width="4" stroke-linecap="round"/>
 <circle cx="122" cy="96" r="9" fill="#8b949e"/>
-<text x="122" y="70" text-anchor="middle" font-size="12" fill="#8b949e">7 Dec</text><rect x="20" y="126" width="204" height="190" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="38" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="#8b949e">v86.0.0</text><text x="38" y="182" font-size="13.5" font-weight="700" fill="#e6edf3">Every agent app</text>
-<rect x="38" y="200" width="168" height="26" rx="13" fill="#21262d"/><text x="50" y="217" font-size="11.5" fill="#e6edf3">One agents command</text>
-<rect x="38" y="236" width="168" height="26" rx="13" fill="#21262d"/><text x="50" y="253" font-size="11.5" fill="#e6edf3">Pocket and Chinese cards</text>
-<rect x="38" y="272" width="168" height="26" rx="13" fill="#21262d"/><text x="50" y="289" font-size="11.5" fill="#e6edf3">Wallet, switching, families</text>
+<text x="122" y="70" text-anchor="middle" font-size="12" fill="#8b949e">11 Dec</text><rect x="20" y="126" width="204" height="190" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="38" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="#8b949e">v87.0.0</text><text x="38" y="182" font-size="10.5" font-weight="700" fill="#e6edf3">Professions, regions and China</text>
+<rect x="38" y="200" width="168" height="26" rx="13" fill="#21262d"/><text x="50" y="217" font-size="11.5" fill="#e6edf3">41 new bundles</text>
+<rect x="38" y="236" width="168" height="26" rx="13" fill="#21262d"/><text x="50" y="253" font-size="11.5" fill="#e6edf3">Everyday life in China</text>
+<rect x="38" y="272" width="168" height="26" rx="13" fill="#21262d"/><text x="50" y="289" font-size="11.5" fill="#e6edf3">Bundle scaffolder, gap finder</text>
 <circle cx="347" cy="96" r="9" fill="#58a6ff"/>
-<text x="347" y="70" text-anchor="middle" font-size="12" fill="#8b949e">11 Dec</text><rect x="245" y="126" width="204" height="190" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="263" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="#58a6ff">v87.0.0</text><text x="263" y="182" font-size="11.5" font-weight="700" fill="#e6edf3">Professions, regions and China</text>
-<rect x="263" y="200" width="168" height="26" rx="13" fill="#21262d"/><text x="275" y="217" font-size="11.5" fill="#e6edf3">41 new bundles</text>
-<rect x="263" y="236" width="168" height="26" rx="13" fill="#21262d"/><text x="275" y="253" font-size="11.5" fill="#e6edf3">Everyday life in China</text>
-<rect x="263" y="272" width="168" height="26" rx="13" fill="#21262d"/><text x="275" y="289" font-size="11.5" fill="#e6edf3">Bundle scaffolder, gap finder</text>
+<text x="347" y="70" text-anchor="middle" font-size="12" fill="#8b949e">11 Dec</text><rect x="245" y="126" width="204" height="190" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="263" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="#58a6ff">v88.0.0</text><text x="263" y="182" font-size="13.5" font-weight="700" fill="#e6edf3">Proof and China</text>
+<rect x="263" y="200" width="168" height="26" rx="13" fill="#21262d"/><text x="275" y="217" font-size="11.5" fill="#e6edf3">Evidence for every skill</text>
+<rect x="263" y="236" width="168" height="26" rx="13" fill="#21262d"/><text x="275" y="253" font-size="11.5" fill="#e6edf3">Four new China packs</text>
+<rect x="263" y="272" width="168" height="26" rx="13" fill="#21262d"/><text x="275" y="289" font-size="11.5" fill="#e6edf3">Presets, live data, chains</text>
 <circle cx="572" cy="96" r="9" fill="#d2a8ff"/>
-<text x="572" y="70" text-anchor="middle" font-size="12" fill="#8b949e">11 Dec</text><rect x="470" y="126" width="204" height="190" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="488" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="#d2a8ff">v88.0.0</text><text x="488" y="182" font-size="13.5" font-weight="700" fill="#e6edf3">Proof and China</text>
-<rect x="488" y="200" width="168" height="26" rx="13" fill="#21262d"/><text x="500" y="217" font-size="11.5" fill="#e6edf3">Evidence for every skill</text>
-<rect x="488" y="236" width="168" height="26" rx="13" fill="#21262d"/><text x="500" y="253" font-size="11.5" fill="#e6edf3">Four new China packs</text>
-<rect x="488" y="272" width="168" height="26" rx="13" fill="#21262d"/><text x="500" y="289" font-size="11.5" fill="#e6edf3">Presets, live data, chains</text>
+<text x="572" y="70" text-anchor="middle" font-size="12" fill="#8b949e">11 Dec</text><rect x="470" y="126" width="204" height="190" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/><text x="488" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="#d2a8ff">v89.0.0</text><text x="488" y="182" font-size="13.5" font-weight="700" fill="#e6edf3">Cross-border law</text>
+<rect x="488" y="200" width="168" height="26" rx="13" fill="#21262d"/><text x="500" y="217" font-size="11.5" fill="#e6edf3">Bilingual legal work</text>
+<rect x="488" y="236" width="168" height="26" rx="13" fill="#21262d"/><text x="500" y="253" font-size="11.5" fill="#e6edf3">Construction, arbitration</text>
+<rect x="488" y="272" width="168" height="26" rx="13" fill="#21262d"/><text x="500" y="289" font-size="11.5" fill="#e6edf3">Runs on a local model</text>
 <circle cx="797" cy="96" r="13" fill="#3fb950"/>
 <circle cx="797" cy="96" r="19" fill="none" stroke="#3fb950" stroke-width="2" opacity="0.6"/>
-<text x="797" y="70" text-anchor="middle" font-size="12" fill="#8b949e">11 Dec</text><rect x="695" y="126" width="204" height="190" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="2"/><text x="713" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="#3fb950">v89.0.0  · latest</text><text x="713" y="182" font-size="13.5" font-weight="700" fill="#e6edf3">Cross-border law</text>
-<rect x="713" y="200" width="168" height="26" rx="13" fill="#21262d"/><text x="725" y="217" font-size="11.5" fill="#e6edf3">Bilingual legal work</text>
-<rect x="713" y="236" width="168" height="26" rx="13" fill="#21262d"/><text x="725" y="253" font-size="11.5" fill="#e6edf3">Construction and arbitration</text>
-<rect x="713" y="272" width="168" height="26" rx="13" fill="#21262d"/><text x="725" y="289" font-size="11.5" fill="#e6edf3">Runs on a local model</text>
+<text x="797" y="70" text-anchor="middle" font-size="12" fill="#8b949e">12 Dec</text><rect x="695" y="126" width="204" height="190" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="2"/><text x="713" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="#3fb950">v90.0.0  · latest</text><text x="713" y="182" font-size="10.5" font-weight="700" fill="#e6edf3">Construction, investment law</text>
+<rect x="713" y="200" width="168" height="26" rx="13" fill="#21262d"/><text x="725" y="217" font-size="11.5" fill="#e6edf3">Due diligence, JVs</text>
+<rect x="713" y="236" width="168" height="26" rx="13" fill="#21262d"/><text x="725" y="253" font-size="11.5" fill="#e6edf3">Bond calls, claims</text>
+<rect x="713" y="272" width="168" height="26" rx="13" fill="#21262d"/><text x="725" y="289" font-size="11.5" fill="#e6edf3">State-owned clients</text>
 </svg>

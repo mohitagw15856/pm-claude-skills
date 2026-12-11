@@ -80,5 +80,5 @@ One page, both languages.
 - "Brief the paralegals on document review"
 - "双语文件怎么审"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-document-review-protocol | source: skills/law-document-review-protocol/SKILL.md | sha256: b7febdb21d3fc18ff05eefe8285f0ed5a09b95b5f6b9ed49f8e3a6c4843e9b7f | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-document-review-protocol | source: skills/law-document-review-protocol/SKILL.md | sha256: b7febdb21d3fc18ff05eefe8285f0ed5a09b95b5f6b9ed49f8e3a6c4843e9b7f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -87,5 +87,5 @@ What remains unexplained, and field data to watch after release.
 - "Document this performance regression"
 - "Set a startup budget and a check"
 
-<!-- pm-claude-skills v89.0.0 | skill: performance-regression-writeup | source: skills/performance-regression-writeup/SKILL.md | sha256: d348cb73fad9af253c374175b1cf152b527fd7beb10edc4296fa665640482d2f | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: performance-regression-writeup | source: skills/performance-regression-writeup/SKILL.md | sha256: d348cb73fad9af253c374175b1cf152b527fd7beb10edc4296fa665640482d2f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

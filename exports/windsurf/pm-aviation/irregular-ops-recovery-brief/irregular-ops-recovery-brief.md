@@ -84,5 +84,5 @@ What would change the plan, and when it will be known.
 - "Lay out the options for this aircraft swap"
 - "What decisions do we need in the next hour?"
 
-<!-- pm-claude-skills v89.0.0 | skill: irregular-ops-recovery-brief | source: skills/irregular-ops-recovery-brief/SKILL.md | sha256: 663776a688aa6ea2150d24d184eada0b8becb3790dea27996d5611cac48075a9 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: irregular-ops-recovery-brief | source: skills/irregular-ops-recovery-brief/SKILL.md | sha256: 663776a688aa6ea2150d24d184eada0b8becb3790dea27996d5611cac48075a9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

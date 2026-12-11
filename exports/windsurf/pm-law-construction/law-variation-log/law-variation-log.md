@@ -66,5 +66,5 @@ By item: confirm in writing, submit price, give notice, escalate.
 - "哪些变更还没确认价格"
 - "Variation log for the final account"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-variation-log | source: skills/law-variation-log/SKILL.md | sha256: a491cfae4877fb0efc084d15fb7d10bef5bdd1578f95d80cd6c58961ec6e2e1f | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-variation-log | source: skills/law-variation-log/SKILL.md | sha256: a491cfae4877fb0efc084d15fb7d10bef5bdd1578f95d80cd6c58961ec6e2e1f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

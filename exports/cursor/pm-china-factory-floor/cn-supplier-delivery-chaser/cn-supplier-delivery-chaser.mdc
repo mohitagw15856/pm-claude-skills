@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "写一份催料邮件给对方老板"
 - "Chase a late supplier delivery"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-supplier-delivery-chaser | source: skills/cn-supplier-delivery-chaser/SKILL.md | sha256: 9b2317d9d0ad08a04b6667c861ee661c6c74a8e53f19d46d75aa2100d12fa43e | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-supplier-delivery-chaser | source: skills/cn-supplier-delivery-chaser/SKILL.md | sha256: 9b2317d9d0ad08a04b6667c861ee661c6c74a8e53f19d46d75aa2100d12fa43e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

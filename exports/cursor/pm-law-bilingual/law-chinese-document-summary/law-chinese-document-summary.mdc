@@ -73,5 +73,5 @@ A view, with the reason.
 - "Triage these Chinese documents"
 - "Is this worth translating in full?"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-chinese-document-summary | source: skills/law-chinese-document-summary/SKILL.md | sha256: c94be9d15e137644e9c6b59eae32132a22da8892865bbe14f492f2dd654476ec | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-chinese-document-summary | source: skills/law-chinese-document-summary/SKILL.md | sha256: c94be9d15e137644e9c6b59eae32132a22da8892865bbe14f492f2dd654476ec | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

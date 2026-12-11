@@ -67,5 +67,5 @@ Given only the app and the date, **write the full check anyway**: default thresh
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/payroll-eve-check.html
 
-<!-- pm-claude-skills v89.0.0 | skill: payroll-eve-check | source: skills/payroll-eve-check/SKILL.md | sha256: b1172d151d81df6aca3ae5dd2e23d5af24353b1502bdafbdb74033ab0f5f657d | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: payroll-eve-check | source: skills/payroll-eve-check/SKILL.md | sha256: b1172d151d81df6aca3ae5dd2e23d5af24353b1502bdafbdb74033ab0f5f657d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

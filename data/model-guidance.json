@@ -5150,6 +5150,16 @@
    "effort": "low",
    "rule": "short"
   },
+  "law-board-risk-memo-zh": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-bond-call-response": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "law-chinese-document-summary": {
    "role": "fast",
    "effort": "low",
@@ -5170,6 +5180,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "law-concession-offtake-review": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "law-contract-notice-tracker": {
    "role": "fast",
    "effort": "low",
@@ -5180,7 +5195,22 @@
    "effort": "low",
    "rule": "short"
   },
+  "law-dd-red-flag-report": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-dd-request-list": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "law-delay-chronology": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-dispute-board-referral-outline": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -5195,12 +5225,42 @@
    "effort": "low",
    "rule": "short"
   },
+  "law-eot-claim-narrative": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "law-epc-red-flag-review": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
   },
+  "law-financing-bankability-questions": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-force-majeure-notice-drafter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "law-governing-language-check": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-interface-risk-matrix": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-jv-consortium-review": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-listed-disclosure-questions": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
@@ -5235,6 +5295,16 @@
    "effort": "low",
    "rule": "short"
   },
+  "law-particular-conditions-comparison": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-payment-certificate-tracker": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "law-pitch-tailoring": {
    "role": "fast",
    "effort": "low",
@@ -5245,12 +5315,47 @@
    "effort": "low",
    "rule": "short"
   },
+  "law-quantum-claim-schedule": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-regional-counsel-question-pack": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "law-research-memo": {
    "role": "fast",
    "effort": "low",
    "rule": "short"
   },
   "law-sanctions-screening-questions": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-settlement-options-paper": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "law-soe-approval-paper": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-spa-sha-issues-list": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-subcontract-back-to-back-check": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-termination-notice-check": {
    "role": "fast",
    "effort": "low",
    "rule": "short"

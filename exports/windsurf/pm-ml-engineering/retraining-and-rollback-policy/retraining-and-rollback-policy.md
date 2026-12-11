@@ -86,5 +86,5 @@ When this policy is revisited.
 - "What should our promotion gate check?"
 - "How often should we retrain?"
 
-<!-- pm-claude-skills v89.0.0 | skill: retraining-and-rollback-policy | source: skills/retraining-and-rollback-policy/SKILL.md | sha256: ad456b579638f0ca980a16687a8c84ce4bcc3b9b283b87a13783f920b81c29e6 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: retraining-and-rollback-policy | source: skills/retraining-and-rollback-policy/SKILL.md | sha256: ad456b579638f0ca980a16687a8c84ce4bcc3b9b283b87a13783f920b81c29e6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

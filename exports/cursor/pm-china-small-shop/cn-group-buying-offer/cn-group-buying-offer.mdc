@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "团购会不会越卖越亏"
 - "Design a group-buying deal for my shop"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-group-buying-offer | source: skills/cn-group-buying-offer/SKILL.md | sha256: f0ddf7029fb6fc808e0aef6213542d7006a55011992023dff833c53266728b23 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-group-buying-offer | source: skills/cn-group-buying-offer/SKILL.md | sha256: f0ddf7029fb6fc808e0aef6213542d7006a55011992023dff833c53266728b23 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

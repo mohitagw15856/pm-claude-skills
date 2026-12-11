@@ -71,5 +71,5 @@ Page limits, numbering, translation, electronic filing, copies.
 - "Work-back plan to the hearing"
 - "程序时间表怎么排"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-procedural-timetable-builder | source: skills/law-procedural-timetable-builder/SKILL.md | sha256: e25de1c6cce577f9a79c184047bf412437eeb1631ddb1f2c0b75e6917db09786 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-procedural-timetable-builder | source: skills/law-procedural-timetable-builder/SKILL.md | sha256: e25de1c6cce577f9a79c184047bf412437eeb1631ddb1f2c0b75e6917db09786 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

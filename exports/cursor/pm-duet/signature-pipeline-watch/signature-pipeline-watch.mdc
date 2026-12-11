@@ -64,5 +64,5 @@ Given only the app, **write the full watch anyway**: stuck after 3 working days,
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/signature-pipeline-watch.html
 
-<!-- pm-claude-skills v89.0.0 | skill: signature-pipeline-watch | source: skills/signature-pipeline-watch/SKILL.md | sha256: 049234d985afb084f80d46b99ece0e6e58cde06c25e47783fc0b178d2263c485 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: signature-pipeline-watch | source: skills/signature-pipeline-watch/SKILL.md | sha256: 049234d985afb084f80d46b99ece0e6e58cde06c25e47783fc0b178d2263c485 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

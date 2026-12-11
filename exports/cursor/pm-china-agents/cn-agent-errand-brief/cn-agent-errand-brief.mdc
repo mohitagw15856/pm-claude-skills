@@ -76,5 +76,5 @@ Platform rules on 代办, 退改 and 实名 are marked 需核实 with the platfo
 - "我想让AI帮我订国庆回家的高铁票，怎么说才不会订错？"
 - "AI助理帮我办事的时候问我要验证码，可以给吗？"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-agent-errand-brief | source: skills/cn-agent-errand-brief/SKILL.md | sha256: d87111fe063c794302fc328f5d0e1fe61b6401b67aefd5cd32437a612619be10 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-agent-errand-brief | source: skills/cn-agent-errand-brief/SKILL.md | sha256: d87111fe063c794302fc328f5d0e1fe61b6401b67aefd5cd32437a612619be10 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

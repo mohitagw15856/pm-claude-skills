@@ -73,5 +73,5 @@ Statement-of-work / contracting practice — explicit scope + exclusions, accept
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/statement-of-work.html
 
-<!-- pm-claude-skills v89.0.0 | skill: statement-of-work | source: skills/statement-of-work/SKILL.md | sha256: 52d85325ceeb466af0d447ab8a5533b111ee428c6570856d4a59ac608f45d9eb | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: statement-of-work | source: skills/statement-of-work/SKILL.md | sha256: 52d85325ceeb466af0d447ab8a5533b111ee428c6570856d4a59ac608f45d9eb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

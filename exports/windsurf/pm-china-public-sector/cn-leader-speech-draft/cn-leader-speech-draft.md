@@ -65,5 +65,5 @@ Ask for (if not already provided), else infer and label:
 - "讲话稿提纲帮我列一下"
 - "Draft a speech for our director"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-leader-speech-draft | source: skills/cn-leader-speech-draft/SKILL.md | sha256: 63614b8c97328858b16e641118801668960f3b6c4b51e43132ed18a28998eb63 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-leader-speech-draft | source: skills/cn-leader-speech-draft/SKILL.md | sha256: 63614b8c97328858b16e641118801668960f3b6c4b51e43132ed18a28998eb63 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

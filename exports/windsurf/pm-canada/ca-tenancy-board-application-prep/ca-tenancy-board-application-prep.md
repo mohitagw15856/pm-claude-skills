@@ -90,5 +90,5 @@ What to keep doing: paying rent, keeping records, communicating in writing.
 - "Organise my evidence for a rental dispute"
 - "What do I need to check for my province?"
 
-<!-- pm-claude-skills v89.0.0 | skill: ca-tenancy-board-application-prep | source: skills/ca-tenancy-board-application-prep/SKILL.md | sha256: 9d8cd578f2f255fe1ab5b15cc9c6a96a712bf1a7f034ba35ad7cc4740884be9e | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: ca-tenancy-board-application-prep | source: skills/ca-tenancy-board-application-prep/SKILL.md | sha256: 9d8cd578f2f255fe1ab5b15cc9c6a96a712bf1a7f034ba35ad7cc4740884be9e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

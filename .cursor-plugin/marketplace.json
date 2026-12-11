@@ -9,6 +9,26 @@
   },
   "plugins": [
     {
+      "name": "pm-law-chinese-clients",
+      "source": "plugins/pm-law-chinese-clients",
+      "description": "Advising Chinese state-owned and listed companies on overseas projects: internal approval papers, disclosure questions, board risk memos in Chinese and question packs for counsel in each region."
+    },
+    {
+      "name": "pm-law-construction-disputes",
+      "source": "plugins/pm-law-construction-disputes",
+      "description": "Construction disputes on international projects: extension of time narratives, termination notice checks, dispute board referrals, quantum schedules and settlement options papers."
+    },
+    {
+      "name": "pm-law-construction-advisory",
+      "source": "plugins/pm-law-construction-advisory",
+      "description": "Advisory work on international construction contracts: particular conditions comparison, back-to-back subcontract checks, bond calls, force majeure notices, interface risk and payment tracking."
+    },
+    {
+      "name": "pm-law-investment",
+      "source": "plugins/pm-law-investment",
+      "description": "Cross-border investment in energy and infrastructure: due diligence request lists and red-flag reports, share purchase and joint venture issues lists, concession and offtake reviews, and financing questions."
+    },
+    {
       "name": "pm-law-practice",
       "source": "plugins/pm-law-practice",
       "description": "Running a legal practice day to day: matter opening and conflict summaries, time narratives, bilingual client alerts, pitch tailoring and research memos for trainees and paralegals."

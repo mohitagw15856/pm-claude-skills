@@ -1,4 +1,4 @@
-# 🗂️ All 1847 Skills — full catalog
+# 🗂️ All 1868 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -575,7 +575,7 @@
 | **Vendor Evaluation** (`vendor-evaluation`) | Create a structured vendor evaluation framework for any procurement decision. | — |
 | **Workshop Facilitation Guide** (`workshop-facilitation-guide`) | Design and facilitate any workshop, working session, or collaborative meeting. | — |
 
-## ⚖️ Legal & Compliance (53 skills)
+## ⚖️ Legal & Compliance (74 skills)
 
 ### `pm-compliance` — 7 skills
 
@@ -611,6 +611,15 @@
 | **Matter Glossary (案件术语表)** (`law-matter-glossary`) | Build and maintain an English and Chinese term list for one matter: defined terms, party names, project and technical terms and recurring legal… | — |
 | **Legal Translation Review (法律翻译审校)** (`law-translation-review`) | Review a legal translation between English and Chinese for shifts in meaning, not style: obligations strengthened or weakened, conditions dropped… | — |
 
+### `pm-law-chinese-clients` — 4 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Board Risk Memo in Chinese (董事会风险提示备忘录)** (`law-board-risk-memo-zh`) | Write a one-page risk memo in Chinese for a client's directors or senior managers who are not lawyers: the matter in two lines, the three to five… | — |
+| **Listed Company Disclosure Questions (上市公司披露问题清单)** (`law-listed-disclosure-questions`) | Prepare the fact sheet and the questions for securities counsel when a listed client signs, varies, disputes or loses an overseas contract or… | — |
+| **Regional Counsel Question Pack (分区域境外律师问题包)** (`law-regional-counsel-question-pack`) | Assemble the questions to put to local counsel for a project or investment in a given region (the United Kingdom, continental Europe, the Middle… | — |
+| **Internal Approval Paper for a State-Owned Client (国企内部决策汇报材料)** (`law-soe-approval-paper`) | Draft, in Chinese, the legal section of the paper a state-owned enterprise's team submits to its decision-making meeting for an overseas… | — |
+
 ### `pm-law-construction` — 6 skills
 
 | Skill | What it does | Eval |
@@ -621,6 +630,38 @@
 | **EPC Contract Red Flag Review (EPC 合同风险初审)** (`law-epc-red-flag-review`) | Give an EPC or design-and-build contract a first-pass risk read for one party: scope and employer's requirements, ground and design risk, time and… | — |
 | **Overseas Project Bid Risk Questions (海外项目投标风险问题清单)** (`law-overseas-bid-risk-questions`) | Prepare the question list a Chinese contractor or investor should work through before bidding for an infrastructure or energy project abroad: the… | — |
 | **Variation and Change Order Log (变更指令台账)** (`law-variation-log`) | Build a log of variations and change orders on a project from instructions, emails, minutes and quotations: what was instructed, by whom and with… | — |
+
+### `pm-law-construction-advisory` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Bond and Guarantee Call Response (保函索赔应对)** (`law-bond-call-response`) | Organise the response when a performance bond, advance payment guarantee or retention bond is called or a call is threatened: read the… | — |
+| **Force Majeure and Change in Law Notice Drafter (不可抗力与法律变更通知)** (`law-force-majeure-notice-drafter`) | Draft a notice of force majeure, exceptional event or change in law under a project contract from the facts: the event, the obligations affected… | — |
+| **Interface Risk Matrix (多合同界面风险矩阵)** (`law-interface-risk-matrix`) | Map the interfaces across a project's contracts (civil works, equipment supply, installation, grid or utility connection, operation and… | — |
+| **Particular Conditions Comparison (专用条款对照)** (`law-particular-conditions-comparison`) | Compare a contract's particular conditions against the standard form general conditions you supply, clause by clause: what was deleted, added or… | — |
+| **Payment Certificate and Retention Tracker (付款证书与保留金台账)** (`law-payment-certificate-tracker`) | Build a tracker of applications, certificates and payments on a construction contract from the documents: each application with date and amount… | — |
+| **Subcontract Back-to-Back Check (分包合同背靠背检查)** (`law-subcontract-back-to-back-check`) | Check a subcontract against the main contract for gaps in the back-to-back position: scope, time and notice periods, payment and pay-when-paid… | — |
+
+### `pm-law-construction-disputes` — 5 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Dispute Board Referral Outline (争议委员会提交大纲)** (`law-dispute-board-referral-outline`) | Outline a referral to a dispute adjudication or avoidance board, or a response to one, from the contract and the facts: the dispute as it has… | — |
+| **Extension of Time Claim Narrative (工期延长索赔陈述)** (`law-eot-claim-narrative`) | Draft the narrative of an extension of time claim from a chronology and the contract: each delay event with what happened, the contractual ground… | — |
+| **Quantum Claim Schedule (索赔金额明细表)** (`law-quantum-claim-schedule`) | Build a schedule of the money claimed in a construction dispute: each head of claim with the contractual basis, how the figure is made up, the… | — |
+| **Settlement Options Paper (和解方案分析)** (`law-settlement-options-paper`) | Write an options paper for a client deciding whether and how to settle a project dispute: where the dispute stands, each option (continue… | — |
+| **Termination Notice Check (解除合同通知核查)** (`law-termination-notice-check`) | Check a notice of termination, given or received, against the contract's own procedure: the ground relied on, prior notices and cure periods… | — |
+
+### `pm-law-investment` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Concession and Offtake Agreement First Read (特许经营与购电协议初审)** (`law-concession-offtake-review`) | Give a concession, power purchase or offtake agreement a first read for an investor or contractor: term and conditions to effectiveness, tariff or… | — |
+| **Due Diligence Red Flag Report (尽调重大问题报告)** (`law-dd-red-flag-report`) | Turn due diligence findings into a red-flag report for a client's decision-makers: each issue with what was found and where, why it matters to… | — |
+| **Due Diligence Request List (尽职调查清单)** (`law-dd-request-list`) | Draft a legal due diligence request list for an overseas energy or infrastructure target, tailored to the asset: corporate and title, the project… | — |
+| **Financing and Bankability Questions (融资可行性问题清单)** (`law-financing-bankability-questions`) | Prepare the questions lenders and export credit providers are likely to ask about a project's contracts, and check the documents supplied against… | — |
+| **Joint Venture and Consortium Agreement Review (联合体与合资协议审查)** (`law-jv-consortium-review`) | Review a joint venture or bidding consortium agreement for a project from one member's side: scope split and interfaces, joint and several… | — |
+| **Share Purchase and Shareholders' Agreement Issues List (股权收购与股东协议问题清单)** (`law-spa-sha-issues-list`) | Build an issues list from a draft share purchase agreement or shareholders' agreement for one side: price mechanics, conditions and long-stop… | — |
 
 ### `pm-law-outbound` — 5 skills
 
@@ -3027,4 +3068,4 @@
 
 ---
 
-_1847 skills across 230 bundles · 399 eval-scored (22%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1868 skills across 234 bundles · 399 eval-scored (21%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

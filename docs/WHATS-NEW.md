@@ -2,6 +2,15 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Construction and investment law (v90.0.0)
+
+Twenty-one more skills for cross-border legal teams, in four bundles.
+
+- **Investment:** due diligence request lists and red-flag reports, issues lists, joint venture review, concession and offtake first reads, financing questions.
+- **Construction advisory and disputes:** particular conditions comparison, back-to-back checks, bond calls, force majeure notices, interface risk, payment tracking; extension of time narratives, termination notice checks, dispute board referrals, quantum schedules and settlement papers.
+- **State-owned and listed clients:** approval papers and board memos in Chinese, disclosure questions, regional counsel question packs.
+- The full list of forty-nine is in the [guide for law firms](LAW-FIRMS.md). None is lawyer-reviewed yet.
+
 ## Cross-border law (v89.0.0)
 
 Twenty-eight skills in five bundles for legal teams working between English and Chinese.

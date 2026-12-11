@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "会议纪要的议定事项怎么表述"
 - "Write minutes for an official meeting"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-official-meeting-minutes | source: skills/cn-official-meeting-minutes/SKILL.md | sha256: b1959c18dbc00a919d0ed7daf9d7af74d6f4b78ac5dc19f37ce9cfe06812675b | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-official-meeting-minutes | source: skills/cn-official-meeting-minutes/SKILL.md | sha256: b1959c18dbc00a919d0ed7daf9d7af74d6f4b78ac5dc19f37ce9cfe06812675b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

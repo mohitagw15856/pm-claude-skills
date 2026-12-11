@@ -72,5 +72,5 @@ Every job gets an end date (see agent-scheduled-task-spec), and this table is re
 - "Make my free tier last the month"
 - "Budget my agent's recurring jobs"
 
-<!-- pm-claude-skills v89.0.0 | skill: agent-usage-budgeter | source: skills/agent-usage-budgeter/SKILL.md | sha256: d0838542962695bb41a1af7140514de304d42674f6ecc6555949411de9ce384e | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: agent-usage-budgeter | source: skills/agent-usage-budgeter/SKILL.md | sha256: d0838542962695bb41a1af7140514de304d42674f6ecc6555949411de9ce384e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

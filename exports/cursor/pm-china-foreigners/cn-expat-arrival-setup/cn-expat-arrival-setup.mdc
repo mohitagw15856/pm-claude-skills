@@ -72,5 +72,5 @@ Registration and residence-permit timing: ask HR or the exit-entry office; do no
 - "I just moved to Beijing for work"
 - "外国人刚到中国要办什么"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-expat-arrival-setup | source: skills/cn-expat-arrival-setup/SKILL.md | sha256: bb68bb56b528fb6a55b33d4ac8afef13f576b6b7a51846035e20ee3639fe897d | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-expat-arrival-setup | source: skills/cn-expat-arrival-setup/SKILL.md | sha256: bb68bb56b528fb6a55b33d4ac8afef13f576b6b7a51846035e20ee3639fe897d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

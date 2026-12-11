@@ -23,7 +23,7 @@ const DOMAINS = [
   { emoji: '🎨', label: 'Design & Content', bundles: ['pm-design', 'pm-figma', 'pm-uxwriting', 'pm-writers', 'pm-visuals'] },
   { emoji: '🤝', label: 'Customers & Sales', bundles: ['pm-cs', 'pm-support', 'pm-sales', 'pm-recruiting'] },
   { emoji: '💰', label: 'Finance, Ops & Business', bundles: ['pm-finance', 'pm-money', 'pm-calculators', 'pm-accounting', 'pm-operations', 'pm-business', 'pm-consulting', 'pm-founders'] },
-  { emoji: '⚖️', label: 'Legal & Compliance', bundles: ['pm-legal', 'pm-compliance', 'pm-law-bilingual', 'pm-law-construction', 'pm-law-arbitration', 'pm-law-outbound', 'pm-law-practice'] },
+  { emoji: '⚖️', label: 'Legal & Compliance', bundles: ['pm-legal', 'pm-compliance', 'pm-law-bilingual', 'pm-law-construction', 'pm-law-arbitration', 'pm-law-outbound', 'pm-law-practice', 'pm-law-investment', 'pm-law-construction-advisory', 'pm-law-construction-disputes', 'pm-law-chinese-clients'] },
   { emoji: '🧑', label: 'You & Career', bundles: ['pm-personal', 'pm-career', 'pm-jobsearch', 'pm-comms', 'pm-people', 'pm-hr', 'pm-lifeadmin'] },
   { emoji: '🌍', label: 'Industries & Public Sector', bundles: ['pm-health', 'pm-research', 'pm-education', 'pm-nonprofit', 'pm-crisis', 'pm-localization', 'pm-realestate', 'pm-ecommerce', 'pm-documents', 'pm-devrel', 'pm-gov', 'pm-cross'] },
 ];

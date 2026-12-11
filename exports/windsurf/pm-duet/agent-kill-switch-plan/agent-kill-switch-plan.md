@@ -78,5 +78,5 @@ Given only the agent and its apps, **write the full runbook anyway**, ordering r
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/agent-kill-switch-plan.html
 
-<!-- pm-claude-skills v89.0.0 | skill: agent-kill-switch-plan | source: skills/agent-kill-switch-plan/SKILL.md | sha256: c1fb1954ad7fed09f68513993894a32e20e767c5ded00cdb6788363ed53b8716 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: agent-kill-switch-plan | source: skills/agent-kill-switch-plan/SKILL.md | sha256: c1fb1954ad7fed09f68513993894a32e20e767c5ded00cdb6788363ed53b8716 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

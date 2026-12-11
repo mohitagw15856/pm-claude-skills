@@ -73,5 +73,5 @@ Particulars due, records to start today, follow-up notices the contract requires
 - "工期延误通知怎么写"
 - "We just got hit by a late access problem, notify the employer"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-claim-notice-drafter | source: skills/law-claim-notice-drafter/SKILL.md | sha256: 0362a2b98deb2d86687c2eebb207e6548608a0538aaf04ef2e1c45a9e3be8415 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-claim-notice-drafter | source: skills/law-claim-notice-drafter/SKILL.md | sha256: 0362a2b98deb2d86687c2eebb207e6548608a0538aaf04ef2e1c45a9e3be8415 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

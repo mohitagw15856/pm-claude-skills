@@ -68,5 +68,5 @@ Ask for (if not already provided), else infer and label:
 - "FBA和自发货哪个好"
 - "跨境物流成本怎么算"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-cross-border-logistics-compare | source: skills/cn-cross-border-logistics-compare/SKILL.md | sha256: 5bef22dddf3e2c30f49ef6db9605e0fc8aed13dc838f3bf3acc1f7ca24eb7301 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-cross-border-logistics-compare | source: skills/cn-cross-border-logistics-compare/SKILL.md | sha256: 5bef22dddf3e2c30f49ef6db9605e0fc8aed13dc838f3bf3acc1f7ca24eb7301 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

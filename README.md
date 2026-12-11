@@ -1,6 +1,6 @@
 <sub>**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md)</sub>
 
-# 🧠 PM Skills: 1847 Agent Skills for Claude, ChatGPT, Gemini, Cursor, Codex and AI agents
+# 🧠 PM Skills: 1868 Agent Skills for Claude, ChatGPT, Gemini, Cursor, Codex and AI agents
 
 <p align="center"><sub>Sponsored by</sub></p>
 <p align="center">
@@ -13,11 +13,24 @@
 </p>
 <p align="center"><sub>Main sponsors: 1 of 3 places taken, 2 open · <a href="#-sponsor-this-project">Sponsor this project</a>: who you reach, what you can book and the terms</sub></p>
 
+> ### ⚖️ New for cross-border legal teams: forty-nine skills · 涉外法律团队新增四十九个技能
+> For lawyers advising on **international construction projects and outbound investment**, in English and Chinese. They state no law, and they run on a local model, so client material stays on your machine.
+>
+> | If you work on | Start with |
+> |---|---|
+> | Construction advisory | [Particular conditions comparison](skills/law-particular-conditions-comparison/SKILL.md) · [Notice tracker](skills/law-contract-notice-tracker/SKILL.md) · [Back-to-back subcontract check](skills/law-subcontract-back-to-back-check/SKILL.md) · [Bond call response](skills/law-bond-call-response/SKILL.md) |
+> | Construction disputes | [Delay chronology](skills/law-delay-chronology/SKILL.md) · [Extension of time narrative](skills/law-eot-claim-narrative/SKILL.md) · [Termination notice check](skills/law-termination-notice-check/SKILL.md) · [Quantum schedule](skills/law-quantum-claim-schedule/SKILL.md) |
+> | Outbound investment | [Due diligence request list](skills/law-dd-request-list/SKILL.md) · [Red-flag report](skills/law-dd-red-flag-report/SKILL.md) · [Joint venture and consortium review](skills/law-jv-consortium-review/SKILL.md) · [Concession and offtake first read](skills/law-concession-offtake-review/SKILL.md) |
+> | State-owned and listed clients · 国企与上市公司 | [Internal approval paper 上会材料](skills/law-soe-approval-paper/SKILL.md) · [Board risk memo 董事会风险提示](skills/law-board-risk-memo-zh/SKILL.md) · [Disclosure questions](skills/law-listed-disclosure-questions/SKILL.md) |
+> | Two languages · 中英文 | [Bilingual clause aligner 条款对照](skills/law-bilingual-clause-aligner/SKILL.md) · [Plain Chinese client explainer](skills/law-client-explainer-zh/SKILL.md) · [Local counsel instruction](skills/law-local-counsel-instruction/SKILL.md) |
+>
+> **[The guide for law firms](docs/LAW-FIRMS.md)** · [the page](https://mohitagw15856.github.io/pm-claude-skills/law-firms.html) · None has been reviewed by a practising lawyer yet: [be the first](docs/LAW-FIRMS.md#review-one).
+
 > **Your landlord kept your deposit. You got laid off on a Tuesday. Your boss wants the PRD by Friday.**
-> Generic AI is a very confident intern. **PM Skills** is the senior colleague's notes: 1847 of them, one markdown file each. *(PM stands for Professional. Yes, we get asked.)*
+> Generic AI is a very confident intern. **PM Skills** is the senior colleague's notes: 1868 of them, one markdown file each. *(PM stands for Professional. Yes, we get asked.)*
 
 <!-- AEO Answer Capsule -->
-**PM Skills is a free, open-source library of 1847 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file that teaches an AI assistant to do one professional task to a senior standard: write a PRD, decode a lease, run a postmortem, or set limits before an AI agent pays for anything. A skill carries the framework, an output template, quality checks and anti-patterns. MIT-licensed. Works with Claude, ChatGPT, Gemini, Cursor and Codex, and as paste cards for agent apps such as Meta Muse, ChatGPT Dots and Tasks in Gemini.
+**PM Skills is a free, open-source library of 1868 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file that teaches an AI assistant to do one professional task to a senior standard: write a PRD, decode a lease, run a postmortem, or set limits before an AI agent pays for anything. A skill carries the framework, an output template, quality checks and anti-patterns. MIT-licensed. Works with Claude, ChatGPT, Gemini, Cursor and Codex, and as paste cards for agent apps such as Meta Muse, ChatGPT Dots and Tasks in Gemini.
 <!-- End AEO Capsule -->
 
 ## ⚡ Install in 30 seconds
@@ -253,7 +266,7 @@ The product-management core first, then the bundles everyone borrows. Each one i
 
 </details>
 
-Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-claude-skills add --bundle pm-decoders`. All 230 bundles with every skill and install command: **[docs/catalogue.md](docs/catalogue.md)** · every skill in one page: [SKILLS.md](SKILLS.md) · chain them: [WORKFLOWS.md](WORKFLOWS.md)
+Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-claude-skills add --bundle pm-decoders`. All 234 bundles with every skill and install command: **[docs/catalogue.md](docs/catalogue.md)** · every skill in one page: [SKILLS.md](SKILLS.md) · chain them: [WORKFLOWS.md](WORKFLOWS.md)
 
 ## 🇨🇳 中文用户
 
@@ -262,13 +275,13 @@ Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-c
 新增：电商运营（[pm-china-ecommerce](plugins/pm-china-ecommerce/)）、创业与政策申报（[pm-china-startup](plugins/pm-china-startup/)）、留学与海归（[pm-china-study-abroad](plugins/pm-china-study-abroad/)）；[微信小程序技能查找器](integrations/wechat-miniprogram/README.md)、[uTools](integrations/utools/README.md) 与 [Quicker](integrations/quicker/README.md) 插件；结果一键写回[飞书文档、语雀、钉钉文档](integrations/writeback-cn/README.md)；Qwen Code、iFlow、Kimi 可直接安装：`npx pm-claude-skills add --agent qwen`。
 会办事的 AI 助理（豆包小豆、元宝小元、千问、Kimi）：[pm-china-agents](plugins/pm-china-agents/) 五个技能，先立规矩再授权、验证码不给、限额设在支付应用里；[中文技能卡](https://mohitagw15856.github.io/pm-claude-skills/cards-zh.html)扫码即用，说明见 [docs/zh/agent-apps.md](docs/zh/agent-apps.md)。
 本次新增：车间一线（[pm-china-factory-floor](plugins/pm-china-factory-floor/)）、小店老板（[pm-china-small-shop](plugins/pm-china-small-shop/)）、机关与事业单位（[pm-china-public-sector](plugins/pm-china-public-sector/)）、家长（[pm-china-family-learning](plugins/pm-china-family-learning/)）；[长辈语音版](https://mohitagw15856.github.io/pm-claude-skills/cn-voice.html)、[技能长图](https://mohitagw15856.github.io/pm-claude-skills/cn-long-image.html)、[企业微信侧边栏](docs/zh/wecom-sidebar.md)；国产模型只填密钥即可（`PM_SKILLS_COMPAT_PRESET=deepseek`）。中文找技能的准确率和没查过的部分，见[中国版年度报告](docs/reports/china-2026.md)。
-涉外法律团队：中英文条款对照、通知义务清单、仲裁条款检查、境外律师委托函等二十八个技能，可在本机模型上运行，见[给在华国际律所的说明](docs/LAW-FIRMS.md#中文说明)。
+涉外法律团队：中英文条款对照、通知义务清单、仲裁条款检查、境外律师委托函、尽调清单、保函索赔应对、国企上会材料等四十九个技能，可在本机模型上运行，见[给在华国际律所的说明](docs/LAW-FIRMS.md#中文说明)。
 试着说："帮我写周报" · "公司要裁我，能拿多少补偿？" · "下个月公务员面试，帮我模拟一轮。"
 完整中文说明（技能包全表、常见问题、国内工具与本地模型、海报与分享卡）：**[简体中文 README](README.zh-CN.md)** · 港台用户：[繁體中文 README](README.zh-TW.md)
 
 ## 🆕 What's new
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/releases.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/releases-light.svg"><img src="docs/readme-assets/releases.svg" width="100%" alt="What's new, release by release: v86.0.0 Every agent app, v87.0.0 Professions, regions and China, v88.0.0 Proof and China and v89.0.0 Cross-border law, the latest." /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/releases.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/releases-light.svg"><img src="docs/readme-assets/releases.svg" width="100%" alt="What's new, release by release: v87.0.0 Professions, regions and China, v88.0.0 Proof and China, v89.0.0 Cross-border law and v90.0.0 Construction and investment law, the latest." /></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/v88-adds.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/v88-adds-light.svg"><img src="docs/readme-assets/v88-adds.svg" width="100%" alt="What v88 adds, in three groups: for China, learned from new AI companies, and for the long run. The list is in the table below."></picture></p>
 
@@ -276,7 +289,8 @@ Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-c
 
 | Release | What it adds | Try saying |
 |---|---|---|
-| **[v89.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/latest)** Cross-border law | Twenty-eight skills in five bundles for legal teams working between English and Chinese: bilingual clause alignment, notice tracking, delay chronologies, arbitration support, instructions to local counsel and practice tasks. They state no law, and all are short enough for a local model | "Compare the English and Chinese versions of this contract" · "把合同里的通知义务和时限列出来" · "Draft an instruction letter to local counsel" |
+| **[v90.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/latest)** Construction and investment law | Twenty-one more skills for cross-border legal teams: due diligence, joint ventures and offtake agreements; particular conditions, bond calls and payment tracking; extension of time, termination, quantum and settlement; approval papers and board memos in Chinese for state-owned and listed clients | "What did they change from the standard form?" · "业主要兑付保函怎么办" · "Write the due diligence red flag report" |
+| **[v89.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v89.0.0)** Cross-border law | Twenty-eight skills in five bundles for legal teams working between English and Chinese: bilingual clause alignment, notice tracking, delay chronologies, arbitration support, instructions to local counsel and practice tasks. They state no law, and all are short enough for a local model | "Compare the English and Chinese versions of this contract" · "把合同里的通知义务和时限列出来" · "Draft an instruction letter to local counsel" |
 | **[v88.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v88.0.0)** Proof and China | The evidence on file for every skill, with a lookup page; four China packs (factory floor, small shop, public sector, parents) and a register switch; a voice page for older users, long-image posters and a WeCom sidebar finder; skills that search or read a page first; provider presets; learning paths that run as chains; a fifty-skill plugin; a requests board | "What has been checked for prd-template?" · "帮我写今天的交接班记录" · "Run the graduate path on my notes" |
 | **[v87.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v87.0.0)** Professions, regions and China | Forty-one new bundles: twenty-six for professions and regions, fifteen for everyday life and work in China (healthcare, property, elder care, livestream, Xiaohongshu, graduate jobs, foreigners in China, Hong Kong, Taiwan and Macau). A bundle scaffolder, a gap finder, the catalogue read in parts, group robot push for Feishu, DingTalk and WeCom, and Chinese pages by season and by role | "下周双十一，帮我排直播间的人员分工和流程。" |
 | **[v86.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v86.0.0)** Every agent app | One `agents` command for seventeen agent apps, paste cards in pocket, chat, glance, drive and Chinese sizes, a card at a URL for every skill, forty-three new skills (wallet limits, switching agents, long tasks, families, prompt-built apps), five of them for personal AI assistants in China | "Set up the card my agent pays with, with limits at the bank." |
@@ -286,6 +300,8 @@ Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-c
 | **[v84.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v84.0.0)** Regions and new models | Regional packs for the Gulf, Brazil and Mexico, Germany, and Nigeria, Kenya and South Africa; packs for nurses, farmers, shop-floor retail, sports coaches, procurement and PhD students; three more China packs with a WeChat Mini Program finder, uTools and Quicker plugins, write-back to 飞书, 语雀 and 钉钉, and installs for Qwen Code, iFlow and Kimi; one model registry on the current Claude line-up, per-skill model and effort guidance, and missions that chain typed pipelines with checkpoints and resume | *"I worked in Dubai for seven years on a basic of 8,000. What is my gratuity?"* · *"Was bedeutet mein Arbeitszeugnis?"* · *"帮我写双11活动方案"* |
 | **[v83.2.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v83.2.0)** Duet support | 21 Duet-ready skills for Claude Duet and other proactive agents: standing orders, approval policies, a kill switch, small-business watchers (cash, payroll, signatures, CRM, store), team charters, an injection drill, a fake-apps sandbox, starter packs and an Add to Claude ZIP for every skill | *"Write standing orders for my Duet"* · *"Watch my Stripe and Xero every morning"* |
 | **[v83.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v83.0.0)** For everyone, everywhere | Easy Read, Teach me, voice and mixed-language questions, local rules for your place, a skill for every form, newcomer, informal-economy, disability and after-a-disaster skills, the library offline on a Raspberry Pi, a USSD menu for any phone, right-click any file, skill apps, partner checks and an expert-graded jobs exam | *"Explain this P60 to me"* · *"मेरा landlord deposit नहीं दे रहा"* |
+
+**New in v90.0:** for lawyers on international construction projects and outbound investment: [investment](plugins/pm-law-investment/) (due diligence, joint ventures, concession and offtake reads), [construction advisory](plugins/pm-law-construction-advisory/) (particular conditions, back-to-back checks, bond calls), [construction disputes](plugins/pm-law-construction-disputes/) (extension of time, termination, quantum, settlement) and [state-owned and listed clients](plugins/pm-law-chinese-clients/) (approval papers and board memos in Chinese). Forty-nine skills for cross-border legal teams in all: the [guide for law firms](docs/LAW-FIRMS.md).
 
 **New in v89.0:** for legal teams working between English and Chinese, five bundles: [bilingual work](plugins/pm-law-bilingual/), [construction and energy](plugins/pm-law-construction/), [arbitration](plugins/pm-law-arbitration/), [Chinese clients going abroad](plugins/pm-law-outbound/) and [running the practice](plugins/pm-law-practice/). They organise, compare, draft and ask; they state no rule or time limit as fact. Client material can stay on your machine: every one runs on a small local model. Start with the [guide for international law firms in China](docs/LAW-FIRMS.md). None has been reviewed by a practising lawyer yet, and the [verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html) is waiting for its first.
 
@@ -316,8 +332,8 @@ An honest summary of what is checked, measured and still unreviewed, computed fr
 <details><summary>The numbers in full, with links, and how the library checks itself</summary>
 
 <!-- TRUST-NUMBERS:START (generated by scripts/build-trust-numbers.mjs; do not edit by hand) -->
-- **Checked on every change, in CI:** structure ([SkillCheck](SKILLSPEC.md), all 1,847 skills at the L3 gate), a security audit, a near-duplicate check, a count-drift check, translation parity (223 translations in 12 languages), and a prompt-injection suite of 15 hostile documents. A change that fails any of them does not merge.
-- **Eval cases:** 996 of the 1,847 skills carry eval cases ([`evals/cases.json`](evals/cases.json)), and 163 have a worked example in [`examples/`](examples/).
+- **Checked on every change, in CI:** structure ([SkillCheck](SKILLSPEC.md), all 1,868 skills at the L3 gate), a security audit, a near-duplicate check, a count-drift check, translation parity (223 translations in 12 languages), and a prompt-injection suite of 15 hostile documents. A change that fails any of them does not merge.
+- **Eval cases:** 1,017 of the 1,868 skills carry eval cases ([`evals/cases.json`](evals/cases.json)), and 163 have a worked example in [`examples/`](examples/).
 - **Measured scores:** 399 skills have blind-judged scores on the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html) (average 4.6/5 across the models tested); the [benchmark report](skillbench/REPORT.md) publishes the negative findings too. Everything unscored is unscored, not assumed good.
 - **Human review:** of the 183 skills rated high-stakes in [risk tiers](docs/RISK-TIERS.md), **0 have a current review by a qualified professional**. The [expert-review programme](docs/EXPERT-REVIEW-PROGRAM.md) and its [ranked queue](docs/HUMAN-REVIEW-QUEUE.md) exist for exactly this; if you hold a relevant credential, reviewing one skill is the most valuable contribution available, and it earns [co-authorship, a signed certificate and the badge](docs/EXPERT-REVIEW-PROGRAM.md#what-reviewers-get).
 - **Reported savings:** none recorded yet. [Tell us what a skill saved you](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=roi-story.yml): hours and money only, added up in public on the [Wall of Wins](https://mohitagw15856.github.io/pm-claude-skills/wins.html).
@@ -346,7 +362,7 @@ Most agent apps have no skill upload. Print a paste card with `npx pm-claude-ski
 Yes. The library is MIT-licensed and free to use, change and share. There is no account, and the skills run in the AI tool you already have.
 
 ### Is it only for product managers?
-No. PM stands for Professional. Product management is the core, and the same library covers engineers, job seekers, students, founders, nurses, teachers and more, in 230 bundles, with packs for China, Japan, Korea, India, the Gulf, Latin America, Germany and Africa.
+No. PM stands for Professional. Product management is the core, and the same library covers engineers, job seekers, students, founders, nurses, teachers and more, in 234 bundles, with packs for China, Japan, Korea, India, the Gulf, Latin America, Germany and Africa.
 
 ### How is a skill different from a prompt?
 A prompt is one request. A skill is the reusable method behind a kind of request: what to ask you for, the structure to produce, the checks to run and the mistakes to avoid. You say what you need in plain words and the assistant loads the right skill itself.
@@ -488,4 +504,4 @@ If a skill saved you real money or a real mistake, **[star the repo](https://git
 
 ---
 
-*Built by [Mohit](https://github.com/mohitagw15856) with Claude. 1847 skills · 230 bundles · 35 professions · every commit gated. The long version lives in the **[Showcase](docs/SHOWCASE.md)**.*
+*Built by [Mohit](https://github.com/mohitagw15856) with Claude. 1868 skills · 234 bundles · 35 professions · every commit gated. The long version lives in the **[Showcase](docs/SHOWCASE.md)**.*

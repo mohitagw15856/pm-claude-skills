@@ -72,5 +72,5 @@ Gaps, further documents, other people to speak to.
 - "Interview a Chinese-speaking witness for an English arbitration"
 - "证人陈述怎么准备"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-witness-interview-guide | source: skills/law-witness-interview-guide/SKILL.md | sha256: ed3bc02aec1121b48f5fe3517e3e38dafc2ad684853d58bb2566876b4d1b97d3 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-witness-interview-guide | source: skills/law-witness-interview-guide/SKILL.md | sha256: ed3bc02aec1121b48f5fe3517e3e38dafc2ad684853d58bb2566876b4d1b97d3 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

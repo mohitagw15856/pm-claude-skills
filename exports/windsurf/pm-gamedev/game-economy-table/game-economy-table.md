@@ -85,5 +85,5 @@ If present: what can be bought, and a note that purchase design involving random
 - "Price these upgrades against earn rates"
 - "Where does this economy break?"
 
-<!-- pm-claude-skills v89.0.0 | skill: game-economy-table | source: skills/game-economy-table/SKILL.md | sha256: 92487aab7dab28a914e579c4143d993bcdc143a65b1bdcb3b7971d7fba498aaa | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: game-economy-table | source: skills/game-economy-table/SKILL.md | sha256: 92487aab7dab28a914e579c4143d993bcdc143a65b1bdcb3b7971d7fba498aaa | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

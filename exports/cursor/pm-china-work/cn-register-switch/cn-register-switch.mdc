@@ -65,5 +65,5 @@ Ask for (if not already provided), else infer and label:
 - "改成我可以直接念的语音稿"
 - "Change the register of this Chinese text"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-register-switch | source: skills/cn-register-switch/SKILL.md | sha256: dc19363041216893b8dcceeb1fc53f7c62c393e4fa58f2bca41bbe6847cb1e9b | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-register-switch | source: skills/cn-register-switch/SKILL.md | sha256: dc19363041216893b8dcceeb1fc53f7c62c393e4fa58f2bca41bbe6847cb1e9b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -88,5 +88,5 @@ In Portuguese, courteous and specific, with English version.
 - "Explain my Brazilian payslip"
 - "Write to RH about this desconto"
 
-<!-- pm-claude-skills v89.0.0 | skill: br-holerite-decoder | source: skills/br-holerite-decoder/SKILL.md | sha256: 5d8c9d63daf18b111fcf46ecbd99fcf57115abd5a742a904b25ae274aef7f7b5 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: br-holerite-decoder | source: skills/br-holerite-decoder/SKILL.md | sha256: 5d8c9d63daf18b111fcf46ecbd99fcf57115abd5a742a904b25ae274aef7f7b5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

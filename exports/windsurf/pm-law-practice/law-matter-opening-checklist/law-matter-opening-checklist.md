@@ -71,5 +71,5 @@ What is in and what is out.
 - "整理利益冲突核查结果"
 - "New client intake"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-matter-opening-checklist | source: skills/law-matter-opening-checklist/SKILL.md | sha256: 123c350541e936b74c40be7d47171fad455dcde71ff1f21a119b5f68577dc046 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-matter-opening-checklist | source: skills/law-matter-opening-checklist/SKILL.md | sha256: 123c350541e936b74c40be7d47171fad455dcde71ff1f21a119b5f68577dc046 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

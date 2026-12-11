@@ -72,5 +72,5 @@ What we assumed, what we withheld and why.
 - "Get advice from lawyers in another jurisdiction"
 - "给当地律师发问题清单"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-local-counsel-instruction | source: skills/law-local-counsel-instruction/SKILL.md | sha256: 74dd64261e00f204c5eba3c1377696b6b46f54853a8d0bd3e2f68b40000d0a4f | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-local-counsel-instruction | source: skills/law-local-counsel-instruction/SKILL.md | sha256: 74dd64261e00f204c5eba3c1377696b6b46f54853a8d0bd3e2f68b40000d0a4f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

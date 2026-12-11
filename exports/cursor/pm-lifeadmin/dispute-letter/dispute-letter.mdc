@@ -75,5 +75,5 @@ Consumer dispute practice — precise identification, evidence-backed reasoning,
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/dispute-letter.html
 
-<!-- pm-claude-skills v89.0.0 | skill: dispute-letter | source: skills/dispute-letter/SKILL.md | sha256: b7b073d23e5038f5b19f9246700f13fecc65d67e20d9ffe2bffc62827ed09f2c | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: dispute-letter | source: skills/dispute-letter/SKILL.md | sha256: b7b073d23e5038f5b19f9246700f13fecc65d67e20d9ffe2bffc62827ed09f2c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

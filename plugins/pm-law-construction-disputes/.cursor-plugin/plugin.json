@@ -1,0 +1,23 @@
+{
+  "name": "pm-law-construction-disputes",
+  "displayName": "PM Skills: Law Construction Disputes",
+  "version": "1.0.0",
+  "description": "Construction disputes on international projects: extension of time narratives, termination notice checks, dispute board referrals, quantum schedules and settlement options papers.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "construction",
+    "disputes",
+    "claims",
+    "delay",
+    "quantum"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "三方和劳动合同有什么区别"
 - "三方协议违约金"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-tripartite-agreement-questions | source: skills/cn-tripartite-agreement-questions/SKILL.md | sha256: 6b5ac9c459f50d4ddd21147a325dc5df1bec851bb21b0a014cb3083067c01879 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-tripartite-agreement-questions | source: skills/cn-tripartite-agreement-questions/SKILL.md | sha256: 6b5ac9c459f50d4ddd21147a325dc5df1bec851bb21b0a014cb3083067c01879 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

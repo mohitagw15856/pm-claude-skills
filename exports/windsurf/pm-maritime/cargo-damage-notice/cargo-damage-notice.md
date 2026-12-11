@@ -81,5 +81,5 @@ Insurer, claims handler, counterparties. Notice and claim time limits are flagge
 - "Plan the survey and evidence for this damage"
 - "Who do we need to notify today?"
 
-<!-- pm-claude-skills v89.0.0 | skill: cargo-damage-notice | source: skills/cargo-damage-notice/SKILL.md | sha256: 27e457ed35d6b9263b21a280240c2f56e1611bd980a8b73c97595b0b5971a8ec | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cargo-damage-notice | source: skills/cargo-damage-notice/SKILL.md | sha256: 27e457ed35d6b9263b21a280240c2f56e1611bd980a8b73c97595b0b5971a8ec | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

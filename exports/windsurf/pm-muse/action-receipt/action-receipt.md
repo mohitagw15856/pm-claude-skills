@@ -65,5 +65,5 @@ Ask for (if not already provided), else infer and label:
 - "How do I reverse what Muse just booked?"
 - "Write an action log entry for this purchase"
 
-<!-- pm-claude-skills v89.0.0 | skill: action-receipt | source: skills/action-receipt/SKILL.md | sha256: d41a2287a64e4be62d0720a58132277c12904467aeea67e1890635b498f4e1e8 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: action-receipt | source: skills/action-receipt/SKILL.md | sha256: d41a2287a64e4be62d0720a58132277c12904467aeea67e1890635b498f4e1e8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

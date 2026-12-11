@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "客户问多少钱怎么回"
 - "自由职业怎么定价"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-freelance-quote | source: skills/cn-freelance-quote/SKILL.md | sha256: 2e63fc5e8485789f2859c193dc756dc4da449dff685773569ef6557ee26e0aa2 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-freelance-quote | source: skills/cn-freelance-quote/SKILL.md | sha256: 2e63fc5e8485789f2859c193dc756dc4da449dff685773569ef6557ee26e0aa2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

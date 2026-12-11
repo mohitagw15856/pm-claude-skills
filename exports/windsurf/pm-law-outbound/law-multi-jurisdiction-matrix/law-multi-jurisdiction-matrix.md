@@ -71,5 +71,5 @@ One page, plain language, with the caveat that it summarises local advice as at 
 - "Multi-jurisdiction survey table"
 - "把几个国家律师的意见汇总"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-multi-jurisdiction-matrix | source: skills/law-multi-jurisdiction-matrix/SKILL.md | sha256: faa1a89662f00761a732ae23ca8cc40a4a6e7b4adae9792a1043957ca7afd67a | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-multi-jurisdiction-matrix | source: skills/law-multi-jurisdiction-matrix/SKILL.md | sha256: faa1a89662f00761a732ae23ca8cc40a4a6e7b4adae9792a1043957ca7afd67a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

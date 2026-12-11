@@ -71,5 +71,5 @@ Statements that rest on one unsupported source or on recollection.
 - "把往来函件按时间排出来"
 - "Chronology for the claim"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-delay-chronology | source: skills/law-delay-chronology/SKILL.md | sha256: 9d5c3f17fbc40ec7b97d38e2bb9488180ce6041b876f4df5fe468da9f064383b | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-delay-chronology | source: skills/law-delay-chronology/SKILL.md | sha256: 9d5c3f17fbc40ec7b97d38e2bb9488180ce6041b876f4df5fe468da9f064383b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

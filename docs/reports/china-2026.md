@@ -10,8 +10,8 @@ What this library offers people working in Chinese, and how much of it has been 
 | Skills written for China, Hong Kong, Macau and Taiwan, or translated in full | 253 | `web/cn-lite.json` |
 | Bundles for the region | 33 | `plugins/` |
 | Bundles those skills sit in, in all | 61 | `web/cn-lite.json` |
-| Full Chinese translations of general skills | 79 of 1847 | `skills-i18n/zh` |
-| General skills with no Chinese version | 1768 | [translation queue](../zh/translation-queue.md) |
+| Full Chinese translations of general skills | 79 of 1868 | `skills-i18n/zh` |
+| General skills with no Chinese version | 1789 | [translation queue](../zh/translation-queue.md) |
 | Seasonal windows on the calendar | 15 | `web/cn-seasons.json` |
 | Learning paths, each runnable as a chain | 18 | `web/cn-paths.json` |
 
@@ -32,9 +32,9 @@ What this library offers people working in Chinese, and how much of it has been 
 
 | Method | Right skill first | Right skill in the top three |
 |---|---:|---:|
-| `find` (the command line search) | 81% | 95% |
+| `find` (the command line search) | 81% | 94% |
 | Keyword match | 84% | 96% |
-| Router (the hosted server's method) | 72% | 86% |
+| Router (the hosted server's method) | 72% | 87% |
 
 A caution on these figures: the synonym list that lifted `find` and keyword search was written after reading earlier misses, so part of the gain is fitted to this set. A clean measure needs requests the list has never seen, ideally written by someone else.
 
@@ -48,8 +48,8 @@ Skills missed most often by `find`:
 | `bilingual-cv-zh-en` | 2 |
 | `cn-first-article-inspection` | 2 |
 | `cn-livestream-product-lineup` | 2 |
+| `cn-promotion-defence` | 2 |
 | `cn-shop-opening-plan` | 2 |
-| `cn-shop-staff-rota` | 2 |
 
 ## What is used
 

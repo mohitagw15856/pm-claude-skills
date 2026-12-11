@@ -74,5 +74,5 @@ For a full impact assessment, `cn-pipl-pia`.
 - "Plan a cross-border document review"
 - "把国内的资料发给境外律师要注意什么"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-data-transfer-questions | source: skills/law-data-transfer-questions/SKILL.md | sha256: 17307159545137c6abea1ce89ac77f01a962155cf4a473157bbf834a08d7eae2 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-data-transfer-questions | source: skills/law-data-transfer-questions/SKILL.md | sha256: 17307159545137c6abea1ce89ac77f01a962155cf4a473157bbf834a08d7eae2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

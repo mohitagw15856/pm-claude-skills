@@ -87,5 +87,5 @@ Missing details, as questions. Whether this may also be a mandatory report is fl
 - "Word this hazard report properly"
 - "What will the safety office ask me about this?"
 
-<!-- pm-claude-skills v89.0.0 | skill: aviation-safety-report-writeup | source: skills/aviation-safety-report-writeup/SKILL.md | sha256: 59e0f4caaa0d383bf47ff65018f382c132e9303251c93c6734bc6c88745b521f | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: aviation-safety-report-writeup | source: skills/aviation-safety-report-writeup/SKILL.md | sha256: 59e0f4caaa0d383bf47ff65018f382c132e9303251c93c6734bc6c88745b521f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

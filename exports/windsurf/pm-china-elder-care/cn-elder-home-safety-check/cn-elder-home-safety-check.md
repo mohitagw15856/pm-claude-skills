@@ -66,5 +66,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我检查爸妈家里的安全"
 - "老人卫生间防滑"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-elder-home-safety-check | source: skills/cn-elder-home-safety-check/SKILL.md | sha256: c3e209d6a1ecc8c7414af904f98db56aede815754b6a90ba851cea9ca0ec4ac2 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-elder-home-safety-check | source: skills/cn-elder-home-safety-check/SKILL.md | sha256: c3e209d6a1ecc8c7414af904f98db56aede815754b6a90ba851cea9ca0ec4ac2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

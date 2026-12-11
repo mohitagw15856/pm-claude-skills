@@ -76,5 +76,5 @@ How to see what was changed (the agent's activity log, recently modified files),
 - "Is it safe to give my agent full disk access?"
 - "Scope my agent's file and app permissions"
 
-<!-- pm-claude-skills v89.0.0 | skill: desktop-access-scope | source: skills/desktop-access-scope/SKILL.md | sha256: bc7e1c6271ad838bc2172cd8c075f03b823a63d9a691d3721b13a8d039d0e687 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: desktop-access-scope | source: skills/desktop-access-scope/SKILL.md | sha256: bc7e1c6271ad838bc2172cd8c075f03b823a63d9a691d3721b13a8d039d0e687 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

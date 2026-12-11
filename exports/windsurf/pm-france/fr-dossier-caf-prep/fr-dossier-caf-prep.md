@@ -88,5 +88,5 @@ Ask for the calculation; the review and mediation routes to confirm on caf.fr.
 - "Déclarer un changement de situation à la CAF"
 - "What documents does the CAF need from me?"
 
-<!-- pm-claude-skills v89.0.0 | skill: fr-dossier-caf-prep | source: skills/fr-dossier-caf-prep/SKILL.md | sha256: 990b85f2424d1de531a7c548f7686eed69bcca198a12b011d458742fc95b7115 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: fr-dossier-caf-prep | source: skills/fr-dossier-caf-prep/SKILL.md | sha256: 990b85f2424d1de531a7c548f7686eed69bcca198a12b011d458742fc95b7115 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

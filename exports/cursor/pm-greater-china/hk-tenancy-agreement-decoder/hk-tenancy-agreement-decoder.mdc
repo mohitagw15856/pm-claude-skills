@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "死約生約係咩意思"
 - "租約要打釐印嗎"
 
-<!-- pm-claude-skills v89.0.0 | skill: hk-tenancy-agreement-decoder | source: skills/hk-tenancy-agreement-decoder/SKILL.md | sha256: e7f7808ecb7969b7bc738688e9fe0c04a346d1e022bd0298f655ba6ff392632d | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: hk-tenancy-agreement-decoder | source: skills/hk-tenancy-agreement-decoder/SKILL.md | sha256: e7f7808ecb7969b7bc738688e9fe0c04a346d1e022bd0298f655ba6ff392632d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

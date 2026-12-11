@@ -1,13 +1,45 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "pm-claude-skills",
-  "version": "89.0.0",
+  "version": "90.0.0",
   "description": "PM stands for Professional, not just Product Management. 1250 Claude Skills + 4 agent templates across 144 bundles covering 31 professions — engineering, security, AI/ML, customer success, legal, government & policy, finance, personal finance, HR, sales, design, Figma, marketing, social media, writers, developer relations, founders/startups, healthcare, nonprofit, crisis comms, educators, content creators, and more. Built by a PM, used by everyone. Building blocks for the Anthropic agent template architecture.",
   "owner": {
     "name": "Mohit Aggarwal",
     "email": "mohit15856@gmail.com"
   },
   "plugins": [
+    {
+      "name": "pm-law-chinese-clients",
+      "description": "Advising Chinese state-owned and listed companies on overseas projects: internal approval papers, disclosure questions, board risk memos in Chinese and question packs for counsel in each region.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-law-chinese-clients",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-law-construction-disputes",
+      "description": "Construction disputes on international projects: extension of time narratives, termination notice checks, dispute board referrals, quantum schedules and settlement options papers.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-law-construction-disputes",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-law-construction-advisory",
+      "description": "Advisory work on international construction contracts: particular conditions comparison, back-to-back subcontract checks, bond calls, force majeure notices, interface risk and payment tracking.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-law-construction-advisory",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-law-investment",
+      "description": "Cross-border investment in energy and infrastructure: due diligence request lists and red-flag reports, share purchase and joint venture issues lists, concession and offtake reviews, and financing questions.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-law-investment",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
     {
       "name": "pm-law-practice",
       "description": "Running a legal practice day to day: matter opening and conflict summaries, time narratives, bilingual client alerts, pitch tailoring and research memos for trainees and paralegals.",

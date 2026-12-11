@@ -191,12 +191,12 @@ def agents(c):
 
 def releases(c):
     W,H=920,340
-    rel=[("v86.0.0","7 Dec","Every agent app",["One agents command","Pocket and Chinese cards","Wallet, switching, families"],c['muted']),
-         ("v87.0.0","11 Dec","Professions, regions and China",["41 new bundles","Everyday life in China","Bundle scaffolder, gap finder"],c['blue']),
-         ("v88.0.0","11 Dec","Proof and China",["Evidence for every skill","Four new China packs","Presets, live data, chains"],c['purple']),
-         ("v89.0.0","11 Dec","Cross-border law",["Bilingual legal work","Construction and arbitration","Runs on a local model"],c['green'])]
+    rel=[("v87.0.0","11 Dec","Professions, regions and China",["41 new bundles","Everyday life in China","Bundle scaffolder, gap finder"],c['muted']),
+         ("v88.0.0","11 Dec","Proof and China",["Evidence for every skill","Four new China packs","Presets, live data, chains"],c['blue']),
+         ("v89.0.0","11 Dec","Cross-border law",["Bilingual legal work","Construction, arbitration","Runs on a local model"],c['purple']),
+         ("v90.0.0","12 Dec","Construction, investment law",["Due diligence, JVs","Bond calls, claims","State-owned clients"],c['green'])]
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
-       '<title>Recent releases: v86.0.0 Every agent app (7 December), v87.0.0 Professions, regions and China (11 December), v88.0.0 Proof and China (11 December) and v89.0.0 Cross-border law (11 December), the latest.</title>',
+       '<title>Recent releases: v87.0.0 Professions, regions and China (11 December), v88.0.0 Proof and China (11 December), v89.0.0 Cross-border law (11 December) and v90.0.0 Construction and investment law (12 December), the latest.</title>',
        f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
        f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What\'s new, release by release</text>',
        f'<line x1="70" y1="96" x2="850" y2="96" stroke="{c["border"]}" stroke-width="4" stroke-linecap="round"/>']
@@ -207,7 +207,7 @@ def releases(c):
         o.append(f'<text x="{cx}" y="70" text-anchor="middle" font-size="12" fill="{c["muted"]}">{esc(d)}</text>'
                  f'<rect x="{x}" y="126" width="204" height="190" rx="14" fill="{c["panel"]}" stroke="{col if latest else c["border"]}" stroke-width="{2 if latest else 1}"/>'
                  f'<text x="{x+18}" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="{col}">{esc(v)}{"  · latest" if latest else ""}</text>'
-                 f'<text x="{x+18}" y="182" font-size="{13.5 if len(t)<=24 else 11.5}" font-weight="700" fill="{c["text"]}">{esc(t)}</text>')
+                 f'<text x="{x+18}" y="182" font-size="{13.5 if len(t)<=24 else 10.5}" font-weight="700" fill="{c["text"]}">{esc(t)}</text>')
         for j,ch in enumerate(chips):
             o.append(f'<rect x="{x+18}" y="{200+j*36}" width="168" height="26" rx="13" fill="{c["soft"]}"/>'
                      f'<text x="{x+30}" y="{217+j*36}" font-size="11.5" fill="{c["text"]}">{esc(ch)}</text>')

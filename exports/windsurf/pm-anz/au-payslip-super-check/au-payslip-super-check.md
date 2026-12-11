@@ -90,5 +90,5 @@ The Fair Work Ombudsman for pay; the ATO for unpaid super.
 - "Am I being paid correctly under my award?"
 - "Write to payroll about my pay"
 
-<!-- pm-claude-skills v89.0.0 | skill: au-payslip-super-check | source: skills/au-payslip-super-check/SKILL.md | sha256: 44d4163d31f6b031832d740127c38842c740f8f06d92904c4c37c7a75502f99a | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: au-payslip-super-check | source: skills/au-payslip-super-check/SKILL.md | sha256: 44d4163d31f6b031832d740127c38842c740f8f06d92904c4c37c7a75502f99a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

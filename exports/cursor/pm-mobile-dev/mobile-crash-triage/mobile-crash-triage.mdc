@@ -85,5 +85,5 @@ What cannot be determined from the supplied traces.
 - "Which crash do we hotfix first?"
 - "Is this crash new in this version?"
 
-<!-- pm-claude-skills v89.0.0 | skill: mobile-crash-triage | source: skills/mobile-crash-triage/SKILL.md | sha256: 6f5caeadf7fd1f31fb9576b74b511c952e724b0ca69a09c01f69c97e79602829 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: mobile-crash-triage | source: skills/mobile-crash-triage/SKILL.md | sha256: 6f5caeadf7fd1f31fb9576b74b511c952e724b0ca69a09c01f69c97e79602829 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -83,5 +83,5 @@ Pace, where to pause, no music bed under the first line unless licensed music is
 - "Write a 60 second promo"
 - "Cut a trailer from these clips"
 
-<!-- pm-claude-skills v89.0.0 | skill: podcast-trailer-script | source: skills/podcast-trailer-script/SKILL.md | sha256: 66b2cad7bf498e3e137757b84012a857de24407edeaf34db59e690fb9ec377eb | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: podcast-trailer-script | source: skills/podcast-trailer-script/SKILL.md | sha256: 66b2cad7bf498e3e137757b84012a857de24407edeaf34db59e690fb9ec377eb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

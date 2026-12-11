@@ -79,5 +79,5 @@ Update tax codes with employers; a tailored code if secondary rates overtax; res
 - "Is my tax code right for my second job?"
 - "What else do I need to tell Inland Revenue?"
 
-<!-- pm-claude-skills v89.0.0 | skill: nz-ird-income-tax-check | source: skills/nz-ird-income-tax-check/SKILL.md | sha256: 283e03357a5267ac5b3d51cb476fcd250d12e7e4365da930f11c38bfe5b7233c | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: nz-ird-income-tax-check | source: skills/nz-ird-income-tax-check/SKILL.md | sha256: 283e03357a5267ac5b3d51cb476fcd250d12e7e4365da930f11c38bfe5b7233c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

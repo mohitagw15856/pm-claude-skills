@@ -87,5 +87,5 @@ In Portuguese with English version.
 - "Check my Brazilian vacation pay"
 - "What should I ask RH about my férias?"
 
-<!-- pm-claude-skills v89.0.0 | skill: br-ferias-decimo-terceiro-check | source: skills/br-ferias-decimo-terceiro-check/SKILL.md | sha256: 37af7c19b1382aa595581a2916c2649c6b72317ab629a7d4a435ffbd01e07dc1 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: br-ferias-decimo-terceiro-check | source: skills/br-ferias-decimo-terceiro-check/SKILL.md | sha256: 37af7c19b1382aa595581a2916c2649c6b72317ab629a7d4a435ffbd01e07dc1 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

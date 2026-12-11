@@ -73,5 +73,5 @@ Scams aimed at newcomers; never share verification codes.
 - "which apps do I need in China"
 - "外国人怎么用支付宝微信支付"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-expat-payment-apps-setup | source: skills/cn-expat-payment-apps-setup/SKILL.md | sha256: 98b4b48786467278bb64656577b20fa36e653e72cc8072cdb3e7345b6e8cbce2 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-expat-payment-apps-setup | source: skills/cn-expat-payment-apps-setup/SKILL.md | sha256: 98b4b48786467278bb64656577b20fa36e653e72cc8072cdb3e7345b6e8cbce2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

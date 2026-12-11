@@ -71,5 +71,5 @@ Each date, threshold and obligation to verify; whether the firm may comment on t
 - "Draft a briefing on this new rule"
 - "中英文客户简报"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-client-alert-drafter | source: skills/law-client-alert-drafter/SKILL.md | sha256: 8bd5aa2fb71757f0dca8875aa778d3848ee474b19cdd63540e697a3b67a254fe | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-client-alert-drafter | source: skills/law-client-alert-drafter/SKILL.md | sha256: 8bd5aa2fb71757f0dca8875aa778d3848ee474b19cdd63540e697a3b67a254fe | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

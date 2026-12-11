@@ -76,5 +76,5 @@ Space for the client's own comments and both initials.
 - "Plan twelve sessions of CBT for this client"
 - "Draft a counselling care plan with a review date"
 
-<!-- pm-claude-skills v89.0.0 | skill: therapy-treatment-plan | source: skills/therapy-treatment-plan/SKILL.md | sha256: cec3a104efb8dc99554ae6ca2f2e09435e0c23797cb8571497efd08d983c6876 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: therapy-treatment-plan | source: skills/therapy-treatment-plan/SKILL.md | sha256: cec3a104efb8dc99554ae6ca2f2e09435e0c23797cb8571497efd08d983c6876 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

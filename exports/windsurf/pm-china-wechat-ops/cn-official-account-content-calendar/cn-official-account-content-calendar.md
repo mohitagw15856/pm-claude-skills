@@ -72,5 +72,5 @@ Ask for (if not already provided), else infer and label:
 - "公众号一个月发什么"
 - "公众号内容日历"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-official-account-content-calendar | source: skills/cn-official-account-content-calendar/SKILL.md | sha256: 69be9d80696aff49b7cf8ee05c34b132e8ced8e137b461a405f979866d29fad7 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-official-account-content-calendar | source: skills/cn-official-account-content-calendar/SKILL.md | sha256: 69be9d80696aff49b7cf8ee05c34b132e8ced8e137b461a405f979866d29fad7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

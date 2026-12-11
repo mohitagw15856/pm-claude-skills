@@ -70,5 +70,5 @@ Diary entries, templates to prepare, who signs.
 - "索赔通知期限在哪一条"
 - "Set up the notice diary for this project"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-contract-notice-tracker | source: skills/law-contract-notice-tracker/SKILL.md | sha256: 1465b280e5c350524a319b5c744f51de8d88e63aff76909759d2668a1fa118e2 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-contract-notice-tracker | source: skills/law-contract-notice-tracker/SKILL.md | sha256: 1465b280e5c350524a319b5c744f51de8d88e63aff76909759d2668a1fa118e2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

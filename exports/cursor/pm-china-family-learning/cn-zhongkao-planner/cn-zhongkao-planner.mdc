@@ -69,5 +69,5 @@ Ask for (if not already provided), else infer and label:
 - "中考体育和实验怎么准备"
 - "Plan for my child's zhongkao"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-zhongkao-planner | source: skills/cn-zhongkao-planner/SKILL.md | sha256: df2b073887ad4ad2cba2ca426a9ea8a016c4cdd7e21a089abb945c83ee8ef986 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-zhongkao-planner | source: skills/cn-zhongkao-planner/SKILL.md | sha256: df2b073887ad4ad2cba2ca426a9ea8a016c4cdd7e21a089abb945c83ee8ef986 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

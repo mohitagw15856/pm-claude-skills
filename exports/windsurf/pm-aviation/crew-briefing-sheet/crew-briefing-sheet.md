@@ -85,5 +85,5 @@ Three questions for the team to answer aloud, tied to today's differences.
 - "Prepare the pre-shift brief"
 - "Give me three check-back questions"
 
-<!-- pm-claude-skills v89.0.0 | skill: crew-briefing-sheet | source: skills/crew-briefing-sheet/SKILL.md | sha256: f4df4353f3c5f241b233b173e03f18f5f5c308a9d6ef46d2792a23f86a6bc707 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: crew-briefing-sheet | source: skills/crew-briefing-sheet/SKILL.md | sha256: f4df4353f3c5f241b233b173e03f18f5f5c308a9d6ef46d2792a23f86a6bc707 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

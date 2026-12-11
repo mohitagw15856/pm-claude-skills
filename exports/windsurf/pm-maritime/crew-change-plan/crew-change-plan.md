@@ -84,5 +84,5 @@ As supplied.
 - "Make a fallback if the vessel is delayed"
 - "Organise travel for joiners and leavers"
 
-<!-- pm-claude-skills v89.0.0 | skill: crew-change-plan | source: skills/crew-change-plan/SKILL.md | sha256: f7e5bce190fcd3681836a9d0615ff4b003deed8906c59c952562f0ca9d5a345f | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: crew-change-plan | source: skills/crew-change-plan/SKILL.md | sha256: f7e5bce190fcd3681836a9d0615ff4b003deed8906c59c952562f0ca9d5a345f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

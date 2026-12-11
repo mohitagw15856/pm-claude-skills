@@ -66,5 +66,5 @@ The pattern applied, so later entries match.
 - "把工时描述写规范"
 - "Clean my narratives before the bill goes out"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-time-narrative-cleaner | source: skills/law-time-narrative-cleaner/SKILL.md | sha256: 8e35b45bc10d35a05c4ee28e78a59691bb55d2ee7ec6eb48e004a59121edb14b | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-time-narrative-cleaner | source: skills/law-time-narrative-cleaner/SKILL.md | sha256: 8e35b45bc10d35a05c4ee28e78a59691bb55d2ee7ec6eb48e004a59121edb14b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -85,5 +85,5 @@ Material left out that could go in a guide, audio stop or web page.
 - "Turn my research notes into wall text"
 - "Which facts in these labels need checking?"
 
-<!-- pm-claude-skills v89.0.0 | skill: exhibition-label-writer | source: skills/exhibition-label-writer/SKILL.md | sha256: a50a8e2863fd82fafe07c906b5b27ffde5f30d40f9c7ddba1acfbe69368e7c40 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: exhibition-label-writer | source: skills/exhibition-label-writer/SKILL.md | sha256: a50a8e2863fd82fafe07c906b5b27ffde5f30d40f9c7ddba1acfbe69368e7c40 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

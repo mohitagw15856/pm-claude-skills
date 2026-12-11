@@ -70,5 +70,5 @@ The note is kept to what a successor would need. Material better kept in process
 - "Do my session notes in SOAP format"
 - "Is anything in this note too interpretive?"
 
-<!-- pm-claude-skills v89.0.0 | skill: therapy-session-note | source: skills/therapy-session-note/SKILL.md | sha256: ae8b9d5ff3639ca5a2c0d1160cab4be3f0baf72ba9a8f2408483c0d43e54810d | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: therapy-session-note | source: skills/therapy-session-note/SKILL.md | sha256: ae8b9d5ff3639ca5a2c0d1160cab4be3f0baf72ba9a8f2408483c0d43e54810d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

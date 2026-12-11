@@ -83,5 +83,5 @@ One page, in the child's words where possible, signed by everyone.
 - "Write a family agreement for AI agents"
 - "What should a kid's agent be allowed to do?"
 
-<!-- pm-claude-skills v89.0.0 | skill: family-agent-rules | source: skills/family-agent-rules/SKILL.md | sha256: 68c77d11508f8bface27a1275a989e471d44258db71e91ded0bd05d76aa69d39 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: family-agent-rules | source: skills/family-agent-rules/SKILL.md | sha256: 68c77d11508f8bface27a1275a989e471d44258db71e91ded0bd05d76aa69d39 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

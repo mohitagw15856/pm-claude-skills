@@ -88,5 +88,5 @@ What a publisher will ask that the supplied material does not answer.
 - "Outline the chapters for a publisher"
 - "What is missing from my proposal?"
 
-<!-- pm-claude-skills v89.0.0 | skill: nonfiction-book-proposal | source: skills/nonfiction-book-proposal/SKILL.md | sha256: efc0a27f2a8e3963e086842657b33d8eb0e0f2c37d6c21dc0cd069f8fda03094 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: nonfiction-book-proposal | source: skills/nonfiction-book-proposal/SKILL.md | sha256: efc0a27f2a8e3963e086842657b33d8eb0e0f2c37d6c21dc0cd069f8fda03094 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

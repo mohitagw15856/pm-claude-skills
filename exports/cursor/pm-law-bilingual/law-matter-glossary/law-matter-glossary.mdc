@@ -71,5 +71,5 @@ Who owns the glossary, and how a new term is added.
 - "统一这个案子的术语翻译"
 - "Term list for the translators"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-matter-glossary | source: skills/law-matter-glossary/SKILL.md | sha256: 474bc43fadb00591c51bff6fe09f3ff859d34b213e2350b2ba3d71860c2d00d5 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-matter-glossary | source: skills/law-matter-glossary/SKILL.md | sha256: 474bc43fadb00591c51bff6fe09f3ff859d34b213e2350b2ba3d71860c2d00d5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

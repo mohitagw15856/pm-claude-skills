@@ -68,5 +68,5 @@ Ask for (if not already provided), else infer and label:
 - "开餐馆要办哪些证"
 - "Plan the opening of my shop"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-shop-opening-plan | source: skills/cn-shop-opening-plan/SKILL.md | sha256: 074d38552339bdb6712fd8ad8d5d632b86fc78ee39221e33f14c40069cb9baea | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-shop-opening-plan | source: skills/cn-shop-opening-plan/SKILL.md | sha256: 074d38552339bdb6712fd8ad8d5d632b86fc78ee39221e33f14c40069cb9baea | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

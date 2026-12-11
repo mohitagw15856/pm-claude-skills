@@ -77,5 +77,5 @@ Times, fallback, the support offer, and any statutory notice period or entitleme
 - "Notify customers about the mains replacement"
 - "Write a version for customers on the priority register"
 
-<!-- pm-claude-skills v89.0.0 | skill: planned-works-notification | source: skills/planned-works-notification/SKILL.md | sha256: 3b87b0bf9994d5046f6161bfd1e3bd1e94c87d117c4b18f2c26b29160c0256fa | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: planned-works-notification | source: skills/planned-works-notification/SKILL.md | sha256: 3b87b0bf9994d5046f6161bfd1e3bd1e94c87d117c4b18f2c26b29160c0256fa | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

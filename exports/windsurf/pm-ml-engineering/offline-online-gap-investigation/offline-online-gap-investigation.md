@@ -82,5 +82,5 @@ Cause, evidence, fix, how to prevent a repeat (a serving-feature test, an offlin
 - "Plan the debugging of this offline-online gap"
 - "Was the experiment even able to detect this?"
 
-<!-- pm-claude-skills v89.0.0 | skill: offline-online-gap-investigation | source: skills/offline-online-gap-investigation/SKILL.md | sha256: a49b204db2e5b4ff2b1cdd48d241b3b21b9c44d96693885cf2c814e87a2f7373 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: offline-online-gap-investigation | source: skills/offline-online-gap-investigation/SKILL.md | sha256: a49b204db2e5b4ff2b1cdd48d241b3b21b9c44d96693885cf2c814e87a2f7373 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

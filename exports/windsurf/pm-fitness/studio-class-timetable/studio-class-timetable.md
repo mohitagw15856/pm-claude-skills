@@ -84,5 +84,5 @@ What is changing, why, from when, and how to give feedback. Regulars of a paused
 - "Analyse this attendance data"
 - "Write the note to members about timetable changes"
 
-<!-- pm-claude-skills v89.0.0 | skill: studio-class-timetable | source: skills/studio-class-timetable/SKILL.md | sha256: 2c7496976153e70546396fbd2d11e3976284598596bddc73b1fb0ea4b5858e6b | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: studio-class-timetable | source: skills/studio-class-timetable/SKILL.md | sha256: 2c7496976153e70546396fbd2d11e3976284598596bddc73b1fb0ea4b5858e6b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
