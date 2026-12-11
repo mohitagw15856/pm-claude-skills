@@ -89,5 +89,5 @@ Small numbers, missing windows, platform differences.
 - "Analyse my podcast stats"
 - "What should I change next season?"
 
-<!-- pm-claude-skills v88.0.0 | skill: episode-retrospective | source: skills/episode-retrospective/SKILL.md | sha256: 1aacd8955e47688c52d17715b8e5c07f59f72e76fc30a6fec786307afa439336 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: episode-retrospective | source: skills/episode-retrospective/SKILL.md | sha256: 1aacd8955e47688c52d17715b8e5c07f59f72e76fc30a6fec786307afa439336 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

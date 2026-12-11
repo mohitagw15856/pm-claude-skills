@@ -82,5 +82,5 @@ Only supplied quotes, attributed exactly. If none, the section is left out.
 - "Write the retailer description"
 - "Tighten this blurb to 100 words"
 
-<!-- pm-claude-skills v88.0.0 | skill: back-cover-copy | source: skills/back-cover-copy/SKILL.md | sha256: 0d218885a6ced371896eee398682f4c98d531f70d872be2ecaff7f22d1ae2b7a | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: back-cover-copy | source: skills/back-cover-copy/SKILL.md | sha256: 0d218885a6ced371896eee398682f4c98d531f70d872be2ecaff7f22d1ae2b7a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

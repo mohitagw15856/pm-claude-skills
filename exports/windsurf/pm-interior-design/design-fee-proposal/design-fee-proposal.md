@@ -93,5 +93,5 @@ Liability, copyright in drawings, cancellation, and consumer terms that apply to
 - "What should I exclude explicitly?"
 - "Set out my procurement terms"
 
-<!-- pm-claude-skills v88.0.0 | skill: design-fee-proposal | source: skills/design-fee-proposal/SKILL.md | sha256: 04df61a8fd81a34835d8dfa00d791505f96e650dd677988260ebe83fe81c11d7 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: design-fee-proposal | source: skills/design-fee-proposal/SKILL.md | sha256: 04df61a8fd81a34835d8dfa00d791505f96e650dd677988260ebe83fe81c11d7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

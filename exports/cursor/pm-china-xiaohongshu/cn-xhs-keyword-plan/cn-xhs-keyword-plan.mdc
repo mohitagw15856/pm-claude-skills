@@ -69,5 +69,5 @@ Ask for (if not already provided), else infer and label:
 - "小红书SEO怎么做"
 - "小红书标签怎么选"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-xhs-keyword-plan | source: skills/cn-xhs-keyword-plan/SKILL.md | sha256: 4d650b7e02f5e00e00e70fc6e1a3935926dd9441fe90073904f94617ae45d50f | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-xhs-keyword-plan | source: skills/cn-xhs-keyword-plan/SKILL.md | sha256: 4d650b7e02f5e00e00e70fc6e1a3935926dd9441fe90073904f94617ae45d50f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

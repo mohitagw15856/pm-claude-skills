@@ -83,5 +83,5 @@ For existing clients: the new price, from when (with notice), what stays the sam
 - "What do I need to charge per session?"
 - "Write a price increase message"
 
-<!-- pm-claude-skills v88.0.0 | skill: pt-pricing-and-packages | source: skills/pt-pricing-and-packages/SKILL.md | sha256: fdee2d5eeb51d4211bdd89e46131b14cfa3adb357d502a6e0c0ecccb749b2a25 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: pt-pricing-and-packages | source: skills/pt-pricing-and-packages/SKILL.md | sha256: fdee2d5eeb51d4211bdd89e46131b14cfa3adb357d502a6e0c0ecccb749b2a25 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

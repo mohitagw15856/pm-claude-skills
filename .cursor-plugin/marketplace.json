@@ -9,6 +9,31 @@
   },
   "plugins": [
     {
+      "name": "pm-law-practice",
+      "source": "plugins/pm-law-practice",
+      "description": "Running a legal practice day to day: matter opening and conflict summaries, time narratives, bilingual client alerts, pitch tailoring and research memos for trainees and paralegals."
+    },
+    {
+      "name": "pm-law-outbound",
+      "source": "plugins/pm-law-outbound",
+      "description": "Cross-border work for Chinese clients going abroad: instructing local counsel, multi-jurisdiction question matrices, outbound approval questions, data transfer questions and sanctions screening questions."
+    },
+    {
+      "name": "pm-law-arbitration",
+      "source": "plugins/pm-law-arbitration",
+      "description": "International arbitration support for cross-border disputes: clause checks, institution comparison, bilingual witness interviews, document review protocols, procedural timetables and enforcement questions."
+    },
+    {
+      "name": "pm-law-construction",
+      "source": "plugins/pm-law-construction",
+      "description": "Construction, infrastructure and energy contracts for lawyers and contract managers: notice obligations, claim notices, delay chronologies, variation logs, overseas bid risk and EPC review."
+    },
+    {
+      "name": "pm-law-bilingual",
+      "source": "plugins/pm-law-bilingual",
+      "description": "Bilingual legal work between English and Chinese: clause alignment, governing-language checks, matter glossaries, translation review and summaries for readers of one language."
+    },
+    {
       "name": "pm-china-family-learning",
       "source": "plugins/pm-china-family-learning",
       "description": "Chinese families and school: a 中考 plan, a screen-time agreement, a holiday study plan, the talk after exam results, parent-group messages and a study-habit plan."

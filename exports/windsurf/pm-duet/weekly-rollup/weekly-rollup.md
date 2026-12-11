@@ -55,5 +55,5 @@ Ask for (if not already provided), else infer and label:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/weekly-rollup.html
 
-<!-- pm-claude-skills v88.0.0 | skill: weekly-rollup | source: skills/weekly-rollup/SKILL.md | sha256: f58b0780e6fd7a4ba587944d042f2b7681c2c0008219ae614603319bf62d3f92 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: weekly-rollup | source: skills/weekly-rollup/SKILL.md | sha256: f58b0780e6fd7a4ba587944d042f2b7681c2c0008219ae614603319bf62d3f92 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

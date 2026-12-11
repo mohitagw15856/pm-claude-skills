@@ -99,5 +99,5 @@ Use only the figures supplied. Where a driver has no figure, leave it blank and 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/kpi-tree-builder.html
 
-<!-- pm-claude-skills v88.0.0 | skill: kpi-tree-builder | source: skills/kpi-tree-builder/SKILL.md | sha256: 225d934d3a592b7cb252995bfe6662c2e00fa83420f6b1ef62380e457fff97ef | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: kpi-tree-builder | source: skills/kpi-tree-builder/SKILL.md | sha256: 225d934d3a592b7cb252995bfe6662c2e00fa83420f6b1ef62380e457fff97ef | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

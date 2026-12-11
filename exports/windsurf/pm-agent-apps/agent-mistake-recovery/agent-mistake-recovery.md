@@ -82,5 +82,5 @@ One rule to give the agent, tied to the cause: the approval that was missing, th
 - "My agent emailed the wrong person"
 - "Write to the hotel about a booking my agent made by mistake"
 
-<!-- pm-claude-skills v88.0.0 | skill: agent-mistake-recovery | source: skills/agent-mistake-recovery/SKILL.md | sha256: 6c2a42b5aa28895a7b4aaa902bad89119914466f54fce61ea4f2128b01ec3513 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: agent-mistake-recovery | source: skills/agent-mistake-recovery/SKILL.md | sha256: 6c2a42b5aa28895a7b4aaa902bad89119914466f54fce61ea4f2128b01ec3513 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

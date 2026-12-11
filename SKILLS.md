@@ -1,4 +1,4 @@
-# 🗂️ All 1819 Skills — full catalog
+# 🗂️ All 1847 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -575,7 +575,7 @@
 | **Vendor Evaluation** (`vendor-evaluation`) | Create a structured vendor evaluation framework for any procurement decision. | — |
 | **Workshop Facilitation Guide** (`workshop-facilitation-guide`) | Design and facilitate any workshop, working session, or collaborative meeting. | — |
 
-## ⚖️ Legal & Compliance (25 skills)
+## ⚖️ Legal & Compliance (53 skills)
 
 ### `pm-compliance` — 7 skills
 
@@ -588,6 +588,59 @@
 | **Security Questionnaire Autofill** (`security-questionnaire-autofill`) | Draft answers to a vendor security questionnaire (SIG, CAIQ, or a custom sheet) from your real controls — fast, consistent, and honest about gaps. | — |
 | **SOC 2 Readiness** (`soc2-readiness`) | Assess SOC 2 readiness across the Trust Services Criteria and produce a gap remediation plan. | — |
 | **Vendor Security Review** (`vendor-security-review`) | Run a third-party / vendor security review and assign a risk tier with required controls. | — |
+
+### `pm-law-arbitration` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Arbitral Institution Comparison Sheet (仲裁机构对比表)** (`law-arbitral-institution-comparison`) | Prepare a comparison sheet of arbitral institutions for a deal or dispute: for each institution the points a client asks about (rules edition, how… | — |
+| **Arbitration Clause Check (仲裁条款检查)** (`law-arbitration-clause-check`) | Read an arbitration clause and report what it fixes and what it leaves open: institution and rules, seat, language, number and appointment of… | — |
+| **Bilingual Document Review Protocol (双语文件审阅规则)** (`law-document-review-protocol`) | Write a first-pass review protocol for a bilingual document set in a dispute or investigation: the issues, the tags and what each means, how to… | — |
+| **Award Enforcement Question List (裁决执行问题清单)** (`law-enforcement-question-list`) | Prepare the questions to put to local counsel about recognising and enforcing an arbitral award or judgment in a given place: the regime that… | — |
+| **Procedural Timetable Builder (程序时间表)** (`law-procedural-timetable-builder`) | Turn a procedural order, tribunal directions or agreed timetable into a working task plan: each step with its date as ordered, the party… | — |
+| **Bilingual Witness Interview Guide (证人访谈提纲)** (`law-witness-interview-guide`) | Prepare an interview guide for taking a witness's account in Chinese for use in English-language proceedings, or the reverse: open questions in… | — |
+
+### `pm-law-bilingual` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Bilingual Clause Aligner (中英文条款对照)** (`law-bilingual-clause-aligner`) | Set the English and Chinese versions of a contract side by side, clause by clause, and flag every place where the two say different things: an… | — |
+| **Chinese Document Summary for Non-Readers (中文文件英文摘要)** (`law-chinese-document-summary`) | Summarise a Chinese document in English for a colleague or client who cannot read it: what the document is, who issued it and when, what it says… | — |
+| **Plain Chinese Client Explainer (给中方客户的白话说明)** (`law-client-explainer-zh`) | Turn an English advice note, term sheet or contract summary into a plain Chinese explanation that a Chinese client's business team can act on… | — |
+| **Governing Language Check (合同语言效力条款检查)** (`law-governing-language-check`) | Find and test the governing-language clause in a bilingual contract: which version prevails, whether the two versions agree about that, whether… | — |
+| **Matter Glossary (案件术语表)** (`law-matter-glossary`) | Build and maintain an English and Chinese term list for one matter: defined terms, party names, project and technical terms and recurring legal… | — |
+| **Legal Translation Review (法律翻译审校)** (`law-translation-review`) | Review a legal translation between English and Chinese for shifts in meaning, not style: obligations strengthened or weakened, conditions dropped… | — |
+
+### `pm-law-construction` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Claim Notice Drafter (索赔通知起草)** (`law-claim-notice-drafter`) | Draft a first notice of claim under a construction or engineering contract from the site facts: the event, when the party became aware, the clause… | — |
+| **Contract Notice Tracker (合同通知义务清单)** (`law-contract-notice-tracker`) | Pull every notice obligation out of a construction or engineering contract into one table: who must notify whom, of what, in what form, within… | — |
+| **Delay Event Chronology (延误事件时间线)** (`law-delay-chronology`) | Build a dated chronology of a delay or disruption on a project from emails, letters, site diaries, minutes and programmes, in English or Chinese… | — |
+| **EPC Contract Red Flag Review (EPC 合同风险初审)** (`law-epc-red-flag-review`) | Give an EPC or design-and-build contract a first-pass risk read for one party: scope and employer's requirements, ground and design risk, time and… | — |
+| **Overseas Project Bid Risk Questions (海外项目投标风险问题清单)** (`law-overseas-bid-risk-questions`) | Prepare the question list a Chinese contractor or investor should work through before bidding for an infrastructure or energy project abroad: the… | — |
+| **Variation and Change Order Log (变更指令台账)** (`law-variation-log`) | Build a log of variations and change orders on a project from instructions, emails, minutes and quotations: what was instructed, by whom and with… | — |
+
+### `pm-law-outbound` — 5 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Cross-Border Data Transfer Questions (数据出境问题清单)** (`law-data-transfer-questions`) | Prepare the fact-finding questions and the questions for PRC counsel on a transfer of data out of mainland China in a deal, dispute, investigation… | — |
+| **Local Counsel Instruction Letter (境外律师委托函)** (`law-local-counsel-instruction`) | Draft an instruction letter to local counsel in another jurisdiction: background, the client and the conflict check requested, the exact… | — |
+| **Multi-Jurisdiction Question Matrix (多法域问题对照表)** (`law-multi-jurisdiction-matrix`) | Set one set of legal questions across several jurisdictions in a single comparable table: the questions framed so each can be answered briefly, a… | — |
+| **Outbound Investment Approval Questions (境外投资审批问题清单)** (`law-outbound-approval-questions`) | Prepare the questions a Chinese company's team and its PRC counsel need to settle on approvals and filings for an outbound investment or overseas… | — |
+| **Sanctions and Export Control Screening Questions (制裁与出口管制筛查问题)** (`law-sanctions-screening-questions`) | Prepare the screening questions for a transaction, counterparty or shipment that may touch sanctions or export controls: parties and ownership… | — |
+
+### `pm-law-practice` — 5 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Bilingual Client Alert Drafter (中英文客户简报)** (`law-client-alert-drafter`) | Draft a client alert on a new law, regulation, case or policy document in English and Chinese from the source text supplied: what changed, who is… | — |
+| **Matter Opening and Conflict Summary (立案与利益冲突核查摘要)** (`law-matter-opening-checklist`) | Prepare the papers to open a new matter: a party list for the conflict search with names in English and Chinese as officially written, corporate… | — |
+| **Pitch and Credentials Tailoring (投标与业绩材料定制)** (`law-pitch-tailoring`) | Tailor a pitch or credentials statement to a request for proposal: read what the client asks for, match it to the firm's experience from the… | — |
+| **Legal Research Memo for Trainees (法律研究备忘录)** (`law-research-memo`) | Structure a research memo from the materials a trainee or paralegal has gathered: the question as asked, a short answer with its confidence, the… | — |
+| **Time Narrative Cleaner (工时记录整理)** (`law-time-narrative-cleaner`) | Turn rough time notes into clear billing narratives: one entry per task with what was done, on what and for what purpose, in the firm's or the… | — |
 
 ### `pm-legal` — 18 skills · 1 eval-scored
 
@@ -2974,4 +3027,4 @@
 
 ---
 
-_1819 skills across 225 bundles · 399 eval-scored (22%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1847 skills across 230 bundles · 399 eval-scored (22%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

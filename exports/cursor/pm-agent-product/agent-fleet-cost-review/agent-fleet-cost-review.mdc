@@ -81,5 +81,5 @@ Three lines: total spend, share of it attached to measured outcomes, and the amo
 - "Review agent spend by team and find the idle ones"
 - "Cut agent costs without losing the ones that work"
 
-<!-- pm-claude-skills v88.0.0 | skill: agent-fleet-cost-review | source: skills/agent-fleet-cost-review/SKILL.md | sha256: e4e1787f495c6adfb5bec78f82b524c11603c564eb2269d8fb8d25f1aab08079 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: agent-fleet-cost-review | source: skills/agent-fleet-cost-review/SKILL.md | sha256: e4e1787f495c6adfb5bec78f82b524c11603c564eb2269d8fb8d25f1aab08079 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

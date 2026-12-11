@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "公积金贷款要问什么"
 - "提前还款划算吗"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-mortgage-question-list | source: skills/cn-mortgage-question-list/SKILL.md | sha256: 7cae99725ae0d18588d846ff645a860194939d327f6440ff3d17f0913bc2f73e | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-mortgage-question-list | source: skills/cn-mortgage-question-list/SKILL.md | sha256: 7cae99725ae0d18588d846ff645a860194939d327f6440ff3d17f0913bc2f73e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

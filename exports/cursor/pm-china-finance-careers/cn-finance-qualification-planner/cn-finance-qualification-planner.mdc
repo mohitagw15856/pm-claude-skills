@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "银行从业资格备考"
 - "金融从业资格学习计划"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-finance-qualification-planner | source: skills/cn-finance-qualification-planner/SKILL.md | sha256: 8574e0af767c5ecad0a2890b3df684d9916b174ba0d46b4a4c4f824f49599786 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-finance-qualification-planner | source: skills/cn-finance-qualification-planner/SKILL.md | sha256: 8574e0af767c5ecad0a2890b3df684d9916b174ba0d46b4a4c4f824f49599786 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

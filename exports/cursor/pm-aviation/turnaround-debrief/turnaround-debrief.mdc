@@ -83,5 +83,5 @@ Two at most.
 - "Attribute this delay in minutes"
 - "Write the delay report for the station manager"
 
-<!-- pm-claude-skills v88.0.0 | skill: turnaround-debrief | source: skills/turnaround-debrief/SKILL.md | sha256: 2216c443a5459e5e4b7abe339b785017f5918239bbdf7c2f6124f3b0d9af6f5c | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: turnaround-debrief | source: skills/turnaround-debrief/SKILL.md | sha256: 2216c443a5459e5e4b7abe339b785017f5918239bbdf7c2f6124f3b0d9af6f5c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

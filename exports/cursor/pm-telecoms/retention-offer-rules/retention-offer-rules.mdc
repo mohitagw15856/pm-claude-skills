@@ -82,5 +82,5 @@ Save rate, saves still active at ninety days, average discount, complaints about
 - "Set discount limits for cancellation calls"
 - "How should agents handle a customer who just wants to leave?"
 
-<!-- pm-claude-skills v88.0.0 | skill: retention-offer-rules | source: skills/retention-offer-rules/SKILL.md | sha256: 3871b10855b4c26517d8d6f095e47a1c87778653e809248b8e12dde1489577de | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: retention-offer-rules | source: skills/retention-offer-rules/SKILL.md | sha256: 3871b10855b4c26517d8d6f095e47a1c87778653e809248b8e12dde1489577de | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

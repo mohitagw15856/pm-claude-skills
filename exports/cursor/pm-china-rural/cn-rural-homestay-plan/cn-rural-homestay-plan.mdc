@@ -75,5 +75,5 @@ Ask for (if not already provided), else infer and label:
 - "民宿能不能赚钱"
 - "乡村民宿计划"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-rural-homestay-plan | source: skills/cn-rural-homestay-plan/SKILL.md | sha256: d0ee664391560001f057a7bed5a845fd3f562a492d994fea7ab14d630efdf1f7 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-rural-homestay-plan | source: skills/cn-rural-homestay-plan/SKILL.md | sha256: d0ee664391560001f057a7bed5a845fd3f562a492d994fea7ab14d630efdf1f7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

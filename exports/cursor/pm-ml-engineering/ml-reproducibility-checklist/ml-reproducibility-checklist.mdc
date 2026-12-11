@@ -81,5 +81,5 @@ A paragraph stating what is released, what is not and why, and the expected vari
 - "Write our reproducibility statement"
 - "What would a stranger need to re-run this?"
 
-<!-- pm-claude-skills v88.0.0 | skill: ml-reproducibility-checklist | source: skills/ml-reproducibility-checklist/SKILL.md | sha256: ed43d074e82b9196b3f5f2c229526993743987fbddf23521d1f636855c3e0f8d | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: ml-reproducibility-checklist | source: skills/ml-reproducibility-checklist/SKILL.md | sha256: ed43d074e82b9196b3f5f2c229526993743987fbddf23521d1f636855c3e0f8d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

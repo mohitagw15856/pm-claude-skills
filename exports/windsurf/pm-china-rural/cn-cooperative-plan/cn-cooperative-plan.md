@@ -73,5 +73,5 @@ Ask for (if not already provided), else infer and label:
 - "几户人想合伙种植怎么分钱"
 - "农民合作社方案"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-cooperative-plan | source: skills/cn-cooperative-plan/SKILL.md | sha256: e36f1b14c55fbbde45893f472c92de56c1d731c3e2572dacfdc4d22423bdc742 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-cooperative-plan | source: skills/cn-cooperative-plan/SKILL.md | sha256: e36f1b14c55fbbde45893f472c92de56c1d731c3e2572dacfdc4d22423bdc742 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

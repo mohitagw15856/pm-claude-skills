@@ -80,5 +80,5 @@ The questions carried forward.
 - "Turn these session notes into a report"
 - "Which of these are real patterns?"
 
-<!-- pm-claude-skills v88.0.0 | skill: playtest-findings-synthesis | source: skills/playtest-findings-synthesis/SKILL.md | sha256: e937dad9ceb94a979770e26c8944252d15b2ba0c89f6b98f86dcbf62b2070d79 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: playtest-findings-synthesis | source: skills/playtest-findings-synthesis/SKILL.md | sha256: e937dad9ceb94a979770e26c8944252d15b2ba0c89f6b98f86dcbf62b2070d79 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

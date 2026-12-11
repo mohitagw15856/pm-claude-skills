@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "怎么做连续内容"
 - "账号想做个系列"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-video-series-plan | source: skills/cn-video-series-plan/SKILL.md | sha256: 0d4b34cdc8aba2be67cb279c0312c25532a7bb089f217a212de704d980d115a9 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-video-series-plan | source: skills/cn-video-series-plan/SKILL.md | sha256: 0d4b34cdc8aba2be67cb279c0312c25532a7bb089f217a212de704d980d115a9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

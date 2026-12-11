@@ -91,5 +91,5 @@ Six lines in plain words to send with the price.
 - "What should I exclude from this job?"
 - "Write a customer summary of the scope"
 
-<!-- pm-claude-skills v88.0.0 | skill: site-survey-job-scope | source: skills/site-survey-job-scope/SKILL.md | sha256: cb984f1f15ad35156c563fa98cc11a07e9247fdf8a8a90e3ff82e3f3306c25e2 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: site-survey-job-scope | source: skills/site-survey-job-scope/SKILL.md | sha256: cb984f1f15ad35156c563fa98cc11a07e9247fdf8a8a90e3ff82e3f3306c25e2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

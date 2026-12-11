@@ -350,6 +350,16 @@
       "a": "cn-official-document",
       "b": "cn-official-meeting-minutes",
       "reason": "Laying out any formal document (通知, 请示, 报告, 函) to the format standard, vs turning a meeting's discussion into minutes that state decisions, owners and deadlines."
+    },
+    {
+      "a": "contract-red-flags",
+      "b": "law-epc-red-flag-review",
+      "reason": "An everyday contract a person is about to sign, vs a lawyer's first-pass risk read of an EPC or design-and-build contract (ground risk, liquidated damages, performance guarantees, caps)."
+    },
+    {
+      "a": "contract-review",
+      "b": "law-epc-red-flag-review",
+      "reason": "A general commercial contract review, vs the risk allocation points particular to EPC and design-and-build contracts."
     }
   ]
 }

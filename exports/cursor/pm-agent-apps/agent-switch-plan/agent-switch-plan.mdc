@@ -81,5 +81,5 @@ One week on: no message or charge from the old agent; each connected account's s
 - "Close my old agent account safely"
 - "Plan a move from one agent app to another"
 
-<!-- pm-claude-skills v88.0.0 | skill: agent-switch-plan | source: skills/agent-switch-plan/SKILL.md | sha256: 5c0786a403c7f2b1ff7dab5ab3bb11e459a8e357b2238d29b9a69a2383a04a28 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: agent-switch-plan | source: skills/agent-switch-plan/SKILL.md | sha256: 5c0786a403c7f2b1ff7dab5ab3bb11e459a8e357b2238d29b9a69a2383a04a28 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

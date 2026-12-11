@@ -78,5 +78,5 @@ What you pay now, what you would pay after, and the one capability you would los
 - "Audit my AI plans and find the overlap"
 - "Which agent plan can I cancel safely?"
 
-<!-- pm-claude-skills v88.0.0 | skill: agent-subscription-audit | source: skills/agent-subscription-audit/SKILL.md | sha256: 3e26fbf809da30cb73a5f7875295fc3ed4ec8a0cd930cc29b5256cba02da31a4 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: agent-subscription-audit | source: skills/agent-subscription-audit/SKILL.md | sha256: 3e26fbf809da30cb73a5f7875295fc3ed4ec8a0cd930cc29b5256cba02da31a4 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

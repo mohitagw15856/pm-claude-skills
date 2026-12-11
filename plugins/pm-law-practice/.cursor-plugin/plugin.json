@@ -1,0 +1,22 @@
+{
+  "name": "pm-law-practice",
+  "displayName": "PM Skills: Law Practice",
+  "version": "1.0.0",
+  "description": "Running a legal practice day to day: matter opening and conflict summaries, time narratives, bilingual client alerts, pitch tailoring and research memos for trainees and paralegals.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "law-firm",
+    "practice-management",
+    "knowledge",
+    "bilingual"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

@@ -91,5 +91,5 @@ The union, the labour inspectorate's channels, or a lawyer.
 - "What can I access after being dismissed in Brazil?"
 - "Organise my documents after a demissão"
 
-<!-- pm-claude-skills v88.0.0 | skill: br-fgts-seguro-desemprego-prep | source: skills/br-fgts-seguro-desemprego-prep/SKILL.md | sha256: 9531054b351388310cd85e5e94346531be83d6e206f0ca9c1d9de939c07fdb2f | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: br-fgts-seguro-desemprego-prep | source: skills/br-fgts-seguro-desemprego-prep/SKILL.md | sha256: 9531054b351388310cd85e5e94346531be83d6e206f0ca9c1d9de939c07fdb2f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

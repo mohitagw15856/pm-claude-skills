@@ -9,6 +9,15 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [89.0.0] - Cross-border law - 2026-12-11
+
+### Added
+- **Five bundles for cross-border legal work in English and Chinese, twenty-eight skills:** `pm-law-bilingual` (clause alignment, governing-language check, matter glossary, translation review, plain Chinese client explainer, Chinese document summary), `pm-law-construction` (notice tracker, claim notice, delay chronology, variation log, overseas bid questions, EPC red-flag review), `pm-law-arbitration` (clause check, institution comparison, witness interview guide, document review protocol, procedural timetable, enforcement questions), `pm-law-outbound` (local counsel instruction, multi-jurisdiction matrix, outbound approval questions, data transfer questions, sanctions screening questions) and `pm-law-practice` (matter opening, time narratives, client alerts, pitch tailoring, research memos). They state no rule, time limit, fee or threshold as fact, and frame every PRC law point as a question for PRC counsel. All are rated high-stakes. None has been reviewed by a practising lawyer.
+- **Guide for international law firms in China** (`docs/LAW-FIRMS.md`, `law-firms.html`), in English and Chinese: what the skills will not do, how to run them on a local model so client material stays on the machine, and how a lawyer can review one. The skills have not been measured on a local model.
+
+### Changed
+- Chinese routing after these additions: `find` 81% first and 95% in the top three on 418 requests (82% before), keyword 84% and 96%, router 72% and 86%.
+
 ## [88.0.0] - Proof and China - 2026-12-11
 
 ### Added

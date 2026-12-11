@@ -119,5 +119,5 @@ for the deeper newcomer steps; [[two-worlds-translator]] for the cultural side.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/arrival-setup.html
 
-<!-- pm-claude-skills v88.0.0 | skill: arrival-setup | source: skills/arrival-setup/SKILL.md | sha256: f866b204fe560e172d519047109c397c352f04208ae43bdf6a6a76d78687433d | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: arrival-setup | source: skills/arrival-setup/SKILL.md | sha256: f866b204fe560e172d519047109c397c352f04208ae43bdf6a6a76d78687433d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

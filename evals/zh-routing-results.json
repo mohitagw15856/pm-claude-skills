@@ -2,12 +2,12 @@
  "generated": "2026-12-11",
  "cases": 418,
  "find": {
-  "top1": 0.821,
-  "top3": 0.947
+  "top1": 0.811,
+  "top3": 0.945
  },
  "keyword": {
-  "top1": 0.847,
-  "top3": 0.962
+  "top1": 0.844,
+  "top3": 0.957
  },
  "router": {
   "top1": 0.72,
@@ -17,7 +17,7 @@
   {
    "prompt": "月底了要交月报，数据和问题都在这，帮我组织一下",
    "expected": "cn-weekly-report",
-   "find": "cn-chuhai-compliance-questions",
+   "find": "law-data-transfer-questions",
    "router": "cn-weekly-report"
   },
   {
@@ -103,6 +103,12 @@
    "expected": "livestream-sales-script",
    "find": "cn-livestream-claims-check",
    "router": "livestream-sales-script"
+  },
+  {
+   "prompt": "帮我做一份中英文双语简历，要投外企",
+   "expected": "bilingual-cv-zh-en",
+   "find": "law-bilingual-clause-aligner",
+   "router": "bilingual-cv-zh-en"
   },
   {
    "prompt": "简历怎么写才能过机器筛选",
@@ -225,6 +231,12 @@
    "router": "crossborder-platform-playbook"
   },
   {
+   "prompt": "外企中英文简历的格式",
+   "expected": "bilingual-cv-zh-en",
+   "find": "law-bilingual-clause-aligner",
+   "router": "bilingual-cv-zh-en"
+  },
+  {
    "prompt": "团队 OKR 怎么拆到个人",
    "expected": "okr-builder",
    "find": "cn-next-year-plan",
@@ -327,6 +339,12 @@
    "router": "cn-xhs-note-data-review"
   },
   {
+   "prompt": "做海外业务在数据、税务、认证方面有哪些风险要提前问清楚",
+   "expected": "cn-chuhai-compliance-questions",
+   "find": "law-overseas-bid-risk-questions",
+   "router": "cn-data-export-assessment"
+  },
+  {
    "prompt": "想在德国放一个销售，是从国内派人还是当地招",
    "expected": "cn-chuhai-first-hires-plan",
    "find": "cross-border-listing",
@@ -426,7 +444,7 @@
    "prompt": "想开一家小面馆，从哪一步开始准备",
    "expected": "cn-shop-opening-plan",
    "find": "cn-second-opinion-brief",
-   "router": "cn-chuhai-gtm-plan"
+   "router": "law-contract-notice-tracker"
   },
   {
    "prompt": "开奶茶店要办哪些手续，预算怎么做",
@@ -439,6 +457,12 @@
    "expected": "cn-rectification-report",
    "find": "cn-inquiry-reply",
    "router": "cn-rectification-report"
+  },
+  {
+   "prompt": "院长要在动员会上讲十五分钟，帮我起草",
+   "expected": "cn-leader-speech-draft",
+   "find": "law-claim-notice-drafter",
+   "router": "cn-leader-speech-draft"
   },
   {
    "prompt": "寒假作业每次都拖到开学前一晚",

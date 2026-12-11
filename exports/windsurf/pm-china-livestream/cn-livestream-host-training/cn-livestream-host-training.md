@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我做主播培训方案"
 - "主播冷场怎么练"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-livestream-host-training | source: skills/cn-livestream-host-training/SKILL.md | sha256: 0d648991045fa10e957f4936783d63e1037b4963502784b6b2537956d63d4d4b | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-livestream-host-training | source: skills/cn-livestream-host-training/SKILL.md | sha256: 0d648991045fa10e957f4936783d63e1037b4963502784b6b2537956d63d4d4b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

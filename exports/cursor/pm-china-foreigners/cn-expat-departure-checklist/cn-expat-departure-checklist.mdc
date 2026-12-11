@@ -70,5 +70,5 @@ Tax payment records, employment certificates, permit copies, bank statements, me
 - "can I get my social insurance back"
 - "外国人离开中国要办哪些手续"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-expat-departure-checklist | source: skills/cn-expat-departure-checklist/SKILL.md | sha256: 5c71b21837b12466155def07b12c5e9c7b22f5f46e66ace0d622ccf1383c002b | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-expat-departure-checklist | source: skills/cn-expat-departure-checklist/SKILL.md | sha256: 5c71b21837b12466155def07b12c5e9c7b22f5f46e66ace0d622ccf1383c002b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

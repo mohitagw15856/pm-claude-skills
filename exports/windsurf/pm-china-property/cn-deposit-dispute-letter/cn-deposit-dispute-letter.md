@@ -68,5 +68,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我写押金退还函"
 - "退租押金被扣了"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-deposit-dispute-letter | source: skills/cn-deposit-dispute-letter/SKILL.md | sha256: cf29a49bda480fd51bddf048f4b35f2856e643b9de0fbd847d892370787dc3a5 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-deposit-dispute-letter | source: skills/cn-deposit-dispute-letter/SKILL.md | sha256: cf29a49bda480fd51bddf048f4b35f2856e643b9de0fbd847d892370787dc3a5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

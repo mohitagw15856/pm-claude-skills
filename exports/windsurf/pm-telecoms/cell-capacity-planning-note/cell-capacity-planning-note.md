@@ -79,5 +79,5 @@ What decision is requested and by when, given the lead times.
 - "Summarise the capacity case for the investment board"
 - "What options do we have before adding a carrier?"
 
-<!-- pm-claude-skills v88.0.0 | skill: cell-capacity-planning-note | source: skills/cell-capacity-planning-note/SKILL.md | sha256: e010ed82ef429a5d16a1be36705b354339c64b3944dacf27119c11e59d29bf5c | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cell-capacity-planning-note | source: skills/cell-capacity-planning-note/SKILL.md | sha256: e010ed82ef429a5d16a1be36705b354339c64b3944dacf27119c11e59d29bf5c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

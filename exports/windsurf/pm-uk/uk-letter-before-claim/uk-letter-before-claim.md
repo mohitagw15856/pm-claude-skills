@@ -88,5 +88,5 @@ Mediation, an ombudsman or trade scheme, a card or payment provider's claim proc
 - "Organise my evidence for a money claim"
 - "Draft the particulars of claim"
 
-<!-- pm-claude-skills v88.0.0 | skill: uk-letter-before-claim | source: skills/uk-letter-before-claim/SKILL.md | sha256: 4f517f929b1b22fb3ba9bb7ea21419223b239641cc206d2d9fc9d3927769b09f | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: uk-letter-before-claim | source: skills/uk-letter-before-claim/SKILL.md | sha256: 4f517f929b1b22fb3ba9bb7ea21419223b239641cc206d2d9fc9d3927769b09f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

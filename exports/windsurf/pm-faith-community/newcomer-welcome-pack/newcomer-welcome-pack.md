@@ -81,5 +81,5 @@ Sixty words to send to someone after a first visit, without pressure.
 - "Rewrite our welcome page for someone who has never been"
 - "Which of our words would confuse a newcomer?"
 
-<!-- pm-claude-skills v88.0.0 | skill: newcomer-welcome-pack | source: skills/newcomer-welcome-pack/SKILL.md | sha256: 27ce4d3377e937d0d4057c1427b94240cff50f7c977aaf12ccd8c1cb7ea7e3f8 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: newcomer-welcome-pack | source: skills/newcomer-welcome-pack/SKILL.md | sha256: 27ce4d3377e937d0d4057c1427b94240cff50f7c977aaf12ccd8c1cb7ea7e3f8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

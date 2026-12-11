@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1831 skills exported. Copy a `.mdc rule` into the tool to use it.
+1859 skills exported. Copy a `.mdc rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -1031,6 +1031,34 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Launch Post | `pm-devrel` | `pm-devrel/launch-post/launch-post.mdc` |
 | Launch Readiness | `pm-delivery` | `pm-delivery/launch-readiness/launch-readiness.mdc` |
 | Launch Tiering Framework | `pm-pmm` | `pm-pmm/launch-tiering-framework/launch-tiering-framework.mdc` |
+| Arbitral Institution Comparison Sheet (仲裁机构对比表) | `pm-law-arbitration` | `pm-law-arbitration/law-arbitral-institution-comparison/law-arbitral-institution-comparison.mdc` |
+| Arbitration Clause Check (仲裁条款检查) | `pm-law-arbitration` | `pm-law-arbitration/law-arbitration-clause-check/law-arbitration-clause-check.mdc` |
+| Bilingual Clause Aligner (中英文条款对照) | `pm-law-bilingual` | `pm-law-bilingual/law-bilingual-clause-aligner/law-bilingual-clause-aligner.mdc` |
+| Chinese Document Summary for Non-Readers (中文文件英文摘要) | `pm-law-bilingual` | `pm-law-bilingual/law-chinese-document-summary/law-chinese-document-summary.mdc` |
+| Claim Notice Drafter (索赔通知起草) | `pm-law-construction` | `pm-law-construction/law-claim-notice-drafter/law-claim-notice-drafter.mdc` |
+| Bilingual Client Alert Drafter (中英文客户简报) | `pm-law-practice` | `pm-law-practice/law-client-alert-drafter/law-client-alert-drafter.mdc` |
+| Plain Chinese Client Explainer (给中方客户的白话说明) | `pm-law-bilingual` | `pm-law-bilingual/law-client-explainer-zh/law-client-explainer-zh.mdc` |
+| Contract Notice Tracker (合同通知义务清单) | `pm-law-construction` | `pm-law-construction/law-contract-notice-tracker/law-contract-notice-tracker.mdc` |
+| Cross-Border Data Transfer Questions (数据出境问题清单) | `pm-law-outbound` | `pm-law-outbound/law-data-transfer-questions/law-data-transfer-questions.mdc` |
+| Delay Event Chronology (延误事件时间线) | `pm-law-construction` | `pm-law-construction/law-delay-chronology/law-delay-chronology.mdc` |
+| Bilingual Document Review Protocol (双语文件审阅规则) | `pm-law-arbitration` | `pm-law-arbitration/law-document-review-protocol/law-document-review-protocol.mdc` |
+| Award Enforcement Question List (裁决执行问题清单) | `pm-law-arbitration` | `pm-law-arbitration/law-enforcement-question-list/law-enforcement-question-list.mdc` |
+| EPC Contract Red Flag Review (EPC 合同风险初审) | `pm-law-construction` | `pm-law-construction/law-epc-red-flag-review/law-epc-red-flag-review.mdc` |
+| Governing Language Check (合同语言效力条款检查) | `pm-law-bilingual` | `pm-law-bilingual/law-governing-language-check/law-governing-language-check.mdc` |
+| Local Counsel Instruction Letter (境外律师委托函) | `pm-law-outbound` | `pm-law-outbound/law-local-counsel-instruction/law-local-counsel-instruction.mdc` |
+| Matter Glossary (案件术语表) | `pm-law-bilingual` | `pm-law-bilingual/law-matter-glossary/law-matter-glossary.mdc` |
+| Matter Opening and Conflict Summary (立案与利益冲突核查摘要) | `pm-law-practice` | `pm-law-practice/law-matter-opening-checklist/law-matter-opening-checklist.mdc` |
+| Multi-Jurisdiction Question Matrix (多法域问题对照表) | `pm-law-outbound` | `pm-law-outbound/law-multi-jurisdiction-matrix/law-multi-jurisdiction-matrix.mdc` |
+| Outbound Investment Approval Questions (境外投资审批问题清单) | `pm-law-outbound` | `pm-law-outbound/law-outbound-approval-questions/law-outbound-approval-questions.mdc` |
+| Overseas Project Bid Risk Questions (海外项目投标风险问题清单) | `pm-law-construction` | `pm-law-construction/law-overseas-bid-risk-questions/law-overseas-bid-risk-questions.mdc` |
+| Pitch and Credentials Tailoring (投标与业绩材料定制) | `pm-law-practice` | `pm-law-practice/law-pitch-tailoring/law-pitch-tailoring.mdc` |
+| Procedural Timetable Builder (程序时间表) | `pm-law-arbitration` | `pm-law-arbitration/law-procedural-timetable-builder/law-procedural-timetable-builder.mdc` |
+| Legal Research Memo for Trainees (法律研究备忘录) | `pm-law-practice` | `pm-law-practice/law-research-memo/law-research-memo.mdc` |
+| Sanctions and Export Control Screening Questions (制裁与出口管制筛查问题) | `pm-law-outbound` | `pm-law-outbound/law-sanctions-screening-questions/law-sanctions-screening-questions.mdc` |
+| Time Narrative Cleaner (工时记录整理) | `pm-law-practice` | `pm-law-practice/law-time-narrative-cleaner/law-time-narrative-cleaner.mdc` |
+| Legal Translation Review (法律翻译审校) | `pm-law-bilingual` | `pm-law-bilingual/law-translation-review/law-translation-review.mdc` |
+| Variation and Change Order Log (变更指令台账) | `pm-law-construction` | `pm-law-construction/law-variation-log/law-variation-log.mdc` |
+| Bilingual Witness Interview Guide (证人访谈提纲) | `pm-law-arbitration` | `pm-law-arbitration/law-witness-interview-guide/law-witness-interview-guide.mdc` |
 | Layoff Announcement | `pm-layoff` | `pm-layoff/layoff-announcement/layoff-announcement.mdc` |
 | Layoff Communication | `pm-crisis` | `pm-crisis/layoff-communication/layoff-communication.mdc` |
 | Layoff Financial Triage | `pm-layoff` | `pm-layoff/layoff-financial-triage/layoff-financial-triage.mdc` |

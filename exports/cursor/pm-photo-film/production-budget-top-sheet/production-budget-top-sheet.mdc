@@ -89,5 +89,5 @@ Items with no rate supplied.
 - "Cut this budget by a fifth"
 - "Write a production budget top sheet for the client"
 
-<!-- pm-claude-skills v88.0.0 | skill: production-budget-top-sheet | source: skills/production-budget-top-sheet/SKILL.md | sha256: 392878ba43acb9028b4840392d6d1163e1d1344c0f008c4bfb4a9d64b567fdb1 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: production-budget-top-sheet | source: skills/production-budget-top-sheet/SKILL.md | sha256: 392878ba43acb9028b4840392d6d1163e1d1344c0f008c4bfb4a9d64b567fdb1 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -67,5 +67,5 @@ Ask for (if not already provided), else infer and label:
 - "错题本坚持不下来"
 - "Help my child build a study habit"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-study-habit-plan | source: skills/cn-study-habit-plan/SKILL.md | sha256: 632271e23dc05dad5a90dae971ae83a2130ba89cfcebc605ae856f1d3ac8dd32 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-study-habit-plan | source: skills/cn-study-habit-plan/SKILL.md | sha256: 632271e23dc05dad5a90dae971ae83a2130ba89cfcebc605ae856f1d3ac8dd32 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

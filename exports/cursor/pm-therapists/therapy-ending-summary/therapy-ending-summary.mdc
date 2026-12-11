@@ -74,5 +74,5 @@ Early signs, what the client will do first, who they will tell, and when to seek
 - "Summarise our twelve sessions for the file"
 - "Make a staying-well plan from what she told me"
 
-<!-- pm-claude-skills v88.0.0 | skill: therapy-ending-summary | source: skills/therapy-ending-summary/SKILL.md | sha256: 58ccb4befbc8d92d17583028b120e8d1c772b9e676eca2b25b72fcf42155bec6 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: therapy-ending-summary | source: skills/therapy-ending-summary/SKILL.md | sha256: 58ccb4befbc8d92d17583028b120e8d1c772b9e676eca2b25b72fcf42155bec6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

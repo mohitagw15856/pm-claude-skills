@@ -83,5 +83,5 @@ Given only a role and a few preferences, **write the full standing orders anyway
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/standing-orders.html
 
-<!-- pm-claude-skills v88.0.0 | skill: standing-orders | source: skills/standing-orders/SKILL.md | sha256: 287c8f722353aecd5a556dda63a2b3b4494d74338ca4f5926e435003531cc30e | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: standing-orders | source: skills/standing-orders/SKILL.md | sha256: 287c8f722353aecd5a556dda63a2b3b4494d74338ca4f5926e435003531cc30e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

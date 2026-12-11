@@ -1,0 +1,22 @@
+{
+  "name": "pm-law-bilingual",
+  "displayName": "PM Skills: Law Bilingual",
+  "version": "1.0.0",
+  "description": "Bilingual legal work between English and Chinese: clause alignment, governing-language checks, matter glossaries, translation review and summaries for readers of one language.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "bilingual",
+    "china",
+    "cross-border",
+    "translation"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

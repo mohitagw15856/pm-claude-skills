@@ -74,5 +74,5 @@ Sentences that mention limits, time limits for claims or what is covered, to be 
 - "Write to a customer about damaged luggage"
 - "What should I ask the passenger for?"
 
-<!-- pm-claude-skills v88.0.0 | skill: baggage-claim-reply | source: skills/baggage-claim-reply/SKILL.md | sha256: b9e74cc071f11bedc83617a2df2c50f94f962a68615471f7e20b03ca6527da49 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: baggage-claim-reply | source: skills/baggage-claim-reply/SKILL.md | sha256: b9e74cc071f11bedc83617a2df2c50f94f962a68615471f7e20b03ca6527da49 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

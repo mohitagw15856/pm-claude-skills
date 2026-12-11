@@ -70,5 +70,5 @@ Close: how to contact me, and what the client knows about this letter.
 - "Ask the GP for a medication review, briefly"
 - "What should I leave out of this letter?"
 
-<!-- pm-claude-skills v88.0.0 | skill: therapy-referrer-letter | source: skills/therapy-referrer-letter/SKILL.md | sha256: 5b649e1868cbaf553fa5ef8c1212f8344e5cd991cdfab2944c62489b4ef43acd | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: therapy-referrer-letter | source: skills/therapy-referrer-letter/SKILL.md | sha256: 5b649e1868cbaf553fa5ef8c1212f8344e5cd991cdfab2944c62489b4ef43acd | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -72,5 +72,5 @@ Ask for (if not already provided), else infer and label:
 - "场控中控要做什么"
 - "直播前检查清单"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-livestream-run-sheet | source: skills/cn-livestream-run-sheet/SKILL.md | sha256: 753b8ebdfc7a1d6e3eb023f3c38a0e556c76cb324ab86f821ace56f3692a0d14 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-livestream-run-sheet | source: skills/cn-livestream-run-sheet/SKILL.md | sha256: 753b8ebdfc7a1d6e3eb023f3c38a0e556c76cb324ab86f821ace56f3692a0d14 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

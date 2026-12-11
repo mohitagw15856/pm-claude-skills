@@ -68,5 +68,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我回这几条评论"
 - "视频下面有人骂我"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-video-comment-reply | source: skills/cn-video-comment-reply/SKILL.md | sha256: 2f6ed88374e480bb1b79eba3fcac8204ba63e792c73e380ea2268374af935235 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-video-comment-reply | source: skills/cn-video-comment-reply/SKILL.md | sha256: 2f6ed88374e480bb1b79eba3fcac8204ba63e792c73e380ea2268374af935235 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

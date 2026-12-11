@@ -89,5 +89,5 @@ Volume multiplied by supplied rates, arithmetic shown, with a pilot batch first.
 - "What should the supplier specification include?"
 - "Triage these groups for rights and sensitivity"
 
-<!-- pm-claude-skills v88.0.0 | skill: digitisation-project-brief | source: skills/digitisation-project-brief/SKILL.md | sha256: 357f01a5e7aa106ea2649e4429768914e3a6f328428a4e87ddf911bf649e2c2e | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: digitisation-project-brief | source: skills/digitisation-project-brief/SKILL.md | sha256: 357f01a5e7aa106ea2649e4429768914e3a6f328428a4e87ddf911bf649e2c2e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

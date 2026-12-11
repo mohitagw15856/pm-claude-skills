@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "忙季时间管理"
 - "四大忙季怎么安排"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-audit-busy-season-plan | source: skills/cn-audit-busy-season-plan/SKILL.md | sha256: a9ca4b68e0b138dad6f0efb4b36e6f25c9c52f40e92a6d842e1d09e96fb26ef6 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-audit-busy-season-plan | source: skills/cn-audit-busy-season-plan/SKILL.md | sha256: a9ca4b68e0b138dad6f0efb4b36e6f25c9c52f40e92a6d842e1d09e96fb26ef6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

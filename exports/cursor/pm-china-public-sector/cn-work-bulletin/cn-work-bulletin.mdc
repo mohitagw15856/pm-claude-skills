@@ -61,5 +61,5 @@ Ask for (if not already provided), else infer and label:
 - "政务信息标题怎么拟"
 - "Write a work bulletin item"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-work-bulletin | source: skills/cn-work-bulletin/SKILL.md | sha256: 1be2ce402ad79fca98f1940e14d2c7bb890921d565a10dfbaec1dc09250486fd | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-work-bulletin | source: skills/cn-work-bulletin/SKILL.md | sha256: 1be2ce402ad79fca98f1940e14d2c7bb890921d565a10dfbaec1dc09250486fd | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

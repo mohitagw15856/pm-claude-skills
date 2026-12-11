@@ -79,5 +79,5 @@ Notice periods, fees and legal grounds for this type of contract on service-publ
 - "Cancel my French phone contract"
 - "How do I send a cancellation letter in France?"
 
-<!-- pm-claude-skills v88.0.0 | skill: fr-lettre-de-resiliation | source: skills/fr-lettre-de-resiliation/SKILL.md | sha256: 9c9ee673523c4c49c20dfafea55ba218b13de4f3625afee6da498e3cf2971f5e | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: fr-lettre-de-resiliation | source: skills/fr-lettre-de-resiliation/SKILL.md | sha256: 9c9ee673523c4c49c20dfafea55ba218b13de4f3625afee6da498e3cf2971f5e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

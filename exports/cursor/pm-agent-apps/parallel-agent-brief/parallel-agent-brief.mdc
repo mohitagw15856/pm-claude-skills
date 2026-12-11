@@ -84,5 +84,5 @@ The cap for the run in money or time, and what happens when it is reached: stop 
 - "Write the briefs for a multi-agent run"
 - "Merge what my agents found and flag disagreements"
 
-<!-- pm-claude-skills v88.0.0 | skill: parallel-agent-brief | source: skills/parallel-agent-brief/SKILL.md | sha256: d68dd1a25932eafce33a475c66856779fbea3b068d44044e592e3d3c7756b161 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: parallel-agent-brief | source: skills/parallel-agent-brief/SKILL.md | sha256: d68dd1a25932eafce33a475c66856779fbea3b068d44044e592e3d3c7756b161 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

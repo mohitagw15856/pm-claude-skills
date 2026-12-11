@@ -90,5 +90,5 @@ Two sentences.
 - "Organise my termination facts for a lawyer"
 - "Ask my employer for more time"
 
-<!-- pm-claude-skills v88.0.0 | skill: ca-termination-pay-review | source: skills/ca-termination-pay-review/SKILL.md | sha256: 11335782cf93a22198ab38c35e5bf900c9dae29ad4d505c805f51187c26034d3 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: ca-termination-pay-review | source: skills/ca-termination-pay-review/SKILL.md | sha256: 11335782cf93a22198ab38c35e5bf900c9dae29ad4d505c805f51187c26034d3 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -89,5 +89,5 @@ What to file so the session can be repeated.
 - "Design a handling session for a school group"
 - "How will we evaluate this event?"
 
-<!-- pm-claude-skills v88.0.0 | skill: public-programme-plan | source: skills/public-programme-plan/SKILL.md | sha256: 1d0188732f912e24451f429e7d2c9acf2cdb85674a75a092828b0b30db8a92d9 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: public-programme-plan | source: skills/public-programme-plan/SKILL.md | sha256: 1d0188732f912e24451f429e7d2c9acf2cdb85674a75a092828b0b30db8a92d9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

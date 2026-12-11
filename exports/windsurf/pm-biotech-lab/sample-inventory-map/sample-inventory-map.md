@@ -77,5 +77,5 @@ Disposal decisions and anything governed by consent, material transfer or study 
 - "Make a box map from this spreadsheet"
 - "Which samples have no owner?"
 
-<!-- pm-claude-skills v88.0.0 | skill: sample-inventory-map | source: skills/sample-inventory-map/SKILL.md | sha256: 0b2d6f816ce22573ea8c3d9bc88ad3daada405d3c2500060ffcbfb2191a2a73d | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: sample-inventory-map | source: skills/sample-inventory-map/SKILL.md | sha256: 0b2d6f816ce22573ea8c3d9bc88ad3daada405d3c2500060ffcbfb2191a2a73d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

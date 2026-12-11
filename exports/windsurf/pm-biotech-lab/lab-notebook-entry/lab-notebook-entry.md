@@ -83,5 +83,5 @@ Recorded by, date; witnessed or reviewed by, as the lab's practice requires.
 - "What is my notebook entry missing?"
 - "Tidy these notes into the lab's entry format"
 
-<!-- pm-claude-skills v88.0.0 | skill: lab-notebook-entry | source: skills/lab-notebook-entry/SKILL.md | sha256: 120580fdf8e598f08d53cb45ddcdf80fc976732472222198f2de82c6ce36d024 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: lab-notebook-entry | source: skills/lab-notebook-entry/SKILL.md | sha256: 120580fdf8e598f08d53cb45ddcdf80fc976732472222198f2de82c6ce36d024 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

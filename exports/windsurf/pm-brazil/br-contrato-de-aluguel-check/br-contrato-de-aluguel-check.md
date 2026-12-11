@@ -83,5 +83,5 @@ Under the tenancy law (Lei do Inquilinato) and with the Procon or a lawyer: limi
 - "Check my Brazilian lease before I sign"
 - "What happens if I leave early?"
 
-<!-- pm-claude-skills v88.0.0 | skill: br-contrato-de-aluguel-check | source: skills/br-contrato-de-aluguel-check/SKILL.md | sha256: d5cf33df4fe5be4f65efe784af57372ed49559a3fabc1ecaada868154a6078fa | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: br-contrato-de-aluguel-check | source: skills/br-contrato-de-aluguel-check/SKILL.md | sha256: d5cf33df4fe5be4f65efe784af57372ed49559a3fabc1ecaada868154a6078fa | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

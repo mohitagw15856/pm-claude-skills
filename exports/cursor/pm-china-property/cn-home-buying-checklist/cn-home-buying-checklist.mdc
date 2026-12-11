@@ -73,5 +73,5 @@ Ask for (if not already provided), else infer and label:
 - "买房前要查什么"
 - "帮我做买房清单"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-home-buying-checklist | source: skills/cn-home-buying-checklist/SKILL.md | sha256: 0db7d152928cddb309d54e37386f55654da335f2dadf55f40baac79dbe95b738 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-home-buying-checklist | source: skills/cn-home-buying-checklist/SKILL.md | sha256: 0db7d152928cddb309d54e37386f55654da335f2dadf55f40baac79dbe95b738 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

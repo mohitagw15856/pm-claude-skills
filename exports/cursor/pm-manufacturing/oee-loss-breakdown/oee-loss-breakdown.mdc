@@ -79,5 +79,5 @@ Three questions, one per top loss, to answer by watching.
 - "Rank our downtime losses in minutes"
 - "Why did line 2 miss plan?"
 
-<!-- pm-claude-skills v88.0.0 | skill: oee-loss-breakdown | source: skills/oee-loss-breakdown/SKILL.md | sha256: ed37dd1bc5d4b1d8c94d9e6776ac0a0ff3782f5afac98462ee837a55a7e07e54 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: oee-loss-breakdown | source: skills/oee-loss-breakdown/SKILL.md | sha256: ed37dd1bc5d4b1d8c94d9e6776ac0a0ff3782f5afac98462ee837a55a7e07e54 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

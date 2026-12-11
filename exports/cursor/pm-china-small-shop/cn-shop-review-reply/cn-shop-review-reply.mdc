@@ -63,5 +63,5 @@ Ask for (if not already provided), else infer and label:
 - "好评怎么回才不敷衍"
 - "Reply to a bad review for my restaurant"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-shop-review-reply | source: skills/cn-shop-review-reply/SKILL.md | sha256: 350315b32649db7dea9129f8c1634a002b97e1ce52684288432e8aa53adbc17f | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-shop-review-reply | source: skills/cn-shop-review-reply/SKILL.md | sha256: 350315b32649db7dea9129f8c1634a002b97e1ce52684288432e8aa53adbc17f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

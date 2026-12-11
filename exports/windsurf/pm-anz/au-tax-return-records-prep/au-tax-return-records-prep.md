@@ -90,5 +90,5 @@ Records for the period the ATO states.
 - "What is pre-filled and what do I add?"
 - "Prepare my records for my tax agent"
 
-<!-- pm-claude-skills v88.0.0 | skill: au-tax-return-records-prep | source: skills/au-tax-return-records-prep/SKILL.md | sha256: bc90da3081493676485e28d25ae018cfa7c040404413adfd6bd30dc5e589749d | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: au-tax-return-records-prep | source: skills/au-tax-return-records-prep/SKILL.md | sha256: bc90da3081493676485e28d25ae018cfa7c040404413adfd6bd30dc5e589749d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

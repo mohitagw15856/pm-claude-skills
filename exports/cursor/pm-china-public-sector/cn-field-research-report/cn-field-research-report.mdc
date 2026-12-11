@@ -65,5 +65,5 @@ Ask for (if not already provided), else infer and label:
 - "走访了五个社区，怎么整理成报告"
 - "Write a field research report"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-field-research-report | source: skills/cn-field-research-report/SKILL.md | sha256: 2e150d213274ea13fabb4072734d6791da85c1a1153fc0ff7318e38dae67e273 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-field-research-report | source: skills/cn-field-research-report/SKILL.md | sha256: 2e150d213274ea13fabb4072734d6791da85c1a1153fc0ff7318e38dae67e273 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

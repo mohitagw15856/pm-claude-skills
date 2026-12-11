@@ -60,5 +60,5 @@ Ask for (if not already provided), else infer and label:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/send-approval-check.html
 
-<!-- pm-claude-skills v88.0.0 | skill: send-approval-check | source: skills/send-approval-check/SKILL.md | sha256: d9c35acb96910ebe209661468dc9a925b737bf45cf1a51493e6197b38b5a8a63 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: send-approval-check | source: skills/send-approval-check/SKILL.md | sha256: d9c35acb96910ebe209661468dc9a925b737bf45cf1a51493e6197b38b5a8a63 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

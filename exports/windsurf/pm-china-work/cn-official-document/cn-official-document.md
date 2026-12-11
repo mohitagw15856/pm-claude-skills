@@ -69,5 +69,5 @@ A table for Word or WPS: A4 paper; 标题 in 2号小标宋体; 正文 in 3号仿
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/cn-official-document.html
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-official-document | source: skills/cn-official-document/SKILL.md | sha256: c90ae4970c747cdb9584228dd832963a76ec099a9d4c0061e312ae78d934ee0a | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-official-document | source: skills/cn-official-document/SKILL.md | sha256: c90ae4970c747cdb9584228dd832963a76ec099a9d4c0061e312ae78d934ee0a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

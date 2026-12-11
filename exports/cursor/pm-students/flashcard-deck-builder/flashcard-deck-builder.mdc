@@ -99,5 +99,5 @@ python3 scripts/flashcards.py export cards.json --out deck.tsv
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/flashcard-deck-builder.html
 
-<!-- pm-claude-skills v88.0.0 | skill: flashcard-deck-builder | source: skills/flashcard-deck-builder/SKILL.md | sha256: b095cc69a9d9330bd8d99580317fb6a6412e06d47dc021e4ab5fd9fc472b2974 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: flashcard-deck-builder | source: skills/flashcard-deck-builder/SKILL.md | sha256: b095cc69a9d9330bd8d99580317fb6a6412e06d47dc021e4ab5fd9fc472b2974 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

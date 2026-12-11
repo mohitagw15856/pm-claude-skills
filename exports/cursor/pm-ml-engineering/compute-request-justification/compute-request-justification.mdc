@@ -85,5 +85,5 @@ What changes if the result is positive, in terms the approver cares about.
 - "Write a compute request for my manager"
 - "What could we cut to halve this?"
 
-<!-- pm-claude-skills v88.0.0 | skill: compute-request-justification | source: skills/compute-request-justification/SKILL.md | sha256: 8b9930f78db40f2ea2cc190bbad67594f63fb025c2c12c20ff449ffdd23879fa | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: compute-request-justification | source: skills/compute-request-justification/SKILL.md | sha256: 8b9930f78db40f2ea2cc190bbad67594f63fb025c2c12c20ff449ffdd23879fa | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
