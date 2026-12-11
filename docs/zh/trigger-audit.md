@@ -11,10 +11,10 @@ Checked 2026-12-11. 201 skills in the bundles written for Chinese-speaking users
 | Have a Chinese description | 201 of 201 |
 | Have a Chinese title | 193 of 201 |
 | Have two or more test requests | 149 of 201 |
-| Found first for every test request | 108 of 150 tested |
-| Found in the top three for every test request | 136 of 150 tested |
+| Found first for every test request | 107 of 150 tested |
+| Found in the top three for every test request | 135 of 150 tested |
 
-Across 370 test requests for these skills: top-1 86%, top-3 96%.
+Across 370 test requests for these skills: top-1 85%, top-3 96%.
 
 The test requests were written by the same author as the skills, not collected from users, so read the hit rates as a floor check and not as a measure of real demand.
 
@@ -22,6 +22,7 @@ The test requests were written by the same author as the skills, not collected f
 
 | Skill | Bundle | Flags | Lost to |
 |---|---|---|---|
+| `cn-mlps-checklist` | pm-china-compliance | missed in the top three | `cn-data-export-assessment` |
 | `cn-family-care-rota` | pm-china-elder-care | missed in the top three | `cn-family-medication-list` |
 | `cn-equipment-maintenance-log` | pm-china-factory-floor | missed in the top three | `cn-5s-audit` |
 | `cn-factory-shift-handover` | pm-china-factory-floor | missed in the top three | `cn-level-mapper` |
@@ -34,7 +35,7 @@ The test requests were written by the same author as the skills, not collected f
 | `cn-shop-opening-plan` | pm-china-small-shop | missed in the top three | `cn-second-opinion-brief` |
 | `cn-fupan` | pm-china-work | missed in the top three | `incident-postmortem` |
 | `cn-official-document` | pm-china-work | missed in the top three | `cn-unit-work-summary` |
-| `cn-xhs-note-data-review` | pm-china-xiaohongshu | missed in the top three | `cn-ai-assistant-setup` |
+| `cn-xhs-note-data-review` | pm-china-xiaohongshu | missed in the top three | `cn-xhs-account-positioning` |
 | `cross-border-listing` | pm-chuhai | title not in Chinese |  |
 | `pipl-gdpr-crosswalk` | pm-chuhai | title not in Chinese; fewer than two test requests |  |
 | `tw-labour-standards` | pm-hk-tw | missed in the top three | `tw-income-tax-filing-prep` |
@@ -50,7 +51,7 @@ The test requests were written by the same author as the skills, not collected f
 | `cn-parents-ai-assistant-guide` | pm-china-agents | 5 | 0 |  |  |
 | `cn-data-export-assessment` | pm-china-compliance | 4 | 3 | 3 | 3 |
 | `cn-genai-filing` | pm-china-compliance | 5 | 4 | 4 | 4 |
-| `cn-mlps-checklist` | pm-china-compliance | 5 | 4 | 3 | 4 |
+| `cn-mlps-checklist` | pm-china-compliance | 5 | 4 | 3 | 3 |
 | `cn-pipl-pia` | pm-china-compliance | 4 | 3 | 3 | 3 |
 | `cn-cross-border-ad-brief` | pm-china-cross-border-sellers | 3 | 2 | 2 | 2 |
 | `cn-cross-border-logistics-compare` | pm-china-cross-border-sellers | 3 | 2 | 2 | 2 |
@@ -209,7 +210,7 @@ The test requests were written by the same author as the skills, not collected f
 | `cn-prd-review` | pm-china-work | 4 | 4 | 4 | 4 |
 | `cn-promotion-defence` | pm-china-work | 3 | 4 | 4 | 4 |
 | `cn-register-switch` | pm-china-work | 4 | 2 | 2 | 2 |
-| `cn-weekly-report` | pm-china-work | 2 | 5 | 5 | 5 |
+| `cn-weekly-report` | pm-china-work | 2 | 5 | 4 | 5 |
 | `dingtalk-work-log` | pm-china-work | 3 | 4 | 3 | 4 |
 | `feishu-doc-writer` | pm-china-work | 3 | 4 | 3 | 4 |
 | `wecom-announcement` | pm-china-work | 5 | 4 | 4 | 4 |

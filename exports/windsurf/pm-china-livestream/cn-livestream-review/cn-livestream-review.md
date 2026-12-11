@@ -72,5 +72,5 @@ Ask for (if not already provided), else infer and label:
 - "直播间留不住人怎么办"
 - "昨晚直播效果不好"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-livestream-review | source: skills/cn-livestream-review/SKILL.md | sha256: e24e29bbcdc266c05991a9731a88e446480964ad385b1cfa602abc9f4c5d060d | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-livestream-review | source: skills/cn-livestream-review/SKILL.md | sha256: e24e29bbcdc266c05991a9731a88e446480964ad385b1cfa602abc9f4c5d060d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

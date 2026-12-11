@@ -69,5 +69,5 @@ Ask for (if not already provided), else infer and label:
 - "一年报几门"
 - "帮我做CPA学习计划"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-cpa-study-planner | source: skills/cn-cpa-study-planner/SKILL.md | sha256: a60518b972f87bae351402e85f93e3341fce43c49cdd0b63c0d95b9d77b6dfbc | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-cpa-study-planner | source: skills/cn-cpa-study-planner/SKILL.md | sha256: a60518b972f87bae351402e85f93e3341fce43c49cdd0b63c0d95b9d77b6dfbc | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

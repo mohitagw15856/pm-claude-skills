@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "合約寫自僱有冇問題"
 - "競業條款有效嗎"
 
-<!-- pm-claude-skills v88.0.0 | skill: hk-employment-contract-decoder | source: skills/hk-employment-contract-decoder/SKILL.md | sha256: 3a9465be27fc50fad4f614daef3317d796a003a9924098328fa9e94e5070736e | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: hk-employment-contract-decoder | source: skills/hk-employment-contract-decoder/SKILL.md | sha256: 3a9465be27fc50fad4f614daef3317d796a003a9924098328fa9e94e5070736e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

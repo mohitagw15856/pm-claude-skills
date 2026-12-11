@@ -101,5 +101,5 @@ Then design:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/ethical-notification-strategy.html
 
-<!-- pm-claude-skills v88.0.0 | skill: ethical-notification-strategy | source: skills/ethical-notification-strategy/SKILL.md | sha256: 85dba9747c36495af50b444a58dbaf6b125b5991cc637c93d704f32cab0cd88d | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: ethical-notification-strategy | source: skills/ethical-notification-strategy/SKILL.md | sha256: 85dba9747c36495af50b444a58dbaf6b125b5991cc637c93d704f32cab0cd88d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

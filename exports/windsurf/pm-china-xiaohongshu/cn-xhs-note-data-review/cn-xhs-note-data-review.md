@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "小眼睛很少怎么回事"
 - "小红书数据复盘"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-xhs-note-data-review | source: skills/cn-xhs-note-data-review/SKILL.md | sha256: ec19da8b6c0bac69db30de0dbdd62e9edaaa02762becc04b7aab2ca5373ff9d1 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-xhs-note-data-review | source: skills/cn-xhs-note-data-review/SKILL.md | sha256: ec19da8b6c0bac69db30de0dbdd62e9edaaa02762becc04b7aab2ca5373ff9d1 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -84,5 +84,5 @@ What was done; what was not, and why; what was assumed; what was verified and ho
 - "Set checkpoints and a stop rule for this task"
 - "Hand this research to an autonomous agent"
 
-<!-- pm-claude-skills v88.0.0 | skill: long-task-handoff | source: skills/long-task-handoff/SKILL.md | sha256: cc143a0e0145c37909041152db971bcce0800abf4c92e996a74543731aa00af2 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: long-task-handoff | source: skills/long-task-handoff/SKILL.md | sha256: cc143a0e0145c37909041152db971bcce0800abf4c92e996a74543731aa00af2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

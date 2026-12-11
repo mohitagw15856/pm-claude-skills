@@ -95,5 +95,5 @@ Keep records; refer to the insurer or a trade body's dispute route as applicable
 - "Write an apology that is not grovelling"
 - "How do I respond when the complaint is not our fault?"
 
-<!-- pm-claude-skills v88.0.0 | skill: service-complaint-recovery | source: skills/service-complaint-recovery/SKILL.md | sha256: 8ba79cd08ff101092a38e61b9c942938e4ce25c922b943eeb8c2e9aa3a8c18c2 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: service-complaint-recovery | source: skills/service-complaint-recovery/SKILL.md | sha256: 8ba79cd08ff101092a38e61b9c942938e4ce25c922b943eeb8c2e9aa3a8c18c2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

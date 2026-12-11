@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "英文客服回复模板"
 - "跨境差评怎么处理"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-cross-border-review-reply | source: skills/cn-cross-border-review-reply/SKILL.md | sha256: 98cbe0a500950f49a02b6c7dddb240c036c0b1fb04614779e121459803c69137 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-cross-border-review-reply | source: skills/cn-cross-border-review-reply/SKILL.md | sha256: 98cbe0a500950f49a02b6c7dddb240c036c0b1fb04614779e121459803c69137 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

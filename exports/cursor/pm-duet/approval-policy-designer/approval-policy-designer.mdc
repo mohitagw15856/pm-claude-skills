@@ -71,5 +71,5 @@ Given only a list of apps, **write the full policy anyway**: every app gets rows
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/approval-policy-designer.html
 
-<!-- pm-claude-skills v88.0.0 | skill: approval-policy-designer | source: skills/approval-policy-designer/SKILL.md | sha256: f6beb7a269bb92c4ef31d710cf2b3d1671cfea17147a16db42df18e4aac84983 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: approval-policy-designer | source: skills/approval-policy-designer/SKILL.md | sha256: f6beb7a269bb92c4ef31d710cf2b3d1671cfea17147a16db42df18e4aac84983 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

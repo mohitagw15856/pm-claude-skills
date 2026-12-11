@@ -101,5 +101,5 @@ description: "[what it produces]. Use when asked [the phrases colleagues use]. P
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/template-to-skill.html
 
-<!-- pm-claude-skills v88.0.0 | skill: template-to-skill | source: skills/template-to-skill/SKILL.md | sha256: bb3d77ffcb4ba7e045434fd43c20ce511577592c7070b3851c3d5b053abf8fbe | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: template-to-skill | source: skills/template-to-skill/SKILL.md | sha256: bb3d77ffcb4ba7e045434fd43c20ce511577592c7070b3851c3d5b053abf8fbe | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

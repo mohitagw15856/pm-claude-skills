@@ -1,40 +1,48 @@
-# v88.0.0: Proof and China
+# v89.0.0: Cross-border law
 
-**1,819 skills across 225 bundles** (from 1,794 across 220 in v87.0.0).
+**1,847 skills across 230 bundles** (from 1,819 across 225 in v88.0.0).
 
-This release adds less and checks more. Every skill now shows what stands behind it, the skills with nothing behind them are listed, and the Chinese side gains four packs for people who do not sit at a desk all day.
+Twenty-eight skills for legal teams that work between English and Chinese: international firms in China, in-house counsel at Chinese companies going abroad, and the contract managers who work beside them.
 
-**Honest status:** no skill has been reviewed by a practitioner in its field. Nothing that talks to an outside service was run against that service: the search and page-reading runner, the provider presets, the sponsor-credit backend, the WeCom sidebar and the store kits are built to public documentation and tested offline. The hosted Worker needs a redeploy before its changes are live.
+**Honest status:** none of these skills has been reviewed by a practising lawyer, and none was measured on a local model. They organise, compare, draft and ask. They state no rule, time limit, fee or threshold as fact, and every PRC law point is framed as a question for PRC counsel. All twenty-eight are rated high-stakes.
 
-## Proof
+Start here: **[the guide for law firms](https://github.com/mohitagw15856/pm-claude-skills/blob/v89.0.0/docs/LAW-FIRMS.md)** · [the page](https://mohitagw15856.github.io/pm-claude-skills/law-firms.html)
 
-- **[Proof page](https://mohitagw15856.github.io/pm-claude-skills/proof.html):** look up any skill and see what is on file: an eval case, a with-and-without measurement, a tester report, a practitioner review. 968 skills have an eval case, 3 have a measurement, none has a review, and 851 have no check at all.
-- **[Verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html):** empty, on purpose, until a practitioner signs one off.
-- **[Retirement candidates](RETIREMENT-CANDIDATES.md):** 806 skills with nothing behind them, grouped by bundle. The usual answer is an eval case, not removal.
-- **`npx pm-claude-skills team report`:** your team's agreed skills against the same evidence, read locally.
-- **`pm-top-50`:** fifty production-ready skills with eval cases, small enough for plugin directories that cap the file count.
+## Bilingual work
 
-## China
+Clause alignment between the English and Chinese versions with every divergence quoted, a governing-language check, a matter glossary, a translation review that looks for shifts in meaning, a plain Chinese explainer for a client's project team, and an English summary of a Chinese document for a colleague who cannot read it.
 
-- **Four packs, six skills each:** factory floor (shift handover, supplier chasing, daily report, maintenance log, safety briefing, first-article inspection), small shop (review replies, group-buying offers, rota, takings, opening plan, member messages), public sector (minutes, work summary, rectification report, speech draft, bulletin, field research) and parents (zhongkao planning, screen time, holiday study, the results talk, parent-group etiquette, study habits). Plus a register switch skill.
-- **Pages:** a [voice page for older users](https://mohitagw15856.github.io/pm-claude-skills/cn-voice.html), [long-image posters](https://mohitagw15856.github.io/pm-claude-skills/cn-long-image.html) and a WeCom sidebar skill finder.
-- **Finding the right skill in Chinese:** on 418 everyday requests, `find` puts the right skill first 82% of the time (72% before) and in the top three 95%. The hosted router is unchanged at 72%. The synonym list was written after reading earlier misses, so this is not a clean measure.
-- **Translations:** a ranked queue of two hundred, and two new translations. The other 198 are still to do.
-- **Tools:** store kits cut to a platform's limits, weekly post drafts, provider presets (`PM_SKILLS_COMPAT_PRESET=deepseek`), ten demo clips in Chinese.
-- **[China edition of the annual report](reports/china-2026.md):** what exists, what was checked, what is not known.
+## Construction, infrastructure and energy
 
-## Learned from the companies that write in
+A notice tracker that pulls every notice obligation into one table, a first notice of claim from the site's account, a delay chronology with the source on every line, a variation log, questions before a Chinese contractor bids abroad, and a first-pass EPC risk read.
 
-- **Skills that look first:** `integrations/live-data` gives a skill search results or a page's text before it writes, with your own key.
-- **Free runs on a sponsor's credits**, named under each answer and counted in public.
-- **A free route beside every sponsored skill**, enforced by a check.
-- **[Sponsor statistics](https://mohitagw15856.github.io/pm-claude-skills/sponsor-stats.html)** and a **[works-with directory](https://mohitagw15856.github.io/pm-claude-skills/works-with.html)** of 44 tools, none yet marked as run against the live service.
+## Arbitration
 
-## The long run
+An arbitration clause check, an institution comparison that fills a cell only from rules you supply, a bilingual witness interview guide, a document review protocol for a two-language set, a procedural timetable with a work-back plan, and enforcement questions for counsel where the assets are.
 
-- **Learning paths run as chains**, and `--prompt` makes one prompt for any assistant with no key.
-- **[Local-first pack](LOCAL-FIRST.md):** sixty short skills for small local models. Chosen by size; none measured locally yet.
-- **[Requests board](https://mohitagw15856.github.io/pm-claude-skills/requests.html)**, **[regional maintainers](REGIONAL-MAINTAINERS.md)** (two open seats) and a **[team edition proposal](TEAM-EDITION.md)** (nothing on sale).
+## Chinese clients going abroad
+
+An instruction letter to local counsel with a question schedule, a multi-jurisdiction matrix, and question lists for outbound approvals, data leaving the mainland, and sanctions and export control screening.
+
+## Running the practice
+
+Matter opening and a conflict result summary, time narratives from rough notes with the time unchanged, a bilingual client alert tied to the source text, pitch tailoring from the firm's own matter list, and a research memo that states its limits.
+
+## Confidential use
+
+Every one of these is short enough for a small local model, so client material can stay on the machine:
+
+```bash
+npx pm-claude-skills run law-bilingual-clause-aligner --local qwen2.5:7b --input contract.txt
+```
+
+## Review one
+
+The [verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html) is empty. A lawyer who reads one of these and says what is wrong with it would be the first reviewer in the library: [how to review](https://github.com/mohitagw15856/pm-claude-skills/blob/v89.0.0/docs/EXPERT-REVIEW-PROGRAM.md).
+
+## Also
+
+Chinese routing moved from 82% to 81% for `find` on the 418-request set after these skills were added.
 
 ## Upgrade
 
@@ -42,4 +50,4 @@ This release adds less and checks more. Every skill now shows what stands behind
 npx pm-claude-skills@latest update
 ```
 
-Full list: [CHANGELOG.md](../CHANGELOG.md).
+Full list: [CHANGELOG.md](https://github.com/mohitagw15856/pm-claude-skills/blob/v89.0.0/CHANGELOG.md).

@@ -86,5 +86,5 @@ One sentence for patch notes.
 - "What else does this change affect?"
 - "How do we check this nerf worked?"
 
-<!-- pm-claude-skills v88.0.0 | skill: balance-change-note | source: skills/balance-change-note/SKILL.md | sha256: 46f77a8b9065cd0cb7afc9f345bd5494234cf348def8fbf9ce32594b12e63e70 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: balance-change-note | source: skills/balance-change-note/SKILL.md | sha256: 46f77a8b9065cd0cb7afc9f345bd5494234cf348def8fbf9ce32594b12e63e70 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

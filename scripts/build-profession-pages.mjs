@@ -28,7 +28,7 @@ const PROFESSIONS = [
   ['designers', 'Designers & UX', ['pm-design', 'pm-figma', 'pm-uxwriting'], 'Design critiques, accessibility audits, UX copy with a voice, and handoffs that engineers thank you for.'],
   ['data-analysts', 'Data & Analytics Teams', ['pm-analytics', 'pm-data', 'pm-dataeng'], 'Analyses that answer so-what, retention and cohort work with honest denominators, and metric definitions that stop the arguments.'],
   ['hr-people-teams', 'HR & People Teams', ['pm-hr', 'pm-people', 'pm-recruiting'], 'Performance reviews, career ladders, structured interviews, and the difficult-conversation prep everyone postpones.'],
-  ['legal-teams', 'Legal & Contract Teams', ['pm-legal'], 'Contract reviews, redline summaries, and the opposing-counsel stress test before the other side runs it for real.'],
+  ['legal-teams', 'Legal & Contract Teams', ['pm-legal', 'pm-law-bilingual', 'pm-law-construction', 'pm-law-arbitration', 'pm-law-outbound', 'pm-law-practice'], 'Contract reviews, redline summaries, and the opposing-counsel stress test before the other side runs it for real.'],
   ['finance-teams', 'Finance & FP&A', ['pm-finance', 'pm-accounting', 'pm-calculators'], 'Budgets, variance analysis, forecasts with stated assumptions, and calculators whose outputs are CI-tested.'],
   ['consultants', 'Consultants & Agencies', ['pm-consulting'], 'Proposals, engagement letters, workshop designs, and readouts that clients quote back.'],
   ['support-teams', 'Support Teams', ['pm-support'], 'Macros with empathy, escalation summaries, incident comms, and knowledge-base articles people actually find.'],

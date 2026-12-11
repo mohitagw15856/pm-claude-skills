@@ -89,5 +89,5 @@ Consumer protection office, a regulator or licensing body for the trade, the pay
 - "Send a final notice before small claims"
 - "What do I need to check for my province's court?"
 
-<!-- pm-claude-skills v88.0.0 | skill: ca-money-dispute-demand-notice | source: skills/ca-money-dispute-demand-notice/SKILL.md | sha256: 2e05a7e00a7c8686312370dd9e5221fb477bb3bf6c4406e56c28615fc173b506 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: ca-money-dispute-demand-notice | source: skills/ca-money-dispute-demand-notice/SKILL.md | sha256: 2e05a7e00a7c8686312370dd9e5221fb477bb3bf6c4406e56c28615fc173b506 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

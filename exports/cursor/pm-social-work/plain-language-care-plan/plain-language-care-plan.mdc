@@ -77,5 +77,5 @@ Any action with no single owner or no date.
 - "Turn these outcomes into actions with owners"
 - "Draft a one-page version of the care plan"
 
-<!-- pm-claude-skills v88.0.0 | skill: plain-language-care-plan | source: skills/plain-language-care-plan/SKILL.md | sha256: fa6c5bccaafa04e0fd72c14b6e49bcfd8f7f710647b8c20b33e3dcece7e88705 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: plain-language-care-plan | source: skills/plain-language-care-plan/SKILL.md | sha256: fa6c5bccaafa04e0fd72c14b6e49bcfd8f7f710647b8c20b33e3dcece7e88705 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

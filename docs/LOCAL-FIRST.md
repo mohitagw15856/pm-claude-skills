@@ -3,7 +3,7 @@
 
 For people who cannot send their material to a hosted model: a contract, a patient note, a salary sheet. These 60 skills are the ones most likely to work on a small model running on your own machine.
 
-**How they were chosen.** By what can be read off the text: the instructions are short (under 4,500 characters, so most of a small context is left for your material), no helper script is needed, and an eval case exists. 1,160 entries in the library meet the size rule; these 60 are the measured, production-ready and most-run ones first.
+**How they were chosen.** By what can be read off the text: the instructions are short (under 4,500 characters, so most of a small context is left for your material), no helper script is needed, and an eval case exists. 1,188 entries in the library meet the size rule; these 60 are the measured, production-ready and most-run ones first.
 
 **What has been measured.** 0 of the 60 have a with-and-without run on a local model on file. The rest are chosen by size and have not been run on one by the maintainers. A short skill is not a promise: check the output.
 

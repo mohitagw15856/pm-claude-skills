@@ -61,5 +61,5 @@ Ask for (if not already provided), else infer and label:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/morning-brief-designer.html
 
-<!-- pm-claude-skills v88.0.0 | skill: morning-brief-designer | source: skills/morning-brief-designer/SKILL.md | sha256: 2b6038886680ff9711ee28573453d93e9ee573f1e254aa191b9730d45bacbda3 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: morning-brief-designer | source: skills/morning-brief-designer/SKILL.md | sha256: 2b6038886680ff9711ee28573453d93e9ee573f1e254aa191b9730d45bacbda3 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

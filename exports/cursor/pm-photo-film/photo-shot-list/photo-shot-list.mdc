@@ -82,5 +82,5 @@ What gets cut first if time runs short, and the wet-weather or low-light alterna
 - "What are the must-not-miss shots?"
 - "Have we covered every deliverable?"
 
-<!-- pm-claude-skills v88.0.0 | skill: photo-shot-list | source: skills/photo-shot-list/SKILL.md | sha256: b521679e59d91196318550992614cbefd718276b085d96acd430ab8ce9a1b693 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: photo-shot-list | source: skills/photo-shot-list/SKILL.md | sha256: b521679e59d91196318550992614cbefd718276b085d96acd430ab8ce9a1b693 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

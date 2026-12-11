@@ -75,5 +75,5 @@ One line on whether the adult or child was seen, seen alone, and what they said.
 - "Record this phone call with the school"
 - "Is anything in this note opinion stated as fact?"
 
-<!-- pm-claude-skills v88.0.0 | skill: social-work-case-note | source: skills/social-work-case-note/SKILL.md | sha256: 588422361d718e7efc4e16832b5e4b12b10cd20126e0ae8e1bf53d74fd46b2dd | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: social-work-case-note | source: skills/social-work-case-note/SKILL.md | sha256: 588422361d718e7efc4e16832b5e4b12b10cd20126e0ae8e1bf53d74fd46b2dd | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

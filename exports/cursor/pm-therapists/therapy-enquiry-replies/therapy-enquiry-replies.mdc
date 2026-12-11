@@ -70,5 +70,5 @@ Three phrases to keep and three to avoid, drawn from how the practitioner writes
 - "How do I turn this person down kindly?"
 - "Draft template replies for new client enquiries"
 
-<!-- pm-claude-skills v88.0.0 | skill: therapy-enquiry-replies | source: skills/therapy-enquiry-replies/SKILL.md | sha256: 0d3d67b2ac6a71315aa4c5c54a12afb9cb8cf8c6b4f6fd24b07f45d144cd72fe | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: therapy-enquiry-replies | source: skills/therapy-enquiry-replies/SKILL.md | sha256: 0d3d67b2ac6a71315aa4c5c54a12afb9cb8cf8c6b4f6fd24b07f45d144cd72fe | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

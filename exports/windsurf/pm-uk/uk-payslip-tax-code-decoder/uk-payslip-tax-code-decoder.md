@@ -81,5 +81,5 @@ What only HMRC can confirm: the code, underpayments being collected, benefits in
 - "Is my tax code right?"
 - "Help me query this deduction with payroll"
 
-<!-- pm-claude-skills v88.0.0 | skill: uk-payslip-tax-code-decoder | source: skills/uk-payslip-tax-code-decoder/SKILL.md | sha256: 88cbccf82172086c9a6d7ec14609ed9026902296256e7aad236672f00d1a9b87 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: uk-payslip-tax-code-decoder | source: skills/uk-payslip-tax-code-decoder/SKILL.md | sha256: 88cbccf82172086c9a6d7ec14609ed9026902296256e7aad236672f00d1a9b87 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

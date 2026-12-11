@@ -62,5 +62,5 @@ Ask for (if not already provided), else infer and label:
 - "审计整改台账怎么做"
 - "Write a rectification report"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-rectification-report | source: skills/cn-rectification-report/SKILL.md | sha256: 33a1d735e37240826483c1f5a843b8ab8b94845a331701e296138429e13f6058 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-rectification-report | source: skills/cn-rectification-report/SKILL.md | sha256: 33a1d735e37240826483c1f5a843b8ab8b94845a331701e296138429e13f6058 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

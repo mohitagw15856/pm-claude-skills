@@ -79,5 +79,5 @@ Space for the manager's rationale for closure.
 - "Write a closing letter to the family"
 - "What should trigger re-referral here?"
 
-<!-- pm-claude-skills v88.0.0 | skill: case-closure-summary | source: skills/case-closure-summary/SKILL.md | sha256: cc43f050f79fbab5ebdd74eb06c830edf99cdc1834a0403fd531530b3f3dc531 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: case-closure-summary | source: skills/case-closure-summary/SKILL.md | sha256: cc43f050f79fbab5ebdd74eb06c830edf99cdc1834a0403fd531530b3f3dc531 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

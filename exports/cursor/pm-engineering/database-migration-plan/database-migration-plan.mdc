@@ -481,5 +481,5 @@ Follow this checklist on the day of migration. Mark each step as done before pro
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/database-migration-plan.html
 
-<!-- pm-claude-skills v88.0.0 | skill: database-migration-plan | source: skills/database-migration-plan/SKILL.md | sha256: 00843d32164d7aaec16e1285b0b87bd9876da523f077828cdb7e9b54c83b63e2 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: database-migration-plan | source: skills/database-migration-plan/SKILL.md | sha256: 00843d32164d7aaec16e1285b0b87bd9876da523f077828cdb7e9b54c83b63e2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

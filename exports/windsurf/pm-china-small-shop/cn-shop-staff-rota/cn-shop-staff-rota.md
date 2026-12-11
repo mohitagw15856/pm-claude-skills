@@ -65,5 +65,5 @@ Ask for (if not already provided), else infer and label:
 - "国庆节怎么排班公平"
 - "Make a weekly rota for my shop"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-shop-staff-rota | source: skills/cn-shop-staff-rota/SKILL.md | sha256: c76f3c00efafec59581acf8d497759e98076abb43ba1089550f2f5fa24bc2afd | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-shop-staff-rota | source: skills/cn-shop-staff-rota/SKILL.md | sha256: c76f3c00efafec59581acf8d497759e98076abb43ba1089550f2f5fa24bc2afd | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

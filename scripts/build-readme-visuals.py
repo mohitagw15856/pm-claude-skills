@@ -191,12 +191,12 @@ def agents(c):
 
 def releases(c):
     W,H=920,340
-    rel=[("v85.0.0","7 Dec","Agents that act and buy",["Muse cards, Muse Code","Purchase gate, receipts","Goals and a spend ledger"],c['muted']),
-         ("v86.0.0","7 Dec","Every agent app",["One agents command","Pocket and Chinese cards","Wallet, switching, families"],c['blue']),
-         ("v87.0.0","11 Dec","Professions, regions and China",["41 new bundles","Everyday life in China","Bundle scaffolder, gap finder"],c['purple']),
-         ("v88.0.0","11 Dec","Proof and China",["Evidence for every skill","Four new China packs","Presets, live data, chains"],c['green'])]
+    rel=[("v86.0.0","7 Dec","Every agent app",["One agents command","Pocket and Chinese cards","Wallet, switching, families"],c['muted']),
+         ("v87.0.0","11 Dec","Professions, regions and China",["41 new bundles","Everyday life in China","Bundle scaffolder, gap finder"],c['blue']),
+         ("v88.0.0","11 Dec","Proof and China",["Evidence for every skill","Four new China packs","Presets, live data, chains"],c['purple']),
+         ("v89.0.0","11 Dec","Cross-border law",["Bilingual legal work","Construction and arbitration","Runs on a local model"],c['green'])]
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
-       '<title>Recent releases: v85.0.0 Agents that act and buy (7 December), v86.0.0 Every agent app (7 December), v87.0.0 Professions, regions and China (11 December) and v88.0.0 Proof and China (11 December), the latest.</title>',
+       '<title>Recent releases: v86.0.0 Every agent app (7 December), v87.0.0 Professions, regions and China (11 December), v88.0.0 Proof and China (11 December) and v89.0.0 Cross-border law (11 December), the latest.</title>',
        f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
        f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What\'s new, release by release</text>',
        f'<line x1="70" y1="96" x2="850" y2="96" stroke="{c["border"]}" stroke-width="4" stroke-linecap="round"/>']

@@ -83,5 +83,5 @@ Date, what will be looked at again, and one question to ask.
 - "Which of these should I park?"
 - "Follow up last week's walk"
 
-<!-- pm-claude-skills v88.0.0 | skill: gemba-walk-to-actions | source: skills/gemba-walk-to-actions/SKILL.md | sha256: 43809b80a69ee977d8b23308c876b37cf35538a73d7718282547a8441a05b6d8 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: gemba-walk-to-actions | source: skills/gemba-walk-to-actions/SKILL.md | sha256: 43809b80a69ee977d8b23308c876b37cf35538a73d7718282547a8441a05b6d8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

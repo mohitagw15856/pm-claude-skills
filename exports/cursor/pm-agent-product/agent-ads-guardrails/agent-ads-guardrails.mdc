@@ -87,5 +87,5 @@ Changes made, spend against plan, results of last week's changes, and any limit 
 - "What should our agent never change in ads?"
 - "Review what the agent changed in our campaigns this week"
 
-<!-- pm-claude-skills v88.0.0 | skill: agent-ads-guardrails | source: skills/agent-ads-guardrails/SKILL.md | sha256: 62868600656b1224fc1460f202e4f3726f92c777ebc0dd11594c70c7e10bdc70 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: agent-ads-guardrails | source: skills/agent-ads-guardrails/SKILL.md | sha256: 62868600656b1224fc1460f202e4f3726f92c777ebc0dd11594c70c7e10bdc70 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

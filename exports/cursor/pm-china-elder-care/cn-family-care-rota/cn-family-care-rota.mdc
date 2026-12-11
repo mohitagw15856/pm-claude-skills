@@ -72,5 +72,5 @@ Ask for (if not already provided), else infer and label:
 - "赡养费怎么分"
 - "家里老人轮流照顾"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-family-care-rota | source: skills/cn-family-care-rota/SKILL.md | sha256: 119e7402992a39f713f00861f883a2e8ee96b9d01a9bf1a961cd99d801c65115 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-family-care-rota | source: skills/cn-family-care-rota/SKILL.md | sha256: 119e7402992a39f713f00861f883a2e8ee96b9d01a9bf1a961cd99d801c65115 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -4,19 +4,19 @@ Measured 2026-12-11 on [418 real-world Chinese requests](../evals/zh-routing.jso
 
 | Router | Used by | Top-1 | Top-3 |
 |---|---|---|---|
-| `find` | `npx pm-claude-skills find` | 82% | 95% |
-| keyword rank | MCP server, hooks, decision layer fallback | 85% | 96% |
+| `find` | `npx pm-claude-skills find` | 81% | 95% |
+| keyword rank | MCP server, hooks, decision layer fallback | 84% | 96% |
 | router model | [ModelScope pm-skills-router](https://www.modelscope.ai/models/mohitagw15856/pm-skills-router), Dify plugin | 72% | 86% |
 
 Top-1 is the right skill first; top-3 is the right skill among the first three, which is what a person choosing from a short list sees.
 
 **History.** The first measurement (2026-10-04, before Traditional Chinese descriptions and the short Chinese descriptions in [`data/zh-aliases.json`](../data/zh-aliases.json) were added for common untranslated skills) was: `find` 84% / 91%, keyword rank 83% / 91%, router model 83% / 89%. Those descriptions were written as plain descriptions of each skill, not from these test prompts, but they were added after seeing the misses, so treat the gain as optimistic until a fresh set of prompts confirms it.
 
-## Where `find` misses (75)
+## Where `find` misses (79)
 
 | Request | Expected | `find` chose | Router chose |
 |---|---|---|---|
-| 月底了要交月报，数据和问题都在这，帮我组织一下 | `cn-weekly-report` | `cn-chuhai-compliance-questions` | `cn-weekly-report` |
+| 月底了要交月报，数据和问题都在这，帮我组织一下 | `cn-weekly-report` | `law-data-transfer-questions` | `cn-weekly-report` |
 | 用飞书写一份方案对比，最后要领导拍板 | `feishu-doc-writer` | `cn-cross-border-logistics-compare` | `feishu-doc-writer` |
 | 帮我把这次双十一活动的复盘写出来 | `cn-fupan` | `incident-postmortem` | `cn-fupan` |
 | 给兄弟单位发个函，商请借调两名同事 | `cn-official-document` | `cn-unit-work-summary` | `cn-family-care-rota` |
@@ -31,6 +31,7 @@ Top-1 is the right skill first; top-3 is the right skill among the first three, 
 | 跨境店铺的商品详情页文案要地道一点 | `cross-border-listing` | `cn-ecommerce-listing` | `cn-ecommerce-listing` |
 | 抖音短视频脚本，三十秒介绍我们的产品 | `douyin-script` | `bilibili-video-script` | `douyin-script` |
 | 直播间卖货的逼单话术怎么说才不违规 | `livestream-sales-script` | `cn-livestream-claims-check` | `livestream-sales-script` |
+| 帮我做一份中英文双语简历，要投外企 | `bilingual-cv-zh-en` | `law-bilingual-clause-aligner` | `bilingual-cv-zh-en` |
 | 简历怎么写才能过机器筛选 | `resume` | `cn-finance-cv` | `cn-finance-cv` |
 | 求职信怎么写 | `cover-letter` | `cn-finance-cv` | `cover-letter` |
 | 面试前怎么准备常见问题 | `interview-prep` | `cn-civil-exam-interview` | `cn-soe-interview` |
@@ -51,12 +52,11 @@ Top-1 is the right skill first; top-3 is the right skill among the first three, 
 | 字节一面会考哪些八股 | `cn-tech-interview-drill` | `cn-level-mapper` | `cn-tech-interview-drill` |
 | 异地就医备案怎么办 | `cn-medical-insurance-claim` | `cn-help-parents-admin` | `cn-medical-insurance-claim` |
 | SHEIN 和 Temu 的模式有什么区别 | `crossborder-platform-playbook` | `cn-year-end-bonus` | `crossborder-platform-playbook` |
+| 外企中英文简历的格式 | `bilingual-cv-zh-en` | `law-bilingual-clause-aligner` | `bilingual-cv-zh-en` |
 | 团队 OKR 怎么拆到个人 | `okr-builder` | `cn-next-year-plan` | `cn-next-year-plan` |
 | A/B 测试怎么设计 | `ab-test-planner` | `cn-lesson-plan` | `cn-agent-payment-limits` |
 | 升 P8 的答辩问题清单 | `cn-promotion-defence` | `cn-chuhai-compliance-questions` | `cn-promotion-defence` |
-| 通知和通告有什么区别，我该用哪个 | `cn-official-document` | `cn-year-end-bonus` | `cn-year-end-bonus` |
-| 实习转正答辩怎么准备，秋招还要投吗 | `cn-campus-recruitment` | `cn-internship-to-offer-plan` | `cn-internship-to-offer-plan` |
 
-…and 35 more in `evals/zh-routing-results.json`.
+…and 39 more in `evals/zh-routing-results.json`.
 
 These misses are the to-do list: each points at a skill whose Chinese description or translation should carry that phrasing.

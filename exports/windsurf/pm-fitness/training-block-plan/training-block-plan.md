@@ -91,5 +91,5 @@ What is retested and when.
 - "Periodise this client's training"
 - "When should I progress or hold?"
 
-<!-- pm-claude-skills v88.0.0 | skill: training-block-plan | source: skills/training-block-plan/SKILL.md | sha256: 063cf0850a55ef1e3d4023cd873b29a5293b87b4deb019c3b37e6f330738bd9e | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: training-block-plan | source: skills/training-block-plan/SKILL.md | sha256: 063cf0850a55ef1e3d4023cd873b29a5293b87b4deb019c3b37e6f330738bd9e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

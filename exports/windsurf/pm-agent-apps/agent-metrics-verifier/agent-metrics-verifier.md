@@ -74,5 +74,5 @@ Whether it still stands on verified numbers alone.
 - "Can I trust this ads summary before changing budget?"
 - "Reconcile the agent's sales numbers with the shop report"
 
-<!-- pm-claude-skills v88.0.0 | skill: agent-metrics-verifier | source: skills/agent-metrics-verifier/SKILL.md | sha256: 82fcb638bfe9b645df420538eb6f620145ca2f2138011a5658c5960eed893349 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: agent-metrics-verifier | source: skills/agent-metrics-verifier/SKILL.md | sha256: 82fcb638bfe9b645df420538eb6f620145ca2f2138011a5658c5960eed893349 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

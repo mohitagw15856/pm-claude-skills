@@ -90,5 +90,5 @@ Eligibility, waiting periods, mutual obligations, income and assets tests, and n
 - "Respond to this Centrelink letter"
 - "Ask for a review of this decision"
 
-<!-- pm-claude-skills v88.0.0 | skill: au-centrelink-claim-prep | source: skills/au-centrelink-claim-prep/SKILL.md | sha256: 520612ab5730483d12ca411c56a63ea7f8798f44b44b998d09dbcbe3e2fecc33 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: au-centrelink-claim-prep | source: skills/au-centrelink-claim-prep/SKILL.md | sha256: 520612ab5730483d12ca411c56a63ea7f8798f44b44b998d09dbcbe3e2fecc33 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

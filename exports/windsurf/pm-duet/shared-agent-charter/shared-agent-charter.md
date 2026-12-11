@@ -75,5 +75,5 @@ Given only a team and a tool, **write the full charter anyway** with conservativ
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/shared-agent-charter.html
 
-<!-- pm-claude-skills v88.0.0 | skill: shared-agent-charter | source: skills/shared-agent-charter/SKILL.md | sha256: 76d34b974b3537b0d201d9d5dba048ff4f7300f9796668b2c69666dd439f787c | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: shared-agent-charter | source: skills/shared-agent-charter/SKILL.md | sha256: 76d34b974b3537b0d201d9d5dba048ff4f7300f9796668b2c69666dd439f787c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

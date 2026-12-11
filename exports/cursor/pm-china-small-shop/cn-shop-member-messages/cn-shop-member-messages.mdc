@@ -65,5 +65,5 @@ Ask for (if not already provided), else infer and label:
 - "老顾客两个月没来了怎么发消息"
 - "Write to my regular customers"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-shop-member-messages | source: skills/cn-shop-member-messages/SKILL.md | sha256: aa670386829334e58a3de9f2333853027483549fd97f4ca1ab5b87b5f45e0a5b | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-shop-member-messages | source: skills/cn-shop-member-messages/SKILL.md | sha256: aa670386829334e58a3de9f2333853027483549fd97f4ca1ab5b87b5f45e0a5b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

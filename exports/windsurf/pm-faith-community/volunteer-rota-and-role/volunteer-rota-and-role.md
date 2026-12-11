@@ -74,5 +74,5 @@ A two-line rule for swapping and who must be told.
 - "Write a role description for the tea team"
 - "Fill these slots fairly and show me the gaps"
 
-<!-- pm-claude-skills v88.0.0 | skill: volunteer-rota-and-role | source: skills/volunteer-rota-and-role/SKILL.md | sha256: 73d9655580ae90ce22aaebb6abd75db27449bf0ec474184bece3997a90e54db6 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: volunteer-rota-and-role | source: skills/volunteer-rota-and-role/SKILL.md | sha256: 73d9655580ae90ce22aaebb6abd75db27449bf0ec474184bece3997a90e54db6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

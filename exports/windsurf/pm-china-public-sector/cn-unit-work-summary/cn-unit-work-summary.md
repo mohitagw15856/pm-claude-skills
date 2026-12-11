@@ -65,5 +65,5 @@ Ask for (if not already provided), else infer and label:
 - "单位工作总结的小标题怎么拟"
 - "Write a departmental work summary"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-unit-work-summary | source: skills/cn-unit-work-summary/SKILL.md | sha256: 2f723df6efa24876732da68b669e2bf295391db9b7da645f70294f5d8ab31eb0 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-unit-work-summary | source: skills/cn-unit-work-summary/SKILL.md | sha256: 2f723df6efa24876732da68b669e2bf295391db9b7da645f70294f5d8ab31eb0 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -2,6 +2,14 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Cross-border law (v89.0.0)
+
+Twenty-eight skills in five bundles for legal teams working between English and Chinese.
+
+- **Bilingual work, construction, arbitration, outbound clients and practice tasks:** from reading two language versions of a contract against each other to instructing local counsel in several countries. The list is in the [guide for law firms](LAW-FIRMS.md).
+- **They state no law.** Rules, time limits and thresholds are marked for the responsible lawyer to verify, and PRC law points are questions for PRC counsel.
+- **Confidential use:** all are short enough for a small local model. None has been measured on one, and none has been reviewed by a practising lawyer.
+
 ## Proof and China (v88.0.0)
 
 Less added, more checked: what stands behind each skill, and four China packs for work away from a desk.

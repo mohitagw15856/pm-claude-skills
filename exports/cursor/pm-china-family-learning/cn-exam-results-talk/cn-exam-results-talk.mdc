@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "孩子考好了怎么表扬"
 - "Help me talk to my child about exam results"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-exam-results-talk | source: skills/cn-exam-results-talk/SKILL.md | sha256: 8f99aa77d093f8d296b30d7bb8853cf835765ce657b2c06f07cec1bc2e5ba322 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-exam-results-talk | source: skills/cn-exam-results-talk/SKILL.md | sha256: 8f99aa77d093f8d296b30d7bb8853cf835765ce657b2c06f07cec1bc2e5ba322 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -87,5 +87,5 @@ Each prompt ends with "change nothing else".
 - "My generated app keeps drifting; give me a brief"
 - "Turn this idea into a build plan for a vibe coding tool"
 
-<!-- pm-claude-skills v88.0.0 | skill: vibe-app-prd | source: skills/vibe-app-prd/SKILL.md | sha256: 7a6be5729521461254363d88580b8f92e5d581c74392a898c482f5cfb6bca598 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: vibe-app-prd | source: skills/vibe-app-prd/SKILL.md | sha256: 7a6be5729521461254363d88580b8f92e5d581c74392a898c482f5cfb6bca598 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

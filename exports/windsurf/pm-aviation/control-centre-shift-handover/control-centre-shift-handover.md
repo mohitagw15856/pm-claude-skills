@@ -83,5 +83,5 @@ Who is on call for maintenance, crewing, duty pilot, station managers.
 - "Hand over maintenance control"
 - "What needs deciding in the next two hours?"
 
-<!-- pm-claude-skills v88.0.0 | skill: control-centre-shift-handover | source: skills/control-centre-shift-handover/SKILL.md | sha256: 89d36b5fc1bc0099575574f5b450efef2530e3f117a1475eb84efb8d91a13a8d | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: control-centre-shift-handover | source: skills/control-centre-shift-handover/SKILL.md | sha256: 89d36b5fc1bc0099575574f5b450efef2530e3f117a1475eb84efb8d91a13a8d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

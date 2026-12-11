@@ -64,5 +64,5 @@ Ask for (if not already provided), else infer and label:
 - "三年级暑假学习计划表"
 - "Plan my child's school holiday"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-holiday-study-plan | source: skills/cn-holiday-study-plan/SKILL.md | sha256: 3bce6257987cac1f10f11974d4c0f8ee5c52e576a183f6c41da3b7e0e10fdef9 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-holiday-study-plan | source: skills/cn-holiday-study-plan/SKILL.md | sha256: 3bce6257987cac1f10f11974d4c0f8ee5c52e576a183f6c41da3b7e0e10fdef9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -73,5 +73,5 @@ Five lines at most, for the agent's instructions: what it may remember, what it 
 - "What has my assistant stored about my family and colleagues?"
 - "Make my agent forget this, and stop it storing things like it"
 
-<!-- pm-claude-skills v88.0.0 | skill: agent-memory-audit | source: skills/agent-memory-audit/SKILL.md | sha256: 6f03137b903e821dbb9828d5431997c344e3f65c76218f3e11423e3f479f3be5 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: agent-memory-audit | source: skills/agent-memory-audit/SKILL.md | sha256: 6f03137b903e821dbb9828d5431997c344e3f65c76218f3e11423e3f479f3be5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -62,5 +62,5 @@ Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills
 
 > **Confirm with the official source (官方核对渠道):** 网信部门（国家互联网信息办公室及各地网信办）。Rules change: the official source's latest notice prevails over anything written here.
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-pipl-pia | source: skills/cn-pipl-pia/SKILL.md | sha256: c6b4e7e304713b9ed836a327d8c61420bff1e3e29079ea775a8f9b2b4634bb42 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-pipl-pia | source: skills/cn-pipl-pia/SKILL.md | sha256: c6b4e7e304713b9ed836a327d8c61420bff1e3e29079ea775a8f9b2b4634bb42 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -9,7 +9,7 @@
   "bundles": {
     "high-stakes": [
       "pm-hardship", "pm-grief", "pm-reentry", "pm-caregiving", "pm-aging-parents",
-      "pm-legal", "pm-estate", "pm-insurance", "pm-banking", "pm-scam-defense",
+      "pm-legal", "pm-law-bilingual", "pm-law-construction", "pm-law-arbitration", "pm-law-outbound", "pm-law-practice", "pm-estate", "pm-insurance", "pm-banking", "pm-scam-defense",
       "pm-health", "pm-crisis", "pm-invisible-illness", "pm-accessibility",
       "pm-newcomer", "pm-decoders", "pm-emergency", "pm-identity",
       "pm-digital-safety", "pm-renters", "pm-parents", "pm-china-life", "pm-hk-tw", "pm-nursing", "pm-mena", "pm-latam", "pm-dach", "pm-africa"

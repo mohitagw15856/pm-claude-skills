@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "素人怎么起号"
 - "品牌号怎么做"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-xhs-account-positioning | source: skills/cn-xhs-account-positioning/SKILL.md | sha256: b91fe764c28f180b6f9a6b31df4b7f06a57a864f4c3b0da8db2b4be91e181bd1 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-xhs-account-positioning | source: skills/cn-xhs-account-positioning/SKILL.md | sha256: b91fe764c28f180b6f9a6b31df4b7f06a57a864f4c3b0da8db2b4be91e181bd1 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

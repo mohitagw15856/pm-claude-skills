@@ -86,5 +86,5 @@ What did not work, briefly, so others do not repeat it.
 - "What is the weak point in this data?"
 - "Summarise this month's results for my supervisor"
 
-<!-- pm-claude-skills v88.0.0 | skill: lab-meeting-data-update | source: skills/lab-meeting-data-update/SKILL.md | sha256: 8d5480c8ad0028ff173cceb3c81a4f3694332bf5d068777317128565484cc105 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: lab-meeting-data-update | source: skills/lab-meeting-data-update/SKILL.md | sha256: 8d5480c8ad0028ff173cceb3c81a4f3694332bf5d068777317128565484cc105 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

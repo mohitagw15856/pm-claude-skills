@@ -69,5 +69,5 @@ Name spelling, dates and job titles across all documents.
 - "my HR sent a list and I am lost"
 - "外国人工作许可要准备哪些材料"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-work-permit-document-list | source: skills/cn-work-permit-document-list/SKILL.md | sha256: aa716c22bd2687f740f3942dec0afe1ac86518c24b726b2d7e9bfabb99fecdf9 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-work-permit-document-list | source: skills/cn-work-permit-document-list/SKILL.md | sha256: aa716c22bd2687f740f3942dec0afe1ac86518c24b726b2d7e9bfabb99fecdf9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

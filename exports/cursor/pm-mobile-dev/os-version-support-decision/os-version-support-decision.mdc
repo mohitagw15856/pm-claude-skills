@@ -91,5 +91,5 @@ From whom, by when.
 - "Who is affected if we raise the minimum?"
 - "Plan the sunset for old devices"
 
-<!-- pm-claude-skills v88.0.0 | skill: os-version-support-decision | source: skills/os-version-support-decision/SKILL.md | sha256: f4ecde4d12252d53d7c2f3825404aab37986084a614ee937aeec09751d842940 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: os-version-support-decision | source: skills/os-version-support-decision/SKILL.md | sha256: f4ecde4d12252d53d7c2f3825404aab37986084a614ee937aeec09751d842940 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

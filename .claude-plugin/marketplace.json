@@ -1,13 +1,53 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "pm-claude-skills",
-  "version": "88.0.0",
+  "version": "89.0.0",
   "description": "PM stands for Professional, not just Product Management. 1250 Claude Skills + 4 agent templates across 144 bundles covering 31 professions — engineering, security, AI/ML, customer success, legal, government & policy, finance, personal finance, HR, sales, design, Figma, marketing, social media, writers, developer relations, founders/startups, healthcare, nonprofit, crisis comms, educators, content creators, and more. Built by a PM, used by everyone. Building blocks for the Anthropic agent template architecture.",
   "owner": {
     "name": "Mohit Aggarwal",
     "email": "mohit15856@gmail.com"
   },
   "plugins": [
+    {
+      "name": "pm-law-practice",
+      "description": "Running a legal practice day to day: matter opening and conflict summaries, time narratives, bilingual client alerts, pitch tailoring and research memos for trainees and paralegals.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-law-practice",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-law-outbound",
+      "description": "Cross-border work for Chinese clients going abroad: instructing local counsel, multi-jurisdiction question matrices, outbound approval questions, data transfer questions and sanctions screening questions.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-law-outbound",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-law-arbitration",
+      "description": "International arbitration support for cross-border disputes: clause checks, institution comparison, bilingual witness interviews, document review protocols, procedural timetables and enforcement questions.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-law-arbitration",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-law-construction",
+      "description": "Construction, infrastructure and energy contracts for lawyers and contract managers: notice obligations, claim notices, delay chronologies, variation logs, overseas bid risk and EPC review.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-law-construction",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
+    {
+      "name": "pm-law-bilingual",
+      "description": "Bilingual legal work between English and Chinese: clause alignment, governing-language checks, matter glossaries, translation review and summaries for readers of one language.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-law-bilingual",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
     {
       "name": "pm-china-family-learning",
       "description": "Chinese families and school: a 中考 plan, a screen-time agreement, a holiday study plan, the talk after exam results, parent-group messages and a study-habit plan.",

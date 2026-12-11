@@ -5135,6 +5135,146 @@
    "effort": "medium",
    "rule": "base"
   },
+  "law-arbitral-institution-comparison": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-arbitration-clause-check": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-bilingual-clause-aligner": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-chinese-document-summary": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-claim-notice-drafter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-client-alert-drafter": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-client-explainer-zh": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-contract-notice-tracker": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-data-transfer-questions": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-delay-chronology": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-document-review-protocol": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-enforcement-question-list": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-epc-red-flag-review": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-governing-language-check": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-local-counsel-instruction": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-matter-glossary": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-matter-opening-checklist": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-multi-jurisdiction-matrix": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-outbound-approval-questions": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-overseas-bid-risk-questions": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-pitch-tailoring": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-procedural-timetable-builder": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-research-memo": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-sanctions-screening-questions": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-time-narrative-cleaner": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-translation-review": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-variation-log": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "law-witness-interview-guide": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
   "layoff-announcement": {
    "role": "default",
    "effort": "high",

@@ -271,5 +271,5 @@ When synthesizing research, use this structure:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/user-research-synthesis.html
 
-<!-- pm-claude-skills v88.0.0 | skill: user-research-synthesis | source: skills/user-research-synthesis/SKILL.md | sha256: 21eefcf5eaa61f5fcc9333deaafdd6f415cb70abb4e79af55607a18c96eb8632 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: user-research-synthesis | source: skills/user-research-synthesis/SKILL.md | sha256: 21eefcf5eaa61f5fcc9333deaafdd6f415cb70abb4e79af55607a18c96eb8632 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

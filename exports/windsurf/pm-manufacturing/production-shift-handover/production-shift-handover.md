@@ -82,5 +82,5 @@ Issues open for more than one shift, with the shift count.
 - "Do the end-of-shift report"
 - "What must nights do first?"
 
-<!-- pm-claude-skills v88.0.0 | skill: production-shift-handover | source: skills/production-shift-handover/SKILL.md | sha256: 60c3c4eff4647a408e2adf55f38dbed877706d3b66ecc5d8fc74286bc34e8a0f | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: production-shift-handover | source: skills/production-shift-handover/SKILL.md | sha256: 60c3c4eff4647a408e2adf55f38dbed877706d3b66ecc5d8fc74286bc34e8a0f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

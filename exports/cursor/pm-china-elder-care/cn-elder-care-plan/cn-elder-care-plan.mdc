@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "老人独居怎么安排"
 - "异地照顾父母"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-elder-care-plan | source: skills/cn-elder-care-plan/SKILL.md | sha256: 5a1dc5d7d410bf69074949ceae3871e6c3857f3aa9d04345b5ad3ff21f3b700c | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-elder-care-plan | source: skills/cn-elder-care-plan/SKILL.md | sha256: 5a1dc5d7d410bf69074949ceae3871e6c3857f3aa9d04345b5ad3ff21f3b700c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

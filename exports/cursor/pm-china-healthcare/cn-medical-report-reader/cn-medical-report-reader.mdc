@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "这个指标偏高要紧吗"
 - "体检报告哪些要复查"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-medical-report-reader | source: skills/cn-medical-report-reader/SKILL.md | sha256: 2bc29c1496e5921c507a94807112d0064a9d7b34a64b64f427784ed07d5965f5 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-medical-report-reader | source: skills/cn-medical-report-reader/SKILL.md | sha256: 2bc29c1496e5921c507a94807112d0064a9d7b34a64b64f427784ed07d5965f5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

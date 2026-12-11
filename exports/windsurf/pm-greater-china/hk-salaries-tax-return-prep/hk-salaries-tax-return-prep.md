@@ -74,5 +74,5 @@ Ask for (if not already provided), else infer and label:
 - "薪俸稅有咩可以扣"
 - "第一次報稅要點做"
 
-<!-- pm-claude-skills v88.0.0 | skill: hk-salaries-tax-return-prep | source: skills/hk-salaries-tax-return-prep/SKILL.md | sha256: b5602273ccd87b463cd28ef8e8339568438bba1cffaa8831bda7332cbcb798fd | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: hk-salaries-tax-return-prep | source: skills/hk-salaries-tax-return-prep/SKILL.md | sha256: b5602273ccd87b463cd28ef8e8339568438bba1cffaa8831bda7332cbcb798fd | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

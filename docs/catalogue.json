@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 225,
-  "skills": 1798,
+  "bundles": 230,
+  "skills": 1826,
   "items": [
     {
       "bundle": "pm-2027",
@@ -6271,6 +6271,173 @@
         {
           "name": "mx-finiquito-liquidacion",
           "description": "Explain and estimate what an employee in Mexico is owed when a job ends: finiquito on any separation and liquidación on unjustified dismissal, with each component, the daily wage it is based on, and the steps if the employer underpays."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-law-arbitration",
+      "description": "International arbitration support for cross-border disputes: clause checks, institution comparison, bilingual witness interviews, document review protocols, procedural timetables and enforcement questions.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-law-arbitration@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-law-arbitration"
+      },
+      "skills": [
+        {
+          "name": "law-arbitral-institution-comparison",
+          "description": "Prepare a comparison sheet of arbitral institutions for a deal or dispute: for each institution the points a client asks about (rules edition, how the tribunal is appointed, emergency and expedited procedures, language defaults, fees basis, scrutiny of awards, typical users), set out as a table of questions with the official source to check for each, and filled only from material supplied."
+        },
+        {
+          "name": "law-arbitration-clause-check",
+          "description": "Read an arbitration clause and report what it fixes and what it leaves open: institution and rules, seat, language, number and appointment of arbitrators, governing law of the contract and of the clause, pre-arbitration steps, interim relief, confidentiality, joinder and multi-contract issues, with the wording quoted."
+        },
+        {
+          "name": "law-document-review-protocol",
+          "description": "Write a first-pass review protocol for a bilingual document set in a dispute or investigation: the issues, the tags and what each means, how to handle Chinese-language items, chat messages, mixed-language threads and scanned documents, privilege and confidentiality flags, escalation, and quality checks."
+        },
+        {
+          "name": "law-enforcement-question-list",
+          "description": "Prepare the questions to put to local counsel about recognising and enforcing an arbitral award or judgment in a given place: the regime that applies, the procedure and court, documents and translations needed, time limits, grounds on which enforcement is resisted in practice, interim measures over assets, costs and likely duration, and what is known about the debtor's assets."
+        },
+        {
+          "name": "law-procedural-timetable-builder",
+          "description": "Turn a procedural order, tribunal directions or agreed timetable into a working task plan: each step with its date as ordered, the party responsible, what must be filed and in what form and language, the internal tasks and lead times behind it, and conflicts with holidays or other deadlines the team has listed."
+        },
+        {
+          "name": "law-witness-interview-guide",
+          "description": "Prepare an interview guide for taking a witness's account in Chinese for use in English-language proceedings, or the reverse: open questions in the witness's language by topic and document, the points each must cover, how the account will be recorded and translated, and what the interviewer must not do."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-law-bilingual",
+      "description": "Bilingual legal work between English and Chinese: clause alignment, governing-language checks, matter glossaries, translation review and summaries for readers of one language.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-law-bilingual@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-law-bilingual"
+      },
+      "skills": [
+        {
+          "name": "law-bilingual-clause-aligner",
+          "description": "Set the English and Chinese versions of a contract side by side, clause by clause, and flag every place where the two say different things: an obligation in one and not the other, a different party, number, date, condition or degree of duty."
+        },
+        {
+          "name": "law-chinese-document-summary",
+          "description": "Summarise a Chinese document in English for a colleague or client who cannot read it: what the document is, who issued it and when, what it says point by point, what it requires and by when, with uncertain passages, seals, handwriting and formulaic phrases marked."
+        },
+        {
+          "name": "law-client-explainer-zh",
+          "description": "Turn an English advice note, term sheet or contract summary into a plain Chinese explanation that a Chinese client's business team can act on: what it means for them, what they must do and by when, what they must decide, and what is still open, with the legal terms kept alongside in both languages."
+        },
+        {
+          "name": "law-governing-language-check",
+          "description": "Find and test the governing-language clause in a bilingual contract: which version prevails, whether the two versions agree about that, whether schedules, notices and amendments are covered, and where the contract is silent."
+        },
+        {
+          "name": "law-matter-glossary",
+          "description": "Build and maintain an English and Chinese term list for one matter: defined terms, party names, project and technical terms and recurring legal phrases, each with the chosen rendering, where it came from and what not to use."
+        },
+        {
+          "name": "law-translation-review",
+          "description": "Review a legal translation between English and Chinese for shifts in meaning, not style: obligations strengthened or weakened, conditions dropped, defined terms broken, numbers, dates and party names changed, and ambiguity resolved one way without saying so."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-law-construction",
+      "description": "Construction, infrastructure and energy contracts for lawyers and contract managers: notice obligations, claim notices, delay chronologies, variation logs, overseas bid risk and EPC review.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-law-construction@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-law-construction"
+      },
+      "skills": [
+        {
+          "name": "law-claim-notice-drafter",
+          "description": "Draft a first notice of claim under a construction or engineering contract from the site facts: the event, when the party became aware, the clause relied on, what is claimed in time and money so far as known, the records being kept and the reservation of rights, in the form the contract requires."
+        },
+        {
+          "name": "law-contract-notice-tracker",
+          "description": "Pull every notice obligation out of a construction or engineering contract into one table: who must notify whom, of what, in what form, within what period as the contract words it, and what the contract says happens if the notice is late."
+        },
+        {
+          "name": "law-delay-chronology",
+          "description": "Build a dated chronology of a delay or disruption on a project from emails, letters, site diaries, minutes and programmes, in English or Chinese: one row per event with the source document beside it, the party acting, and gaps or contradictions between sources marked."
+        },
+        {
+          "name": "law-epc-red-flag-review",
+          "description": "Give an EPC or design-and-build contract a first-pass risk read for one party: scope and employer's requirements, ground and design risk, time and liquidated damages, performance guarantees, caps and exclusions, payment and security, variations, termination, and disputes, each with the clause, the wording and why it needs attention."
+        },
+        {
+          "name": "law-overseas-bid-risk-questions",
+          "description": "Prepare the question list a Chinese contractor or investor should work through before bidding for an infrastructure or energy project abroad: the contract and its risk allocation, payment security, the employer and funding, local law and licensing, tax, labour and visas, currency, security and insurance, disputes and enforcement, each framed as a question with who can answer it."
+        },
+        {
+          "name": "law-variation-log",
+          "description": "Build a log of variations and change orders on a project from instructions, emails, minutes and quotations: what was instructed, by whom and with what authority, when, whether in the form the contract requires, whether priced, agreed, paid or disputed, and what notice was given."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-law-outbound",
+      "description": "Cross-border work for Chinese clients going abroad: instructing local counsel, multi-jurisdiction question matrices, outbound approval questions, data transfer questions and sanctions screening questions.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-law-outbound@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-law-outbound"
+      },
+      "skills": [
+        {
+          "name": "law-data-transfer-questions",
+          "description": "Prepare the fact-finding questions and the questions for PRC counsel on a transfer of data out of mainland China in a deal, dispute, investigation or group project: what data, whose, how much, where it goes and why, who can access it, what route may be needed, and what this means for disclosure, due diligence or document review."
+        },
+        {
+          "name": "law-local-counsel-instruction",
+          "description": "Draft an instruction letter to local counsel in another jurisdiction: background, the client and the conflict check requested, the exact questions, assumptions, documents enclosed, the form of answer wanted, deadline, fee basis and cap requested, reporting line and confidentiality."
+        },
+        {
+          "name": "law-multi-jurisdiction-matrix",
+          "description": "Set one set of legal questions across several jurisdictions in a single comparable table: the questions framed so each can be answered briefly, a column per jurisdiction filled only from local counsel's answers supplied, sources and confidence recorded, and differences that affect the deal drawn out."
+        },
+        {
+          "name": "law-outbound-approval-questions",
+          "description": "Prepare the questions a Chinese company's team and its PRC counsel need to settle on approvals and filings for an outbound investment or overseas project: which authorities may be involved, what triggers each, sequence against signing and closing, foreign exchange steps, state-owned asset procedures where relevant, and how these become conditions in the deal documents."
+        },
+        {
+          "name": "law-sanctions-screening-questions",
+          "description": "Prepare the screening questions for a transaction, counterparty or shipment that may touch sanctions or export controls: parties and ownership, goods, technology and end use, places, payment route and currency, the nexus to each regime that might apply, contract protections, and the points at which to stop and escalate."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-law-practice",
+      "description": "Running a legal practice day to day: matter opening and conflict summaries, time narratives, bilingual client alerts, pitch tailoring and research memos for trainees and paralegals.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-law-practice@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-law-practice"
+      },
+      "skills": [
+        {
+          "name": "law-client-alert-drafter",
+          "description": "Draft a client alert on a new law, regulation, case or policy document in English and Chinese from the source text supplied: what changed, who is affected, what to do and by when, with every statement tied to an article or paragraph of the source and anything the source does not say marked as open."
+        },
+        {
+          "name": "law-matter-opening-checklist",
+          "description": "Prepare the papers to open a new matter: a party list for the conflict search with names in English and Chinese as officially written, corporate group and counterparties, a summary of what the search returned for the partner to decide, engagement scope, client identification items outstanding and the fee arrangement to record."
+        },
+        {
+          "name": "law-pitch-tailoring",
+          "description": "Tailor a pitch or credentials statement to a request for proposal: read what the client asks for, match it to the firm's experience from the matter list supplied, choose and order the examples, draft the response sections in English and Chinese, and flag requirements the firm cannot evidence."
+        },
+        {
+          "name": "law-research-memo",
+          "description": "Structure a research memo from the materials a trainee or paralegal has gathered: the question as asked, a short answer with its confidence, the facts assumed, the sources found with what each says, the analysis, what was not checked and what would change the answer."
+        },
+        {
+          "name": "law-time-narrative-cleaner",
+          "description": "Turn rough time notes into clear billing narratives: one entry per task with what was done, on what and for what purpose, in the firm's or the client's required style, without changing the time recorded and without adding work that the notes do not show."
         }
       ]
     },

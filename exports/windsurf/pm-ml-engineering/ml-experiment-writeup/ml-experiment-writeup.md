@@ -85,5 +85,5 @@ Adopt, reject or rerun, and the one experiment that would most reduce the remain
 - "Is this improvement real or noise?"
 - "Document this ablation properly"
 
-<!-- pm-claude-skills v88.0.0 | skill: ml-experiment-writeup | source: skills/ml-experiment-writeup/SKILL.md | sha256: 6c0fa0a58d0ce0f2a56e1a9d8cfc7202cbecb581acda8cc3d6547cbd5170bda5 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: ml-experiment-writeup | source: skills/ml-experiment-writeup/SKILL.md | sha256: 6c0fa0a58d0ce0f2a56e1a9d8cfc7202cbecb581acda8cc3d6547cbd5170bda5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

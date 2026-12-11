@@ -87,5 +87,5 @@ Escalation options the store offers, to be confirmed in its current process.
 - "Write reviewer notes for the resubmission"
 - "Should we fix or appeal?"
 
-<!-- pm-claude-skills v88.0.0 | skill: app-review-rejection-response | source: skills/app-review-rejection-response/SKILL.md | sha256: 275e1330103683b888f6bad9b2b5709571cdd977c0c5d36c9852fd1e13767faa | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: app-review-rejection-response | source: skills/app-review-rejection-response/SKILL.md | sha256: 275e1330103683b888f6bad9b2b5709571cdd977c0c5d36c9852fd1e13767faa | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

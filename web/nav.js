@@ -113,6 +113,7 @@
       ['proof.html', '🔎 Proof: what has been checked'],
       ['verified.html', '✅ Verified by practitioners'],
       ['requests.html', '🙋 Requests board'],
+      ['law-firms.html', '⚖️ For law firms in China'],
       ['cards.html', '📇 Pocket cards'],
       ['cards-zh.html', '📇 中文技能卡'],
       ['forms.html', '📋 Forms explained'],

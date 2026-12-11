@@ -89,5 +89,5 @@ The platform association files and app configuration that make web links open th
 - "What happens when a signed-out user taps this link?"
 - "Write a test plan for campaign links"
 
-<!-- pm-claude-skills v88.0.0 | skill: deep-link-map | source: skills/deep-link-map/SKILL.md | sha256: 8b92d9bfea773b4a10933a2290ad71619d93b4ad799d2363c3415b77535c0b09 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: deep-link-map | source: skills/deep-link-map/SKILL.md | sha256: 8b92d9bfea773b4a10933a2290ad71619d93b4ad799d2363c3415b77535c0b09 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

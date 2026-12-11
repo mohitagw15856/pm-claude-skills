@@ -69,5 +69,5 @@ Ask for (if not already provided), else infer and label:
 - "班前五分钟安全讲话稿"
 - "Write a pre-shift safety talk"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-workshop-safety-briefing | source: skills/cn-workshop-safety-briefing/SKILL.md | sha256: f8c7b618d7eec7fddeb66f6b31ff380dada6492824e18fd548b4e716ab1a94d4 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-workshop-safety-briefing | source: skills/cn-workshop-safety-briefing/SKILL.md | sha256: f8c7b618d7eec7fddeb66f6b31ff380dada6492824e18fd548b4e716ab1a94d4 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

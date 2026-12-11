@@ -82,5 +82,5 @@ Which customer groups get which version, and who must not receive it.
 - "Draft agent FAQs for the change"
 - "Which statements here need regulatory sign-off?"
 
-<!-- pm-claude-skills v88.0.0 | skill: plan-change-notification | source: skills/plan-change-notification/SKILL.md | sha256: 3cdf38651a74d4bfe816041b4248640b5980b5e00a4764d2d07e6977aae80b9d | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: plan-change-notification | source: skills/plan-change-notification/SKILL.md | sha256: 3cdf38651a74d4bfe816041b4248640b5980b5e00a4764d2d07e6977aae80b9d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

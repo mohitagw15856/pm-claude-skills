@@ -88,5 +88,5 @@ Membership and earnings conditions, waiting days, benefit period, supplementary 
 - "Register as unemployed in Denmark"
 - "Set up my job search log"
 
-<!-- pm-claude-skills v88.0.0 | skill: dk-a-kasse-dagpenge-prep | source: skills/dk-a-kasse-dagpenge-prep/SKILL.md | sha256: 63a18628baf4ed4006b53fefaf91698af88ab4db7f29f73bdfa7cbe17ef6ad9d | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: dk-a-kasse-dagpenge-prep | source: skills/dk-a-kasse-dagpenge-prep/SKILL.md | sha256: 63a18628baf4ed4006b53fefaf91698af88ab4db7f29f73bdfa7cbe17ef6ad9d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

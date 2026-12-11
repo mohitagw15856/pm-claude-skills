@@ -80,5 +80,5 @@ Any operational decision on using the fuel is for the chief engineer and technic
 - "The lab says the fuel is off-spec, what do I record?"
 - "What evidence should the chief engineer keep?"
 
-<!-- pm-claude-skills v88.0.0 | skill: bunker-discrepancy-letter | source: skills/bunker-discrepancy-letter/SKILL.md | sha256: 98bed53b59d1713502e13b4e43fc6489bfb020ba79097b2eb58fac66160efe7e | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: bunker-discrepancy-letter | source: skills/bunker-discrepancy-letter/SKILL.md | sha256: 98bed53b59d1713502e13b4e43fc6489bfb020ba79097b2eb58fac66160efe7e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

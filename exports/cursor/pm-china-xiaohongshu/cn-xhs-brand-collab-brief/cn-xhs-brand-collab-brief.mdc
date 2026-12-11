@@ -78,5 +78,5 @@ Ask for (if not already provided), else infer and label:
 - "品牌找我合作要注意什么"
 - "达人投放brief"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-xhs-brand-collab-brief | source: skills/cn-xhs-brand-collab-brief/SKILL.md | sha256: 4de825ef9db16b8f95db6725b9458ffdaea4b3447617a893ba98c2e613f6b847 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-xhs-brand-collab-brief | source: skills/cn-xhs-brand-collab-brief/SKILL.md | sha256: 4de825ef9db16b8f95db6725b9458ffdaea4b3447617a893ba98c2e613f6b847 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

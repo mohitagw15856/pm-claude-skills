@@ -89,5 +89,5 @@ Costs the owner did not record.
 - "Compare my quote with what it cost"
 - "What should I change in my quotes?"
 
-<!-- pm-claude-skills v88.0.0 | skill: job-costing-review | source: skills/job-costing-review/SKILL.md | sha256: 3529efec0bab9b29b56f6ce346c26255fd8eff2ea0b43e9f16b1cbe5ad92c6ac | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: job-costing-review | source: skills/job-costing-review/SKILL.md | sha256: 3529efec0bab9b29b56f6ce346c26255fd8eff2ea0b43e9f16b1cbe5ad92c6ac | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

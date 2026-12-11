@@ -89,5 +89,5 @@ Do not write replacement sentences or paragraphs. If the student asks for a rewr
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/essay-feedback-coach.html
 
-<!-- pm-claude-skills v88.0.0 | skill: essay-feedback-coach | source: skills/essay-feedback-coach/SKILL.md | sha256: 586207705a3d7722f15746f5e3ffe4aae9206d756327ed04622ed3926773f858 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: essay-feedback-coach | source: skills/essay-feedback-coach/SKILL.md | sha256: 586207705a3d7722f15746f5e3ffe4aae9206d756327ed04622ed3926773f858 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

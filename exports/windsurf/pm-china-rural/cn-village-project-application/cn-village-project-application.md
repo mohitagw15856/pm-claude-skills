@@ -78,5 +78,5 @@ Ask for (if not already provided), else infer and label:
 - "村集体经济项目方案"
 - "村里修路申请报告"
 
-<!-- pm-claude-skills v88.0.0 | skill: cn-village-project-application | source: skills/cn-village-project-application/SKILL.md | sha256: 462c34a055d9c5c12e5c728333a11dd40dc15c3e9ffd6595a39e81e88181da59 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: cn-village-project-application | source: skills/cn-village-project-application/SKILL.md | sha256: 462c34a055d9c5c12e5c728333a11dd40dc15c3e9ffd6595a39e81e88181da59 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

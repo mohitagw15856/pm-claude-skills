@@ -89,5 +89,5 @@ Who approves a new notification type.
 - "Set frequency caps for push"
 - "Why are opt-outs rising?"
 
-<!-- pm-claude-skills v88.0.0 | skill: push-notification-strategy | source: skills/push-notification-strategy/SKILL.md | sha256: 59af0d6bc176780e6eb5c774456df81950ea6a7a5c1bb9890758f33d6ce31d81 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: push-notification-strategy | source: skills/push-notification-strategy/SKILL.md | sha256: 59af0d6bc176780e6eb5c774456df81950ea6a7a5c1bb9890758f33d6ce31d81 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

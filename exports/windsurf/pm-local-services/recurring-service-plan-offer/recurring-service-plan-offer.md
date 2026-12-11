@@ -94,5 +94,5 @@ Take-up, time per visit against the estimate, cancellations.
 - "Write an offer to my existing customers"
 - "Design tiers for my service"
 
-<!-- pm-claude-skills v88.0.0 | skill: recurring-service-plan-offer | source: skills/recurring-service-plan-offer/SKILL.md | sha256: 4ef09ef0e86d3f0bacee29254dbec9369524590a4eb408606ab76659a91455e6 | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: recurring-service-plan-offer | source: skills/recurring-service-plan-offer/SKILL.md | sha256: 4ef09ef0e86d3f0bacee29254dbec9369524590a4eb408606ab76659a91455e6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

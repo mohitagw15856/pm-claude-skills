@@ -85,5 +85,5 @@ High, medium or low for the overall assessment, with reasons.
 - "What could the inspection not tell us?"
 - "Set out intervention options for this asset"
 
-<!-- pm-claude-skills v88.0.0 | skill: asset-condition-summary | source: skills/asset-condition-summary/SKILL.md | sha256: 613ba3a45f38d1464601c98242a5320a5af7d4de4dc9c7c458f7445154d4055a | licence: MIT
+<!-- pm-claude-skills v89.0.0 | skill: asset-condition-summary | source: skills/asset-condition-summary/SKILL.md | sha256: 613ba3a45f38d1464601c98242a5320a5af7d4de4dc9c7c458f7445154d4055a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
