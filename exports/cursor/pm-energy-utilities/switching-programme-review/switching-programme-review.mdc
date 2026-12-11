@@ -75,5 +75,5 @@ What only a person with the diagram and network knowledge can confirm.
 - "Does every isolation have a restoration step?"
 - "What questions would a checker ask about this permit?"
 
-<!-- pm-claude-skills v89.0.0 | skill: switching-programme-review | source: skills/switching-programme-review/SKILL.md | sha256: 468b5012ddca2a0cfc850c7fb725ba4db6f06b7d3cd009d4cd3a59fed88ecabb | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: switching-programme-review | source: skills/switching-programme-review/SKILL.md | sha256: 468b5012ddca2a0cfc850c7fb725ba4db6f06b7d3cd009d4cd3a59fed88ecabb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

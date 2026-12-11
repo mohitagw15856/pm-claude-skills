@@ -77,5 +77,5 @@ What was asked, of whom, when, and what remains unchecked.
 - "Export control questions for this shipment"
 - "这笔交易有没有制裁风险"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-sanctions-screening-questions | source: skills/law-sanctions-screening-questions/SKILL.md | sha256: 7c5def9ea7be657b26792d7398293594480a7cec3265c226329b57b83f348cb5 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-sanctions-screening-questions | source: skills/law-sanctions-screening-questions/SKILL.md | sha256: 7c5def9ea7be657b26792d7398293594480a7cec3265c226329b57b83f348cb5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

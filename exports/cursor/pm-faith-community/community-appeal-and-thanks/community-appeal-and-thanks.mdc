@@ -76,5 +76,5 @@ Any claim about tax relief, matched funding or a deadline that the treasurer mus
 - "Write the thank-you letter for donors"
 - "Give me a short version for the notices"
 
-<!-- pm-claude-skills v89.0.0 | skill: community-appeal-and-thanks | source: skills/community-appeal-and-thanks/SKILL.md | sha256: dbd5b9f46ab2f8b77e3720d9127ce6fcba6b7421a0f80df9776ad02104a5a06f | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: community-appeal-and-thanks | source: skills/community-appeal-and-thanks/SKILL.md | sha256: dbd5b9f46ab2f8b77e3720d9127ce6fcba6b7421a0f80df9776ad02104a5a06f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

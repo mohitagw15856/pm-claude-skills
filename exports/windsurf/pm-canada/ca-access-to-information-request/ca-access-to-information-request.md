@@ -89,5 +89,5 @@ Fees, forms, time limits and who is entitled to request under that regime.
 - "Request my personal information from a company"
 - "Chase an overdue access request"
 
-<!-- pm-claude-skills v89.0.0 | skill: ca-access-to-information-request | source: skills/ca-access-to-information-request/SKILL.md | sha256: 7bcd97085363d617cfc925e1535fc132e0cc051fbb17f632e5a9cb464363155e | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: ca-access-to-information-request | source: skills/ca-access-to-information-request/SKILL.md | sha256: 7bcd97085363d617cfc925e1535fc132e0cc051fbb17f632e5a9cb464363155e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

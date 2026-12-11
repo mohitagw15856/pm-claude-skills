@@ -72,5 +72,5 @@ Online reputation & customer-service practice — specific, ownership-led public
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/review-response.html
 
-<!-- pm-claude-skills v89.0.0 | skill: review-response | source: skills/review-response/SKILL.md | sha256: 2a34f7033ee855851aea3455f9a6268e406fa243d93334857f7b0d793896e800 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: review-response | source: skills/review-response/SKILL.md | sha256: 2a34f7033ee855851aea3455f9a6268e406fa243d93334857f7b0d793896e800 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

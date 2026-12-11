@@ -64,5 +64,5 @@ Ask for (if not already provided), else infer and label:
 - "Review this checkout: total, renewal, refund terms"
 - "Should I let Muse complete this purchase?"
 
-<!-- pm-claude-skills v89.0.0 | skill: purchase-approval-check | source: skills/purchase-approval-check/SKILL.md | sha256: 4876418a25536dc66f033d021d8a51387cbaf4d2c2f81f6bcffad860dd8bfb6c | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: purchase-approval-check | source: skills/purchase-approval-check/SKILL.md | sha256: 4876418a25536dc66f033d021d8a51387cbaf4d2c2f81f6bcffad860dd8bfb6c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

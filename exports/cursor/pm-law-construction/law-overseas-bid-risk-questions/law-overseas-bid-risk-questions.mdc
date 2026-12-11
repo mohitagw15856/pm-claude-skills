@@ -69,5 +69,5 @@ Scope, in a form that can be sent.
 - "一带一路项目风险清单"
 - "Go or no-go review of this tender"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-overseas-bid-risk-questions | source: skills/law-overseas-bid-risk-questions/SKILL.md | sha256: 1ce5218f794fadb706fe53cbbb3dd70a315c9b2ba634121601417d946cdfdbd7 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-overseas-bid-risk-questions | source: skills/law-overseas-bid-risk-questions/SKILL.md | sha256: 1ce5218f794fadb706fe53cbbb3dd70a315c9b2ba634121601417d946cdfdbd7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

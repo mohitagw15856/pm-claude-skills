@@ -77,5 +77,5 @@ Changes to the safety management system that need the company's own approval rou
 - "Is this root cause good enough?"
 - "Draft the cover note for our response"
 
-<!-- pm-claude-skills v89.0.0 | skill: inspection-deficiency-response | source: skills/inspection-deficiency-response/SKILL.md | sha256: c292c4a1cfce399f3225e03d2c30eede930f55b6add103a344d94001fa3580c9 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: inspection-deficiency-response | source: skills/inspection-deficiency-response/SKILL.md | sha256: c292c4a1cfce399f3225e03d2c30eede930f55b6add103a344d94001fa3580c9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

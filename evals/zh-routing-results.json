@@ -2,16 +2,16 @@
  "generated": "2026-12-11",
  "cases": 418,
  "find": {
-  "top1": 0.811,
-  "top3": 0.945
+  "top1": 0.809,
+  "top3": 0.943
  },
  "keyword": {
-  "top1": 0.844,
+  "top1": 0.842,
   "top3": 0.957
  },
  "router": {
   "top1": 0.72,
-  "top3": 0.864
+  "top3": 0.866
  },
  "misses": [
   {
@@ -25,6 +25,12 @@
    "expected": "feishu-doc-writer",
    "find": "cn-cross-border-logistics-compare",
    "router": "feishu-doc-writer"
+  },
+  {
+   "prompt": "晋升委员会一般会追问什么，我怕答不上来",
+   "expected": "cn-promotion-defence",
+   "find": "law-dispute-board-referral-outline",
+   "router": "cn-promotion-defence"
   },
   {
    "prompt": "帮我把这次双十一活动的复盘写出来",

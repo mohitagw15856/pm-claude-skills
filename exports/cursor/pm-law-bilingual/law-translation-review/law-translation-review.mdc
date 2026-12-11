@@ -71,5 +71,5 @@ Brief; nothing here changes meaning.
 - "翻译有没有改变意思"
 - "Review the Chinese translation of our contract"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-translation-review | source: skills/law-translation-review/SKILL.md | sha256: ed844bcedd83dbcebd0359e1ad91adcaeacfbe990383000b62cb45954638dc8d | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-translation-review | source: skills/law-translation-review/SKILL.md | sha256: ed844bcedd83dbcebd0359e1ad91adcaeacfbe990383000b62cb45954638dc8d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

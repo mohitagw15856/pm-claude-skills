@@ -69,5 +69,5 @@ Ask for (if not already provided), else infer and label:
 - "寒假游戏时间怎么定"
 - "Write a screen-time agreement with my child"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-screen-time-agreement | source: skills/cn-screen-time-agreement/SKILL.md | sha256: b9c4e1dc7dd30ccbd2f7c97f1f5810a1dd652c7f5576b48ef508668548589276 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-screen-time-agreement | source: skills/cn-screen-time-agreement/SKILL.md | sha256: b9c4e1dc7dd30ccbd2f7c97f1f5810a1dd652c7f5576b48ef508668548589276 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

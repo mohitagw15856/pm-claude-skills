@@ -9,6 +9,15 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [90.0.0] - Construction and investment law - 2026-12-12
+
+### Added
+- **Four more bundles for cross-border legal teams, twenty-one skills:** `pm-law-investment` (due diligence request list, red-flag report, share purchase and shareholders' agreement issues list, joint venture and consortium review, concession and offtake first read, financing questions), `pm-law-construction-advisory` (particular conditions comparison, back-to-back subcontract check, bond call response, force majeure and change in law notice, interface risk matrix, payment certificate tracker), `pm-law-construction-disputes` (extension of time narrative, termination notice check, dispute board referral outline, quantum claim schedule, settlement options paper) and `pm-law-chinese-clients` (internal approval paper for a state-owned client, listed company disclosure questions, board risk memo in Chinese, regional counsel question pack). Same rules as the first five bundles: no rule, time limit or threshold is stated as fact, PRC law points are questions for PRC counsel, days and figures are left to the delay and quantum experts. All are rated high-stakes. None has been reviewed by a practising lawyer or measured on a local model.
+- The guide for law firms (`docs/LAW-FIRMS.md`) and `law-firms.html` now list all forty-nine.
+
+### Changed
+- Chinese routing after these additions: `find` 81% first and 94% in the top three on 418 requests, keyword 84% and 96%, router 72% and 87%.
+
 ## [89.0.0] - Cross-border law - 2026-12-11
 
 ### Added

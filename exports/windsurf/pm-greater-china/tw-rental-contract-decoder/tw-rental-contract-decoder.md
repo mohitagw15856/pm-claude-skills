@@ -74,5 +74,5 @@ Ask for (if not already provided), else infer and label:
 - "房東不讓報稅遷戶籍可以嗎"
 - "押金最多收多少"
 
-<!-- pm-claude-skills v89.0.0 | skill: tw-rental-contract-decoder | source: skills/tw-rental-contract-decoder/SKILL.md | sha256: ec0bc9db72ee373dc1c7921c5c1d2d90122e40b0d82c7503acb1ecf1c0272832 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: tw-rental-contract-decoder | source: skills/tw-rental-contract-decoder/SKILL.md | sha256: ec0bc9db72ee373dc1c7921c5c1d2d90122e40b0d82c7503acb1ecf1c0272832 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

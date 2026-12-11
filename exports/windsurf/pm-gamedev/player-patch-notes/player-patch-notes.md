@@ -91,5 +91,5 @@ Internal changes with no player effect.
 - "Write the event description for the winter update"
 - "Turn these fixes into player language"
 
-<!-- pm-claude-skills v89.0.0 | skill: player-patch-notes | source: skills/player-patch-notes/SKILL.md | sha256: 04a7b798408bf8299829184daa272361d8227ab0f0b63d3ea72f4af4f0b1244b | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: player-patch-notes | source: skills/player-patch-notes/SKILL.md | sha256: 04a7b798408bf8299829184daa272361d8227ab0f0b63d3ea72f4af4f0b1244b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -75,5 +75,5 @@ Client consent for named matters, confidentiality, conflicts, accuracy of every 
 - "整理相关业绩"
 - "Panel submission for a Chinese contractor"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-pitch-tailoring | source: skills/law-pitch-tailoring/SKILL.md | sha256: 35ee11d1a4772e9faeeb5abe107d0e4f831304cd347f0dcca063c96d22563aa1 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-pitch-tailoring | source: skills/law-pitch-tailoring/SKILL.md | sha256: 35ee11d1a4772e9faeeb5abe107d0e4f831304cd347f0dcca063c96d22563aa1 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

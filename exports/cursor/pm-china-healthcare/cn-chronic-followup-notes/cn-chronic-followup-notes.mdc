@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "糖尿病血糖记录表怎么做"
 - "慢病随访表"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-chronic-followup-notes | source: skills/cn-chronic-followup-notes/SKILL.md | sha256: 09836950731da8108678a9fff5dfe89c4459cbe151033f39039f799afdf362e3 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-chronic-followup-notes | source: skills/cn-chronic-followup-notes/SKILL.md | sha256: 09836950731da8108678a9fff5dfe89c4459cbe151033f39039f799afdf362e3 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

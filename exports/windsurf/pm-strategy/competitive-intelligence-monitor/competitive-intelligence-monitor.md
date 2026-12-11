@@ -82,5 +82,5 @@ Work from what is given. If any of these is missing, still produce the complete 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/competitive-intelligence-monitor.html
 
-<!-- pm-claude-skills v89.0.0 | skill: competitive-intelligence-monitor | source: skills/competitive-intelligence-monitor/SKILL.md | sha256: 3eb3b99167765f6d0ab19a959bfc41fadfdc30efffb97f804a7c1abd3b745ed3 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: competitive-intelligence-monitor | source: skills/competitive-intelligence-monitor/SKILL.md | sha256: 3eb3b99167765f6d0ab19a959bfc41fadfdc30efffb97f804a7c1abd3b745ed3 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

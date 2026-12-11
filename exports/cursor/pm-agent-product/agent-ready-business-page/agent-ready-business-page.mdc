@@ -86,5 +86,5 @@ Three questions to ask two different assistants a few weeks after publishing, an
 - "Make our small business ready for customers who use agents"
 - "What should our site say so AI answers are right?"
 
-<!-- pm-claude-skills v89.0.0 | skill: agent-ready-business-page | source: skills/agent-ready-business-page/SKILL.md | sha256: 66e7fe42fb09cfa25f16f38b2b05ff7a80a9a2aad60b88c149e204905c55de3c | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: agent-ready-business-page | source: skills/agent-ready-business-page/SKILL.md | sha256: 66e7fe42fb09cfa25f16f38b2b05ff7a80a9a2aad60b88c149e204905c55de3c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -283,5 +283,5 @@ This policy defines what to do with the error budget — both when it's healthy 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/slo-error-budget.html
 
-<!-- pm-claude-skills v89.0.0 | skill: slo-error-budget | source: skills/slo-error-budget/SKILL.md | sha256: 5d3e61374509f3cff6a85aa89ec1b5d09de01c49d8622dc969b0098069cf053b | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: slo-error-budget | source: skills/slo-error-budget/SKILL.md | sha256: 5d3e61374509f3cff6a85aa89ec1b5d09de01c49d8622dc969b0098069cf053b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

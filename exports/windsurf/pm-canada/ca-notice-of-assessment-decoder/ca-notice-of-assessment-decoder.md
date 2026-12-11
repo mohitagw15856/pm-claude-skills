@@ -85,5 +85,5 @@ The date on the notice starts the clock; interest on balances is to be checked w
 - "Should I object to this reassessment?"
 - "What do these carry-forward amounts mean?"
 
-<!-- pm-claude-skills v89.0.0 | skill: ca-notice-of-assessment-decoder | source: skills/ca-notice-of-assessment-decoder/SKILL.md | sha256: fefe2a7f756634f78c5ac0a48ff0342f46f1d4b1824e45b25187a7087266903f | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: ca-notice-of-assessment-decoder | source: skills/ca-notice-of-assessment-decoder/SKILL.md | sha256: fefe2a7f756634f78c5ac0a48ff0342f46f1d4b1824e45b25187a7087266903f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

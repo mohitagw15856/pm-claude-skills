@@ -84,5 +84,5 @@ No payment before a visit and a signed lease; send copies marked for rental use 
 - "Apply for a flat in France"
 - "What does my guarantor need to provide?"
 
-<!-- pm-claude-skills v89.0.0 | skill: fr-dossier-de-location | source: skills/fr-dossier-de-location/SKILL.md | sha256: 0c673700dea0084a3c018675f1c1339563bf31725eaf3ce5abc48c196648e697 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: fr-dossier-de-location | source: skills/fr-dossier-de-location/SKILL.md | sha256: 0c673700dea0084a3c018675f1c1339563bf31725eaf3ce5abc48c196648e697 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

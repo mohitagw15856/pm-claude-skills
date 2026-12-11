@@ -89,5 +89,5 @@ Score any output of this skill before handing it over; 32+ is ship-quality.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/user-interview-synthesis.html
 
-<!-- pm-claude-skills v89.0.0 | skill: user-interview-synthesis | source: skills/user-interview-synthesis/SKILL.md | sha256: af4887fc8c377bf35d3e07890f09f6e1a2e4973ed15df92a488ddf0d2c15cf85 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: user-interview-synthesis | source: skills/user-interview-synthesis/SKILL.md | sha256: af4887fc8c377bf35d3e07890f09f6e1a2e4973ed15df92a488ddf0d2c15cf85 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

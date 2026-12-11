@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "开店一个月不知道赚没赚"
 - "Track daily takings for my shop"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-shop-daily-takings | source: skills/cn-shop-daily-takings/SKILL.md | sha256: 7e239e5621fddfde6d8cbe7c893be2fa5b1d13aee6b99c0fe14d906d11325692 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-shop-daily-takings | source: skills/cn-shop-daily-takings/SKILL.md | sha256: 7e239e5621fddfde6d8cbe7c893be2fa5b1d13aee6b99c0fe14d906d11325692 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -66,5 +66,5 @@ Ask for (if not already provided), else infer and label:
 - "首检不合格怎么处理"
 - "Set up a first article inspection record"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-first-article-inspection | source: skills/cn-first-article-inspection/SKILL.md | sha256: 783fe24ce5a3128de559f34d1e4267da0b073fd67f24018fb6302fad617b16d2 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-first-article-inspection | source: skills/cn-first-article-inspection/SKILL.md | sha256: 783fe24ce5a3128de559f34d1e4267da0b073fd67f24018fb6302fad617b16d2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

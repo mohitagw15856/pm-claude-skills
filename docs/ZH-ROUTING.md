@@ -4,20 +4,21 @@ Measured 2026-12-11 on [418 real-world Chinese requests](../evals/zh-routing.jso
 
 | Router | Used by | Top-1 | Top-3 |
 |---|---|---|---|
-| `find` | `npx pm-claude-skills find` | 81% | 95% |
+| `find` | `npx pm-claude-skills find` | 81% | 94% |
 | keyword rank | MCP server, hooks, decision layer fallback | 84% | 96% |
-| router model | [ModelScope pm-skills-router](https://www.modelscope.ai/models/mohitagw15856/pm-skills-router), Dify plugin | 72% | 86% |
+| router model | [ModelScope pm-skills-router](https://www.modelscope.ai/models/mohitagw15856/pm-skills-router), Dify plugin | 72% | 87% |
 
 Top-1 is the right skill first; top-3 is the right skill among the first three, which is what a person choosing from a short list sees.
 
 **History.** The first measurement (2026-10-04, before Traditional Chinese descriptions and the short Chinese descriptions in [`data/zh-aliases.json`](../data/zh-aliases.json) were added for common untranslated skills) was: `find` 84% / 91%, keyword rank 83% / 91%, router model 83% / 89%. Those descriptions were written as plain descriptions of each skill, not from these test prompts, but they were added after seeing the misses, so treat the gain as optimistic until a fresh set of prompts confirms it.
 
-## Where `find` misses (79)
+## Where `find` misses (80)
 
 | Request | Expected | `find` chose | Router chose |
 |---|---|---|---|
 | 月底了要交月报，数据和问题都在这，帮我组织一下 | `cn-weekly-report` | `law-data-transfer-questions` | `cn-weekly-report` |
 | 用飞书写一份方案对比，最后要领导拍板 | `feishu-doc-writer` | `cn-cross-border-logistics-compare` | `feishu-doc-writer` |
+| 晋升委员会一般会追问什么，我怕答不上来 | `cn-promotion-defence` | `law-dispute-board-referral-outline` | `cn-promotion-defence` |
 | 帮我把这次双十一活动的复盘写出来 | `cn-fupan` | `incident-postmortem` | `cn-fupan` |
 | 给兄弟单位发个函，商请借调两名同事 | `cn-official-document` | `cn-unit-work-summary` | `cn-family-care-rota` |
 | 在职准备考研，每天只有晚上三小时，怎么安排 | `cn-kaoyan-planner` | `cn-cpa-study-planner` | `cn-kaoyan-planner` |
@@ -55,8 +56,7 @@ Top-1 is the right skill first; top-3 is the right skill among the first three, 
 | 外企中英文简历的格式 | `bilingual-cv-zh-en` | `law-bilingual-clause-aligner` | `bilingual-cv-zh-en` |
 | 团队 OKR 怎么拆到个人 | `okr-builder` | `cn-next-year-plan` | `cn-next-year-plan` |
 | A/B 测试怎么设计 | `ab-test-planner` | `cn-lesson-plan` | `cn-agent-payment-limits` |
-| 升 P8 的答辩问题清单 | `cn-promotion-defence` | `cn-chuhai-compliance-questions` | `cn-promotion-defence` |
 
-…and 39 more in `evals/zh-routing-results.json`.
+…and 40 more in `evals/zh-routing-results.json`.
 
 These misses are the to-do list: each points at a skill whose Chinese description or translation should carry that phrasing.

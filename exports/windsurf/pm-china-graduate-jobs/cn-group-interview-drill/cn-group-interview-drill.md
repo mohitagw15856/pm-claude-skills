@@ -74,5 +74,5 @@ Ask for (if not already provided), else infer and label:
 - "群面抢不到话怎么办"
 - "无领导小组讨论练习"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-group-interview-drill | source: skills/cn-group-interview-drill/SKILL.md | sha256: 8aba73fcfefb05b504c7064d60eb27559b022af07b89a537f89661dd785cbc4e | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-group-interview-drill | source: skills/cn-group-interview-drill/SKILL.md | sha256: 8aba73fcfefb05b504c7064d60eb27559b022af07b89a537f89661dd785cbc4e | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

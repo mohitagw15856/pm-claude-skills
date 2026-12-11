@@ -77,5 +77,5 @@ A **Follow-up Sweep** artifact:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/followup-sweep.html
 
-<!-- pm-claude-skills v89.0.0 | skill: followup-sweep | source: skills/followup-sweep/SKILL.md | sha256: 0e80d99a906b89f5a2c06b378bf56a902661dc6dc21d173db22634500753250f | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: followup-sweep | source: skills/followup-sweep/SKILL.md | sha256: 0e80d99a906b89f5a2c06b378bf56a902661dc6dc21d173db22634500753250f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

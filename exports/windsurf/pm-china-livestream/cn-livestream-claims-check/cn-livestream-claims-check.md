@@ -66,5 +66,5 @@ Ask for (if not already provided), else infer and label:
 - "直播间哪些词不能用"
 - "话术合规自查"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-livestream-claims-check | source: skills/cn-livestream-claims-check/SKILL.md | sha256: 32d1c296d20e0fb9bfb1d218e006d0fc175d090f8ece34db7f39cf678283ed3c | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-livestream-claims-check | source: skills/cn-livestream-claims-check/SKILL.md | sha256: 32d1c296d20e0fb9bfb1d218e006d0fc175d090f8ece34db7f39cf678283ed3c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

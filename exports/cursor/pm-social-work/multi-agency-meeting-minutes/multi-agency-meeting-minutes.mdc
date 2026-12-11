@@ -80,5 +80,5 @@ Date, time, place, and who needs to be invited who was absent.
 - "Minute this strategy discussion"
 - "Who owns what after this meeting?"
 
-<!-- pm-claude-skills v89.0.0 | skill: multi-agency-meeting-minutes | source: skills/multi-agency-meeting-minutes/SKILL.md | sha256: 8c755727b08cdea92d468360e1018c11f983905de4d6e6bdeb274ade7140c778 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: multi-agency-meeting-minutes | source: skills/multi-agency-meeting-minutes/SKILL.md | sha256: 8c755727b08cdea92d468360e1018c11f983905de4d6e6bdeb274ade7140c778 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

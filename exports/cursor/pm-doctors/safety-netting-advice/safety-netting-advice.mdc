@@ -75,5 +75,5 @@ Any warning sign supplied without an action or a timescale, returned to the clin
 - "What should I tell them to look out for, in plain English?"
 - "Document my safety-netting for the notes"
 
-<!-- pm-claude-skills v89.0.0 | skill: safety-netting-advice | source: skills/safety-netting-advice/SKILL.md | sha256: 5f27a84f58c3b0fe55dd33196a99e4e731dcff18b482730862a6ad4a0dd4909b | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: safety-netting-advice | source: skills/safety-netting-advice/SKILL.md | sha256: 5f27a84f58c3b0fe55dd33196a99e4e731dcff18b482730862a6ad4a0dd4909b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

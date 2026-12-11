@@ -1,6 +1,6 @@
 # For international law firms in China
 
-Twenty-eight skills for the work a cross-border legal team does every day in two languages: reading an English and a Chinese version of the same contract against each other, tracking notice obligations on a project, building a chronology from emails and site diaries, instructing local counsel in five countries and getting comparable answers back.
+Forty-nine skills for the work a cross-border legal team does every day in two languages: reading an English and a Chinese version of the same contract against each other, tracking notice obligations on a project, building a chronology from emails and site diaries, instructing local counsel in five countries and getting comparable answers back.
 
 Each skill is one plain text file of instructions. It runs in the assistant your firm has already approved, or on a model on your own machine. It is free and MIT licensed.
 
@@ -20,13 +20,13 @@ They organise, compare, draft and ask. They do not state the law.
 A law firm should not paste client material into a public chatbot, and nothing here asks you to.
 
 1. **Inside your firm's approved assistant.** Copy the skill text in as the instructions. Your firm's existing terms then govern the data.
-2. **On your own machine.** All twenty-eight are short enough for a small local model (each is under 4,500 characters of instructions). Nothing leaves the laptop:
+2. **On your own machine.** All forty-nine are short enough for a small local model (each is under 4,500 characters of instructions). Nothing leaves the laptop:
    ```bash
    ollama pull qwen2.5:7b
    npx pm-claude-skills run law-bilingual-clause-aligner --local qwen2.5:7b --input contract.txt
    ```
    The maintainers have not measured these skills on a local model. A small model will miss more than a large one; treat its output as a first read.
-3. **Read before you run.** Every skill is a text file you can read in two minutes: [skills/](../skills/). There is no code in these twenty-eight.
+3. **Read before you run.** Every skill is a text file you can read in two minutes: [skills/](../skills/). There is no code in these forty-nine.
 
 The library sends nothing anywhere by itself. Telemetry is off unless you switch it on. Details: [LOCAL-MODELS.md](LOCAL-MODELS.md) and [LOCAL-FIRST.md](LOCAL-FIRST.md).
 
@@ -87,9 +87,50 @@ Install one bundle: `npx pm-claude-skills add --bundle pm-law-bilingual`
 | [law-pitch-tailoring](../skills/law-pitch-tailoring/SKILL.md) | A request for proposal matched to the firm's own matters |
 | [law-research-memo](../skills/law-research-memo/SKILL.md) | A trainee's research structured, with its limits stated |
 
+### Cross-border investment: `pm-law-investment`
+
+| Skill | What it does |
+|---|---|
+| [law-dd-request-list](../skills/law-dd-request-list/SKILL.md) | A due diligence request list tailored to an energy or infrastructure target |
+| [law-dd-red-flag-report](../skills/law-dd-red-flag-report/SKILL.md) | Findings turned into a ranked red-flag report |
+| [law-spa-sha-issues-list](../skills/law-spa-sha-issues-list/SKILL.md) | An issues list on a share purchase or shareholders' agreement |
+| [law-jv-consortium-review](../skills/law-jv-consortium-review/SKILL.md) | Outward and inward liability in a joint venture or consortium |
+| [law-concession-offtake-review](../skills/law-concession-offtake-review/SKILL.md) | A first read of a concession or power purchase agreement |
+| [law-financing-bankability-questions](../skills/law-financing-bankability-questions/SKILL.md) | The lenders' likely questions, run against the contracts |
+
+### Construction advisory: `pm-law-construction-advisory`
+
+| Skill | What it does |
+|---|---|
+| [law-particular-conditions-comparison](../skills/law-particular-conditions-comparison/SKILL.md) | Amendments set against the standard form you supply |
+| [law-subcontract-back-to-back-check](../skills/law-subcontract-back-to-back-check/SKILL.md) | Gaps between the subcontract and the main contract |
+| [law-bond-call-response](../skills/law-bond-call-response/SKILL.md) | The first forty-eight hours of a bond call |
+| [law-force-majeure-notice-drafter](../skills/law-force-majeure-notice-drafter/SKILL.md) | A notice that tracks the contract's own definition |
+| [law-interface-risk-matrix](../skills/law-interface-risk-matrix/SKILL.md) | Risks that fall between split contracts |
+| [law-payment-certificate-tracker](../skills/law-payment-certificate-tracker/SKILL.md) | Applications, certificates, payments and retention in one table |
+
+### Construction disputes: `pm-law-construction-disputes`
+
+| Skill | What it does |
+|---|---|
+| [law-eot-claim-narrative](../skills/law-eot-claim-narrative/SKILL.md) | The narrative of an extension of time claim, event by event |
+| [law-termination-notice-check](../skills/law-termination-notice-check/SKILL.md) | A termination notice held against the contract's procedure |
+| [law-dispute-board-referral-outline](../skills/law-dispute-board-referral-outline/SKILL.md) | An outline for a dispute board referral or response |
+| [law-quantum-claim-schedule](../skills/law-quantum-claim-schedule/SKILL.md) | Heads of claim with the proof beside each |
+| [law-settlement-options-paper](../skills/law-settlement-options-paper/SKILL.md) | Settlement options side by side, in both languages |
+
+### State-owned and listed clients: `pm-law-chinese-clients`
+
+| Skill | What it does |
+|---|---|
+| [law-soe-approval-paper](../skills/law-soe-approval-paper/SKILL.md) | The legal section of an internal approval paper, in formal Chinese |
+| [law-listed-disclosure-questions](../skills/law-listed-disclosure-questions/SKILL.md) | Facts and questions for securities counsel |
+| [law-board-risk-memo-zh](../skills/law-board-risk-memo-zh/SKILL.md) | A one-page risk memo in Chinese for directors |
+| [law-regional-counsel-question-pack](../skills/law-regional-counsel-question-pack/SKILL.md) | The same questions for counsel in each region, none answered |
+
 ## Review one
 
-The [verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html) is empty: no skill in this library has yet been signed off by someone who does the job. These twenty-eight are where that should start.
+The [verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html) is empty: no skill in this library has yet been signed off by someone who does the job. These forty-nine are where that should start.
 
 If you practise in this area, read one skill and tell us what is wrong with it. It takes about twenty minutes.
 
@@ -101,9 +142,10 @@ A request for a skill that is missing goes on the [requests board](https://mohit
 
 ## 中文说明
 
-**给在华国际律所的二十八个技能。** 每个技能是一份纯文本说明，放进贵所已经批准使用的 AI 助手，或者在自己电脑上的本地模型里运行，免费，MIT 许可。
+**给在华国际律所的四十九个技能。** 每个技能是一份纯文本说明，放进贵所已经批准使用的 AI 助手，或者在自己电脑上的本地模型里运行，免费，MIT 许可。
 
+- **新增：** 跨境投资（尽调清单、重大问题报告、联合体协议审查、购电协议初审）、工程合同咨询（专用条款对照、背靠背检查、保函索赔应对）、工程争议（工期索赔陈述、解约通知核查、索赔金额明细、和解方案）、国企与上市公司客户（上会材料法律风险部分、披露问题清单、董事会风险提示）。
 - **做什么：** 中英文合同条款对照、语言效力条款检查、案件术语表、翻译审校；合同通知义务清单、索赔通知、延误时间线、变更台账；仲裁条款检查、证人访谈提纲、程序时间表；境外律师委托函、多法域对照表、数据出境和制裁筛查的问题清单；立案与利益冲突核查、工时记录、客户简报、投标材料、研究备忘录。
 - **不做什么：** 不把任何规则、期限、费用、门槛当作事实写出，一律标注由经办律师核实并注明出处。涉及中国法的问题一律列为向中国律师提出的问题。
-- **保密：** 请勿把客户资料贴进公开的聊天工具。这二十八个技能都足够短，可以在本机的小模型上运行，资料不出电脑；也可以把技能文本复制进贵所批准的助手里使用。
+- **保密：** 请勿把客户资料贴进公开的聊天工具。这四十九个技能都足够短，可以在本机的小模型上运行，资料不出电脑；也可以把技能文本复制进贵所批准的助手里使用。
 - **如实说明：** 目前没有任何一个技能经过执业律师审阅。如果您从事相关业务，欢迎[审阅一个技能](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=expert-review.yml)，大约二十分钟；是否署名、是否提及律所，由您决定。

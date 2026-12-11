@@ -80,5 +80,5 @@ Four lines the designer can send weekly: ordered, arrived, at risk, decisions ne
 - "Write a chaser to this supplier"
 - "Draft this week's client update"
 
-<!-- pm-claude-skills v89.0.0 | skill: procurement-tracker | source: skills/procurement-tracker/SKILL.md | sha256: 7c3204ddaec0e5629d91ff1d22112f03e5b77ff3c04251cf95397cee7924cbd4 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: procurement-tracker | source: skills/procurement-tracker/SKILL.md | sha256: 7c3204ddaec0e5629d91ff1d22112f03e5b77ff3c04251cf95397cee7924cbd4 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

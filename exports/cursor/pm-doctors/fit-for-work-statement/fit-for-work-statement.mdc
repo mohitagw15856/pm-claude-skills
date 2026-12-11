@@ -72,5 +72,5 @@ Questions still open: dates, whether a review is needed, whether the form used l
 - "What adjustments should I put for this patient?"
 - "Draft sick note wording for a phased return"
 
-<!-- pm-claude-skills v89.0.0 | skill: fit-for-work-statement | source: skills/fit-for-work-statement/SKILL.md | sha256: 3c38eed7f3ebd7da519b3e4c06e07ec7fb792fa3667779b57bf2184d0021d42d | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: fit-for-work-statement | source: skills/fit-for-work-statement/SKILL.md | sha256: 3c38eed7f3ebd7da519b3e4c06e07ec7fb792fa3667779b57bf2184d0021d42d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

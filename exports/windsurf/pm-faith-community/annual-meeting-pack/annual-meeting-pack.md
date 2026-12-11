@@ -79,5 +79,5 @@ Notice period, quorum, who may vote, how nominations work, whether accounts need
 - "Explain the accounts in plain English for members"
 - "Write the agenda for the annual meeting"
 
-<!-- pm-claude-skills v89.0.0 | skill: annual-meeting-pack | source: skills/annual-meeting-pack/SKILL.md | sha256: 2605d02b3a0bc3d8639305c05e1f9053b43a6f876cfdd82271dac6cae2321c18 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: annual-meeting-pack | source: skills/annual-meeting-pack/SKILL.md | sha256: 2605d02b3a0bc3d8639305c05e1f9053b43a6f876cfdd82271dac6cae2321c18 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

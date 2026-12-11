@@ -73,5 +73,5 @@ Scope, questions, timetable, fee basis requested.
 - "Can we collect if we win?"
 - "执行问题清单"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-enforcement-question-list | source: skills/law-enforcement-question-list/SKILL.md | sha256: 8523ce8a0c5708b573e0cf6a47ad5761f96d7a53a4663427221b7821ea0f3c06 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-enforcement-question-list | source: skills/law-enforcement-question-list/SKILL.md | sha256: 8523ce8a0c5708b573e0cf6a47ad5761f96d7a53a4663427221b7821ea0f3c06 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

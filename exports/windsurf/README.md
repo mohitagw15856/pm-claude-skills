@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1859 skills exported. Copy a `.md rule` into the tool to use it.
+1880 skills exported. Copy a `.md rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -1034,27 +1034,48 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Arbitral Institution Comparison Sheet (仲裁机构对比表) | `pm-law-arbitration` | `pm-law-arbitration/law-arbitral-institution-comparison/law-arbitral-institution-comparison.md` |
 | Arbitration Clause Check (仲裁条款检查) | `pm-law-arbitration` | `pm-law-arbitration/law-arbitration-clause-check/law-arbitration-clause-check.md` |
 | Bilingual Clause Aligner (中英文条款对照) | `pm-law-bilingual` | `pm-law-bilingual/law-bilingual-clause-aligner/law-bilingual-clause-aligner.md` |
+| Board Risk Memo in Chinese (董事会风险提示备忘录) | `pm-law-chinese-clients` | `pm-law-chinese-clients/law-board-risk-memo-zh/law-board-risk-memo-zh.md` |
+| Bond and Guarantee Call Response (保函索赔应对) | `pm-law-construction-advisory` | `pm-law-construction-advisory/law-bond-call-response/law-bond-call-response.md` |
 | Chinese Document Summary for Non-Readers (中文文件英文摘要) | `pm-law-bilingual` | `pm-law-bilingual/law-chinese-document-summary/law-chinese-document-summary.md` |
 | Claim Notice Drafter (索赔通知起草) | `pm-law-construction` | `pm-law-construction/law-claim-notice-drafter/law-claim-notice-drafter.md` |
 | Bilingual Client Alert Drafter (中英文客户简报) | `pm-law-practice` | `pm-law-practice/law-client-alert-drafter/law-client-alert-drafter.md` |
 | Plain Chinese Client Explainer (给中方客户的白话说明) | `pm-law-bilingual` | `pm-law-bilingual/law-client-explainer-zh/law-client-explainer-zh.md` |
+| Concession and Offtake Agreement First Read (特许经营与购电协议初审) | `pm-law-investment` | `pm-law-investment/law-concession-offtake-review/law-concession-offtake-review.md` |
 | Contract Notice Tracker (合同通知义务清单) | `pm-law-construction` | `pm-law-construction/law-contract-notice-tracker/law-contract-notice-tracker.md` |
 | Cross-Border Data Transfer Questions (数据出境问题清单) | `pm-law-outbound` | `pm-law-outbound/law-data-transfer-questions/law-data-transfer-questions.md` |
+| Due Diligence Red Flag Report (尽调重大问题报告) | `pm-law-investment` | `pm-law-investment/law-dd-red-flag-report/law-dd-red-flag-report.md` |
+| Due Diligence Request List (尽职调查清单) | `pm-law-investment` | `pm-law-investment/law-dd-request-list/law-dd-request-list.md` |
 | Delay Event Chronology (延误事件时间线) | `pm-law-construction` | `pm-law-construction/law-delay-chronology/law-delay-chronology.md` |
+| Dispute Board Referral Outline (争议委员会提交大纲) | `pm-law-construction-disputes` | `pm-law-construction-disputes/law-dispute-board-referral-outline/law-dispute-board-referral-outline.md` |
 | Bilingual Document Review Protocol (双语文件审阅规则) | `pm-law-arbitration` | `pm-law-arbitration/law-document-review-protocol/law-document-review-protocol.md` |
 | Award Enforcement Question List (裁决执行问题清单) | `pm-law-arbitration` | `pm-law-arbitration/law-enforcement-question-list/law-enforcement-question-list.md` |
+| Extension of Time Claim Narrative (工期延长索赔陈述) | `pm-law-construction-disputes` | `pm-law-construction-disputes/law-eot-claim-narrative/law-eot-claim-narrative.md` |
 | EPC Contract Red Flag Review (EPC 合同风险初审) | `pm-law-construction` | `pm-law-construction/law-epc-red-flag-review/law-epc-red-flag-review.md` |
+| Financing and Bankability Questions (融资可行性问题清单) | `pm-law-investment` | `pm-law-investment/law-financing-bankability-questions/law-financing-bankability-questions.md` |
+| Force Majeure and Change in Law Notice Drafter (不可抗力与法律变更通知) | `pm-law-construction-advisory` | `pm-law-construction-advisory/law-force-majeure-notice-drafter/law-force-majeure-notice-drafter.md` |
 | Governing Language Check (合同语言效力条款检查) | `pm-law-bilingual` | `pm-law-bilingual/law-governing-language-check/law-governing-language-check.md` |
+| Interface Risk Matrix (多合同界面风险矩阵) | `pm-law-construction-advisory` | `pm-law-construction-advisory/law-interface-risk-matrix/law-interface-risk-matrix.md` |
+| Joint Venture and Consortium Agreement Review (联合体与合资协议审查) | `pm-law-investment` | `pm-law-investment/law-jv-consortium-review/law-jv-consortium-review.md` |
+| Listed Company Disclosure Questions (上市公司披露问题清单) | `pm-law-chinese-clients` | `pm-law-chinese-clients/law-listed-disclosure-questions/law-listed-disclosure-questions.md` |
 | Local Counsel Instruction Letter (境外律师委托函) | `pm-law-outbound` | `pm-law-outbound/law-local-counsel-instruction/law-local-counsel-instruction.md` |
 | Matter Glossary (案件术语表) | `pm-law-bilingual` | `pm-law-bilingual/law-matter-glossary/law-matter-glossary.md` |
 | Matter Opening and Conflict Summary (立案与利益冲突核查摘要) | `pm-law-practice` | `pm-law-practice/law-matter-opening-checklist/law-matter-opening-checklist.md` |
 | Multi-Jurisdiction Question Matrix (多法域问题对照表) | `pm-law-outbound` | `pm-law-outbound/law-multi-jurisdiction-matrix/law-multi-jurisdiction-matrix.md` |
 | Outbound Investment Approval Questions (境外投资审批问题清单) | `pm-law-outbound` | `pm-law-outbound/law-outbound-approval-questions/law-outbound-approval-questions.md` |
 | Overseas Project Bid Risk Questions (海外项目投标风险问题清单) | `pm-law-construction` | `pm-law-construction/law-overseas-bid-risk-questions/law-overseas-bid-risk-questions.md` |
+| Particular Conditions Comparison (专用条款对照) | `pm-law-construction-advisory` | `pm-law-construction-advisory/law-particular-conditions-comparison/law-particular-conditions-comparison.md` |
+| Payment Certificate and Retention Tracker (付款证书与保留金台账) | `pm-law-construction-advisory` | `pm-law-construction-advisory/law-payment-certificate-tracker/law-payment-certificate-tracker.md` |
 | Pitch and Credentials Tailoring (投标与业绩材料定制) | `pm-law-practice` | `pm-law-practice/law-pitch-tailoring/law-pitch-tailoring.md` |
 | Procedural Timetable Builder (程序时间表) | `pm-law-arbitration` | `pm-law-arbitration/law-procedural-timetable-builder/law-procedural-timetable-builder.md` |
+| Quantum Claim Schedule (索赔金额明细表) | `pm-law-construction-disputes` | `pm-law-construction-disputes/law-quantum-claim-schedule/law-quantum-claim-schedule.md` |
+| Regional Counsel Question Pack (分区域境外律师问题包) | `pm-law-chinese-clients` | `pm-law-chinese-clients/law-regional-counsel-question-pack/law-regional-counsel-question-pack.md` |
 | Legal Research Memo for Trainees (法律研究备忘录) | `pm-law-practice` | `pm-law-practice/law-research-memo/law-research-memo.md` |
 | Sanctions and Export Control Screening Questions (制裁与出口管制筛查问题) | `pm-law-outbound` | `pm-law-outbound/law-sanctions-screening-questions/law-sanctions-screening-questions.md` |
+| Settlement Options Paper (和解方案分析) | `pm-law-construction-disputes` | `pm-law-construction-disputes/law-settlement-options-paper/law-settlement-options-paper.md` |
+| Internal Approval Paper for a State-Owned Client (国企内部决策汇报材料) | `pm-law-chinese-clients` | `pm-law-chinese-clients/law-soe-approval-paper/law-soe-approval-paper.md` |
+| Share Purchase and Shareholders' Agreement Issues List (股权收购与股东协议问题清单) | `pm-law-investment` | `pm-law-investment/law-spa-sha-issues-list/law-spa-sha-issues-list.md` |
+| Subcontract Back-to-Back Check (分包合同背靠背检查) | `pm-law-construction-advisory` | `pm-law-construction-advisory/law-subcontract-back-to-back-check/law-subcontract-back-to-back-check.md` |
+| Termination Notice Check (解除合同通知核查) | `pm-law-construction-disputes` | `pm-law-construction-disputes/law-termination-notice-check/law-termination-notice-check.md` |
 | Time Narrative Cleaner (工时记录整理) | `pm-law-practice` | `pm-law-practice/law-time-narrative-cleaner/law-time-narrative-cleaner.md` |
 | Legal Translation Review (法律翻译审校) | `pm-law-bilingual` | `pm-law-bilingual/law-translation-review/law-translation-review.md` |
 | Variation and Change Order Log (变更指令台账) | `pm-law-construction` | `pm-law-construction/law-variation-log/law-variation-log.md` |

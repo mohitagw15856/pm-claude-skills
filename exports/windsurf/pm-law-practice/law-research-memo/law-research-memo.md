@@ -76,5 +76,5 @@ Databases not searched, later amendments, cases not read in full, foreign law no
 - "把查到的资料整理成 memo"
 - "Check my memo before it goes up"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-research-memo | source: skills/law-research-memo/SKILL.md | sha256: ca40427e0622d0297182d3d0742ede0589dae53b1ac249df411d6b8a3e78d8b7 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-research-memo | source: skills/law-research-memo/SKILL.md | sha256: ca40427e0622d0297182d3d0742ede0589dae53b1ac249df411d6b8a3e78d8b7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -91,5 +91,5 @@ The reconsideration route and its time limit, to check.
 - "Write my reason for leaving truthfully"
 - "Set up a log for my EI reports"
 
-<!-- pm-claude-skills v89.0.0 | skill: ca-ei-claim-prep | source: skills/ca-ei-claim-prep/SKILL.md | sha256: 4aac7f67c399255f4effc1236cb77aeae6b95de96b868a8d0cc65aaa34ed0256 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: ca-ei-claim-prep | source: skills/ca-ei-claim-prep/SKILL.md | sha256: 4aac7f67c399255f4effc1236cb77aeae6b95de96b868a8d0cc65aaa34ed0256 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

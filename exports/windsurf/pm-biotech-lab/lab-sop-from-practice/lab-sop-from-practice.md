@@ -89,5 +89,5 @@ Steps involving biological or chemical hazards, waste streams, decontamination o
 - "Turn this walkthrough into an SOP"
 - "What does this SOP need before approval?"
 
-<!-- pm-claude-skills v89.0.0 | skill: lab-sop-from-practice | source: skills/lab-sop-from-practice/SKILL.md | sha256: ae1e5f9051900108a47867ce5ce6e6194d2c08163bfd24ee01512cc1ff39c087 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: lab-sop-from-practice | source: skills/lab-sop-from-practice/SKILL.md | sha256: ae1e5f9051900108a47867ce5ce6e6194d2c08163bfd24ee01512cc1ff39c087 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

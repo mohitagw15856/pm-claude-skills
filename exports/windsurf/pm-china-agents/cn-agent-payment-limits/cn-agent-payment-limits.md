@@ -70,5 +70,5 @@ A limit that exists only in the assistant's instructions is listed as 未生效.
 - "AI助理让我开通免密支付，要不要开？"
 - "怎么限制AI助理每天最多花多少钱？"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-agent-payment-limits | source: skills/cn-agent-payment-limits/SKILL.md | sha256: 6683da2ba19131bd789bb710e53651a7bd9a4b074e94e82255814fa5e95725af | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-agent-payment-limits | source: skills/cn-agent-payment-limits/SKILL.md | sha256: 6683da2ba19131bd789bb710e53651a7bd9a4b074e94e82255814fa5e95725af | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

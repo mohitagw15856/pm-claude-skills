@@ -75,5 +75,5 @@ Missing items the specialty is likely to ask for, each as a question to the clin
 - "Tidy this referral before I send it"
 - "What is missing from this referral letter?"
 
-<!-- pm-claude-skills v89.0.0 | skill: gp-specialist-referral-letter | source: skills/gp-specialist-referral-letter/SKILL.md | sha256: c8ecf9cb45b35d208ba75284ab7c9360c9bb6350fed6e64c2215ca241e9800e4 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: gp-specialist-referral-letter | source: skills/gp-specialist-referral-letter/SKILL.md | sha256: c8ecf9cb45b35d208ba75284ab7c9360c9bb6350fed6e64c2215ca241e9800e4 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

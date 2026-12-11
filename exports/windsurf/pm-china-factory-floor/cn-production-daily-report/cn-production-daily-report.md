@@ -66,5 +66,5 @@ Ask for (if not already provided), else infer and label:
 - "生产日报要写什么"
 - "Write a daily production report"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-production-daily-report | source: skills/cn-production-daily-report/SKILL.md | sha256: 2abf22386076cef3774b70a3025ef13487f1e47a44a0d6eb7c5a12b9e7980d5f | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-production-daily-report | source: skills/cn-production-daily-report/SKILL.md | sha256: 2abf22386076cef3774b70a3025ef13487f1e47a44a0d6eb7c5a12b9e7980d5f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -92,5 +92,5 @@ The decisions this draft could not make.
 - "Rules for personal assistants on work accounts"
 - "How should we respond to shadow AI agents?"
 
-<!-- pm-claude-skills v89.0.0 | skill: byo-agent-policy | source: skills/byo-agent-policy/SKILL.md | sha256: a214edd13c06ef3cf2a936202c544c0dfa9662c647755c1cb20f77d998df1da7 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: byo-agent-policy | source: skills/byo-agent-policy/SKILL.md | sha256: a214edd13c06ef3cf2a936202c544c0dfa9662c647755c1cb20f77d998df1da7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

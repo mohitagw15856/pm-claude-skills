@@ -89,5 +89,5 @@ Where the text is unclear about what actually happens to the participant or thei
 - "Which required sections are missing?"
 - "Find the jargon in this form"
 
-<!-- pm-claude-skills v89.0.0 | skill: consent-form-plain-language-check | source: skills/consent-form-plain-language-check/SKILL.md | sha256: 435afeaeabb0af2cdf0e9ad153a31786d3a31025509f9ebda0a773ffa8c5d1d6 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: consent-form-plain-language-check | source: skills/consent-form-plain-language-check/SKILL.md | sha256: 435afeaeabb0af2cdf0e9ad153a31786d3a31025509f9ebda0a773ffa8c5d1d6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

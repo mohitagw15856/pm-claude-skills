@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "劳务费怎么结算"
 - "兼职收入怎么开票"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-freelance-invoice-request | source: skills/cn-freelance-invoice-request/SKILL.md | sha256: 75cad2f1ec50bf7811b408cf563e1a050654950999b6ec06bc9617972ac6bb85 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-freelance-invoice-request | source: skills/cn-freelance-invoice-request/SKILL.md | sha256: 75cad2f1ec50bf7811b408cf563e1a050654950999b6ec06bc9617972ac6bb85 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

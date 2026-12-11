@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "海外员工怎么雇"
 - "出海团队怎么搭"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-chuhai-first-hires-plan | source: skills/cn-chuhai-first-hires-plan/SKILL.md | sha256: 323fc1ae2b1853a570d30d712c1cfaf6956d1e7dc367af23b0e0db83cb87fbf1 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-chuhai-first-hires-plan | source: skills/cn-chuhai-first-hires-plan/SKILL.md | sha256: 323fc1ae2b1853a570d30d712c1cfaf6956d1e7dc367af23b0e0db83cb87fbf1 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

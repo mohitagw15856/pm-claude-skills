@@ -76,5 +76,5 @@ Whether any filing, registration or mandatory rule affects which version counts.
 - "语言条款有没有漏洞"
 - "Both versions say they prevail, what now?"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-governing-language-check | source: skills/law-governing-language-check/SKILL.md | sha256: 8a94e5572acde4616d5f893abb6cb056dc51d60707ca1cbedc9d478d00587d87 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-governing-language-check | source: skills/law-governing-language-check/SKILL.md | sha256: 8a94e5572acde4616d5f893abb6cb056dc51d60707ca1cbedc9d478d00587d87 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

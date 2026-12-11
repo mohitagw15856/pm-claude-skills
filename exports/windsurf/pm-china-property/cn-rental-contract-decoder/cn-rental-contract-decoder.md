@@ -72,5 +72,5 @@ Ask for (if not already provided), else infer and label:
 - "中介给的合同能签吗"
 - "押一付三什么意思"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-rental-contract-decoder | source: skills/cn-rental-contract-decoder/SKILL.md | sha256: 3a653f0011073674ca6df8c63052563fd1f93378eed1b5f5cc8db7c013d20874 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-rental-contract-decoder | source: skills/cn-rental-contract-decoder/SKILL.md | sha256: 3a653f0011073674ca6df8c63052563fd1f93378eed1b5f5cc8db7c013d20874 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

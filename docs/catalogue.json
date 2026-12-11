@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 230,
-  "skills": 1826,
+  "bundles": 234,
+  "skills": 1847,
   "items": [
     {
       "bundle": "pm-2027",
@@ -6345,6 +6345,33 @@
       ]
     },
     {
+      "bundle": "pm-law-chinese-clients",
+      "description": "Advising Chinese state-owned and listed companies on overseas projects: internal approval papers, disclosure questions, board risk memos in Chinese and question packs for counsel in each region.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-law-chinese-clients@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-law-chinese-clients"
+      },
+      "skills": [
+        {
+          "name": "law-board-risk-memo-zh",
+          "description": "Write a one-page risk memo in Chinese for a client's directors or senior managers who are not lawyers: the matter in two lines, the three to five risks that matter with the likely consequence and the amount at stake as advised, what management must decide or do and by when, and what is still uncertain, drawn from the legal advice supplied."
+        },
+        {
+          "name": "law-listed-disclosure-questions",
+          "description": "Prepare the fact sheet and the questions for securities counsel when a listed client signs, varies, disputes or loses an overseas contract or investment: the facts that drive disclosure, timing against the counterparty's announcements, conflicting confidentiality clauses, and consistency with positions in the dispute."
+        },
+        {
+          "name": "law-regional-counsel-question-pack",
+          "description": "Assemble the questions to put to local counsel for a project or investment in a given region (the United Kingdom, continental Europe, the Middle East, Southeast Asia or Africa), organised by topic and by what tends to differ between legal traditions, so that a team working across several countries asks each the same things: every item a question, none answered."
+        },
+        {
+          "name": "law-soe-approval-paper",
+          "description": "Draft, in Chinese, the legal section of the paper a state-owned enterprise's team submits to its decision-making meeting for an overseas investment or project: the transaction, the contract structure, the main legal risks with the measures proposed for each, open points and conditions, and the external counsel's advice attributed and dated."
+        }
+      ]
+    },
+    {
       "bundle": "pm-law-construction",
       "description": "Construction, infrastructure and energy contracts for lawyers and contract managers: notice obligations, claim notices, delay chronologies, variation logs, overseas bid risk and EPC review.",
       "category": "productivity",
@@ -6376,6 +6403,107 @@
         {
           "name": "law-variation-log",
           "description": "Build a log of variations and change orders on a project from instructions, emails, minutes and quotations: what was instructed, by whom and with what authority, when, whether in the form the contract requires, whether priced, agreed, paid or disputed, and what notice was given."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-law-construction-advisory",
+      "description": "Advisory work on international construction contracts: particular conditions comparison, back-to-back subcontract checks, bond calls, force majeure notices, interface risk and payment tracking.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-law-construction-advisory@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-law-construction-advisory"
+      },
+      "skills": [
+        {
+          "name": "law-bond-call-response",
+          "description": "Organise the response when a performance bond, advance payment guarantee or retention bond is called or a call is threatened: read the instrument's own terms, set out the facts and dates, list immediate practical steps, the questions for counsel in the place of the bank and the governing law, the communications to prepare and the evidence to secure."
+        },
+        {
+          "name": "law-force-majeure-notice-drafter",
+          "description": "Draft a notice of force majeure, exceptional event or change in law under a project contract from the facts: the event, the obligations affected, the contract's own definition and notice requirements, the relief claimed, mitigation steps and the evidence, in the form the contract requires."
+        },
+        {
+          "name": "law-interface-risk-matrix",
+          "description": "Map the interfaces across a project's contracts (civil works, equipment supply, installation, grid or utility connection, operation and maintenance, fuel or feedstock) and show for each interface who carries the risk when one party's delay or defect affects another, what each contract says, and where nobody carries it."
+        },
+        {
+          "name": "law-particular-conditions-comparison",
+          "description": "Compare a contract's particular conditions against the standard form general conditions you supply, clause by clause: what was deleted, added or reworded, which party each change favours, and which changes touch time, money, risk or notices."
+        },
+        {
+          "name": "law-payment-certificate-tracker",
+          "description": "Build a tracker of applications, certificates and payments on a construction contract from the documents: each application with date and amount, what was certified and when, what was paid and when, deductions and the reason given, retention held and released, advance payment recovered, and where the contract's own periods were missed as worded."
+        },
+        {
+          "name": "law-subcontract-back-to-back-check",
+          "description": "Check a subcontract against the main contract for gaps in the back-to-back position: scope, time and notice periods, payment and pay-when-paid, liability caps and damages, bonds, defects period, variations, termination, flow-down of main contract obligations and dispute resolution."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-law-construction-disputes",
+      "description": "Construction disputes on international projects: extension of time narratives, termination notice checks, dispute board referrals, quantum schedules and settlement options papers.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-law-construction-disputes@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-law-construction-disputes"
+      },
+      "skills": [
+        {
+          "name": "law-dispute-board-referral-outline",
+          "description": "Outline a referral to a dispute adjudication or avoidance board, or a response to one, from the contract and the facts: the dispute as it has crystallised, the board's jurisdiction under the clause, the decision sought, the facts with documents, the contractual argument by issue, the relief, and the procedural steps and periods as the contract words them."
+        },
+        {
+          "name": "law-eot-claim-narrative",
+          "description": "Draft the narrative of an extension of time claim from a chronology and the contract: each delay event with what happened, the contractual ground relied on, the notices given, the effect on the works as the programme records show it, and the documents in support, leaving the delay analysis and the number of days to the delay expert."
+        },
+        {
+          "name": "law-quantum-claim-schedule",
+          "description": "Build a schedule of the money claimed in a construction dispute: each head of claim with the contractual basis, how the figure is made up, the documents that prove it, what is still estimated, and overlaps between heads, using only figures supplied."
+        },
+        {
+          "name": "law-settlement-options-paper",
+          "description": "Write an options paper for a client deciding whether and how to settle a project dispute: where the dispute stands, each option (continue, negotiate, mediate, settle on stated terms) with what it would cost, take and risk as the lawyer has assessed them, non-money terms that could be traded, the approvals the client needs, and the decision required, in English and Chinese."
+        },
+        {
+          "name": "law-termination-notice-check",
+          "description": "Check a notice of termination, given or received, against the contract's own procedure: the ground relied on, prior notices and cure periods required, who must give it and to whom, form and method, timing as worded, and what the contract says each party must then do."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-law-investment",
+      "description": "Cross-border investment in energy and infrastructure: due diligence request lists and red-flag reports, share purchase and joint venture issues lists, concession and offtake reviews, and financing questions.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-law-investment@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-law-investment"
+      },
+      "skills": [
+        {
+          "name": "law-concession-offtake-review",
+          "description": "Give a concession, power purchase or offtake agreement a first read for an investor or contractor: term and conditions to effectiveness, tariff or payment and adjustment, availability and performance, take-or-pay, change in law and political events, termination and compensation on termination, government support and step-in, and how it lines up with the construction contract."
+        },
+        {
+          "name": "law-dd-red-flag-report",
+          "description": "Turn due diligence findings into a red-flag report for a client's decision-makers: each issue with what was found and where, why it matters to value or risk, how it can be dealt with in the deal (price, condition, indemnity, warranty, walk away), and what remains unreviewed."
+        },
+        {
+          "name": "law-dd-request-list",
+          "description": "Draft a legal due diligence request list for an overseas energy or infrastructure target, tailored to the asset: corporate and title, the project agreements (concession, offtake, construction, operation, land), permits, financing and security, disputes, employment, environmental and social matters, each as a numbered request with why it is asked and its priority."
+        },
+        {
+          "name": "law-financing-bankability-questions",
+          "description": "Prepare the questions lenders and export credit providers are likely to ask about a project's contracts, and check the documents supplied against them: completion risk and contractor credit, caps and securities, relief and compensation events, direct agreements and step-in, assignment by way of security, insurance, and termination payments."
+        },
+        {
+          "name": "law-jv-consortium-review",
+          "description": "Review a joint venture or bidding consortium agreement for a project from one member's side: scope split and interfaces, joint and several liability to the employer, how liability is shared inside, bonds and guarantees, decision-making, cash and profit sharing, default and step-in, exit, and consistency with the main contract."
+        },
+        {
+          "name": "law-spa-sha-issues-list",
+          "description": "Build an issues list from a draft share purchase agreement or shareholders' agreement for one side: price mechanics, conditions and long-stop, warranties and limits, indemnities, governance and reserved matters, funding obligations, transfer restrictions, deadlock and exit, with the clause, the draft's position, the proposed position and fallback."
         }
       ]
     },

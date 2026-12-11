@@ -65,5 +65,5 @@ Ask for (if not already provided), else infer and label:
 - "自由职业合同模板"
 - "设计稿版权归谁"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-freelance-service-contract | source: skills/cn-freelance-service-contract/SKILL.md | sha256: 5ac81b127fcf7c1d474d552053098c094ea2ea6b4968dba149d90990900e710a | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-freelance-service-contract | source: skills/cn-freelance-service-contract/SKILL.md | sha256: 5ac81b127fcf7c1d474d552053098c094ea2ea6b4968dba149d90990900e710a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

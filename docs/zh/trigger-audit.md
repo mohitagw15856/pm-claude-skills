@@ -11,7 +11,7 @@ Checked 2026-12-11. 201 skills in the bundles written for Chinese-speaking users
 | Have a Chinese description | 201 of 201 |
 | Have a Chinese title | 193 of 201 |
 | Have two or more test requests | 149 of 201 |
-| Found first for every test request | 107 of 150 tested |
+| Found first for every test request | 106 of 150 tested |
 | Found in the top three for every test request | 135 of 150 tested |
 
 Across 370 test requests for these skills: top-1 85%, top-3 96%.
@@ -208,7 +208,7 @@ The test requests were written by the same author as the skills, not collected f
 | `cn-level-mapper` | pm-china-work | 4 | 4 | 4 | 4 |
 | `cn-official-document` | pm-china-work | 3 | 5 | 2 | 4 |
 | `cn-prd-review` | pm-china-work | 4 | 4 | 4 | 4 |
-| `cn-promotion-defence` | pm-china-work | 3 | 4 | 4 | 4 |
+| `cn-promotion-defence` | pm-china-work | 3 | 4 | 3 | 4 |
 | `cn-register-switch` | pm-china-work | 4 | 2 | 2 | 2 |
 | `cn-weekly-report` | pm-china-work | 2 | 5 | 4 | 5 |
 | `dingtalk-work-log` | pm-china-work | 3 | 4 | 3 | 4 |

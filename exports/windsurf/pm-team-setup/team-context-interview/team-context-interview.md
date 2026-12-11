@@ -102,5 +102,5 @@ Then write the file. Keep it under about two pages: an assistant reads it on eve
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/team-context-interview.html
 
-<!-- pm-claude-skills v89.0.0 | skill: team-context-interview | source: skills/team-context-interview/SKILL.md | sha256: 3af8b5f4e3b176f0ff2e06054d882d4e08e96aeb6ea2dfabe64eb7b8497f82b2 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: team-context-interview | source: skills/team-context-interview/SKILL.md | sha256: 3af8b5f4e3b176f0ff2e06054d882d4e08e96aeb6ea2dfabe64eb7b8497f82b2 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

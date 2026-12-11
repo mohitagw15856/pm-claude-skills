@@ -62,5 +62,5 @@ Ask for (if not already provided), else infer and label:
 - "怎么拒绝家委会摊派"
 - "Write a message for the class parent group"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-parent-group-etiquette | source: skills/cn-parent-group-etiquette/SKILL.md | sha256: 05afb1e4ef3f328902cd4c7c16d58e68e713bbefd7ca456a1f324a49d8eea076 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-parent-group-etiquette | source: skills/cn-parent-group-etiquette/SKILL.md | sha256: 05afb1e4ef3f328902cd4c7c16d58e68e713bbefd7ca456a1f324a49d8eea076 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

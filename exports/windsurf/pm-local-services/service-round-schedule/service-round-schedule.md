@@ -85,5 +85,5 @@ Where an urgent job could be fitted this week.
 - "Make day sheets for the team"
 - "Where can I fit an urgent job this week?"
 
-<!-- pm-claude-skills v89.0.0 | skill: service-round-schedule | source: skills/service-round-schedule/SKILL.md | sha256: 17788f2e2ee2d5bc485037d66f0c70d34782bc3ce089ec0f900acc0720f57e3a | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: service-round-schedule | source: skills/service-round-schedule/SKILL.md | sha256: 17788f2e2ee2d5bc485037d66f0c70d34782bc3ce089ec0f900acc0720f57e3a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

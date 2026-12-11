@@ -1,48 +1,40 @@
-# v89.0.0: Cross-border law
+# v90.0.0: Construction and investment law
 
-**1,847 skills across 230 bundles** (from 1,819 across 225 in v88.0.0).
+**1,868 skills across 234 bundles** (from 1,847 across 230 in v89.0.0).
 
-Twenty-eight skills for legal teams that work between English and Chinese: international firms in China, in-house counsel at Chinese companies going abroad, and the contract managers who work beside them.
+Twenty-one more skills for lawyers who advise on international construction projects and outbound investment in energy and infrastructure, particularly for Chinese state-owned and listed clients. With v89 that makes forty-nine for cross-border legal teams.
 
-**Honest status:** none of these skills has been reviewed by a practising lawyer, and none was measured on a local model. They organise, compare, draft and ask. They state no rule, time limit, fee or threshold as fact, and every PRC law point is framed as a question for PRC counsel. All twenty-eight are rated high-stakes.
+**Honest status:** none of these skills has been reviewed by a practising lawyer, and none was measured on a local model. They organise, compare, draft and ask. They state no rule, time limit or threshold as fact; PRC law points are questions for PRC counsel; days of delay and claim figures are left to the delay and quantum experts. All are rated high-stakes.
 
-Start here: **[the guide for law firms](https://github.com/mohitagw15856/pm-claude-skills/blob/v89.0.0/docs/LAW-FIRMS.md)** · [the page](https://mohitagw15856.github.io/pm-claude-skills/law-firms.html)
+Start here: **[the guide for law firms](https://github.com/mohitagw15856/pm-claude-skills/blob/v90.0.0/docs/LAW-FIRMS.md)** · [the page](https://mohitagw15856.github.io/pm-claude-skills/law-firms.html)
 
-## Bilingual work
+## Cross-border investment
 
-Clause alignment between the English and Chinese versions with every divergence quoted, a governing-language check, a matter glossary, a translation review that looks for shifts in meaning, a plain Chinese explainer for a client's project team, and an English summary of a Chinese document for a colleague who cannot read it.
+A due diligence request list tailored to an energy or infrastructure target, a red-flag report for an investment committee, an issues list on a share purchase or shareholders' agreement, a joint venture and consortium review that sets outward liability beside the inside agreement, a first read of a concession or power purchase agreement against the construction contract, and the lenders' likely questions run against the project contracts.
 
-## Construction, infrastructure and energy
+## Construction advisory
 
-A notice tracker that pulls every notice obligation into one table, a first notice of claim from the site's account, a delay chronology with the source on every line, a variation log, questions before a Chinese contractor bids abroad, and a first-pass EPC risk read.
+A comparison of particular conditions against the standard form you supply, a back-to-back check of a subcontract against the main contract, the first forty-eight hours of a bond call, a force majeure or change in law notice that tracks the contract's own definition, an interface risk matrix for split contracts, and a payment certificate and retention tracker.
 
-## Arbitration
+## Construction disputes
 
-An arbitration clause check, an institution comparison that fills a cell only from rules you supply, a bilingual witness interview guide, a document review protocol for a two-language set, a procedural timetable with a work-back plan, and enforcement questions for counsel where the assets are.
+The narrative of an extension of time claim, a termination notice held against the contract's procedure, a dispute board referral outline, a quantum schedule with the proof beside each head, and a settlement options paper in English and Chinese.
 
-## Chinese clients going abroad
+## State-owned and listed clients
 
-An instruction letter to local counsel with a question schedule, a multi-jurisdiction matrix, and question lists for outbound approvals, data leaving the mainland, and sanctions and export control screening.
-
-## Running the practice
-
-Matter opening and a conflict result summary, time narratives from rough notes with the time unchanged, a bilingual client alert tied to the source text, pitch tailoring from the firm's own matter list, and a research memo that states its limits.
+The legal section of an internal approval paper in formal Chinese, a fact sheet and questions for securities counsel when a listed client signs or loses a contract, a one-page risk memo in Chinese for directors, and a question pack for local counsel by region with nothing answered from memory.
 
 ## Confidential use
 
-Every one of these is short enough for a small local model, so client material can stay on the machine:
+Every one is short enough for a small local model, so client material can stay on the machine:
 
 ```bash
-npx pm-claude-skills run law-bilingual-clause-aligner --local qwen2.5:7b --input contract.txt
+npx pm-claude-skills run law-particular-conditions-comparison --local qwen2.5:7b --input conditions.txt
 ```
 
 ## Review one
 
-The [verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html) is empty. A lawyer who reads one of these and says what is wrong with it would be the first reviewer in the library: [how to review](https://github.com/mohitagw15856/pm-claude-skills/blob/v89.0.0/docs/EXPERT-REVIEW-PROGRAM.md).
-
-## Also
-
-Chinese routing moved from 82% to 81% for `find` on the 418-request set after these skills were added.
+The [verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html) is still empty. A lawyer who reads one of these and says what is wrong with it would be the first reviewer in the library: [how to review](https://github.com/mohitagw15856/pm-claude-skills/blob/v90.0.0/docs/EXPERT-REVIEW-PROGRAM.md).
 
 ## Upgrade
 
@@ -50,4 +42,4 @@ Chinese routing moved from 82% to 81% for `find` on the 418-request set after th
 npx pm-claude-skills@latest update
 ```
 
-Full list: [CHANGELOG.md](https://github.com/mohitagw15856/pm-claude-skills/blob/v89.0.0/CHANGELOG.md).
+Full list: [CHANGELOG.md](https://github.com/mohitagw15856/pm-claude-skills/blob/v90.0.0/CHANGELOG.md).

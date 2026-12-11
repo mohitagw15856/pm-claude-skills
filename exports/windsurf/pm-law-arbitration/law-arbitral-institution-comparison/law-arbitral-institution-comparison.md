@@ -76,5 +76,5 @@ Each point, the official document to check, and the date checked (blank).
 - "仲裁机构怎么选"
 - "Client note on arbitration options"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-arbitral-institution-comparison | source: skills/law-arbitral-institution-comparison/SKILL.md | sha256: 96e87eb3939850b3568417ac0bcd911be2a90836bc9fae30bae2cacf579dd1f8 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-arbitral-institution-comparison | source: skills/law-arbitral-institution-comparison/SKILL.md | sha256: 96e87eb3939850b3568417ac0bcd911be2a90836bc9fae30bae2cacf579dd1f8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

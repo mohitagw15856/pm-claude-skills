@@ -79,5 +79,5 @@ Points of law, wording the template requires, and anything the worker is unsure 
 - "Draft the skeleton of my panel report"
 - "What will be challenged in this report?"
 
-<!-- pm-claude-skills v89.0.0 | skill: court-report-structure | source: skills/court-report-structure/SKILL.md | sha256: d78ae5737b2365fde3feeec7afc74ba5d78d1972a49c1da10775ffc8d7f65b28 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: court-report-structure | source: skills/court-report-structure/SKILL.md | sha256: d78ae5737b2365fde3feeec7afc74ba5d78d1972a49c1da10775ffc8d7f65b28 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

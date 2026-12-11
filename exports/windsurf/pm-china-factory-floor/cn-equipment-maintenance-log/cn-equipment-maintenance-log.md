@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "操作工每天要检查哪些"
 - "Make a daily equipment check sheet"
 
-<!-- pm-claude-skills v89.0.0 | skill: cn-equipment-maintenance-log | source: skills/cn-equipment-maintenance-log/SKILL.md | sha256: 6c68cf6f5b34fa4fab5d6b1cf49664e8d0662bd16cc14e94e52860acf824c26b | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: cn-equipment-maintenance-log | source: skills/cn-equipment-maintenance-log/SKILL.md | sha256: 6c68cf6f5b34fa4fab5d6b1cf49664e8d0662bd16cc14e94e52860acf824c26b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

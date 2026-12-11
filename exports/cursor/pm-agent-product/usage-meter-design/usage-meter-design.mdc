@@ -78,5 +78,5 @@ Share of users hitting the limit, upgrades within a day of a warning, refunds an
 - "Should the free tier ask for a card?"
 - "Users are angry about hitting limits; redesign it"
 
-<!-- pm-claude-skills v89.0.0 | skill: usage-meter-design | source: skills/usage-meter-design/SKILL.md | sha256: c3748f7351ec85ca90f1b4bad845a54e3193c7a40096c1e6df23ae6a339d8dc6 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: usage-meter-design | source: skills/usage-meter-design/SKILL.md | sha256: c3748f7351ec85ca90f1b4bad845a54e3193c7a40096c1e6df23ae6a339d8dc6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

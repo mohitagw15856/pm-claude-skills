@@ -77,5 +77,5 @@ Where clauses differ, side by side.
 - "仲裁条款有没有漏洞"
 - "Review the dispute clause before we sign"
 
-<!-- pm-claude-skills v89.0.0 | skill: law-arbitration-clause-check | source: skills/law-arbitration-clause-check/SKILL.md | sha256: eb48ce1106d2f4ec4449025c19b7451bce1b58ab734d9556dc1b8c6812925be5 | licence: MIT
+<!-- pm-claude-skills v90.0.0 | skill: law-arbitration-clause-check | source: skills/law-arbitration-clause-check/SKILL.md | sha256: eb48ce1106d2f4ec4449025c19b7451bce1b58ab734d9556dc1b8c6812925be5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
