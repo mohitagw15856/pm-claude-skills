@@ -75,5 +75,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我整理一下病情给医生看"
 - "看医生的时候要问哪些问题"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-hospital-visit-prep | source: skills/cn-hospital-visit-prep/SKILL.md | sha256: 2a6dea2cd28798ff27d624f3256dad6c01fa6249abc952c38627e9d6d15664d8 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-hospital-visit-prep | source: skills/cn-hospital-visit-prep/SKILL.md | sha256: 2a6dea2cd28798ff27d624f3256dad6c01fa6249abc952c38627e9d6d15664d8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

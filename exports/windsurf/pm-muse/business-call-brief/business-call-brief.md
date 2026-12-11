@@ -77,5 +77,5 @@ Who answered, what was offered with exact times and prices, what was held and un
 - "What should my assistant say when it rings a supplier?"
 - "Have my agent call and ask about availability without committing me"
 
-<!-- pm-claude-skills v87.0.0 | skill: business-call-brief | source: skills/business-call-brief/SKILL.md | sha256: cc6586e0502cee8942ac8e9e60ed641dd4c1021f18a93b88f52a4a8502ab49ca | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: business-call-brief | source: skills/business-call-brief/SKILL.md | sha256: cc6586e0502cee8942ac8e9e60ed641dd4c1021f18a93b88f52a4a8502ab49ca | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

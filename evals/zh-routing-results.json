@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-10",
- "cases": 368,
+ "generated": "2026-12-11",
+ "cases": 418,
  "find": {
-  "top1": 0.715,
-  "top3": 0.88
+  "top1": 0.821,
+  "top3": 0.947
  },
  "keyword": {
-  "top1": 0.745,
-  "top3": 0.886
+  "top1": 0.847,
+  "top3": 0.962
  },
  "router": {
-  "top1": 0.728,
-  "top3": 0.867
+  "top1": 0.72,
+  "top3": 0.864
  },
  "misses": [
   {
@@ -21,34 +21,22 @@
    "router": "cn-weekly-report"
   },
   {
-   "prompt": "每周五都要写工作汇报，怎么写才不像流水账",
-   "expected": "cn-weekly-report",
-   "find": "dingtalk-work-log",
-   "router": "xiaohongshu-note"
-  },
-  {
    "prompt": "用飞书写一份方案对比，最后要领导拍板",
    "expected": "feishu-doc-writer",
    "find": "cn-cross-border-logistics-compare",
    "router": "feishu-doc-writer"
   },
   {
-   "prompt": "下周六机房停电，要在企微群里通知全员",
-   "expected": "wecom-announcement",
-   "find": "cn-village-notice",
-   "router": "wecom-announcement"
-  },
-  {
-   "prompt": "拿到美团 L7 的 offer，我现在是字节 2-1，这算平跳吗",
-   "expected": "cn-level-mapper",
-   "find": "offer-letter",
-   "router": "offer-letter"
-  },
-  {
    "prompt": "帮我把这次双十一活动的复盘写出来",
    "expected": "cn-fupan",
    "find": "incident-postmortem",
    "router": "cn-fupan"
+  },
+  {
+   "prompt": "给兄弟单位发个函，商请借调两名同事",
+   "expected": "cn-official-document",
+   "find": "cn-unit-work-summary",
+   "router": "cn-family-care-rota"
   },
   {
    "prompt": "在职准备考研，每天只有晚上三小时，怎么安排",
@@ -77,7 +65,7 @@
   {
    "prompt": "拿到国网和一家互联网公司的 offer 不知道选哪个",
    "expected": "cn-soe-interview",
-   "find": "offer-comparison",
+   "find": "cn-graduate-offer-comparison",
    "router": "cn-jargon-translator"
   },
   {
@@ -123,12 +111,6 @@
    "router": "cn-finance-cv"
   },
   {
-   "prompt": "先帮我把这几年的工作经历梳理清楚，再写简历",
-   "expected": "career-inventory",
-   "find": "resume",
-   "router": "career-inventory"
-  },
-  {
    "prompt": "求职信怎么写",
    "expected": "cover-letter",
    "find": "cn-finance-cv",
@@ -141,16 +123,16 @@
    "router": "cn-soe-interview"
   },
   {
+   "prompt": "两个 offer 的薪资福利怎么比较",
+   "expected": "offer-comparison",
+   "find": "cn-graduate-offer-comparison",
+   "router": "salary-negotiation"
+  },
+  {
    "prompt": "谈薪的时候 HR 压价怎么办，陪我练一下",
    "expected": "salary-negotiation",
    "find": "cn-returnee-job-search",
    "router": "cn-year-end-bonus"
-  },
-  {
-   "prompt": "员工福利手册看不懂，补充医疗和年金是什么",
-   "expected": "benefits-decoder",
-   "find": "cn-social-insurance-explainer",
-   "router": "cn-social-insurance-explainer"
   },
   {
    "prompt": "技术方案文档要写哪些部分",
@@ -177,22 +159,10 @@
    "router": "cn-year-end-review"
   },
   {
-   "prompt": "新产品上市的推广策略怎么做",
-   "expected": "go-to-market",
-   "find": "cn-farm-produce-listing",
-   "router": "prd-template"
-  },
-  {
-   "prompt": "给各部门同步项目进展的邮件",
-   "expected": "stakeholder-update",
-   "find": "cn-village-project-application",
-   "router": "cn-village-project-application"
-  },
-  {
-   "prompt": "线上事故复盘报告，不追责",
-   "expected": "incident-postmortem",
-   "find": "cn-fupan",
-   "router": "cn-fupan"
+   "prompt": "会议记录整理成纪要和待办",
+   "expected": "meeting-notes",
+   "find": "cn-official-meeting-minutes",
+   "router": "cn-official-meeting-minutes"
   },
   {
    "prompt": "给自己写一份绩效自评",
@@ -201,22 +171,10 @@
    "router": "cn-year-end-review"
   },
   {
-   "prompt": "房东不退押金，扣了一半说是清洁费",
-   "expected": "security-deposit-recovery",
-   "find": "cn-deposit-dispute-letter",
-   "router": "cn-deposit-dispute-letter"
-  },
-  {
    "prompt": "租房合同里有些条款看不懂，帮我看看有没有坑",
    "expected": "lease-decoder",
    "find": "cn-rental-contract-decoder",
    "router": "cn-rental-contract-decoder"
-  },
-  {
-   "prompt": "贷款合同里的提前还款违约金合理吗",
-   "expected": "loan-decoder",
-   "find": "cn-mortgage-question-list",
-   "router": "cn-mortgage-question-list"
   },
   {
    "prompt": "离职补偿协议签之前要注意什么",
@@ -225,22 +183,28 @@
    "router": "severance-agreement-decoder"
   },
   {
-   "prompt": "App 的用户协议里有没有霸王条款",
-   "expected": "tos-decoder",
-   "find": "cn-tripartite-agreement-questions",
-   "router": "cn-tripartite-agreement-questions"
-  },
-  {
    "prompt": "台灣特休沒休完，公司要給錢嗎",
    "expected": "tw-labour-standards",
    "find": "cn-company-registration",
    "router": "cn-company-registration"
   },
   {
+   "prompt": "钉钉周报的本周工作总结怎么写",
+   "expected": "dingtalk-work-log",
+   "find": "cn-unit-work-summary",
+   "router": "cn-unit-work-summary"
+  },
+  {
    "prompt": "年度述职 PPT 的结构",
    "expected": "cn-year-end-review",
    "find": "cn-shuzhi-deck",
    "router": "cn-shuzhi-deck"
+  },
+  {
+   "prompt": "帮我写个会议纪要，按公文格式",
+   "expected": "cn-official-document",
+   "find": "cn-official-meeting-minutes",
+   "router": "cn-official-document"
   },
   {
    "prompt": "字节一面会考哪些八股",
@@ -261,46 +225,16 @@
    "router": "crossborder-platform-playbook"
   },
   {
-   "prompt": "小红书笔记怎么写不违反广告法",
-   "expected": "xiaohongshu-note",
-   "find": "cn-xhs-note-data-review",
-   "router": "xiaohongshu-note"
-  },
-  {
    "prompt": "团队 OKR 怎么拆到个人",
    "expected": "okr-builder",
    "find": "cn-next-year-plan",
    "router": "cn-next-year-plan"
   },
   {
-   "prompt": "出海做品牌先选哪个国家",
-   "expected": "chuhai-market-entry",
-   "find": "cn-chuhai-first-hires-plan",
-   "router": "crossborder-platform-playbook"
-  },
-  {
-   "prompt": "给投资人写的工作汇报摘要",
-   "expected": "executive-summary",
-   "find": "investor-update",
-   "router": "investor-update"
-  },
-  {
    "prompt": "A/B 测试怎么设计",
    "expected": "ab-test-planner",
    "find": "cn-lesson-plan",
    "router": "cn-agent-payment-limits"
-  },
-  {
-   "prompt": "年度绩效考核的自评和他评",
-   "expected": "performance-review",
-   "find": "cn-year-end-review",
-   "router": "cn-year-end-review"
-  },
-  {
-   "prompt": "员工搬迁通知发企微",
-   "expected": "wecom-announcement",
-   "find": "cn-village-notice",
-   "router": "wecom-announcement"
   },
   {
    "prompt": "升 P8 的答辩问题清单",
@@ -321,16 +255,16 @@
    "router": "cn-internship-to-offer-plan"
   },
   {
-   "prompt": "Go 后端面试 GMP 调度怎么讲",
-   "expected": "cn-tech-interview-drill",
-   "find": "cn-civil-exam-interview",
-   "router": "cn-civil-exam-interview"
-  },
-  {
    "prompt": "等保和数据出境都要做吗，先做哪个",
    "expected": "cn-mlps-checklist",
    "find": "cn-data-export-assessment",
    "router": "cn-data-export-assessment"
+  },
+  {
+   "prompt": "TikTok Shop 美区入驻要准备什么",
+   "expected": "crossborder-platform-playbook",
+   "find": "cn-shop-opening-plan",
+   "router": "crossborder-platform-playbook"
   },
   {
    "prompt": "直播间价格话术怎么说才合规",
@@ -339,70 +273,16 @@
    "router": "livestream-sales-script"
   },
   {
-   "prompt": "医生让我做手术，我想再找一家医院的专家问问，需要整理哪些材料",
-   "expected": "cn-second-opinion-brief",
-   "find": "cn-work-permit-document-list",
-   "router": "cn-work-permit-document-list"
-  },
-  {
-   "prompt": "退租一个月了房东还扣着我的押金不还",
-   "expected": "cn-deposit-dispute-letter",
-   "find": "security-deposit-recovery",
-   "router": "cn-deposit-dispute-letter"
-  },
-  {
-   "prompt": "开发商让先签字再看房，交房当天我应该按什么顺序来",
-   "expected": "cn-property-handover-inspection",
-   "find": "rice-prioritisation",
-   "router": "cn-citation-gbt7714"
-  },
-  {
-   "prompt": "要去银行谈房贷了，应该问客户经理哪些问题",
-   "expected": "cn-mortgage-question-list",
-   "find": "cn-bank-interview-drill",
-   "router": "cn-bank-interview-drill"
-  },
-  {
    "prompt": "公积金和商贷组合怎么比较，月供和总利息怎么对比",
    "expected": "cn-mortgage-question-list",
    "find": "cn-housing-fund-withdrawal",
    "router": "cn-mortgage-question-list"
   },
   {
-   "prompt": "我妈一个人住老家，我在外地工作，想给她安排一下日常照顾",
-   "expected": "cn-elder-care-plan",
-   "find": "cn-next-year-plan",
-   "router": "cn-elder-care-plan"
-  },
-  {
    "prompt": "想把照顾老人的时间和花的钱做成一张大家都能看的表",
    "expected": "cn-family-care-rota",
-   "find": "cn-family-medication-list",
+   "find": "cn-recruitment-season-calendar",
    "router": "cn-family-care-rota"
-  },
-  {
-   "prompt": "爸妈家卫生间很滑，想回去帮他们改一改防止摔倒",
-   "expected": "cn-elder-home-safety-check",
-   "find": "cn-help-parents-admin",
-   "router": "cn-help-parents-admin"
-  },
-  {
-   "prompt": "兼职写稿的稿费对方说要按劳务报酬扣税，我该怎么处理",
-   "expected": "cn-freelance-invoice-request",
-   "find": "claim-denial-decoder",
-   "router": "cn-cross-border-returns-policy"
-  },
-  {
-   "prompt": "项目做完三个月了甲方一直说财务在走流程",
-   "expected": "cn-payment-chase-script",
-   "find": "cn-home-buying-checklist",
-   "router": "cn-village-project-application"
-  },
-  {
-   "prompt": "周六的直播四个人怎么配合，谁负责上链接谁改价",
-   "expected": "cn-livestream-run-sheet",
-   "find": "cn-pipl-pia",
-   "router": "livestream-sales-script"
   },
   {
    "prompt": "上次直播优惠券设错了，这次想把每个时间点的操作写清楚",
@@ -423,22 +303,10 @@
    "router": "livestream-sales-script"
   },
   {
-   "prompt": "主播说“全网最低价”“喝了年轻五岁”，这些话会不会出问题",
-   "expected": "cn-livestream-claims-check",
-   "find": "cn-livestream-host-training",
-   "router": "cn-livestream-host-training"
-  },
-  {
    "prompt": "新招的主播一没人说话就卡住，怎么带她练",
    "expected": "cn-livestream-host-training",
    "find": "cn-private-domain-community-plan",
    "router": "cn-livestream-host-training"
-  },
-  {
-   "prompt": "给没播过的新人做一个两周的上岗训练",
-   "expected": "cn-livestream-host-training",
-   "find": "technical-spec-template",
-   "router": "cn-video-shot-list"
   },
   {
    "prompt": "老板给了一千五的投流预算，第一次投该怎么试",
@@ -447,32 +315,8 @@
    "router": "cn-next-year-plan"
   },
   {
-   "prompt": "讲卫生间装修避坑的视频，第一句话怎么说才有人看下去",
-   "expected": "cn-video-hook-bank",
-   "find": "cn-video-account-positioning",
-   "router": "cn-renovation-quote-compare"
-  },
-  {
-   "prompt": "想做一个能连续更新三个月的栏目，帮我排选题",
-   "expected": "cn-video-series-plan",
-   "find": "cn-official-account-content-calendar",
-   "router": "cn-official-account-content-calendar"
-  },
-  {
-   "prompt": "脚本写好了，不知道每个镜头怎么拍",
-   "expected": "cn-video-shot-list",
-   "find": "bilibili-video-script",
-   "router": "douyin-script"
-  },
-  {
    "prompt": "我的小红书笔记搜不到，标题和标签应该放哪些词",
    "expected": "cn-xhs-keyword-plan",
-   "find": "xiaohongshu-note",
-   "router": "xiaohongshu-note"
-  },
-  {
-   "prompt": "要找二十个护肤博主种草新品，给博主的要求怎么写",
-   "expected": "cn-xhs-brand-collab-brief",
    "find": "xiaohongshu-note",
    "router": "xiaohongshu-note"
   },
@@ -483,100 +327,22 @@
    "router": "cn-xhs-note-data-review"
   },
   {
-   "prompt": "店里的顾客群九百多人但死气沉沉，每周都有人退群",
-   "expected": "cn-private-domain-community-plan",
-   "find": "cn-weekly-report",
-   "router": "cn-rural-homestay-plan"
-  },
-  {
-   "prompt": "想把老顾客拉到微信里长期维护，提高回头率",
-   "expected": "cn-private-domain-community-plan",
-   "find": "wecom-announcement",
-   "router": "wecom-announcement"
-  },
-  {
-   "prompt": "想在小区群里搞一次水蜜桃团购接龙，流程怎么走",
-   "expected": "cn-community-activity-sop",
-   "find": "cn-home-buying-checklist",
-   "router": "cn-community-activity-sop"
-  },
-  {
-   "prompt": "患者加了我们诊所的企业微信之后就没下文了",
-   "expected": "cn-wecom-customer-welcome-flow",
-   "find": "wecom-announcement",
-   "router": "cn-wecom-customer-welcome-flow"
-  },
-  {
-   "prompt": "喂食器要进美国市场，头三个月怎么打开局面",
-   "expected": "cn-chuhai-gtm-plan",
-   "find": "chuhai-market-entry",
-   "router": "chuhai-market-entry"
-  },
-  {
    "prompt": "想在德国放一个销售，是从国内派人还是当地招",
    "expected": "cn-chuhai-first-hires-plan",
    "find": "cross-border-listing",
    "router": "cn-chuhai-first-hires-plan"
   },
   {
-   "prompt": "海外没有公司，怎么雇当地员工",
-   "expected": "cn-chuhai-first-hires-plan",
-   "find": "cn-overseas-entity-question-list",
-   "router": "cn-freelance-invoice-request"
-  },
-  {
-   "prompt": "带电池的产品发德国，几种运输方式的成本怎么比",
-   "expected": "cn-cross-border-logistics-compare",
-   "find": "cn-farm-produce-listing",
-   "router": "cn-farm-produce-listing"
-  },
-  {
-   "prompt": "外国客户留言说货到时破了，帮我用英语回复",
-   "expected": "cn-cross-border-review-reply",
-   "find": "cn-inquiry-reply",
-   "router": "cn-inquiry-reply"
-  },
-  {
    "prompt": "供应商给的检测报告是两年前的，还能不能用，要补哪些",
    "expected": "cn-product-compliance-question-list",
-   "find": "cn-livestream-claims-check",
-   "router": "cn-livestream-claims-check"
-  },
-  {
-   "prompt": "第一次做海外广告，怎么算投多少才不亏",
-   "expected": "cn-cross-border-ad-brief",
-   "find": "cn-cross-border-unit-economics",
-   "router": "cn-cross-border-unit-economics"
-  },
-  {
-   "prompt": "一到四月天天加班到半夜，想把几个项目的时间理清楚",
-   "expected": "cn-audit-busy-season-plan",
-   "find": "cn-village-project-application",
-   "router": "cn-village-project-application"
-  },
-  {
-   "prompt": "把各公司网申、笔试、面试的日期排成一张表",
-   "expected": "cn-recruitment-season-calendar",
-   "find": "cn-campus-recruitment",
-   "router": "cn-campus-recruitment"
-  },
-  {
-   "prompt": "下周管培生群面，我性格慢热总插不上话",
-   "expected": "cn-group-interview-drill",
-   "find": "cn-citation-gbt7714",
-   "router": "cn-group-interview-drill"
-  },
-  {
-   "prompt": "深圳互联网和老家国企两个offer，不知道选哪个",
-   "expected": "cn-graduate-offer-comparison",
-   "find": "cn-soe-interview",
-   "router": "cn-soe-interview"
+   "find": "cn-supplier-delivery-chaser",
+   "router": "cn-supplier-delivery-chaser"
   },
   {
    "prompt": "一个月薪高一个有户口，想把两份工作的待遇拆开来比",
    "expected": "cn-graduate-offer-comparison",
-   "find": "chuhai-market-entry",
-   "router": "cn-video-shot-list"
+   "find": "cn-unit-work-summary",
+   "router": "cn-unit-work-summary"
   },
   {
    "prompt": "导师只让我整理资料，怎么让领导看到我的工作",
@@ -591,58 +357,112 @@
    "router": "cn-ecommerce-listing"
   },
   {
-   "prompt": "自家种的水果发朋友圈卖，规格和坏果赔付怎么说清楚",
-   "expected": "cn-farm-produce-listing",
-   "find": "cn-moments-copy",
-   "router": "cn-moments-copy"
-  },
-  {
-   "prompt": "老家景区附近有栋自建房，想辞职回去开客栈",
-   "expected": "cn-rural-homestay-plan",
-   "find": "jp-resignation-procedures",
-   "router": "jp-resignation-procedures"
-  },
-  {
-   "prompt": "八间房改造成住宿要投多少钱，多久能回本",
-   "expected": "cn-rural-homestay-plan",
-   "find": "tw-labour-standards",
-   "router": "tw-labour-standards"
-  },
-  {
-   "prompt": "家里种地的花销和收入想记个账",
-   "expected": "cn-family-farm-ledger",
-   "find": "cn-gig-earnings-review",
-   "router": "cn-family-farm-ledger"
-  },
-  {
-   "prompt": "要通知全村交明年的医保，怎么写老人也能看懂",
-   "expected": "cn-village-notice",
-   "find": "cn-next-year-plan",
-   "router": "cn-next-year-plan"
-  },
-  {
-   "prompt": "收到稅局綠色信封，去年轉過工，唔知點填",
-   "expected": "hk-salaries-tax-return-prep",
-   "find": "tw-income-tax-filing-prep",
-   "router": "tw-income-tax-filing-prep"
-  },
-  {
    "prompt": "香港打工第一年交稅，進修開支和強積金可以扣嗎，資料怎樣整理",
    "expected": "hk-salaries-tax-return-prep",
    "find": "hk-mpf-explainer",
    "router": "hk-mpf-explainer"
   },
   {
-   "prompt": "香港公司的聘書工時寫「按公司需要」，年假沒有寫，怎麼辦",
-   "expected": "hk-employment-contract-decoder",
-   "find": "tw-labour-standards",
-   "router": "cn-overseas-entity-question-list"
-  },
-  {
    "prompt": "明年去德国参加行业展，四个人去，怎么准备才能找到经销商",
    "expected": "cn-overseas-trade-show-plan",
    "find": "cn-next-year-plan",
    "router": "cn-next-year-plan"
+  },
+  {
+   "prompt": "今天二号机出了问题，交班的时候怎么写清楚",
+   "expected": "cn-factory-shift-handover",
+   "find": "cn-chuhai-compliance-questions",
+   "router": "cn-workshop-safety-briefing"
+  },
+  {
+   "prompt": "每天下班要报产量，帮我做成固定格式",
+   "expected": "cn-production-daily-report",
+   "find": "career-inventory",
+   "router": "cn-citation-gbt7714"
+  },
+  {
+   "prompt": "给冲床做一张操作工每天检查用的表",
+   "expected": "cn-equipment-maintenance-log",
+   "find": "cn-5s-audit",
+   "router": "cn-5s-audit"
+  },
+  {
+   "prompt": "换线以后第一件产品要检查哪些尺寸",
+   "expected": "cn-first-article-inspection",
+   "find": "cn-elder-home-safety-check",
+   "router": "cn-1688-wholesale-listing"
+  },
+  {
+   "prompt": "首检没人做，批量报废了，想定个表格",
+   "expected": "cn-first-article-inspection",
+   "find": "feishu-doc-writer",
+   "router": "cn-1688-wholesale-listing"
+  },
+  {
+   "prompt": "顾客给了好评，我想回得不那么敷衍",
+   "expected": "cn-shop-review-reply",
+   "find": "cn-shop-member-messages",
+   "router": "cn-shop-member-messages"
+  },
+  {
+   "prompt": "奶茶店五个人，下周的班怎么排",
+   "expected": "cn-shop-staff-rota",
+   "find": "cn-next-year-plan",
+   "router": "cn-next-year-plan"
+  },
+  {
+   "prompt": "春节期间店里排班怎么才公平",
+   "expected": "cn-shop-staff-rota",
+   "find": "cn-family-care-rota",
+   "router": "cn-shop-staff-rota"
+  },
+  {
+   "prompt": "开店一个月了不知道到底赚没赚",
+   "expected": "cn-shop-daily-takings",
+   "find": "cn-shop-opening-plan",
+   "router": "cn-shop-opening-plan"
+  },
+  {
+   "prompt": "想开一家小面馆，从哪一步开始准备",
+   "expected": "cn-shop-opening-plan",
+   "find": "cn-second-opinion-brief",
+   "router": "cn-chuhai-gtm-plan"
+  },
+  {
+   "prompt": "开奶茶店要办哪些手续，预算怎么做",
+   "expected": "cn-shop-opening-plan",
+   "find": "cn-expat-departure-checklist",
+   "router": "cn-shop-opening-plan"
+  },
+  {
+   "prompt": "上级检查提了三条问题，十天内要回复",
+   "expected": "cn-rectification-report",
+   "find": "cn-inquiry-reply",
+   "router": "cn-rectification-report"
+  },
+  {
+   "prompt": "寒假作业每次都拖到开学前一晚",
+   "expected": "cn-holiday-study-plan",
+   "find": "cn-homework-helper-parent",
+   "router": "cn-sop-writer"
+  },
+  {
+   "prompt": "这次退步了二十名，不想再骂他了",
+   "expected": "cn-exam-results-talk",
+   "find": "cn-medical-insurance-claim",
+   "router": "cn-exam-results-talk"
+  },
+  {
+   "prompt": "孩子在学校被推倒了，要不要在班级群里问",
+   "expected": "cn-parent-group-etiquette",
+   "find": "cn-home-school-comms",
+   "router": "cn-home-school-comms"
+  },
+  {
+   "prompt": "孩子写作业磨蹭到十点，天天催",
+   "expected": "cn-study-habit-plan",
+   "find": "cn-homework-helper-parent",
+   "router": "cn-homework-helper-parent"
   }
  ]
 }

@@ -86,5 +86,5 @@ Left for the quality lead under the supplied scheme.
 - "What is affected by this deviation?"
 - "Prepare the deviation record for QA"
 
-<!-- pm-claude-skills v87.0.0 | skill: lab-deviation-record | source: skills/lab-deviation-record/SKILL.md | sha256: a5f609b4b2707cc319c2721079f340bf90a3a6a42d605c4a75d6807a6f8f607b | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: lab-deviation-record | source: skills/lab-deviation-record/SKILL.md | sha256: a5f609b4b2707cc319c2721079f340bf90a3a6a42d605c4a75d6807a6f8f607b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

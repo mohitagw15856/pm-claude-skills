@@ -76,5 +76,5 @@ A short table of differences that matter to the decision.
 - "Review the page I am on and tell me what it is optimising for"
 - "Compare this signup page with ours"
 
-<!-- pm-claude-skills v87.0.0 | skill: live-page-teardown | source: skills/live-page-teardown/SKILL.md | sha256: 6f10702a8d9accc6d9c49f7d877ab0367232a5387af53276b056c27758492a36 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: live-page-teardown | source: skills/live-page-teardown/SKILL.md | sha256: 6f10702a8d9accc6d9c49f7d877ab0367232a5387af53276b056c27758492a36 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

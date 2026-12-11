@@ -85,5 +85,5 @@ LLM agent design practice — bounded control flow, least-privilege tool use, co
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/agent-design-review.html
 
-<!-- pm-claude-skills v87.0.0 | skill: agent-design-review | source: skills/agent-design-review/SKILL.md | sha256: b6b01872f1fa8a6851b87651e630bb2ceae6a7c0a708302372d267ca2cef5d99 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: agent-design-review | source: skills/agent-design-review/SKILL.md | sha256: b6b01872f1fa8a6851b87651e630bb2ceae6a7c0a708302372d267ca2cef5d99 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

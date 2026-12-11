@@ -1,7 +1,7 @@
 # 🧭 Disambiguation — you want *this* one, not that one
 
 > **Generated — do not edit.** Run `node scripts/build-disambiguation.mjs`.
-> 1794 live skills across 220 bundles, plus 12 retired names that still resolve.
+> 1819 live skills across 223 bundles, plus 12 retired names that still resolve.
 
 At this size the hard part is not finding *a* skill — it is telling two similar ones apart, and
 knowing whether the thing you are about to write already exists under a different noun.
@@ -46,6 +46,7 @@ choosing between them.
 | Medical Insurance Claims (医保报销) / Insurance Claim | `cn-medical-insurance-claim` | `insurance-claim` | China's public basic medical insurance (医保): scheme, local deductible and cap, cross-region registration and manual reimbursement, vs filing and escalating a claim with a private insurer. |
 | 公众号内容日历 (Official Account Content Calendar) / Official Document (公文) | `cn-official-account-content-calendar` | `cn-official-document` | Name overlap on the word official only: a WeChat official account topic schedule, vs a formal government-style document (公文) laid out to GB/T 9704. |
 | 公众号内容日历 (Official Account Content Calendar) / Content Calendar | `cn-official-account-content-calendar` | `content-calendar` | A topic schedule for one WeChat official account (push slots, headline and secondary articles, menu and keyword replies), vs a multi-channel content calendar for any brand. |
+| Official Document (公文) / 机关会议纪要 (Official Meeting Minutes) | `cn-official-document` | `cn-official-meeting-minutes` | Laying out any formal document (通知, 请示, 报告, 函) to the format standard, vs turning a meeting's discussion into minutes that state decisions, owners and deadlines. |
 | 第二诊疗意见准备 (Second Opinion Brief) / The Second Opinion | `cn-second-opinion-brief` | `the-second-opinion` | Name collision only: a brief for a second doctor's opinion at a Chinese hospital, vs a debate partner that argues against your own leaning. |
 | Work Instruction (作业指导书 / SOP) / SOP Writer | `cn-sop-writer` | `sop-writer` | A one-station shop-floor work instruction (作业指导书) for a Chinese factory, with key points and reasons, control-plan checks and photo placeholders, vs a formal business or office SOP. |
 | 小红书笔记数据复盘 (Xiaohongshu Note Data Review) / 小红书 Note | `cn-xhs-note-data-review` | `xiaohongshu-note` | Reviewing how published Xiaohongshu notes performed and what to change, vs writing a new note. |
@@ -186,7 +187,7 @@ assuming the skill you want is missing.
 
 **`data-*`** (11)
 
-- `data-analysis-standard` · pm-analytics — Structure a product data analysis, metric deep-dive, funnel analysis, or cohort study.
+- `data-analysis-standard` · pm-top-50 — Structure a product data analysis, metric deep-dive, funnel analysis, or cohort study.
 - `data-breach-response` · pm-scam-defense — Respond to your data being breached — triage by what actually leaked, the freeze/rotate/monitor ladder in the right order, and the calibrated watchfulness that follows, without panic or paralysis.
 - `data-broker-removal` · pm-digital-safety — Get your personal info off people-search and data-broker sites — a prioritized opt-out plan that targets the sites that matter and keeps them from reappearing.
 - `data-cleaning-pass` · pm-cowork — Clean a messy dataset methodically — the profiling pass that finds what's actually wrong (dupes, format drift, phantom spaces, mixed types), the fix order that doesn't corrupt while correcting, and the log that makes the cleaning defensible.
@@ -270,11 +271,11 @@ assuming the skill you want is missing.
 **`product-*`** (7)
 
 - `product-description` · pm-ecommerce — Write a product description / listing that sells and ranks.
-- `product-health-analysis` · pm-analytics — Interpret product metrics against goals and surface actionable signals.
+- `product-health-analysis` · pm-top-50 — Interpret product metrics against goals and surface actionable signals.
 - `product-knowledge-graph` · pm-fieldwork — Turn a folder of PRDs, specs, research notes and decision records into a graph of documents and the links between them, built by the bundled script from real links and named terms, then answer questions by walking it.
-- `product-launch-checklist` · pm-delivery — Generate a comprehensive pre-launch, launch day, and post-launch checklist for any product release.
+- `product-launch-checklist` · pm-top-50 — Generate a comprehensive pre-launch, launch day, and post-launch checklist for any product release.
 - `product-naming` · pm-uxwriting — Generate and evaluate names for a product, feature, or release.
-- `product-positioning-doc` · pm-gtm — Write a product positioning document and messaging framework.
+- `product-positioning-doc` · pm-top-50 — Write a product positioning document and messaging framework.
 - `product-recall-check` · pm-lifeadmin — Find out whether something you own — a car, appliance, car seat, food item, or gadget — is under a safety recall, and what to do about it.
 
 **`client-*`** (6)
@@ -290,10 +291,10 @@ assuming the skill you want is missing.
 
 - `customer-advisory-board` · pm-pmm — Plan and run a customer advisory board (CAB).
 - `customer-incident-update` · pm-crisis — Write the customer-facing incident update during an outage — status-page post or email — that's honest about impact without over-promising.
-- `customer-journey-map` · pm-discovery — Build a customer journey map for a product, service, or experience.
+- `customer-journey-map` · pm-top-50 — Build a customer journey map for a product, service, or experience.
 - `customer-kickoff-plan` · pm-cs — Plan the start of work with a new customer: the kickoff meeting agenda, who does what on both sides, what success means and by when, the first two weeks day by day, and the risks to raise before they bite.
 - `customer-outage-notice` · pm-crisis — Write clear customer-facing outage and service-disruption notifications.
-- `customer-success-plan` · pm-cs — Build a joint customer success plan for a specific account.
+- `customer-success-plan` · pm-top-50 — Build a joint customer success plan for a specific account.
 
 **`design-*`** (6)
 
@@ -329,13 +330,13 @@ assuming the skill you want is missing.
 - `job-costing-review` · pm-local-services — Compare what a job was quoted at with what it actually cost: hours, materials, travel and extras, the margin achieved, why it differed, and what to change in future quotes.
 - `job-description-writer` · pm-hr — Write a clear, inclusive, and structured job description for any role.
 - `job-search-with-a-record` · pm-reentry — Run a job search when you have a criminal record — where to apply, when and how to disclose, and how to turn the question into a short, confident answer instead of a dealbreaker.
-- `job-story-mapper` · pm-discovery — Write Jobs-to-be-Done (JTBD) job stories and map customer jobs across functional, social, and emotional dimensions.
+- `job-story-mapper` · pm-top-50 — Write Jobs-to-be-Done (JTBD) job stories and map customer jobs across functional, social, and emotional dimensions.
 
 **`meeting-*`** (6)
 
 - `meeting-action-extractor` · pm-essentials — Pull the action items and decisions out of meeting notes or a transcript — each with an owner, a due date, and enough context to become a ticket — plus the open questions.
 - `meeting-cost-meter` · pm-cowork — Price meetings in money and focus — the attendee-hours × loaded-rate math, the recurring multiplier that turns a weekly 30-minutes into a real annual number, and the cost-vs-outcome read that decides what the price buys.
-- `meeting-notes` · pm-essentials — Structure and format meeting notes following PM best practices.
+- `meeting-notes` · pm-top-50 — Structure and format meeting notes following PM best practices.
 - `meeting-prep-live` · pm-cowork-live — Prepare the user for a REAL upcoming meeting by pulling the actual Calendar event, its attendees, the linked Drive docs, and the last email/Slack thread — then producing a brief.
 - `meeting-prep-pack` · pm-cowork — Arrive at a meeting armed in fifteen minutes — the prep pack: what this meeting decides, your position with its reasons, the other attendees' likely stances, the questions to ask, and the outcome you're steering toward.
 - `meeting-room-etiquette` · pm-cowork — Set the shared-space norms that end the small daily frictions — meeting room booking discipline (the ghost-booking cure), hybrid-call room behavior, the shared kitchen/space contracts, and the enforcement that works without a hall monitor.
@@ -393,7 +394,7 @@ assuming the skill you want is missing.
 
 - `pricing-calculator` · pm-calculators — Model pricing scenarios — tiers, margins, break-even, and the revenue impact of a price change.
 - `pricing-page-copy` · pm-pmm — Write pricing page copy that helps buyers self-select the right plan and convert.
-- `pricing-sensitivity-model` · pm-calculators — Van Westendorp price sensitivity, computed from real survey answers — crossings found by interpolation, not read off a chart by eye.
+- `pricing-sensitivity-model` · pm-top-50 — Van Westendorp price sensitivity, computed from real survey answers — crossings found by interpolation, not read off a chart by eye.
 - `pricing-strategy` · pm-planning — Structure pricing strategy decisions, packaging options, and tier design for SaaS and digital products.
 - `pricing-your-services` · pm-freelance — Design a freelance/consulting pricing structure — hourly vs day-rate vs project vs retainer chosen per engagement type, anchored packages, and the rules for saying the number out loud without flinching.
 
@@ -439,7 +440,7 @@ assuming the skill you want is missing.
 
 **`api-*`** (4)
 
-- `api-docs-writer` · pm-engineering — Write clear, developer-facing API documentation.
+- `api-docs-writer` · pm-top-50 — Write clear, developer-facing API documentation.
 - `api-for-yourself` · pm-2027 — Publish 'how to work with me' as a literal API spec — endpoints (what to ask me for and what you'll get back), rate limits (meeting and interrupt tolerance), error codes (what happens when you surprise me Friday 5pm), auth (how to earn trust), and a changelog.
 - `api-test-plan` · pm-qa — Plan tests for an API endpoint or service — functional, negative, and contract.
 - `api-versioning-strategy` · pm-engineering — Write an API versioning strategy document for a service or API platform.
@@ -476,7 +477,7 @@ assuming the skill you want is missing.
 
 - `changelog-for-humans` · pm-cowork — Write changelogs and release notes readers actually benefit from — changes translated to so-whats, grouped by reader impact (breaking first, gifts second, plumbing last), with the upgrade path stated and the marketing kept honest.
 - `changelog-from-commits` · pm-cowork-live — Write a human changelog from the REAL commit history — read the actual commit range via the GitHub connector, not a template.
-- `changelog-generator` · pm-engineering — Convert a git log, commit list, or release notes into a polished, user-facing changelog.
+- `changelog-generator` · pm-top-50 — Convert a git log, commit list, or release notes into a polished, user-facing changelog.
 - `changelog-writer` · pm-devrel — Turn a list of changes, commits, or PRs into clean release notes / a changelog entry.
 
 **`clinical-*`** (4)
@@ -489,7 +490,7 @@ assuming the skill you want is missing.
 **`code-*`** (4)
 
 - `code-explainer` · pm-engineering — Explain what a piece of code does in plain English, at the depth the reader needs.
-- `code-review-checklist` · pm-engineering — Generate a tailored code review checklist for any pull request based on the language, type of change, and risk level.
+- `code-review-checklist` · pm-top-50 — Generate a tailored code review checklist for any pull request based on the language, type of change, and risk level.
 - `code-review-guide` · pm-craft — Review a pull request or diff like a thoughtful senior engineer — prioritized, kind, and focused on what matters.
 - `code-simplification` · pm-method — Simplify code that works — remove speculative abstraction, dead flexibility, and needless indirection while keeping behaviour identical and verified.
 
@@ -511,7 +512,7 @@ assuming the skill you want is missing.
 
 - `content-calendar` · pm-gtm — Generate a structured content calendar for any brand, product, or creator.
 - `content-pillar-audit` · pm-creator — Audit a creator's or brand's content pillars against what was actually posted and what performed: which pillars are fed, starved, or dead, which posts belong to no pillar, and whether to merge, cut or add one.
-- `content-repurposer` · pm-creator — Turn one piece of content into a full multi-platform pack — X/Twitter thread, LinkedIn post, newsletter section, Instagram carousel, and a short-form video script — each rewritten natively for its platform, not copy-pasted.
+- `content-repurposer` · pm-top-50 — Turn one piece of content into a full multi-platform pack — X/Twitter thread, LinkedIn post, newsletter section, Instagram carousel, and a short-form video script — each rewritten natively for its platform, not copy-pasted.
 - `content-style-guide` · pm-uxwriting — Create a content style guide / voice & tone guide so everyone writes consistently.
 
 **`contract-*`** (4)
@@ -523,7 +524,7 @@ assuming the skill you want is missing.
 
 **`creator-*`** (4)
 
-- `creator-brand-kit` · pm-creator — Define a creator's brand foundation — niche, audience, positioning, content pillars, voice/tone, and bio — so every post is consistent and on-brand.
+- `creator-brand-kit` · pm-top-50 — Define a creator's brand foundation — niche, audience, positioning, content pillars, voice/tone, and bio — so every post is consistent and on-brand.
 - `creator-deal-decoder` · pm-newgen — Decode a brand deal or UGC contract before signing — usage rights, exclusivity windows, whitelisting, payment terms, and kill clauses ranked 🔴🟡🟢 by what they can cost a creator, plus the counter-ask email.
 - `creator-media-kit` · pm-creator — Build a creator's sponsorship media kit and brand-deal outreach — the one-pager brands ask for, plus a pitch email and a rate card.
 - `creator-weekly-review` · pm-creator — Run a creator's weekly review from the past seven days of posts: what earned saves and shares, which hook and format carried it, what to repeat, what to stop, and three posts to make next week.
@@ -539,14 +540,14 @@ assuming the skill you want is missing.
 
 - `executive-cv` · pm-cv — Write an executive or senior leadership CV and the matching board biography: scope, business results and governance up front, two to three pages, written for search firms and boards.
 - `executive-presence` · pm-comms — Sharpen how you show up in high-stakes rooms — communicate with gravitas, concision, and confidence.
-- `executive-summary` · pm-daily-ten — Write an executive summary for any document, report, or proposal.
+- `executive-summary` · pm-top-50 — Write an executive summary for any document, report, or proposal.
 - `executive-update` · pm-strategy — Transform detailed product updates into concise executive briefings.
 
 **`feature-*`** (4)
 
 - `feature-definition-spec` · pm-ml-engineering — Write the specification for a machine learning feature or feature group so that training and serving compute the same thing: definition, source, entity and time semantics, freshness, defaults, ownership and tests.
 - `feature-flag-guide` · pm-engineering — Write a feature flag management guide and lifecycle playbook for a service or team — covering flag taxonomy, creation checklist, rollout strategy, monitoring requirements, cleanup policy, and governance.
-- `feature-prioritisation` · pm-planning — Apply prioritisation frameworks (RICE, MoSCoW, Kano, ICE, Opportunity Scoring) to rank features and backlog items.
+- `feature-prioritisation` · pm-top-50 — Apply prioritisation frameworks (RICE, MoSCoW, Kano, ICE, Opportunity Scoring) to rank features and backlog items.
 - `feature-sunset-plan` · pm-planning — Plan the retirement of a product feature — the kill decision made honest, user migration, data handling, comms sequencing, and the code actually deleted.
 
 **`interview-*`** (4)
@@ -658,7 +659,7 @@ assuming the skill you want is missing.
 
 - `skill-fusion` · pm-advanced — Fuse two skills from this library into one hybrid brief for a task that sits between them — the meta-skill.
 - `skill-plateau-breaker` · pm-learning — Diagnose why you've stopped improving at something and get a plan to break through the plateau.
-- `skill-security-auditor` · pm-engineering — Audit a Claude/Agent SKILL.md (or any AI skill / system prompt) for safety before installing or merging it.
+- `skill-security-auditor` · pm-top-50 — Audit a Claude/Agent SKILL.md (or any AI skill / system prompt) for safety before installing or merging it.
 - `skill-vetting` · pm-security — Vet an agent skill before installing it — read the SKILL.md and any scripts for the red-flag patterns (credential access, obfuscation, exfiltration, prompt injection), audit its blast radius, and produce a risk-tiered verdict.
 
 **`spreadsheet-*`** (4)
@@ -671,7 +672,7 @@ assuming the skill you want is missing.
 **`sprint-*`** (4)
 
 - `sprint-brief` · pm-delivery — Generate a structured sprint brief from sprint data and goals.
-- `sprint-planning` · pm-delivery — Structure and facilitate sprint planning sessions.
+- `sprint-planning` · pm-top-50 — Structure and facilitate sprint planning sessions.
 - `sprint-retro-facilitator` · pm-delivery — Run a sprint retrospective that produces real change — themes from what actually happened, honest start/stop/continue, and owned action items, not a vent session.
 - `sprint-velocity-analysis` · pm-engineering — Analyze sprint velocity data and produce an engineering team health report covering delivery trends, capacity utilization, and improvement recommendations.
 
@@ -680,7 +681,7 @@ assuming the skill you want is missing.
 - `user-interview-synthesis` · pm-discovery — Synthesises user interview transcripts into structured research findings.
 - `user-journey-map` · pm-visuals — Map a user's journey through a product or experience, phase by phase, with their actions and how they feel.
 - `user-research-synthesis` · pm-essentials — Analyze and synthesize user research findings into structured, actionable insights.
-- `user-story-writer` · pm-delivery — Write well-structured user stories with acceptance criteria and edge cases.
+- `user-story-writer` · pm-top-50 — Write well-structured user stories with acceptance criteria and edge cases.
 
 **`weekly-*`** (4)
 

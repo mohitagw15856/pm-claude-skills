@@ -76,5 +76,5 @@ Actions for the practitioner under their service's procedure as supplied: superv
 - "Turn my notes into a plan the client can keep"
 - "What do I still need to do after this disclosure?"
 
-<!-- pm-claude-skills v87.0.0 | skill: therapy-safety-plan-record | source: skills/therapy-safety-plan-record/SKILL.md | sha256: 0f34a6da43ecbc17d7feac6f1c7224a09ef0125ed262fc874eeaff19b5e19e15 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: therapy-safety-plan-record | source: skills/therapy-safety-plan-record/SKILL.md | sha256: 0f34a6da43ecbc17d7feac6f1c7224a09ef0125ed262fc874eeaff19b5e19e15 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

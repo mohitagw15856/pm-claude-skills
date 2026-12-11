@@ -80,5 +80,5 @@ Which investments to hold, and which account suits the user best: for a licensed
 - "What should I ask before contributing?"
 - "Summarise my registered accounts on one page"
 
-<!-- pm-claude-skills v87.0.0 | skill: ca-registered-accounts-organiser | source: skills/ca-registered-accounts-organiser/SKILL.md | sha256: c1b70fa364c0dd703f0d775365227da05f0c05d2f5ea74d6f018ab7e270f470c | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: ca-registered-accounts-organiser | source: skills/ca-registered-accounts-organiser/SKILL.md | sha256: c1b70fa364c0dd703f0d775365227da05f0c05d2f5ea74d6f018ab7e270f470c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

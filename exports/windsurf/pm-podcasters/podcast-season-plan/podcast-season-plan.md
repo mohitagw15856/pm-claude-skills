@@ -86,5 +86,5 @@ What is published in the gap, if anything.
 - "Build a production calendar"
 - "What order should these episodes go in?"
 
-<!-- pm-claude-skills v87.0.0 | skill: podcast-season-plan | source: skills/podcast-season-plan/SKILL.md | sha256: fb196d92d8a46e0294bfca6d8bdca69c9a206452b14917206bd6d86bfc8f2b74 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: podcast-season-plan | source: skills/podcast-season-plan/SKILL.md | sha256: fb196d92d8a46e0294bfca6d8bdca69c9a206452b14917206bd6d86bfc8f2b74 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

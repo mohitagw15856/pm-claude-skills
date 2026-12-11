@@ -86,5 +86,5 @@ A note that other legal protections may be relevant and to seek advice.
 - "Request two days working from home"
 - "Prepare me for the flexible working meeting"
 
-<!-- pm-claude-skills v87.0.0 | skill: uk-flexible-working-request | source: skills/uk-flexible-working-request/SKILL.md | sha256: 32c0e126f2f25cfeabdf3276da7fe08ad359f2757db704b7585d7ff3d7d33880 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: uk-flexible-working-request | source: skills/uk-flexible-working-request/SKILL.md | sha256: 32c0e126f2f25cfeabdf3276da7fe08ad359f2757db704b7585d7ff3d7d33880 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

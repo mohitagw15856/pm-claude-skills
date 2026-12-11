@@ -78,5 +78,5 @@ What this audit cannot tell you, and when to get a professional review.
 - "What should I test before launching a vibe-coded app?"
 - "Check my app for the usual mistakes"
 
-<!-- pm-claude-skills v87.0.0 | skill: vibe-app-launch-audit | source: skills/vibe-app-launch-audit/SKILL.md | sha256: 95b65aadf1c68d0209674b14e08df3605acdd57ce195d1b26cda853824d08e6b | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: vibe-app-launch-audit | source: skills/vibe-app-launch-audit/SKILL.md | sha256: 95b65aadf1c68d0209674b14e08df3605acdd57ce195d1b26cda853824d08e6b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

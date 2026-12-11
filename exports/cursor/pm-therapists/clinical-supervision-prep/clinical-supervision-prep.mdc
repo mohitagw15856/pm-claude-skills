@@ -74,5 +74,5 @@ A template to fill in afterwards: what was discussed, what was agreed, actions w
 - "Structure this case for supervision"
 - "Turn my worries about this client into a supervision question"
 
-<!-- pm-claude-skills v87.0.0 | skill: clinical-supervision-prep | source: skills/clinical-supervision-prep/SKILL.md | sha256: 710e77555fc6e6ff29018c3bf3f6150912377059e3cab66b4e0eb6a2cde17ca5 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: clinical-supervision-prep | source: skills/clinical-supervision-prep/SKILL.md | sha256: 710e77555fc6e6ff29018c3bf3f6150912377059e3cab66b4e0eb6a2cde17ca5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

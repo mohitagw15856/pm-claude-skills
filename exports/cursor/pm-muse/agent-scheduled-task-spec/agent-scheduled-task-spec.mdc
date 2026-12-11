@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "Design a weekly digest task with a stop condition"
 - "My agent's scheduled jobs are noisy; rewrite this one"
 
-<!-- pm-claude-skills v87.0.0 | skill: agent-scheduled-task-spec | source: skills/agent-scheduled-task-spec/SKILL.md | sha256: 4dbc94aa36dac41fb273aceff1c9766382babf9ba198742fb194c1aef97034d9 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: agent-scheduled-task-spec | source: skills/agent-scheduled-task-spec/SKILL.md | sha256: 4dbc94aa36dac41fb273aceff1c9766382babf9ba198742fb194c1aef97034d9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

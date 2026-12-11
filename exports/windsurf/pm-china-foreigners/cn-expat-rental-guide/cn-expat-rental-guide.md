@@ -71,5 +71,5 @@ Accommodation registration at the local police station and any lease filing: wha
 - "what should I check before signing a lease in China"
 - "外国人租房要注意什么"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-expat-rental-guide | source: skills/cn-expat-rental-guide/SKILL.md | sha256: b8d93bfc3d813b5e4cf1822a9490e80a957ca1baf97883e3c296eab14795aa04 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-expat-rental-guide | source: skills/cn-expat-rental-guide/SKILL.md | sha256: b8d93bfc3d813b5e4cf1822a9490e80a957ca1baf97883e3c296eab14795aa04 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

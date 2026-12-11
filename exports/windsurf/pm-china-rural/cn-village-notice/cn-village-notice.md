@@ -69,5 +69,5 @@ Ask for (if not already provided), else infer and label:
 - "医保缴费通知怎么写"
 - "村委会通知模板"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-village-notice | source: skills/cn-village-notice/SKILL.md | sha256: 09b835ac2670b2ca7fa02a13878ea26c7f2c7e496271a18236431c25fe4150bb | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-village-notice | source: skills/cn-village-notice/SKILL.md | sha256: 09b835ac2670b2ca7fa02a13878ea26c7f2c7e496271a18236431c25fe4150bb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

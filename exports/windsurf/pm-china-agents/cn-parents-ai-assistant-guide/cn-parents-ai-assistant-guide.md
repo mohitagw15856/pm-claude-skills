@@ -75,5 +75,5 @@ The adult child looks at: installed apps, authorisations, automatic deductions, 
 - "听说有AI模仿声音骗老人，怎么教爸妈防？"
 - "我爸接到“我”的视频电话说要借钱，怎么办？"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-parents-ai-assistant-guide | source: skills/cn-parents-ai-assistant-guide/SKILL.md | sha256: 641e4d59b5f33b2285c55184ba501465b3911d7f63689011aed0f577bf9588e0 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-parents-ai-assistant-guide | source: skills/cn-parents-ai-assistant-guide/SKILL.md | sha256: 641e4d59b5f33b2285c55184ba501465b3911d7f63689011aed0f577bf9588e0 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

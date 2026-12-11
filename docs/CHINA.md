@@ -85,7 +85,11 @@ npx pm-claude-skills add --agent trae --bundle pm-china-work,pm-cv
 | 技能包 | 内容 |
 |---|---|
 | **pm-china-agents** AI 助理 | 豆包小豆、元宝小元、千问、Kimi 等个人助理：上手与授权顺序、办事交代清单、支付限额、帮爸妈安全使用、拟人化互动规定自查；说明见 [zh/agent-apps.md](zh/agent-apps.md) |
-| **pm-china-work** 职场 | 周报 / 月报、述职报告 / 年终总结、晋升答辩、复盘、需求评审、职级对标、飞书文档、钉钉日志、企业微信公告 |
+| **pm-china-work** 职场 | 周报 / 月报、述职报告 / 年终总结、晋升答辩、复盘、需求评审、职级对标、飞书文档、钉钉日志、企业微信公告、语体转换（口语、书面、公文） |
+| **pm-china-factory-floor** 车间一线 | 交接班记录、催供应商交货、生产日报、设备点检与维修记录、班前安全会、首件检验 |
+| **pm-china-small-shop** 小店老板 | 回复评价、团购套餐、排班、每日流水、开店筹备、会员群消息 |
+| **pm-china-public-sector** 机关与事业单位 | 会议纪要、单位工作总结、整改报告、领导讲话稿、工作简报、调研报告 |
+| **pm-china-family-learning** 家长 | 中考规划、屏幕时间约定、假期学习计划、成绩出来后怎么谈、家长群礼仪、学习习惯 |
 | **pm-china-exams** 考试与求职 | 申论、公务员结构化面试、考研规划、校招（秋招、春招、三方协议）、国企面试 |
 | **pm-china-life** 生活事务 | 劳动合同解读、经济补偿金（N、N+1、2N）估算、个税年度汇算、五险一金、高考志愿、帮爸妈办事（医保、社保、养老金、防诈骗，附长辈版） |
 | **pm-china-teachers** 教师 | 新课标教案、主题班会、家长会发言稿与材料、期末评语、公开课与说课稿 |
@@ -193,6 +197,15 @@ Router.load(f"{path}/router.json").route("帮我写周报", k=3)
 - **审阅者计划**：邀请国内的从业者审阅技能，见 [zh/reviewers.md](zh/reviewers.md) 和[认领板](zh/review-board.md)。目前没有任何一个面向中文用户的技能经过从业者审阅。
 - **官方信息来源对照**：受政策影响的技能各自指向哪个主管部门，见 [zh/official-sources.md](zh/official-sources.md)。
 - **中文触发词体检**：中文说法能不能找到对应的技能，见 [zh/trigger-audit.md](zh/trigger-audit.md)。
+- **长辈语音版**：大字、能朗读、能说话输入的十二件常办的事，见[长辈语音版](https://mohitagw15856.github.io/pm-claude-skills/cn-voice.html)。朗读和语音输入靠浏览器自带的功能，部分浏览器不支持语音输入。
+- **技能长图**：把一个技能做成可以发朋友圈、发群的长图，带二维码，见[技能长图](https://mohitagw15856.github.io/pm-claude-skills/cn-long-image.html)。图片在浏览器里生成，不上传。
+- **企业微信侧边栏找技能**：一个可以放进企业微信侧边栏的搜索页，配置方法见 [zh/wecom-sidebar.md](zh/wecom-sidebar.md)。没有在真实的企业微信里实测过。
+- **每周一篇小红书、B 站草稿**：`node scripts/cn-weekly-post.mjs` 按时节挑一个技能，写出两份草稿，不调用模型，发布由你自己决定。
+- **上架资料按平台裁剪**：`node integrations/cn-agent-stores/fit.mjs --skill <名称> --store <平台>`，按你在平台表单上看到的字数上限裁剪。各平台的上限我们没有核实过，需要自己填。
+- **学习路径一键串起来**：`npx pm-claude-skills chain path-graduate --prompt --text "…"` 把一条学习路径变成一段可以贴进任何助手的提示词，不需要密钥。
+- **待翻译清单**：还没有中文版的技能按使用量排了前二百，见 [zh/translation-queue.md](zh/translation-queue.md)。
+- **区域维护者**：中国大陆和港澳台各一个席位，目前都空缺，见 [REGIONAL-MAINTAINERS.md](REGIONAL-MAINTAINERS.md)。
+- **中国版年度报告**：中文这一侧有什么、查过什么、没查过什么，见 [reports/china-2026.md](reports/china-2026.md)。
 
 ## 九、反馈
 
@@ -227,7 +240,7 @@ What is in place, and what still needs an account or a decision.
 | Reviewer programme in Chinese | `docs/zh/reviewers.md`, `docs/zh/review-board.md`, Gitee issue template | No review recorded yet. Needs outreach to practitioners |
 | Official sources | `data/cn-official-sources.json`, `scripts/check-cn-sources.mjs` | Hotlines and sites not yet opened and confirmed one by one; set `verified` when done |
 | Seasonal page and paths | `web/cn-seasons.json`, `web/cn-paths.json`, `scripts/check-cn-pages.mjs` | Review the month windows each year |
-| Chinese routing quality | `docs/ZH-ROUTING.md`, 368 requests, `npm run eval:zh-routing` | Nothing |
+| Chinese routing quality | `docs/ZH-ROUTING.md`, 418 requests, `npm run eval:zh-routing` | Nothing |
 | Router model on ModelScope | `.github/workflows/publish-modelscope-model.yml` trains `integrations/router-model/pm_router.py` and publishes mohitagw15856/pm-skills-router (variable `MODELSCOPE_MODEL`) on every release | Nothing |
 | Intranet offline pack | `scripts/build-offline-pack.mjs`; `deploy-playground.yml` serves it at [/offline/pm-skills-offline.zip](https://mohitagw15856.github.io/pm-claude-skills/offline/pm-skills-offline.zip) and the `offline-pack` job in `publish-gitee-release.yml` attaches it to each Gitee release | Nothing beyond `GITEE_TOKEN`. Guides: `docs/zh/offline.md`, `docs/zh/local-models.md` |
 | Xiaohongshu share cards | `web/card.html`; Chinese text from `scripts/build-share-cards.mjs` (`web/card-zh.json`, built on deploy) | Nothing |

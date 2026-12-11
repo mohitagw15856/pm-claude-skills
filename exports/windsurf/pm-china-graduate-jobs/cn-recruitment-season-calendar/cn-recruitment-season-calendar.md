@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "校招投递进度表"
 - "秋招投了很多怎么管理"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-recruitment-season-calendar | source: skills/cn-recruitment-season-calendar/SKILL.md | sha256: 9119cda8047da22246e2a21a75045e92668a7be8f50c867688d71848c540545f | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-recruitment-season-calendar | source: skills/cn-recruitment-season-calendar/SKILL.md | sha256: 9119cda8047da22246e2a21a75045e92668a7be8f50c867688d71848c540545f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -75,5 +75,5 @@ Ask for (if not already provided), else infer and label:
 - "独立站投放brief"
 - "海外广告测试计划"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-cross-border-ad-brief | source: skills/cn-cross-border-ad-brief/SKILL.md | sha256: 6d3a9bc76e378fcf7ebfe8f4dead0459485cd7b258a84dc3c64b66a3143ab90d | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-cross-border-ad-brief | source: skills/cn-cross-border-ad-brief/SKILL.md | sha256: 6d3a9bc76e378fcf7ebfe8f4dead0459485cd7b258a84dc3c64b66a3143ab90d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

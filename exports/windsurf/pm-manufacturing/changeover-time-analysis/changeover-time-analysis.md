@@ -81,5 +81,5 @@ What to prepare, who watches, what to time, and what would count as success.
 - "Where is the waste in this set-up?"
 - "Estimate the changeover time if we pre-stage tooling"
 
-<!-- pm-claude-skills v87.0.0 | skill: changeover-time-analysis | source: skills/changeover-time-analysis/SKILL.md | sha256: 892bc213df96e20e6b440799d1ced6f435fcb4b00a384aef03aa4161a9f47886 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: changeover-time-analysis | source: skills/changeover-time-analysis/SKILL.md | sha256: 892bc213df96e20e6b440799d1ced6f435fcb4b00a384aef03aa4161a9f47886 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

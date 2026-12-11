@@ -93,5 +93,5 @@ The parts that depend on the store's own form.
 - "Describe our agent's permissions honestly"
 - "Prepare our agent marketplace submission"
 
-<!-- pm-claude-skills v87.0.0 | skill: agent-store-listing | source: skills/agent-store-listing/SKILL.md | sha256: 6f6081f9a96ec9e9e712de5372a1f3b6aec04aa207d0ecc7295335d27d0ef621 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: agent-store-listing | source: skills/agent-store-listing/SKILL.md | sha256: 6f6081f9a96ec9e9e712de5372a1f3b6aec04aa207d0ecc7295335d27d0ef621 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

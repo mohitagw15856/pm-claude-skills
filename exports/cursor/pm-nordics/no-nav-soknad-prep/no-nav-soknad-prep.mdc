@@ -87,5 +87,5 @@ Conditions, waiting periods, how income is calculated, and rules for people who 
 - "Respond to this letter from NAV"
 - "Write an appeal to NAV"
 
-<!-- pm-claude-skills v87.0.0 | skill: no-nav-soknad-prep | source: skills/no-nav-soknad-prep/SKILL.md | sha256: d4ca2a6c2a8628f2b42482b94d9af33e2b0f3f123cb3c265cce29829d8846d1b | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: no-nav-soknad-prep | source: skills/no-nav-soknad-prep/SKILL.md | sha256: d4ca2a6c2a8628f2b42482b94d9af33e2b0f3f123cb3c265cce29829d8846d1b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

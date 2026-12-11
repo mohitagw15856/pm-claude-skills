@@ -80,5 +80,5 @@ The legal period for returning the deposit, any penalty for late return, and the
 - "Compare my two états des lieux"
 - "Write to my French landlord about the deposit"
 
-<!-- pm-claude-skills v87.0.0 | skill: fr-depot-de-garantie-litige | source: skills/fr-depot-de-garantie-litige/SKILL.md | sha256: bcc7ebb353870891f06a58a3550de4088b66f45f660895c4b5098bbc56659595 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: fr-depot-de-garantie-litige | source: skills/fr-depot-de-garantie-litige/SKILL.md | sha256: bcc7ebb353870891f06a58a3550de4088b66f45f660895c4b5098bbc56659595 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

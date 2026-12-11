@@ -82,5 +82,5 @@ What is logged for each withdrawn item.
 - "Write our deselection criteria into a table"
 - "Draft a notice explaining the stock edit"
 
-<!-- pm-claude-skills v87.0.0 | skill: collection-weeding-rationale | source: skills/collection-weeding-rationale/SKILL.md | sha256: 4d69a86cc78cd69c09c8d5880f6e87c836205c2f4b4b51c0fc87f8837b2e88b7 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: collection-weeding-rationale | source: skills/collection-weeding-rationale/SKILL.md | sha256: 4d69a86cc78cd69c09c8d5880f6e87c836205c2f4b4b51c0fc87f8837b2e88b7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

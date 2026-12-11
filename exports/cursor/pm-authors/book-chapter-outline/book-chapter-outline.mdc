@@ -81,5 +81,5 @@ Only if needed, with the reason for each move. The author's events are rearrange
 - "Which chapters are not earning their place?"
 - "Track my subplots across the chapters"
 
-<!-- pm-claude-skills v87.0.0 | skill: book-chapter-outline | source: skills/book-chapter-outline/SKILL.md | sha256: fa3b333af268613ebe3928eadbab5523483b46c675b1e880ed3aae01a6ec6487 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: book-chapter-outline | source: skills/book-chapter-outline/SKILL.md | sha256: fa3b333af268613ebe3928eadbab5523483b46c675b1e880ed3aae01a6ec6487 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

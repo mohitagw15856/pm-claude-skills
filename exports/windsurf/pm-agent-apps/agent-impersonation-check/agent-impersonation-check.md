@@ -77,5 +77,5 @@ Approvals happen only in the agent's own app, for something you asked for. Your 
 - "A booking bot called asking for my card number"
 - "I tapped a link that said it was from my agent; what now?"
 
-<!-- pm-claude-skills v87.0.0 | skill: agent-impersonation-check | source: skills/agent-impersonation-check/SKILL.md | sha256: a58efd811c19c2bf662eef90eeadc372aab61492ddd28533b4266c43b51a91a8 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: agent-impersonation-check | source: skills/agent-impersonation-check/SKILL.md | sha256: a58efd811c19c2bf662eef90eeadc372aab61492ddd28533b4266c43b51a91a8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -73,5 +73,5 @@ Ask for (if not already provided), else infer and label:
 - "行测和综合知识怎么复习"
 - "银行秋招笔试计划"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-bank-written-test-plan | source: skills/cn-bank-written-test-plan/SKILL.md | sha256: db7e0616fb3b486af76a07d84425ba98db8eaa8f218033ec355e8ae5552322aa | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-bank-written-test-plan | source: skills/cn-bank-written-test-plan/SKILL.md | sha256: db7e0616fb3b486af76a07d84425ba98db8eaa8f218033ec355e8ae5552322aa | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

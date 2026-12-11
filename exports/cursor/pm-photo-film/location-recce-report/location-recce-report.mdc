@@ -98,5 +98,5 @@ Indexed to the sections above.
 - "Compare these two locations"
 - "What permissions do we need to ask for?"
 
-<!-- pm-claude-skills v87.0.0 | skill: location-recce-report | source: skills/location-recce-report/SKILL.md | sha256: 23a60036fa52d265f495e21ba350bc9b23197781b3f22c286cea1445b8a75cd9 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: location-recce-report | source: skills/location-recce-report/SKILL.md | sha256: 23a60036fa52d265f495e21ba350bc9b23197781b3f22c286cea1445b8a75cd9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

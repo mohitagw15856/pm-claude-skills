@@ -89,5 +89,5 @@ Whether reporting thresholds may be met and what was notified, for them to confi
 - "Summarise this failure for the executive team"
 - "What actions come out of this outage?"
 
-<!-- pm-claude-skills v87.0.0 | skill: telecom-major-incident-report | source: skills/telecom-major-incident-report/SKILL.md | sha256: f1c27b0534007cce705fc17550925e3a416c7361753451b42cc53020ff53a80d | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: telecom-major-incident-report | source: skills/telecom-major-incident-report/SKILL.md | sha256: f1c27b0534007cce705fc17550925e3a416c7361753451b42cc53020ff53a80d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -87,5 +87,5 @@ Examiner; lender's or courier's agreement where applicable.
 - "Turn my notes into a proper condition report"
 - "What photos should accompany this report?"
 
-<!-- pm-claude-skills v87.0.0 | skill: object-condition-report | source: skills/object-condition-report/SKILL.md | sha256: 56ea467c68352c1801eb06631d9813c316490e03f6e65f19fa4b0f6ef9024e6d | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: object-condition-report | source: skills/object-condition-report/SKILL.md | sha256: 56ea467c68352c1801eb06631d9813c316490e03f6e65f19fa4b0f6ef9024e6d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

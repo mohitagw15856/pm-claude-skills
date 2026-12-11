@@ -2,6 +2,15 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Proof and China (v88.0.0)
+
+Less added, more checked: what stands behind each skill, and four China packs for work away from a desk.
+
+- **Proof:** the [proof page](https://mohitagw15856.github.io/pm-claude-skills/proof.html) shows the evidence on file for any skill, the [verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html) is empty until a practitioner signs one off, and the [retirement candidates report](RETIREMENT-CANDIDATES.md) lists skills with nothing behind them.
+- **China:** factory floor, small shop, public sector and parents packs; a voice page for older users, long-image posters and a WeCom sidebar finder; better Chinese routing, with the caveat stated in the [China report](reports/china-2026.md).
+- **Tools:** skills that search or read a page first ([live data](../integrations/live-data/README.md)), provider presets, learning paths that run as chains, `team report`, a [local-first pack](LOCAL-FIRST.md) and a fifty-skill plugin.
+- **Direction:** a [requests board](https://mohitagw15856.github.io/pm-claude-skills/requests.html), [regional maintainers](REGIONAL-MAINTAINERS.md) and a [team edition proposal](TEAM-EDITION.md).
+
 ## Professions, regions and China (v87.0.0)
 
 Forty-one new bundles, a way to build a bundle from one spec file, and a much larger set of tools for Chinese-speaking users.

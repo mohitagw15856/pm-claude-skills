@@ -82,5 +82,5 @@ Whether a root cause investigation is being opened, and its owner.
 - "Set out the disposition options"
 - "What is missing from this non-conformance report?"
 
-<!-- pm-claude-skills v87.0.0 | skill: non-conformance-report-draft | source: skills/non-conformance-report-draft/SKILL.md | sha256: f9e37128e5f1a158cc91be306e574503954593443c554f7fa05f9218d992e35b | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: non-conformance-report-draft | source: skills/non-conformance-report-draft/SKILL.md | sha256: f9e37128e5f1a158cc91be306e574503954593443c554f7fa05f9218d992e35b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 // Minimal multi-provider completion client (Node 18+ fetch, zero dependencies).
 // Used by the Council for cross-provider adversarial review — the point is that
 // the critic is a DIFFERENT vendor's model than the author.
@@ -74,7 +75,7 @@ const PROVIDERS = {
   },
   compatible: {
     env: 'PM_SKILLS_COMPAT_API_KEY',
-    get defaultModel() { return process.env.PM_SKILLS_COMPAT_MODEL || ''; },
+    get defaultModel() { return process.env.PM_SKILLS_COMPAT_MODEL || (compatPreset() || {}).model || ''; },
     async complete({ key, model, system, user, maxTokens }) {
       const base = compatBase();
       if (!model) throw new Error('PM_SKILLS_COMPAT_MODEL not set (the model name your service expects)');
@@ -89,8 +90,24 @@ const PROVIDERS = {
   },
 };
 
+// PM_SKILLS_COMPAT_PRESET=<id> names a service this package already knows the address
+// of (bin/lib/provider-presets.json), so only the key has to be set. An explicit base
+// address or model always wins over the preset.
+let PRESETS = null;
+export function compatPresets() {
+  if (!PRESETS) { try { PRESETS = JSON.parse(readFileSync(new URL('./provider-presets.json', import.meta.url), 'utf8')).presets || {}; } catch { PRESETS = {}; } }
+  return PRESETS;
+}
+export function compatPreset(id = process.env.PM_SKILLS_COMPAT_PRESET) {
+  const key = String(id || '').trim().toLowerCase();
+  if (!key) return null;
+  const all = compatPresets();
+  if (!Object.prototype.hasOwnProperty.call(all, key)) throw new Error(`Unknown PM_SKILLS_COMPAT_PRESET "${key}". Known: ${Object.keys(all).join(', ') || 'none'}`);
+  return all[key];
+}
+
 // The base address for the "compatible" provider: https only, no trailing slash.
-export function compatBase(value = process.env.PM_SKILLS_COMPAT_BASE_URL) {
+export function compatBase(value = process.env.PM_SKILLS_COMPAT_BASE_URL || (compatPreset() || {}).base) {
   const base = String(value || '').trim().replace(/\/+$/, '');
   if (!base) throw new Error('PM_SKILLS_COMPAT_BASE_URL not set (for example https://api.example.com/v1)');
   let u; try { u = new URL(base); } catch { throw new Error('PM_SKILLS_COMPAT_BASE_URL is not a valid address'); }
@@ -98,13 +115,15 @@ export function compatBase(value = process.env.PM_SKILLS_COMPAT_BASE_URL) {
   return base;
 }
 
+function compatPresetOk() { try { const p = compatPreset(); return !!(p && p.base && (p.model || process.env.PM_SKILLS_COMPAT_MODEL)); } catch { return false; } }
+
 export function provider(id) {
   const p = PROVIDERS[id];
   if (!p) throw new Error(`Unknown provider "${id}" — use: ${Object.keys(PROVIDERS).join(', ')}`);
   return p;
 }
 export function available() {
-  return Object.entries(PROVIDERS).filter(([id, p]) => process.env[p.env] && (id !== 'compatible' || (process.env.PM_SKILLS_COMPAT_BASE_URL && process.env.PM_SKILLS_COMPAT_MODEL))).map(([id]) => id);
+  return Object.entries(PROVIDERS).filter(([id, p]) => process.env[p.env] && (id !== 'compatible' || ((process.env.PM_SKILLS_COMPAT_BASE_URL && process.env.PM_SKILLS_COMPAT_MODEL) || compatPresetOk()))).map(([id]) => id);
 }
 export async function complete(id, { model, system, user, maxTokens = 4096 }) {
   const p = provider(id);

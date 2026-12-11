@@ -87,5 +87,5 @@ What the client has committed to and what the trainer will do.
 - "What do I need to refer before we start?"
 - "Outline the first four weeks"
 
-<!-- pm-claude-skills v87.0.0 | skill: pt-client-intake-summary | source: skills/pt-client-intake-summary/SKILL.md | sha256: e74ff4884a4c21705720fff31fc025d4a769d6affe3c45e03d52e1da231d85ab | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: pt-client-intake-summary | source: skills/pt-client-intake-summary/SKILL.md | sha256: e74ff4884a4c21705720fff31fc025d4a769d6affe3c45e03d52e1da231d85ab | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

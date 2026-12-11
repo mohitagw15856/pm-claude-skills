@@ -1,0 +1,21 @@
+{
+  "name": "pm-top-50",
+  "displayName": "PM Skills: Top 50",
+  "version": "1.0.0",
+  "description": "Fifty skills with the most behind them: every one is production-ready and has an eval case kept with it. One small plugin to install first, and the one submitted to plugin directories that limit size",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "starter",
+    "curated",
+    "production-ready",
+    "evaluated"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

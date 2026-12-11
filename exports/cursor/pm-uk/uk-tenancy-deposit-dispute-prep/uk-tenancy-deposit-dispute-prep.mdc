@@ -83,5 +83,5 @@ The scheme's process, deadlines and evidence format; rules differ between Englan
 - "Which of these charges should I challenge?"
 - "Write a settlement offer to my landlord"
 
-<!-- pm-claude-skills v87.0.0 | skill: uk-tenancy-deposit-dispute-prep | source: skills/uk-tenancy-deposit-dispute-prep/SKILL.md | sha256: 54e12a0f821b9f0658cb70a6afed291a86bf16d98b2feb06066093c8f90263ac | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: uk-tenancy-deposit-dispute-prep | source: skills/uk-tenancy-deposit-dispute-prep/SKILL.md | sha256: 54e12a0f821b9f0658cb70a6afed291a86bf16d98b2feb06066093c8f90263ac | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

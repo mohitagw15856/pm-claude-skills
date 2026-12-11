@@ -191,12 +191,12 @@ def agents(c):
 
 def releases(c):
     W,H=920,340
-    rel=[("v84.2.0","29 Nov","Learning, teams and evidence",["Video, team, learning packs","Team init, Desktop bundle","Uplift ledger, evidence pack"],c['muted']),
-         ("v85.0.0","7 Dec","Agents that act and buy",["Muse cards, Muse Code","Purchase gate, receipts","Goals and a spend ledger"],c['blue']),
-         ("v86.0.0","7 Dec","Every agent app",["One agents command","Pocket and Chinese cards","Wallet, switching, families"],c['purple']),
-         ("v87.0.0","11 Dec","Professions, regions and China",["41 new bundles","Everyday life in China","Bundle scaffolder, gap finder"],c['green'])]
+    rel=[("v85.0.0","7 Dec","Agents that act and buy",["Muse cards, Muse Code","Purchase gate, receipts","Goals and a spend ledger"],c['muted']),
+         ("v86.0.0","7 Dec","Every agent app",["One agents command","Pocket and Chinese cards","Wallet, switching, families"],c['blue']),
+         ("v87.0.0","11 Dec","Professions, regions and China",["41 new bundles","Everyday life in China","Bundle scaffolder, gap finder"],c['purple']),
+         ("v88.0.0","11 Dec","Proof and China",["Evidence for every skill","Four new China packs","Presets, live data, chains"],c['green'])]
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
-       '<title>Recent releases: v84.2.0 Learning, teams and evidence (29 November), v85.0.0 Agents that act and buy (7 December), v86.0.0 Every agent app (7 December) and v87.0.0 Professions, regions and China (11 December), the latest.</title>',
+       '<title>Recent releases: v85.0.0 Agents that act and buy (7 December), v86.0.0 Every agent app (7 December), v87.0.0 Professions, regions and China (11 December) and v88.0.0 Proof and China (11 December), the latest.</title>',
        f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
        f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What\'s new, release by release</text>',
        f'<line x1="70" y1="96" x2="850" y2="96" stroke="{c["border"]}" stroke-width="4" stroke-linecap="round"/>']
@@ -207,14 +207,34 @@ def releases(c):
         o.append(f'<text x="{cx}" y="70" text-anchor="middle" font-size="12" fill="{c["muted"]}">{esc(d)}</text>'
                  f'<rect x="{x}" y="126" width="204" height="190" rx="14" fill="{c["panel"]}" stroke="{col if latest else c["border"]}" stroke-width="{2 if latest else 1}"/>'
                  f'<text x="{x+18}" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="{col}">{esc(v)}{"  · latest" if latest else ""}</text>'
-                 f'<text x="{x+18}" y="182" font-size="13.5" font-weight="700" fill="{c["text"]}">{esc(t)}</text>')
+                 f'<text x="{x+18}" y="182" font-size="{13.5 if len(t)<=24 else 11.5}" font-weight="700" fill="{c["text"]}">{esc(t)}</text>')
         for j,ch in enumerate(chips):
             o.append(f'<rect x="{x+18}" y="{200+j*36}" width="168" height="26" rx="13" fill="{c["soft"]}"/>'
                      f'<text x="{x+30}" y="{217+j*36}" font-size="11.5" fill="{c["text"]}">{esc(ch)}</text>')
     o.append('</svg>')
     return '\n'.join(o)
 
-for name,fn in (("skill-flow",how),("releases",releases),("agents-routes",agents),("duet-flow",flow),("duet-setup",setup),("duet-brief",brief)):
+def thirty(c):
+    cols=[("For China",c['red'],["Voice page for older users","Long-image skill posters","Register switch skill","Factory floor pack","Small shop owner pack","Public sector pack","Parents' pack","Store kits fitted per platform","Weekly post drafts","Routing synonyms","Translation queue","WeCom sidebar finder"]),
+          ("Learned from new AI companies",c['blue'],["Skills that search first","Skills that read a page first","Provider presets, key only","Demo clips in Chinese","Free runs on sponsor credit","A free route beside every sponsor","Sponsor statistics page","Works-with directory"]),
+          ("For the long run",c['green'],["Proof for every skill","Verified list, empty and honest","Retirement candidates report","A fifty-skill plugin","Learning paths run as chains","Local-first pack","Regional maintainers","Team report","Requests board","China annual report"])]
+    W,H=920,470
+    o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
+       '<title>What v88 adds, in three groups. For China: a voice page for older users, long-image posters, a register switch skill, packs for the factory floor, small shops, the public sector and parents, store kits fitted per platform, weekly post drafts, routing synonyms, a translation queue and a WeCom sidebar finder. Learned from new AI companies: skills that search or read a page first, provider presets, demo clips in Chinese, free runs on sponsor credit, a free route beside every sponsor, a sponsor statistics page and a works-with directory. For the long run: proof for every skill, a verified list, a retirement candidates report, a fifty-skill plugin, learning paths that run as chains, a local-first pack, regional maintainers, a team report, a requests board and a China annual report.</title>',
+       f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
+       f'<text x="{W//2}" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What v88 adds</text>']
+    for i,(title,col,rows) in enumerate(cols):
+        x=20+i*300
+        o.append(f'<rect x="{x}" y="66" width="280" height="384" rx="14" fill="{c["panel"]}" stroke="{c["border"]}"/>'
+                 f'<rect x="{x}" y="66" width="280" height="6" rx="3" fill="{col}"/>'
+                 f'<text x="{x+20}" y="102" font-size="14" font-weight="800" fill="{col}">{esc(title)}</text>')
+        for j,r in enumerate(rows):
+            y=132+j*26
+            o.append(f'<circle cx="{x+26}" cy="{y-4}" r="3.5" fill="{col}"/><text x="{x+40}" y="{y}" font-size="12.5" fill="{c["text"]}">{esc(r)}</text>')
+    o.append('</svg>')
+    return '\n'.join(o)
+
+for name,fn in (("skill-flow",how),("releases",releases),("v88-adds",thirty),("agents-routes",agents),("duet-flow",flow),("duet-setup",setup),("duet-brief",brief)):
     for theme,pal,suf in (("dark",DARK,""),("light",LIGHT,"-light")):
         s=fn(pal)
         assert '—' not in s, name

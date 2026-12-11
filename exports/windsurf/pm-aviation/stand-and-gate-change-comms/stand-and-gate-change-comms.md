@@ -81,5 +81,5 @@ Passengers needing assistance already en route or at the old gate, and who is co
 - "Who needs to acknowledge this change?"
 - "Fix how we communicate stand changes"
 
-<!-- pm-claude-skills v87.0.0 | skill: stand-and-gate-change-comms | source: skills/stand-and-gate-change-comms/SKILL.md | sha256: 72731b7a6e89b77c7a5bed110e9da1a806a2b1beba91e71ff44a1be9c4506097 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: stand-and-gate-change-comms | source: skills/stand-and-gate-change-comms/SKILL.md | sha256: 72731b7a6e89b77c7a5bed110e9da1a806a2b1beba91e71ff44a1be9c4506097 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

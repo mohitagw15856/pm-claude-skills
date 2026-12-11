@@ -78,5 +78,5 @@ Tool-using / agentic design practice — bounded control loops, least-privilege 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/agent-spec.html
 
-<!-- pm-claude-skills v87.0.0 | skill: agent-spec | source: skills/agent-spec/SKILL.md | sha256: d32c1a32e82f43fa077795a27bc292d9ada420cdd081a69e2324ff2688f34ff8 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: agent-spec | source: skills/agent-spec/SKILL.md | sha256: d32c1a32e82f43fa077795a27bc292d9ada420cdd081a69e2324ff2688f34ff8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

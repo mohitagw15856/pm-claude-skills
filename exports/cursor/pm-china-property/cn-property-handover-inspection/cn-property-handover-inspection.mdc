@@ -70,5 +70,5 @@ Ask for (if not already provided), else infer and label:
 - "新房交付怎么验"
 - "精装房验收"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-property-handover-inspection | source: skills/cn-property-handover-inspection/SKILL.md | sha256: a191364ef8dda25bfb6dde39aa7a4f076af2fa16f94b4a6d61acf682a93c67bb | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-property-handover-inspection | source: skills/cn-property-handover-inspection/SKILL.md | sha256: a191364ef8dda25bfb6dde39aa7a4f076af2fa16f94b4a6d61acf682a93c67bb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

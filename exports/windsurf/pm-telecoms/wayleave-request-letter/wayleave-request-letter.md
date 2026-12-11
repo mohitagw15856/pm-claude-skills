@@ -74,5 +74,5 @@ Any reference to statutory powers, compensation, term or termination, which they
 - "Chase a wayleave we sent six weeks ago"
 - "Summarise the proposal for the building owner"
 
-<!-- pm-claude-skills v87.0.0 | skill: wayleave-request-letter | source: skills/wayleave-request-letter/SKILL.md | sha256: 52162fcb54c9684bbf7c371a3c599486a5640e801e54b16d3e9065b71dc0c934 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: wayleave-request-letter | source: skills/wayleave-request-letter/SKILL.md | sha256: 52162fcb54c9684bbf7c371a3c599486a5640e801e54b16d3e9065b71dc0c934 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

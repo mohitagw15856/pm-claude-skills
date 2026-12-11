@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Works with: every tool the library plugs into | PM Skills</title>
+<meta name="description" content="Every tool PM Skills has an integration for: Slack, Feishu, DingTalk, WeCom, Zapier, n8n, Dify, VS Code, Raycast and more, with an honest note on which have been run live." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/works-with.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .wrap { max-width: 920px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  table { border-collapse: collapse; font-size: 14px; margin: 10px 0; width: 100%; }
+  td, th { border: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .kinds { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; padding: 0; list-style: none; }
+  .kinds a { display: inline-block; border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; font-size: 13.5px; text-decoration: none; }
+  .no { color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>Works with</h1><p class="tagline">Every tool the library plugs into, and how far each has been tested</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="wrap">
+  <p class="lead">A skill is a text file, so it runs anywhere a model does. These are the places where the wiring is already done: a folder in the repository with a recipe you can follow.</p>
+  <p class="hint" id="summary" role="status" aria-live="polite">Loading…</p>
+  <nav aria-label="Kinds of tool"><ul class="kinds" id="kinds"></ul></nav>
+  <div id="list"></div>
+  <h2>Get your tool listed</h2>
+  <p class="lead">A tool is listed when the repository holds a working recipe for it: a folder under <code>integrations/</code> with a README. Open an issue or a pull request on <a href="https://github.com/mohitagw15856/pm-claude-skills">GitHub</a>. A listing is not for sale; sponsor placements are separate and labelled, see <a href="sponsor.html">the sponsor page</a>.</p>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text !== undefined && text !== null) e.textContent = text; if (cls) e.className = cls; return e; }
+  var ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  var REPO = 'https://github.com/mohitagw15856/pm-claude-skills/tree/main/integrations/';
+  fetch('works-with.json').then(function (r) { return r.json(); }).then(function (d) {
+    var tools = (d.tools || []).filter(function (t) { return t && ID.test(t.id); });
+    var live = tools.filter(function (t) { return t.live === true; }).length;
+    document.getElementById('summary').textContent = tools.length + ' tools. ' + live + ' run against the real service by a maintainer so far; the rest are built to each service\'s public documentation and tested offline where possible.';
+    var kinds = document.getElementById('kinds'), list = document.getElementById('list');
+    Object.keys(d.kinds || {}).forEach(function (k) {
+      if (!ID.test(k)) return;
+      var rows = tools.filter(function (t) { return t.kind === k; });
+      if (!rows.length) return;
+      var li = el('li'), a = el('a', d.kinds[k] + ' (' + rows.length + ')'); a.href = '#' + k; li.appendChild(a); kinds.appendChild(li);
+      var h = el('h2', d.kinds[k]); h.id = k; list.appendChild(h);
+      var table = el('table'), head = el('tr');
+      ['Tool', 'What you can do', 'Run live by a maintainer'].forEach(function (x) { var th = el('th', x); th.scope = 'col'; head.appendChild(th); });
+      var thead = el('thead'); thead.appendChild(head); table.appendChild(thead);
+      var body = el('tbody');
+      rows.forEach(function (t) {
+        var tr = el('tr'), td = el('td'), link = el('a', t.name); link.href = REPO + t.id; link.rel = 'noopener'; td.appendChild(link); tr.appendChild(td);
+        tr.appendChild(el('td', t.what));
+        tr.appendChild(el('td', t.live === true ? 'Yes, ' + String(t.checked || '') : 'Not yet', t.live === true ? '' : 'no'));
+        body.appendChild(tr);
+      });
+      table.appendChild(body); list.appendChild(table);
+    });
+  }).catch(function () { document.getElementById('summary').textContent = 'The list did not load.'; });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

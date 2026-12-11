@@ -9,6 +9,35 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [88.0.0] - Proof and China - 2026-12-11
+
+### Added
+- **Proof for every skill** (`scripts/build-skill-proof.mjs`, `web/skill-proof.json`, `proof.html`): the evidence on file for each skill, read from the eval cases, the uplift ledger, tester reports, small-model runs, practitioner reviews and the long-term-support list. A skill with nothing is shown as having nothing.
+- **Verified list** (`verified.html`): skills a practitioner has signed off. It is empty, and says so.
+- **Retirement candidates report** (`scripts/retire-report.mjs`, `docs/RETIREMENT-CANDIDATES.md`) and a "Finding candidates" section in the deprecation policy. The script retires nothing.
+- **`pm-top-50`**: fifty production-ready skills that each have an eval case, in under 200 files, for plugin directories that limit size.
+- **Four China bundles, six skills in each:** `pm-china-factory-floor`, `pm-china-small-shop`, `pm-china-public-sector`, `pm-china-family-learning`; and `cn-register-switch` in `pm-china-work`.
+- **Pages for Chinese-speaking users:** a voice page for older users (`cn-voice.html`), long-image posters drawn in the browser (`cn-long-image.html`) and a WeCom sidebar skill finder (`wecom-sidebar.html`, `docs/zh/wecom-sidebar.md`). The sidebar has not been tried inside a WeCom workspace.
+- **Chinese synonyms for routing** (`data/zh-aliases.json`), fifty more routing cases, and a translation queue of the two hundred most-used untranslated skills (`docs/zh/translation-queue.md`). Two skills were translated in this release, not two hundred.
+- **Store kit fitting** (`integrations/cn-agent-stores/fit.mjs`): cuts a kit to the limits you read off a store's form. No store limit has been verified, so none is filled in.
+- **Weekly post drafts** (`scripts/cn-weekly-post.mjs`) for Xiaohongshu and Bilibili, with no model call.
+- **Live-data runner** (`integrations/live-data`): gives a skill search results or the text of a page first, with your own SerpApi key or Crawlbase token. Not run against either service.
+- **Provider presets** (`PM_SKILLS_COMPAT_PRESET`, `bin/lib/provider-presets.json`): name a mainland model service and set only the key. Not live-tested against each provider.
+- **Free runs on a sponsor's credits** in the hosted Worker (`SPONSOR_RUN_*` secrets), off unless all four are set, counted per sponsor per month, and named under each answer. Needs a Worker redeploy; not run against a real sponsor endpoint.
+- **Sponsored-skill rule 6** in `SPONSORS.md` and a check (`scripts/check-sponsored-skills.mjs`): a sponsored skill names a free route.
+- **Sponsor statistics page** (`sponsor-stats.html`), a **works-with directory** (`works-with.html`, `docs/WORKS-WITH.md`) and a **requests board** (`requests.html`).
+- **Learning paths run as chains:** `chain path-<id>`, and `chain <id> --prompt` prints one prompt for any assistant, with no key.
+- **`team report`**: a team's agreed skills set against the evidence file, read locally.
+- **Local-first pack** (`docs/LOCAL-FIRST.md`): sixty short skills for small local models, chosen by size. None has a local measurement on file yet.
+- **Regional maintainers** (`docs/REGIONAL-MAINTAINERS.md`): two open seats. **Team edition** (`docs/TEAM-EDITION.md`): a proposal, nothing on sale.
+- **China edition of the annual report** (`docs/reports/china-2026.md`).
+- **Chinese demo clips**: ten more in `web/clips/`, and `build-demo-clips.mjs --skill <name> [--zh]` for one on demand.
+
+### Changed
+- Chinese routing on 418 requests: `find` 82% first and 95% in the top three, keyword 85% and 96%, router 72% and 86%. The synonyms were written after reading earlier misses, so part of the gain is fitted to this set.
+- `pm-essentials` described what it held two versions ago; its description now lists its eleven skills.
+- README: a "Where this is going" section, a v88 image, and the proof links in the trust section.
+
 ## [87.0.0] - Professions, regions and China - 2026-12-11
 
 ### Added

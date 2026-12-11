@@ -77,5 +77,5 @@ Who carries forms, how refusals are handled, and how footage of a person who dec
 - "Set up a release log"
 - "Are we covered for this use?"
 
-<!-- pm-claude-skills v87.0.0 | skill: release-form-checklist | source: skills/release-form-checklist/SKILL.md | sha256: 7a4112ecbced25437f6a838d27003cabe5b5a44c14d9fb239a69befaf5d45d35 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: release-form-checklist | source: skills/release-form-checklist/SKILL.md | sha256: 7a4112ecbced25437f6a838d27003cabe5b5a44c14d9fb239a69befaf5d45d35 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

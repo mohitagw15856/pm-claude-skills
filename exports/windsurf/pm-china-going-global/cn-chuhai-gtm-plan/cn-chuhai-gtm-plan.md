@@ -71,5 +71,5 @@ Ask for (if not already provided), else infer and label:
 - "帮我做海外上市计划"
 - "出海营销计划"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-chuhai-gtm-plan | source: skills/cn-chuhai-gtm-plan/SKILL.md | sha256: 052e2c29bcd39523b9ad2ea184a41fb27798a58afabb6c56737b6fb0cf0339a5 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-chuhai-gtm-plan | source: skills/cn-chuhai-gtm-plan/SKILL.md | sha256: 052e2c29bcd39523b9ad2ea184a41fb27798a58afabb6c56737b6fb0cf0339a5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

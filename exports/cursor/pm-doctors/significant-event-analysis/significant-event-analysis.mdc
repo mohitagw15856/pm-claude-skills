@@ -79,5 +79,5 @@ Two or three sentences in the first person for an appraisal portfolio, if wanted
 - "Help me do an SEA for my appraisal"
 - "Structure this learning event"
 
-<!-- pm-claude-skills v87.0.0 | skill: significant-event-analysis | source: skills/significant-event-analysis/SKILL.md | sha256: 8af68e809936e85c591c1c4563b3e6031b0f2343f2763a2d61b7633d55b20ac9 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: significant-event-analysis | source: skills/significant-event-analysis/SKILL.md | sha256: 8af68e809936e85c591c1c4563b3e6031b0f2343f2763a2d61b7633d55b20ac9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

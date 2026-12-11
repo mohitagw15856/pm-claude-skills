@@ -79,5 +79,5 @@ Questions for the insurer, venue or council: cover for specific activities, road
 - "Write the day plan with named roles"
 - "Who should be able to stop the event?"
 
-<!-- pm-claude-skills v87.0.0 | skill: community-event-risk-checklist | source: skills/community-event-risk-checklist/SKILL.md | sha256: 1fb9de2fc9f9c642a55f56fccee61e2842a70d51e729162e5857711934e7cbd5 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: community-event-risk-checklist | source: skills/community-event-risk-checklist/SKILL.md | sha256: 1fb9de2fc9f9c642a55f56fccee61e2842a70d51e729162e5857711934e7cbd5 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

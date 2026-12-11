@@ -67,5 +67,5 @@ Ask for (if not already provided), else infer and label:
 - "四大简历怎么写"
 - "财务岗简历"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-finance-cv | source: skills/cn-finance-cv/SKILL.md | sha256: c1105032670f299b6e0a95b4dd2476b9beb5e475e8272dc887543023a761e848 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-finance-cv | source: skills/cn-finance-cv/SKILL.md | sha256: c1105032670f299b6e0a95b4dd2476b9beb5e475e8272dc887543023a761e848 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

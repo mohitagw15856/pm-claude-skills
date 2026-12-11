@@ -68,5 +68,5 @@ Ask for (if not already provided), else infer and label:
 - "有人问在哪买怎么说"
 - "小红书客服话术"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-xhs-comment-dm-scripts | source: skills/cn-xhs-comment-dm-scripts/SKILL.md | sha256: 0f8ad5bd6cf03d81e949680dc16b26ce7246845fc09d00f09b61244fc8ce9df7 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-xhs-comment-dm-scripts | source: skills/cn-xhs-comment-dm-scripts/SKILL.md | sha256: 0f8ad5bd6cf03d81e949680dc16b26ce7246845fc09d00f09b61244fc8ce9df7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

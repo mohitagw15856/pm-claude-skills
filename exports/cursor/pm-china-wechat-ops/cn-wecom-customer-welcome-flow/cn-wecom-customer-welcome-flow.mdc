@@ -72,5 +72,5 @@ Ask for (if not already provided), else infer and label:
 - "客户标签怎么打"
 - "新加的客户怎么跟进"
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-wecom-customer-welcome-flow | source: skills/cn-wecom-customer-welcome-flow/SKILL.md | sha256: 0ae2a4ff3bef21cde74ec1dee6680dc225edf5447797f800aab475ca1e866feb | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-wecom-customer-welcome-flow | source: skills/cn-wecom-customer-welcome-flow/SKILL.md | sha256: 0ae2a4ff3bef21cde74ec1dee6680dc225edf5447797f800aab475ca1e866feb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

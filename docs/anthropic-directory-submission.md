@@ -9,6 +9,16 @@ we're at 270) and **(b) request the "Anthropic Verified" tier**, via the officia
 > version-bumps entries; community pull requests to `anthropics/claude-plugins-official` are not
 > merged. So the form is the path for both updating the listing and verified review.
 
+## Size limit: submit `plugins/pm-top-50`
+
+The directory refuses a plugin with more than 4,999 files before it scans it, and the whole repository is well over that. Point the plugin path at **`plugins/pm-top-50`**: fifty production-ready skills, each with an eval case, in under 200 files. The form's reply says a smaller folder is accepted.
+
+- Plugin path: `plugins/pm-top-50`
+- Name: `pm-top-50`
+- The description is in `plugins/pm-top-50/.claude-plugin/plugin.json`.
+
+The full library stays installable from this repository's own marketplace file. The counts quoted further down this page are from an earlier submission and are out of date.
+
 ---
 
 ## Listing fields (paste these)

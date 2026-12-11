@@ -84,5 +84,5 @@ Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills
 
 > **Confirm with the official source (官方核对渠道):** 教育行政部门和省级教育考试院。Rules change: the official source's latest notice prevails over anything written here.
 
-<!-- pm-claude-skills v87.0.0 | skill: cn-kaoyan-planner | source: skills/cn-kaoyan-planner/SKILL.md | sha256: b5c4c0cc3f9947892a4e023dc01e31415e4c11bd7d749beb8faf2e8e750d1fa6 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: cn-kaoyan-planner | source: skills/cn-kaoyan-planner/SKILL.md | sha256: b5c4c0cc3f9947892a4e023dc01e31415e4c11bd7d749beb8faf2e8e750d1fa6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

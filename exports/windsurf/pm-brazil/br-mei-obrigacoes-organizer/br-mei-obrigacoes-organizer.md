@@ -82,5 +82,5 @@ For the Portal do Empreendedor, Sebrae or an accountant.
 - "Preparar a declaração anual do MEI"
 - "What must I do each month as MEI?"
 
-<!-- pm-claude-skills v87.0.0 | skill: br-mei-obrigacoes-organizer | source: skills/br-mei-obrigacoes-organizer/SKILL.md | sha256: 8fc4dfbef47b82c2d89306d046ebd235169841fd095e2ba2262f3b34eb040844 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: br-mei-obrigacoes-organizer | source: skills/br-mei-obrigacoes-organizer/SKILL.md | sha256: 8fc4dfbef47b82c2d89306d046ebd235169841fd095e2ba2262f3b34eb040844 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

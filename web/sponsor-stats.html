@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sponsor statistics: clicks, free runs and reach | PM Skills</title>
+<meta name="description" content="Public numbers for sponsors of PM Skills: clicks on tracked sponsor links by month, free answers served on a sponsor's model credits, and the repository's reach." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/sponsor-stats.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .wrap { max-width: 920px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  table { border-collapse: collapse; font-size: 14px; margin: 10px 0; width: 100%; }
+  td, th { border: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 14px 0; padding: 0; list-style: none; }
+  .cards li { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 12px 14px; }
+  .cards b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+  .cards span { font-size: 12.5px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>Sponsor statistics</h1><p class="tagline">Clicks, free runs and reach, in public</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="wrap">
+  <p class="lead">What a sponsor of this project gets, in numbers anyone can check. Nothing here is estimated: a figure is shown only where something counted it.</p>
+
+  <h2>Reach</h2>
+  <ul class="cards" id="reach"><li><span>Loading…</span></li></ul>
+  <p class="hint" id="reachNote"></p>
+
+  <h2>Clicks on sponsor links</h2>
+  <p class="hint">Counted when a sponsor's link is routed through the project's redirect, which a sponsor can ask for. One counter per sponsor per month. Automated visits (link checkers, crawlers) are included, so treat a figure as an upper bound. Nothing about a visitor is stored.</p>
+  <div id="clicks" aria-live="polite"><p class="hint">Loading…</p></div>
+
+  <h2>Free answers on a sponsor's model credits</h2>
+  <p class="hint">A sponsor that sells model access can fund the playground's free answers in kind. Each answer then says who it was powered by, and is counted here.</p>
+  <div id="runs" aria-live="polite"><p class="hint">Loading…</p></div>
+
+  <p class="lead">Placements and how to sponsor: <a href="sponsor.html">the sponsor page</a>. Raw data: <a href="https://pm-skills-mcp.pm-claude-skills.workers.dev/stats/sponsors" rel="noopener">/stats/sponsors</a>.</p>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text !== undefined && text !== null) e.textContent = text; if (cls) e.className = cls; return e; }
+  var ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  var API = 'https://pm-skills-mcp.pm-claude-skills.workers.dev/stats/sponsors';
+  var MONTH = /^\d{4}-\d{2}$/;
+  function n(v) { return typeof v === 'number' && isFinite(v) && v >= 0 ? Math.round(v).toLocaleString('en-GB') : '–'; }
+  function table(byMonth, empty, target) {
+    var months = Object.keys(byMonth || {}).filter(function (m) { return MONTH.test(m); }).sort().reverse();
+    var ids = [];
+    months.forEach(function (m) { Object.keys(byMonth[m] || {}).forEach(function (id) { if (ID.test(id) && ids.indexOf(id) === -1) ids.push(id); }); });
+    target.textContent = '';
+    if (!months.length || !ids.length) { target.appendChild(el('p', empty, 'hint')); return; }
+    ids.sort();
+    var t = el('table'), head = el('tr'), th = el('th', 'Month'); th.scope = 'col'; head.appendChild(th);
+    ids.forEach(function (id) { var h = el('th', id, 'num'); h.scope = 'col'; head.appendChild(h); });
+    var thead = el('thead'); thead.appendChild(head); t.appendChild(thead);
+    var body = el('tbody');
+    months.forEach(function (m) {
+      var tr = el('tr'), mh = el('th', m); mh.scope = 'row'; tr.appendChild(mh);
+      ids.forEach(function (id) { tr.appendChild(el('td', n((byMonth[m] || {})[id] || 0), 'num')); });
+      body.appendChild(tr);
+    });
+    t.appendChild(body); target.appendChild(t);
+  }
+  fetch('sponsor-reach.json').then(function (r) { return r.json(); }).then(function (d) {
+    var ul = document.getElementById('reach'); ul.textContent = '';
+    [['stars', 'GitHub stars'], ['forks', 'Forks'], ['views14', 'Repository views, 14 days'], ['uniques14', 'Unique visitors, 14 days'], ['npmWeek', 'npm downloads, week'], ['npmMonth', 'npm downloads, month']].forEach(function (x) {
+      if (typeof d[x[0]] !== 'number') return;
+      var li = el('li'); li.appendChild(el('b', n(d[x[0]]))); li.appendChild(el('span', x[1])); ul.appendChild(li);
+    });
+    document.getElementById('reachNote').textContent = 'As of ' + String(d.asOf || 'an unknown date').slice(0, 10) + '. Read from GitHub and npm by the maintainer; GitHub keeps traffic for 14 days only.';
+  }).catch(function () { document.getElementById('reach').textContent = ''; document.getElementById('reachNote').textContent = 'Reach figures did not load.'; });
+  fetch(API, { credentials: 'omit', referrerPolicy: 'no-referrer' }).then(function (r) { return r.json(); }).then(function (d) {
+    table(d.months, 'No tracked clicks recorded yet.', document.getElementById('clicks'));
+    table(d.runs, 'No sponsor is funding free answers at the moment.', document.getElementById('runs'));
+  }).catch(function () {
+    document.getElementById('clicks').textContent = 'The counters could not be reached just now.';
+    document.getElementById('runs').textContent = '';
+  });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

@@ -87,5 +87,5 @@ Name pronunciation, title, facts the host intends to state.
 - "Write the pre-interview email"
 - "What should I verify before recording?"
 
-<!-- pm-claude-skills v87.0.0 | skill: podcast-guest-prep-brief | source: skills/podcast-guest-prep-brief/SKILL.md | sha256: 81e6ecdf96d76a86960a56c97e31eeab33e4fc5d10f08aab1c10321a7fcf4f78 | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: podcast-guest-prep-brief | source: skills/podcast-guest-prep-brief/SKILL.md | sha256: 81e6ecdf96d76a86960a56c97e31eeab33e4fc5d10f08aab1c10321a7fcf4f78 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

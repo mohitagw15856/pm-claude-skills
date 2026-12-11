@@ -1,186 +1,776 @@
 {
- "_comment": "Short Simplified Chinese descriptions for common skills that have no Chinese translation yet, so Chinese requests can find them. Used only where skills-i18n/zh (or zh-TW) has no translation. Not a translation: the English SKILL.md stays canonical.",
- "aliases": {
-  "prd-template": "撰写产品需求文档（PRD）：背景、目标、用户故事、功能需求、成功指标和待定问题",
-  "user-story-writer": "把需求拆成用户故事，并写验收标准（Given / When / Then）",
-  "technical-spec-template": "撰写技术方案文档：问题、方案、数据模型、API 设计、备选方案、上线和回滚计划",
-  "rice-prioritisation": "用 RICE 给需求排优先级：覆盖面、影响、信心、工作量",
-  "okr-builder": "制定 OKR：目标与关键结果，季度目标拆解到团队和个人",
-  "metrics-framework": "搭建指标体系：北极星指标、输入指标、看板",
-  "competitive-analysis": "竞品分析：对比竞争对手的定位、功能、定价和优劣势",
-  "user-research-synthesis": "用户研究综合：把访谈、问卷和反馈总结成主题和建议",
-  "user-interview-synthesis": "用户访谈总结：从访谈记录中提炼发现、原话和机会",
-  "product-launch-checklist": "产品上线检查清单：发布前的准备、沟通和回滚",
-  "go-to-market": "上市策略（GTM）：目标用户、定位、渠道、推广和上市计划",
-  "executive-summary": "一页纸摘要：给老板、高管或投资人的结论先行的汇报",
-  "stakeholder-update": "项目进展同步：给相关方和各部门的更新邮件",
-  "meeting-notes": "会议记录整理成纪要：决定、待办事项和负责人",
-  "incident-postmortem": "线上事故复盘报告：时间线、根因分析、改进项，不追责",
-  "retro-analysis": "迭代回顾会分析：总结做得好的、问题和改进行动",
-  "self-review": "写绩效自评：用成果和证据评价自己的一年",
-  "performance-review": "绩效考核评语：给下属写绩效评估，或准备年度考核",
-  "ab-test-planner": "设计 A/B 测试：假设、指标、样本量和显著性",
-  "churn-analysis": "用户流失分析：流失率上升的原因、分群和留存改进",
-  "pricing-strategy": "定价策略：怎么定价、要不要涨价、价格方案和套餐",
-  "press-release": "写新闻稿：新品发布、公司公告的通稿",
-  "investor-update": "给投资人的定期更新邮件：进展、数据、困难和需要的帮助",
-  "resignation-letter": "写辞职信：得体地提出离职并安排交接",
-  "resume": "写简历和优化简历：成果量化、通过机器筛选（ATS）",
-  "cover-letter": "写求职信或自荐信",
-  "interview-prep": "面试准备：常见面试问题、行为面试、自我介绍",
-  "offer-comparison": "比较多个 offer：薪资、福利、成长和风险",
-  "salary-negotiation": "薪资谈判陪练：HR 压价怎么办、怎么开口要价",
-  "benefits-decoder": "解读员工福利：补充医疗、企业年金、股票期权和福利手册",
-  "lease-decoder": "解读租房合同：条款有没有坑、押金和违约条款",
-  "security-deposit-recovery": "追回押金：房东不退押金或乱扣押金时怎么办",
-  "medical-bill-decoder": "核对医院账单：费用明细、重复收费和医保结算",
-  "claim-denial-decoder": "保险拒赔申诉：理赔被拒的原因和申诉信",
-  "insurance-policy-decoder": "解读保险条款：保障范围、免责条款和等待期",
-  "loan-decoder": "解读贷款合同：利率、提前还款违约金和隐藏费用",
-  "severance-agreement-decoder": "解读离职补偿协议或解除协议：签字前要注意什么",
-  "tos-decoder": "解读用户协议和隐私条款：有没有霸王条款",
-  "cn-jargon-translator": "互联网黑话翻译器：把对齐、抓手、闭环、赋能等黑话翻译成人话，周报去黑话，也能反向生成大厂味文案",
-  "cn-shuzhi-deck": "述职 PPT 大纲与讲稿：每页结论先行、图表建议、按时长控制的讲稿和问答准备",
-  "cn-year-end-bonus": "年终奖怎么算、13薪和年终奖的区别、年终奖个税单独计税还是并入综合所得、离职后年终奖被扣怎么办",
-  "cn-next-year-plan": "明年个人 OKR 或 KPI 与个人发展计划（IDP）：对齐上级目标、季度里程碑和目标沟通话术",
-  "hk-cantonese-copy": "香港粤语文案：繁体港式用语的 Instagram、Facebook、Threads 帖文和广告文案，中英夹杂自然",
-  "cn-lesson-plan": "中文教案与教学设计：新课标核心素养目标、教学重难点、按分钟的教学过程、板书设计和分层作业",
-  "cn-class-meeting": "主题班会方案：班会目标、学生主持的活动流程、讨论问题、班主任寄语和后续跟进",
-  "cn-parent-meeting": "家长会发言稿与材料：议程、班主任发言稿、PPT 大纲、家长手册和会后家长群通知，不公布个人排名",
-  "cn-term-comments": "期末评语：温暖具体、第二人称、有真实事例、不贴标签、不千篇一律的学生评语",
-  "cn-open-class": "公开课准备与说课稿：说教材、说学情、说目标、说教法、说过程、说板书，加磨课计划和应急预案",
-  "cn-school-entry": "幼升小和小升初规划：时间线、入学材料、学区与多校划片要问的问题、公办民办对比（以当地教育局为准）",
-  "cn-home-school-comms": "家校沟通：家长给老师的微信消息、请假、提意见、孩子被欺负怎么说、家长群礼仪",
-  "cn-extracurricular-plan": "兴趣班与课外安排：一周时间表、双减合规检查、学期预算、预付费风险和复盘",
-  "cn-homework-helper-parent": "家长辅导作业：按年龄讲题、提示阶梯不直接给答案、再练一道、控制情绪和作业习惯",
-  "cn-help-parents-admin": "帮爸妈办事：医保、社保、养老金认证、银行和防诈骗，远程可办与本人到场分开，附长辈版简单步骤",
-  "cn-inquiry-reply": "外贸询盘回复：判断询盘质量和买家类型，英文回复邮件加中文对照、筛选问题和跟进节奏",
-  "cn-letter-of-credit-check": "信用证审证与审单：条款审核、软条款识别、改证要求、单据不符点检查（UCP 600，需核实）",
-  "cn-trade-quotation": "外贸报价单与成本核算：出口退税、国内费用、运费保险，按 Incoterms 2020 各术语推导报价",
-  "cn-customs-docs": "报关单证清单：报关资料、单证一致性检查、申报要素、监管风险和出口退税留存资料（需核实）",
-  "cn-8d-report": "8D 报告：中英文客诉回复，5W2H 问题描述、围堵措施、发生与流出根本原因、纠正预防和结案",
-  "cn-5s-audit": "5S / 6S 检查表：整理整顿清扫清洁素养安全的评分标准、红牌清单和整改跟踪",
-  "cn-quality-traceability": "质量追溯方案：追溯单元与编码、各工序数据采集、正向反向追溯、召回演练和分阶段实施",
-  "cn-sop-writer": "作业指导书（SOP）：车间工位的作业步骤、要点与理由、质量检查、安全注意和异常处理",
-  "cn-ecommerce-listing": "写淘宝、天猫、拼多多、京东的商品标题、卖点、主图文案和详情页，并检查广告法违禁词",
-  "cn-1688-wholesale-listing": "写 1688 批发 listing：标题、起批量和阶梯价、工厂产能、定制与一件代发条款",
-  "cn-double11-promotion-plan": "做双 11、618 大促方案：目标拆解、价格与毛利测算、节奏、流量、备货客服和复盘",
-  "cn-customer-service-scripts": "写电商客服话术：售前、催付、物流、退换货、投诉和差评处理，符合平台规则",
-  "cn-company-registration": "规划公司注册：个体户还是有限公司、名称、经营范围、注册资本、流程材料和第一年合规日历",
-  "cn-equity-split": "设计创始人股权分配：比例、控制权、成熟与回购、期权池和持股平台",
-  "cn-high-tech-enterprise-application": "准备高新技术企业认定：逐条对照认定条件、预估创新能力评分、差距和材料清单",
-  "cn-zhuanjingtexin-application": "准备专精特新申报：创新型中小企业、专精特新中小企业、小巨人的梯度选择、指标自评和申报书",
-  "cn-subsidy-filing": "梳理公司能申请的政府补贴和税收优惠：政策地图、适用条件、材料和申报日历",
-  "cn-financing-bp": "写融资商业计划书（BP）：一句话定位、页面结构、关键数据、融资计划和条款提醒",
-  "cn-study-abroad-essay": "留学申请文书辅导：PS、SOP、英国本科文书、美本文书，从真实经历出发，避免模板化",
-  "cn-study-visa-prep": "准备留学签证：美国 F-1、英国、澳洲 500、加拿大学签的材料、存款证明、时间表和面签问题",
-  "cn-returnee-job-search": "海归求职规划：秋招春招时间线、应届生身份、学历认证、简历转换和落户政策",
-  "bilibili-video-script": "写 B 站视频脚本：标题封面、开头 10 秒、分章节口播、弹幕互动点和简介",
-  "zhihu-answer": "写知乎回答：先说结论、身份说明、结构化论证、案例和利益相关声明",
-  "shipinhao-script": "写视频号脚本和直播流程：前 3 秒、适合转发的内容、标题话题和合规引导",
-  "xiaoyuzhou-podcast-outline": "策划播客单集：标题、提纲与问题、冷开场、嘉宾沟通和 shownotes 时间轴",
-  "uae-gratuity-calculator": "计算阿联酋离职服务金（gratuity）并核对最终结算",
-  "gulf-job-offer-check": "检查海湾国家（迪拜、沙特等）的工作 offer：基本工资、补贴、签证费用和骗局特征",
-  "de-arbeitszeugnis-decoder": "解读德国工作推荐信（Arbeitszeugnis）里的暗语和对应评分",
-  "contract-renewal-brief": "写供应商合同续约决策简报：续约、重谈、重新招标还是退出",
-  "reviewer-rebuttal-letter": "写论文审稿意见回复信（rebuttal）：逐条回应并标注修改位置",
-  "viva-prep-pack": "准备博士论文答辩：三分钟陈述、预测问题、薄弱点和复习计划",
-  "phd-supervisor-update": "写给导师的进展汇报和组会议程",
-  "thesis-chapter-plan": "规划学位论文的一章：论点、分节、字数分配和写作日程",
-  "cn-hospital-visit-prep": "门诊就诊准备：挂哪个科、一页病情摘要、要带的资料、要问医生的问题和就诊记录表",
-  "cn-medical-report-reader": "看懂体检报告和化验单：异常指标是测什么的、对照报告自带的参考范围、要问医生的问题和复查跟踪表",
-  "cn-chronic-followup-notes": "慢病复诊记录：高血压、糖尿病等的家庭监测记录、用药记录和复诊前一页摘要",
-  "cn-second-opinion-brief": "第二诊疗意见准备：病例摘要、要带的资料和影像、要问第二位医生的问题、两个意见对照表",
-  "cn-discharge-care-plan": "出院后居家护理计划：按出院医嘱整理每日安排、用药表、复诊日历、家人分工和要打电话问清的事",
-  "cn-family-medication-list": "家庭用药清单：老人多科室用药总表、按时间的大字服药卡、请药师看的重复用药问题和随身卡",
-  "cn-rental-contract-decoder": "租房合同逐条解读：租金押金、维修责任、提前退租、转租、中介条款的坑和签约前核对清单",
-  "cn-home-buying-checklist": "买房流程清单：新房和二手房的资格问题、预算表、看房检查、产权核对和各阶段要拿的文件",
-  "cn-renovation-quote-compare": "装修报价对比：同口径逐项对比、模糊和缺失的项目、防增项、合同里要写清的内容",
-  "cn-deposit-dispute-letter": "押金退还函：房东或中介不退押金时的事实时间线、书面函、证据清单和后续途径",
-  "cn-property-handover-inspection": "收房验房清单：先看文件、逐间检查表、问题清单和整改通知书，毛坯和精装都适用",
-  "cn-mortgage-question-list": "房贷咨询清单：商贷、公积金贷、组合贷要问银行和公积金中心的问题、方案对比表和材料清单",
-  "cn-elder-care-plan": "居家养老照护计划：老人日常需求评估、每周照护安排、可咨询的社区服务、费用表和调整时机",
-  "cn-care-home-comparison": "养老院对比：参观清单、对比表、合同押金和退费要问清的问题、试住安排",
-  "cn-family-care-rota": "兄弟姐妹照护分工：照顾父母的排班表、出力出钱对照、交接记录和共同账本",
-  "cn-hospital-escort-brief": "陪诊交接单：请亲友或陪诊师带老人看病时的情况一页纸、就诊安排、要问医生的问题和不能代为决定的事",
-  "cn-family-care-meeting": "家庭照护会议：商量父母养老的议程、事实清单、开场白、难谈话题的说法和决定记录",
-  "cn-elder-home-safety-check": "居家适老化安全检查：逐间排查老人在家防摔风险、低成本改法、紧急求助安排",
-  "cn-freelance-service-contract": "自由职业服务合同：接私活、外包的工作范围、交付、修改次数、付款节点、知识产权和取消条款",
-  "cn-freelance-quote": "自由职业报价单：三档方案、按自己的数字推算日单价、不包含的内容和还价时怎么回",
-  "cn-freelance-invoice-request": "个人开票与结算：没有公司时客户要发票怎么办、要问税务和客户财务的问题、付款申请和收入记录",
-  "cn-payment-chase-script": "催款话术：客户拖欠尾款时的三次递进提醒、正式催款函、证据清单和后续途径",
-  "cn-side-income-plan": "副业计划：上班族能卖的技能、三个候选方向、每周时间表、劳动合同和税务要先确认的事、九十天试验",
-  "cn-gig-earnings-review": "灵活就业收入复盘：外卖、网约车、平台接单的流水、扣款、成本和真实时薪",
-  "cn-livestream-run-sheet": "直播执行表：主播、助播、场控、运营的分时段分工、上架和优惠动作、开播前检查和应急预案",
-  "cn-livestream-product-lineup": "直播选品与排品：引流款、福利款、利润款的搭配、毛利核算、排品顺序和库存分配",
-  "cn-livestream-review": "直播复盘：流量漏斗、时间线对照在线人数变化、产品表现、原因分析和下一场改三件事",
-  "cn-livestream-claims-check": "直播话术合规自查：绝对化用语、功效暗示、虚构原价等风险说法逐句检查和更稳妥的说法",
-  "cn-livestream-host-training": "主播培训计划：新主播的能力清单、两周练习安排、冷场和控评话术、彩排评分表",
-  "cn-livestream-traffic-plan": "直播间流量计划：预热日程、短视频和私域提醒、付费流量小额测试和止损条件",
-  "cn-video-account-positioning": "短视频账号定位：给谁看、一句话定位、人设、三个内容支柱和主页设置",
-  "cn-video-hook-bank": "短视频开头钩子库：前三秒口播和画面文字、按类型分组、每个钩子要兑现的承诺",
-  "cn-video-series-plan": "系列视频规划：系列设定、十二集选题表、单集结构模板和批量拍摄安排",
-  "cn-video-shot-list": "分镜与拍摄清单：把脚本拆成镜头、道具场地、拍摄顺序和补拍素材，一个人也能拍",
-  "cn-video-data-review": "短视频数据复盘：完播率、互动率、涨粉的单条对比、规律假设和两周实验计划",
-  "cn-video-comment-reply": "评论区回复：感谢、提问、不同意见、抬杠、咨询购买的回复写法、置顶评论和处理规则",
-  "cn-xhs-account-positioning": "小红书账号定位：读者画像、三种可重复的笔记形式、主页设置和起步十篇选题",
-  "cn-xhs-keyword-plan": "小红书关键词布局：按搜索意图整理关键词、标题首段正文标签怎么放、跟踪表",
-  "cn-xhs-brand-collab-brief": "小红书达人合作 brief：产品真相、内容要求、卖点和证据、交付时间、商业合作标注和书面条款",
-  "cn-xhs-cover-title-test": "小红书封面标题测试：八个角度的标题、四个封面方案、内容相符检查和测试办法",
-  "cn-xhs-note-data-review": "小红书笔记数据复盘：点击率、收藏占比、流量来源的单篇对比、笔记分类和接下来十篇",
-  "cn-xhs-comment-dm-scripts": "小红书评论和私信回复话术：问价、问购买方式、质疑、售后投诉、合作邀约怎么回",
-  "cn-private-domain-community-plan": "私域社群运营方案：社群定位、进群路径、每周节奏、群规、角色和衡量指标",
-  "cn-official-account-content-calendar": "公众号内容日历：栏目设置、当月选题排期、单篇简报、多渠道复用和月度回顾",
-  "cn-moments-copy": "朋友圈文案：一周的朋友圈安排，产品、客户反馈、专业知识和日常搭配，不被屏蔽",
-  "cn-community-activity-sop": "社群活动 SOP：群接龙、秒杀、答疑等活动的时间线、每一步的群内话术、异常处理和结果记录",
-  "cn-wecom-customer-welcome-flow": "企业微信客户欢迎流程：加好友后的欢迎语、标签体系、七天跟进和转人工规则",
-  "cn-miniprogram-launch-notes": "小程序上线准备：上架信息、提交审核前检查、测试矩阵、上线日安排和回滚条件",
-  "cn-chuhai-localisation-brief": "出海本地化方案：语言、界面格式、支付、客服、品牌要改什么不改什么、母语审校安排",
-  "cn-chuhai-compliance-questions": "出海合规问题清单：产品准入、数据隐私、税务关务、雇佣、境外投资等要问顾问的问题",
-  "cn-overseas-entity-question-list": "海外主体设立问题清单：要不要注册海外公司、候选地对比、ODI 和外汇等境内侧问题",
-  "cn-chuhai-gtm-plan": "出海首发计划：滩头客户、本地化定位、渠道测试预算、九十天时间线和止损线",
-  "cn-chuhai-first-hires-plan": "出海团队首批招聘计划：先招哪个岗位、本地招聘还是外派、雇佣方式问题和总部协作约定",
-  "cn-cross-border-returns-policy": "跨境退货政策：对外政策、内部处理规则、退回海外仓或国内的成本对比",
-  "cn-cross-border-logistics-compare": "跨境物流方案对比：小包直发、专线、海外仓、平台仓的到岸成本、时效和占用资金",
-  "cn-cross-border-review-reply": "海外买家评价回复：差评、投诉和咨询的目标语言回复，附中文意思和问题归因统计",
-  "cn-product-compliance-question-list": "跨境产品合规问题清单：安全标准、认证标志、标签、当地责任人和平台要求的文件",
-  "cn-cross-border-ad-brief": "跨境广告投放 brief：假设、盈亏平衡、创意角度、预算上限和止损线",
-  "cn-cpa-study-planner": "注册会计师备考计划：在职考 CPA 今年报哪几门、每周时间表、阶段计划和进度表",
-  "cn-finance-qualification-planner": "证券、基金、银行、期货从业资格备考：先确认考什么、学习安排、刷题方法和错题记录",
-  "cn-bank-interview-drill": "银行面试演练：结构化和半结构化面试题库、用自己经历写的回答、柜员和客户经理情景演练",
-  "cn-bank-written-test-plan": "银行笔试备考计划：按笔试通知拆解考试构成、摸底、每日安排和考场时间分配",
-  "cn-finance-cv": "金融求职简历：券商、基金、银行、四大、财务岗的一页中文简历和岗位要求对照",
-  "cn-audit-busy-season-plan": "审计忙季个人计划：年审项目日历、每周安排、底稿进度表和向经理提出负荷问题的说法",
-  "cn-recruitment-season-calendar": "秋招春招时间表：按各单位公告排网申、笔试、面试日期，投递跟踪和撞期处理",
-  "cn-group-interview-drill": "无领导小组讨论演练：群面练习题、适合自己的角色、话术库和自评表",
-  "cn-graduate-offer-comparison": "offer 对比：总包拆解、按自己的标准打分、要问 HR 的问题和后悔测试",
-  "cn-tripartite-agreement-questions": "三方协议问题清单：签约前和想毁约时要问学校、单位和人社部门的问题、条款梳理",
-  "cn-internship-to-offer-plan": "实习转正计划：谁决定、每周可见产出、怎么要反馈、转正答辩提纲和备选",
-  "cn-graduate-gap-year-plan": "毕业后空窗期规划：二战考研、考公、就业的选项对比、应届生身份和档案等要问清的事、月度计划",
-  "cn-cooperative-plan": "农民专业合作社方案：成员出资出力、盈余分配提议、章程要点、第一年预算和登记要问的事",
-  "cn-farm-produce-listing": "农产品电商文案：水果土特产的标题、详情页、规格价格、发货售后和说法检查",
-  "cn-village-project-application": "村级项目申报书：修路、水渠、加工车间等项目的必要性、建设方案、投资预算和受益情况",
-  "cn-rural-homestay-plan": "乡村民宿经营计划：客群定位、改造清单、证照和安全要问的事、成本和盈亏平衡",
-  "cn-family-farm-ledger": "家庭农场记账：成本表、销售表、自家用工和每亩利润的算法",
-  "cn-village-notice": "村务通知与广播稿：张贴版、微信群版、广播稿和老年人大字版，发布前核对",
-  "cn-expat-arrival-setup": "外国人到中国第一个月：住宿登记、手机号、银行账户、移动支付和居留手续的先后顺序（英文输出，附中文词）",
-  "cn-work-permit-document-list": "外国人工作许可材料整理：按用人单位清单做材料跟踪表、认证和翻译状态、时间线（英文输出）",
-  "cn-expat-payment-apps-setup": "外国人支付和常用 App 设置：支付宝、微信支付绑外卡、实名认证、出行外卖地图和备用方案（英文输出）",
-  "cn-expat-rental-guide": "外国人在中国租房：看房清单、中文租约的英文解读、要问房东的双语问题和签约后的登记（英文输出）",
-  "cn-expat-hospital-visit": "外国人在中国看病：公立医院、国际部和私立诊所怎么选、就诊流程、双语病情卡和保险问题（英文输出）",
-  "cn-expat-departure-checklist": "外国人离开中国前的手续清单：离职文件、证件注销、税务社保、银行账户、租约和要带走的文件（英文输出）",
-  "hk-tenancy-agreement-decoder": "香港租约逐条解读：死约生约、按金、维修责任、打厘印和签约前查册",
-  "hk-salaries-tax-return-prep": "香港报税表准备：入息整理、与雇主申报核对、扣除项目和免税额的查证清单",
-  "hk-employment-contract-decoder": "香港雇佣合约解读：工资花红、试用期通知期、工时、强积金、竞业条款和雇员还是自雇",
-  "tw-rental-contract-decoder": "台湾租屋契约解读：押金、修缮、提前终止、迁户籍和报税条款，对照内政部定型化契约",
-  "tw-income-tax-filing-prep": "台湾综合所得税申报准备：申报户、所得、扣除额工作表、标准扣除还是列举扣除的比较方法",
-  "mo-newcomer-admin-questions": "澳门新来人士事务清单：证件、外地雇员身份、社会保障、税务、银行和医疗要向各机构问的问题",
-  "cn-cross-border-unit-economics": "跨境单件利润核算：从售价到净利逐项扣减运费、平台费、广告、退货和税费，算出保本价和广告上限",
-  "cn-overseas-trade-show-plan": "海外展会计划：参展目标和预算、展位信息、展前邀约、访客分级表、人员安排和展后跟进",
-  "cn-agent-errand-brief": "让 AI 助理代办事情的交代单：挂号、订票、订餐订酒店、点外卖、网上政务的目标、可接受的替代、上限和截止时间",
-  "cn-agent-payment-limits": "给 AI 助理设支付限额：用哪个付款来源、单笔单日和免密额度怎么设、哪些支付必须先问我",
-  "cn-ai-assistant-setup": "个人 AI 助理设置：第一条立规矩的消息、授权的先后顺序、哪些事必须先征得同意",
-  "cn-anthropomorphic-ai-selfcheck": "AI 拟人化互动产品合规自查：对照用户提供的官方文本逐条列出要求、现状和证据",
-  "cn-parents-ai-assistant-guide": "教爸妈用 AI 助理：给父母开什么关什么、长辈版使用指南、防 AI 换脸拟声诈骗的家庭暗号"
- }
+  "_comment": "Short Simplified Chinese descriptions for common skills that have no Chinese translation yet, so Chinese requests can find them. Used only where skills-i18n/zh (or zh-TW) has no translation. Not a translation: the English SKILL.md stays canonical. 'synonyms' lists everyday Chinese words people use for a skill that its description lacks; web/build-skills.mjs appends them to descriptionZh so every search method sees them.",
+  "aliases": {
+    "prd-template": "撰写产品需求文档（PRD）：背景、目标、用户故事、功能需求、成功指标和待定问题",
+    "user-story-writer": "把需求拆成用户故事，并写验收标准（Given / When / Then）",
+    "technical-spec-template": "撰写技术方案文档：问题、方案、数据模型、API 设计、备选方案、上线和回滚计划",
+    "rice-prioritisation": "用 RICE 给需求排优先级：覆盖面、影响、信心、工作量",
+    "okr-builder": "制定 OKR：目标与关键结果，季度目标拆解到团队和个人",
+    "metrics-framework": "搭建指标体系：北极星指标、输入指标、看板",
+    "competitive-analysis": "竞品分析：对比竞争对手的定位、功能、定价和优劣势",
+    "user-research-synthesis": "用户研究综合：把访谈、问卷和反馈总结成主题和建议",
+    "user-interview-synthesis": "用户访谈总结：从访谈记录中提炼发现、原话和机会",
+    "product-launch-checklist": "产品上线检查清单：发布前的准备、沟通和回滚",
+    "go-to-market": "上市策略（GTM）：目标用户、定位、渠道、推广和上市计划",
+    "executive-summary": "一页纸摘要：给老板、高管或投资人的结论先行的汇报",
+    "stakeholder-update": "项目进展同步：给相关方和各部门的更新邮件",
+    "meeting-notes": "会议记录整理成纪要：决定、待办事项和负责人",
+    "incident-postmortem": "线上事故复盘报告：时间线、根因分析、改进项，不追责",
+    "retro-analysis": "迭代回顾会分析：总结做得好的、问题和改进行动",
+    "self-review": "写绩效自评：用成果和证据评价自己的一年",
+    "performance-review": "绩效考核评语：给下属写绩效评估，或准备年度考核",
+    "ab-test-planner": "设计 A/B 测试：假设、指标、样本量和显著性",
+    "churn-analysis": "用户流失分析：流失率上升的原因、分群和留存改进",
+    "pricing-strategy": "定价策略：怎么定价、要不要涨价、价格方案和套餐",
+    "press-release": "写新闻稿：新品发布、公司公告的通稿",
+    "investor-update": "给投资人的定期更新邮件：进展、数据、困难和需要的帮助",
+    "resignation-letter": "写辞职信：得体地提出离职并安排交接",
+    "resume": "写简历和优化简历：成果量化、通过机器筛选（ATS）",
+    "cover-letter": "写求职信或自荐信",
+    "interview-prep": "面试准备：常见面试问题、行为面试、自我介绍",
+    "offer-comparison": "比较多个 offer：薪资、福利、成长和风险",
+    "salary-negotiation": "薪资谈判陪练：HR 压价怎么办、怎么开口要价",
+    "benefits-decoder": "解读员工福利：补充医疗、企业年金、股票期权和福利手册",
+    "lease-decoder": "解读租房合同：条款有没有坑、押金和违约条款",
+    "security-deposit-recovery": "追回押金：房东不退押金或乱扣押金时怎么办",
+    "medical-bill-decoder": "核对医院账单：费用明细、重复收费和医保结算",
+    "claim-denial-decoder": "保险拒赔申诉：理赔被拒的原因和申诉信",
+    "insurance-policy-decoder": "解读保险条款：保障范围、免责条款和等待期",
+    "loan-decoder": "解读贷款合同：利率、提前还款违约金和隐藏费用",
+    "severance-agreement-decoder": "解读离职补偿协议或解除协议：签字前要注意什么",
+    "tos-decoder": "解读用户协议和隐私条款：有没有霸王条款",
+    "cn-jargon-translator": "互联网黑话翻译器：把对齐、抓手、闭环、赋能等黑话翻译成人话，周报去黑话，也能反向生成大厂味文案",
+    "cn-shuzhi-deck": "述职 PPT 大纲与讲稿：每页结论先行、图表建议、按时长控制的讲稿和问答准备",
+    "cn-year-end-bonus": "年终奖怎么算、13薪和年终奖的区别、年终奖个税单独计税还是并入综合所得、离职后年终奖被扣怎么办",
+    "cn-next-year-plan": "明年个人 OKR 或 KPI 与个人发展计划（IDP）：对齐上级目标、季度里程碑和目标沟通话术",
+    "hk-cantonese-copy": "香港粤语文案：繁体港式用语的 Instagram、Facebook、Threads 帖文和广告文案，中英夹杂自然",
+    "cn-lesson-plan": "中文教案与教学设计：新课标核心素养目标、教学重难点、按分钟的教学过程、板书设计和分层作业",
+    "cn-class-meeting": "主题班会方案：班会目标、学生主持的活动流程、讨论问题、班主任寄语和后续跟进",
+    "cn-parent-meeting": "家长会发言稿与材料：议程、班主任发言稿、PPT 大纲、家长手册和会后家长群通知，不公布个人排名",
+    "cn-term-comments": "期末评语：温暖具体、第二人称、有真实事例、不贴标签、不千篇一律的学生评语",
+    "cn-open-class": "公开课准备与说课稿：说教材、说学情、说目标、说教法、说过程、说板书，加磨课计划和应急预案",
+    "cn-school-entry": "幼升小和小升初规划：时间线、入学材料、学区与多校划片要问的问题、公办民办对比（以当地教育局为准）",
+    "cn-home-school-comms": "家校沟通：家长给老师的微信消息、请假、提意见、孩子被欺负怎么说、家长群礼仪",
+    "cn-extracurricular-plan": "兴趣班与课外安排：一周时间表、双减合规检查、学期预算、预付费风险和复盘",
+    "cn-homework-helper-parent": "家长辅导作业：按年龄讲题、提示阶梯不直接给答案、再练一道、控制情绪和作业习惯",
+    "cn-help-parents-admin": "帮爸妈办事：医保、社保、养老金认证、银行和防诈骗，远程可办与本人到场分开，附长辈版简单步骤",
+    "cn-inquiry-reply": "外贸询盘回复：判断询盘质量和买家类型，英文回复邮件加中文对照、筛选问题和跟进节奏",
+    "cn-letter-of-credit-check": "信用证审证与审单：条款审核、软条款识别、改证要求、单据不符点检查（UCP 600，需核实）",
+    "cn-trade-quotation": "外贸报价单与成本核算：出口退税、国内费用、运费保险，按 Incoterms 2020 各术语推导报价",
+    "cn-customs-docs": "报关单证清单：报关资料、单证一致性检查、申报要素、监管风险和出口退税留存资料（需核实）",
+    "cn-8d-report": "8D 报告：中英文客诉回复，5W2H 问题描述、围堵措施、发生与流出根本原因、纠正预防和结案",
+    "cn-5s-audit": "5S / 6S 检查表：整理整顿清扫清洁素养安全的评分标准、红牌清单和整改跟踪",
+    "cn-quality-traceability": "质量追溯方案：追溯单元与编码、各工序数据采集、正向反向追溯、召回演练和分阶段实施",
+    "cn-sop-writer": "作业指导书（SOP）：车间工位的作业步骤、要点与理由、质量检查、安全注意和异常处理",
+    "cn-ecommerce-listing": "写淘宝、天猫、拼多多、京东的商品标题、卖点、主图文案和详情页，并检查广告法违禁词",
+    "cn-1688-wholesale-listing": "写 1688 批发 listing：标题、起批量和阶梯价、工厂产能、定制与一件代发条款",
+    "cn-double11-promotion-plan": "做双 11、618 大促方案：目标拆解、价格与毛利测算、节奏、流量、备货客服和复盘",
+    "cn-customer-service-scripts": "写电商客服话术：售前、催付、物流、退换货、投诉和差评处理，符合平台规则",
+    "cn-company-registration": "规划公司注册：个体户还是有限公司、名称、经营范围、注册资本、流程材料和第一年合规日历",
+    "cn-equity-split": "设计创始人股权分配：比例、控制权、成熟与回购、期权池和持股平台",
+    "cn-high-tech-enterprise-application": "准备高新技术企业认定：逐条对照认定条件、预估创新能力评分、差距和材料清单",
+    "cn-zhuanjingtexin-application": "准备专精特新申报：创新型中小企业、专精特新中小企业、小巨人的梯度选择、指标自评和申报书",
+    "cn-subsidy-filing": "梳理公司能申请的政府补贴和税收优惠：政策地图、适用条件、材料和申报日历",
+    "cn-financing-bp": "写融资商业计划书（BP）：一句话定位、页面结构、关键数据、融资计划和条款提醒",
+    "cn-study-abroad-essay": "留学申请文书辅导：PS、SOP、英国本科文书、美本文书，从真实经历出发，避免模板化",
+    "cn-study-visa-prep": "准备留学签证：美国 F-1、英国、澳洲 500、加拿大学签的材料、存款证明、时间表和面签问题",
+    "cn-returnee-job-search": "海归求职规划：秋招春招时间线、应届生身份、学历认证、简历转换和落户政策",
+    "bilibili-video-script": "写 B 站视频脚本：标题封面、开头 10 秒、分章节口播、弹幕互动点和简介",
+    "zhihu-answer": "写知乎回答：先说结论、身份说明、结构化论证、案例和利益相关声明",
+    "shipinhao-script": "写视频号脚本和直播流程：前 3 秒、适合转发的内容、标题话题和合规引导",
+    "xiaoyuzhou-podcast-outline": "策划播客单集：标题、提纲与问题、冷开场、嘉宾沟通和 shownotes 时间轴",
+    "uae-gratuity-calculator": "计算阿联酋离职服务金（gratuity）并核对最终结算",
+    "gulf-job-offer-check": "检查海湾国家（迪拜、沙特等）的工作 offer：基本工资、补贴、签证费用和骗局特征",
+    "de-arbeitszeugnis-decoder": "解读德国工作推荐信（Arbeitszeugnis）里的暗语和对应评分",
+    "contract-renewal-brief": "写供应商合同续约决策简报：续约、重谈、重新招标还是退出",
+    "reviewer-rebuttal-letter": "写论文审稿意见回复信（rebuttal）：逐条回应并标注修改位置",
+    "viva-prep-pack": "准备博士论文答辩：三分钟陈述、预测问题、薄弱点和复习计划",
+    "phd-supervisor-update": "写给导师的进展汇报和组会议程",
+    "thesis-chapter-plan": "规划学位论文的一章：论点、分节、字数分配和写作日程",
+    "cn-hospital-visit-prep": "门诊就诊准备：挂哪个科、一页病情摘要、要带的资料、要问医生的问题和就诊记录表",
+    "cn-medical-report-reader": "看懂体检报告和化验单：异常指标是测什么的、对照报告自带的参考范围、要问医生的问题和复查跟踪表",
+    "cn-chronic-followup-notes": "慢病复诊记录：高血压、糖尿病等的家庭监测记录、用药记录和复诊前一页摘要",
+    "cn-second-opinion-brief": "第二诊疗意见准备：病例摘要、要带的资料和影像、要问第二位医生的问题、两个意见对照表",
+    "cn-discharge-care-plan": "出院后居家护理计划：按出院医嘱整理每日安排、用药表、复诊日历、家人分工和要打电话问清的事",
+    "cn-family-medication-list": "家庭用药清单：老人多科室用药总表、按时间的大字服药卡、请药师看的重复用药问题和随身卡",
+    "cn-rental-contract-decoder": "租房合同逐条解读：租金押金、维修责任、提前退租、转租、中介条款的坑和签约前核对清单",
+    "cn-home-buying-checklist": "买房流程清单：新房和二手房的资格问题、预算表、看房检查、产权核对和各阶段要拿的文件",
+    "cn-renovation-quote-compare": "装修报价对比：同口径逐项对比、模糊和缺失的项目、防增项、合同里要写清的内容",
+    "cn-deposit-dispute-letter": "押金退还函：房东或中介不退押金时的事实时间线、书面函、证据清单和后续途径",
+    "cn-property-handover-inspection": "收房验房清单：先看文件、逐间检查表、问题清单和整改通知书，毛坯和精装都适用",
+    "cn-mortgage-question-list": "房贷咨询清单：商贷、公积金贷、组合贷要问银行和公积金中心的问题、方案对比表和材料清单",
+    "cn-elder-care-plan": "居家养老照护计划：老人日常需求评估、每周照护安排、可咨询的社区服务、费用表和调整时机",
+    "cn-care-home-comparison": "养老院对比：参观清单、对比表、合同押金和退费要问清的问题、试住安排",
+    "cn-family-care-rota": "兄弟姐妹照护分工：照顾父母的排班表、出力出钱对照、交接记录和共同账本",
+    "cn-hospital-escort-brief": "陪诊交接单：请亲友或陪诊师带老人看病时的情况一页纸、就诊安排、要问医生的问题和不能代为决定的事",
+    "cn-family-care-meeting": "家庭照护会议：商量父母养老的议程、事实清单、开场白、难谈话题的说法和决定记录",
+    "cn-elder-home-safety-check": "居家适老化安全检查：逐间排查老人在家防摔风险、低成本改法、紧急求助安排",
+    "cn-freelance-service-contract": "自由职业服务合同：接私活、外包的工作范围、交付、修改次数、付款节点、知识产权和取消条款",
+    "cn-freelance-quote": "自由职业报价单：三档方案、按自己的数字推算日单价、不包含的内容和还价时怎么回",
+    "cn-freelance-invoice-request": "个人开票与结算：没有公司时客户要发票怎么办、要问税务和客户财务的问题、付款申请和收入记录",
+    "cn-payment-chase-script": "催款话术：客户拖欠尾款时的三次递进提醒、正式催款函、证据清单和后续途径",
+    "cn-side-income-plan": "副业计划：上班族能卖的技能、三个候选方向、每周时间表、劳动合同和税务要先确认的事、九十天试验",
+    "cn-gig-earnings-review": "灵活就业收入复盘：外卖、网约车、平台接单的流水、扣款、成本和真实时薪",
+    "cn-livestream-run-sheet": "直播执行表：主播、助播、场控、运营的分时段分工、上架和优惠动作、开播前检查和应急预案",
+    "cn-livestream-product-lineup": "直播选品与排品：引流款、福利款、利润款的搭配、毛利核算、排品顺序和库存分配",
+    "cn-livestream-review": "直播复盘：流量漏斗、时间线对照在线人数变化、产品表现、原因分析和下一场改三件事",
+    "cn-livestream-claims-check": "直播话术合规自查：绝对化用语、功效暗示、虚构原价等风险说法逐句检查和更稳妥的说法",
+    "cn-livestream-host-training": "主播培训计划：新主播的能力清单、两周练习安排、冷场和控评话术、彩排评分表",
+    "cn-livestream-traffic-plan": "直播间流量计划：预热日程、短视频和私域提醒、付费流量小额测试和止损条件",
+    "cn-video-account-positioning": "短视频账号定位：给谁看、一句话定位、人设、三个内容支柱和主页设置",
+    "cn-video-hook-bank": "短视频开头钩子库：前三秒口播和画面文字、按类型分组、每个钩子要兑现的承诺",
+    "cn-video-series-plan": "系列视频规划：系列设定、十二集选题表、单集结构模板和批量拍摄安排",
+    "cn-video-shot-list": "分镜与拍摄清单：把脚本拆成镜头、道具场地、拍摄顺序和补拍素材，一个人也能拍",
+    "cn-video-data-review": "短视频数据复盘：完播率、互动率、涨粉的单条对比、规律假设和两周实验计划",
+    "cn-video-comment-reply": "评论区回复：感谢、提问、不同意见、抬杠、咨询购买的回复写法、置顶评论和处理规则",
+    "cn-xhs-account-positioning": "小红书账号定位：读者画像、三种可重复的笔记形式、主页设置和起步十篇选题",
+    "cn-xhs-keyword-plan": "小红书关键词布局：按搜索意图整理关键词、标题首段正文标签怎么放、跟踪表",
+    "cn-xhs-brand-collab-brief": "小红书达人合作 brief：产品真相、内容要求、卖点和证据、交付时间、商业合作标注和书面条款",
+    "cn-xhs-cover-title-test": "小红书封面标题测试：八个角度的标题、四个封面方案、内容相符检查和测试办法",
+    "cn-xhs-note-data-review": "小红书笔记数据复盘：点击率、收藏占比、流量来源的单篇对比、笔记分类和接下来十篇",
+    "cn-xhs-comment-dm-scripts": "小红书评论和私信回复话术：问价、问购买方式、质疑、售后投诉、合作邀约怎么回",
+    "cn-private-domain-community-plan": "私域社群运营方案：社群定位、进群路径、每周节奏、群规、角色和衡量指标",
+    "cn-official-account-content-calendar": "公众号内容日历：栏目设置、当月选题排期、单篇简报、多渠道复用和月度回顾",
+    "cn-moments-copy": "朋友圈文案：一周的朋友圈安排，产品、客户反馈、专业知识和日常搭配，不被屏蔽",
+    "cn-community-activity-sop": "社群活动 SOP：群接龙、秒杀、答疑等活动的时间线、每一步的群内话术、异常处理和结果记录",
+    "cn-wecom-customer-welcome-flow": "企业微信客户欢迎流程：加好友后的欢迎语、标签体系、七天跟进和转人工规则",
+    "cn-miniprogram-launch-notes": "小程序上线准备：上架信息、提交审核前检查、测试矩阵、上线日安排和回滚条件",
+    "cn-chuhai-localisation-brief": "出海本地化方案：语言、界面格式、支付、客服、品牌要改什么不改什么、母语审校安排",
+    "cn-chuhai-compliance-questions": "出海合规问题清单：产品准入、数据隐私、税务关务、雇佣、境外投资等要问顾问的问题",
+    "cn-overseas-entity-question-list": "海外主体设立问题清单：要不要注册海外公司、候选地对比、ODI 和外汇等境内侧问题",
+    "cn-chuhai-gtm-plan": "出海首发计划：滩头客户、本地化定位、渠道测试预算、九十天时间线和止损线",
+    "cn-chuhai-first-hires-plan": "出海团队首批招聘计划：先招哪个岗位、本地招聘还是外派、雇佣方式问题和总部协作约定",
+    "cn-cross-border-returns-policy": "跨境退货政策：对外政策、内部处理规则、退回海外仓或国内的成本对比",
+    "cn-cross-border-logistics-compare": "跨境物流方案对比：小包直发、专线、海外仓、平台仓的到岸成本、时效和占用资金",
+    "cn-cross-border-review-reply": "海外买家评价回复：差评、投诉和咨询的目标语言回复，附中文意思和问题归因统计",
+    "cn-product-compliance-question-list": "跨境产品合规问题清单：安全标准、认证标志、标签、当地责任人和平台要求的文件",
+    "cn-cross-border-ad-brief": "跨境广告投放 brief：假设、盈亏平衡、创意角度、预算上限和止损线",
+    "cn-cpa-study-planner": "注册会计师备考计划：在职考 CPA 今年报哪几门、每周时间表、阶段计划和进度表",
+    "cn-finance-qualification-planner": "证券、基金、银行、期货从业资格备考：先确认考什么、学习安排、刷题方法和错题记录",
+    "cn-bank-interview-drill": "银行面试演练：结构化和半结构化面试题库、用自己经历写的回答、柜员和客户经理情景演练",
+    "cn-bank-written-test-plan": "银行笔试备考计划：按笔试通知拆解考试构成、摸底、每日安排和考场时间分配",
+    "cn-finance-cv": "金融求职简历：券商、基金、银行、四大、财务岗的一页中文简历和岗位要求对照",
+    "cn-audit-busy-season-plan": "审计忙季个人计划：年审项目日历、每周安排、底稿进度表和向经理提出负荷问题的说法",
+    "cn-recruitment-season-calendar": "秋招春招时间表：按各单位公告排网申、笔试、面试日期，投递跟踪和撞期处理",
+    "cn-group-interview-drill": "无领导小组讨论演练：群面练习题、适合自己的角色、话术库和自评表",
+    "cn-graduate-offer-comparison": "offer 对比：总包拆解、按自己的标准打分、要问 HR 的问题和后悔测试",
+    "cn-tripartite-agreement-questions": "三方协议问题清单：签约前和想毁约时要问学校、单位和人社部门的问题、条款梳理",
+    "cn-internship-to-offer-plan": "实习转正计划：谁决定、每周可见产出、怎么要反馈、转正答辩提纲和备选",
+    "cn-graduate-gap-year-plan": "毕业后空窗期规划：二战考研、考公、就业的选项对比、应届生身份和档案等要问清的事、月度计划",
+    "cn-cooperative-plan": "农民专业合作社方案：成员出资出力、盈余分配提议、章程要点、第一年预算和登记要问的事",
+    "cn-farm-produce-listing": "农产品电商文案：水果土特产的标题、详情页、规格价格、发货售后和说法检查",
+    "cn-village-project-application": "村级项目申报书：修路、水渠、加工车间等项目的必要性、建设方案、投资预算和受益情况",
+    "cn-rural-homestay-plan": "乡村民宿经营计划：客群定位、改造清单、证照和安全要问的事、成本和盈亏平衡",
+    "cn-family-farm-ledger": "家庭农场记账：成本表、销售表、自家用工和每亩利润的算法",
+    "cn-village-notice": "村务通知与广播稿：张贴版、微信群版、广播稿和老年人大字版，发布前核对",
+    "cn-expat-arrival-setup": "外国人到中国第一个月：住宿登记、手机号、银行账户、移动支付和居留手续的先后顺序（英文输出，附中文词）",
+    "cn-work-permit-document-list": "外国人工作许可材料整理：按用人单位清单做材料跟踪表、认证和翻译状态、时间线（英文输出）",
+    "cn-expat-payment-apps-setup": "外国人支付和常用 App 设置：支付宝、微信支付绑外卡、实名认证、出行外卖地图和备用方案（英文输出）",
+    "cn-expat-rental-guide": "外国人在中国租房：看房清单、中文租约的英文解读、要问房东的双语问题和签约后的登记（英文输出）",
+    "cn-expat-hospital-visit": "外国人在中国看病：公立医院、国际部和私立诊所怎么选、就诊流程、双语病情卡和保险问题（英文输出）",
+    "cn-expat-departure-checklist": "外国人离开中国前的手续清单：离职文件、证件注销、税务社保、银行账户、租约和要带走的文件（英文输出）",
+    "hk-tenancy-agreement-decoder": "香港租约逐条解读：死约生约、按金、维修责任、打厘印和签约前查册",
+    "hk-salaries-tax-return-prep": "香港报税表准备：入息整理、与雇主申报核对、扣除项目和免税额的查证清单",
+    "hk-employment-contract-decoder": "香港雇佣合约解读：工资花红、试用期通知期、工时、强积金、竞业条款和雇员还是自雇",
+    "tw-rental-contract-decoder": "台湾租屋契约解读：押金、修缮、提前终止、迁户籍和报税条款，对照内政部定型化契约",
+    "tw-income-tax-filing-prep": "台湾综合所得税申报准备：申报户、所得、扣除额工作表、标准扣除还是列举扣除的比较方法",
+    "mo-newcomer-admin-questions": "澳门新来人士事务清单：证件、外地雇员身份、社会保障、税务、银行和医疗要向各机构问的问题",
+    "cn-cross-border-unit-economics": "跨境单件利润核算：从售价到净利逐项扣减运费、平台费、广告、退货和税费，算出保本价和广告上限",
+    "cn-overseas-trade-show-plan": "海外展会计划：参展目标和预算、展位信息、展前邀约、访客分级表、人员安排和展后跟进",
+    "cn-agent-errand-brief": "让 AI 助理代办事情的交代单：挂号、订票、订餐订酒店、点外卖、网上政务的目标、可接受的替代、上限和截止时间",
+    "cn-agent-payment-limits": "给 AI 助理设支付限额：用哪个付款来源、单笔单日和免密额度怎么设、哪些支付必须先问我",
+    "cn-ai-assistant-setup": "个人 AI 助理设置：第一条立规矩的消息、授权的先后顺序、哪些事必须先征得同意",
+    "cn-anthropomorphic-ai-selfcheck": "AI 拟人化互动产品合规自查：对照用户提供的官方文本逐条列出要求、现状和证据",
+    "cn-parents-ai-assistant-guide": "教爸妈用 AI 助理：给父母开什么关什么、长辈版使用指南、防 AI 换脸拟声诈骗的家庭暗号",
+    "cn-factory-shift-handover": "车间交接班记录：产量、质量问题、设备状态、缺料、安全事项，以及接班后先做的三件事",
+    "cn-supplier-delivery-chaser": "催供应商交货：分三个力度的催料消息、电话提纲、要求对方给出到货计划、跟进记录表",
+    "cn-production-daily-report": "生产日报：各产线计划与实际、不良、停机原因、三大损失和对策、明日计划与风险",
+    "cn-equipment-maintenance-log": "设备点检表和保养记录：每班看什么、什么算异常、找谁处理、故障维修记录",
+    "cn-workshop-safety-briefing": "班前会安全讲话：今天作业的具体风险、一个真实事例、开工前三项检查、出事怎么办",
+    "cn-first-article-inspection": "首件检验记录：换模换线后首件按图纸检查什么、谁签字放行、不合格怎么处理",
+    "cn-shop-review-reply": "门店评价回复：美团、大众点评、抖音上的好评和差评怎么回，私信怎么说，店里该改什么",
+    "cn-group-buying-offer": "团购套餐设计：套餐内容、按自己的成本算每单剩多少、使用规则、上架文案",
+    "cn-shop-staff-rota": "门店排班表：忙闲时段配几个人、每人每周工时、休息日、换班规则",
+    "cn-shop-daily-takings": "门店每日流水：各收款渠道营业额、支出、对账、每周汇总，分清营业额和到手的钱",
+    "cn-shop-opening-plan": "开店筹备计划：倒排时间表、证照要去问清楚的事、预算和备用金、试营业清单",
+    "cn-shop-member-messages": "给老顾客发消息：顾客群和朋友圈的新品通知、淡季活动、放假通知、唤回老顾客",
+    "cn-official-meeting-minutes": "机关和事业单位会议纪要：议定事项、责任部门、完成时限、督办表",
+    "cn-unit-work-summary": "科室和单位工作总结：主要工作和成效、存在的问题、下一步打算，数字只用提供的材料",
+    "cn-rectification-report": "整改报告：对检查、审计、督查发现的问题逐条回复，原因、措施、佐证材料、责任人和时限",
+    "cn-leader-speech-draft": "领导讲话稿：动员会、总结会、表彰会的讲话提纲和全文，适合口头讲，附待核实清单",
+    "cn-work-bulletin": "工作简报和信息报送：一事一报，标题讲事实，导语交代时间主体结果，数字可核对",
+    "cn-field-research-report": "调研报告：调研提纲、基本情况、问题、原因、对策建议，每条建议对应一个发现",
+    "cn-zhongkao-planner": "中考规划：孩子现在的位置、初中毕业后的几条出路、分学期计划、一周节奏",
+    "cn-screen-time-agreement": "手机使用约定：孩子什么时候用手机、用来做什么、没做到怎么办，爸妈自己也要遵守",
+    "cn-holiday-study-plan": "寒暑假计划：假期作业分周安排、补弱项、阅读运动和休息，孩子自己参与制定",
+    "cn-exam-results-talk": "考后谈话：孩子考砸或进步后怎么开口、一起看卷子找原因、下个月只改两件事",
+    "cn-parent-group-etiquette": "家长群沟通：怎么回复老师、有矛盾该私信还是群里说、怎么拒绝摊派",
+    "cn-study-habit-plan": "学习习惯养成：写作业拖拉、不检查、错题本坚持不下来，一次只抓一个习惯的三周计划",
+    "cn-register-switch": "语体转换：把一段中文改成书面语、职场日常、微信亲切、语音口播或老人看得懂的大白话，事实不变"
+  },
+  "synonyms": {
+    "cn-weekly-report": [
+      "周报",
+      "月报",
+      "工作汇报",
+      "流水账"
+    ],
+    "wecom-announcement": [
+      "企微群通知",
+      "企业微信公告",
+      "全员通知"
+    ],
+    "feishu-doc-writer": [
+      "飞书文档",
+      "飞书方案",
+      "方案对比"
+    ],
+    "cn-level-mapper": [
+      "职级对标",
+      "平跳",
+      "P7",
+      "L7",
+      "2-1",
+      "职级换算"
+    ],
+    "cn-fupan": [
+      "复盘",
+      "活动复盘",
+      "项目回顾"
+    ],
+    "okr-builder": [
+      "OKR",
+      "团队目标",
+      "目标拆解",
+      "季度目标"
+    ],
+    "cn-campus-recruitment": [
+      "秋招",
+      "春招",
+      "校招",
+      "网申",
+      "投简历",
+      "大厂"
+    ],
+    "cn-tech-interview-drill": [
+      "八股",
+      "技术面",
+      "一面",
+      "二面",
+      "算法题",
+      "后端面试",
+      "前端面试"
+    ],
+    "cn-mortgage-question-list": [
+      "房贷",
+      "商贷",
+      "公积金贷款",
+      "组合贷",
+      "月供",
+      "客户经理",
+      "利率"
+    ],
+    "cn-livestream-run-sheet": [
+      "直播分工",
+      "上链接",
+      "改价",
+      "场控",
+      "中控",
+      "直播流程表"
+    ],
+    "cn-livestream-product-lineup": [
+      "排品",
+      "引流款",
+      "利润款",
+      "福利款",
+      "直播选品",
+      "产品顺序"
+    ],
+    "cn-livestream-host-training": [
+      "新主播",
+      "带主播",
+      "主播培训",
+      "上岗训练",
+      "卡壳"
+    ],
+    "cn-livestream-claims-check": [
+      "全网最低价",
+      "极限词",
+      "违禁词",
+      "功效宣称",
+      "话术违规"
+    ],
+    "cn-livestream-traffic-plan": [
+      "投流",
+      "千川",
+      "直播预热",
+      "流量",
+      "投放预算"
+    ],
+    "livestream-sales-script": [
+      "直播话术",
+      "逼单",
+      "带货脚本",
+      "讲解话术"
+    ],
+    "cn-private-domain-community-plan": [
+      "顾客群",
+      "社群运营",
+      "私域",
+      "退群",
+      "回头率",
+      "老顾客维护"
+    ],
+    "cn-chuhai-first-hires-plan": [
+      "海外招人",
+      "外派",
+      "当地雇人",
+      "海外员工",
+      "名义雇主"
+    ],
+    "cn-graduate-offer-comparison": [
+      "offer 选哪个",
+      "两个 offer",
+      "国企还是互联网",
+      "户口",
+      "待遇比较"
+    ],
+    "cn-farm-produce-listing": [
+      "卖水果",
+      "农产品",
+      "拼多多卖货",
+      "自家种的",
+      "坏果包赔"
+    ],
+    "cn-rural-homestay-plan": [
+      "民宿",
+      "客栈",
+      "自建房",
+      "回本",
+      "回乡开店"
+    ],
+    "hk-salaries-tax-return-prep": [
+      "報稅",
+      "稅局",
+      "綠色信封",
+      "薪俸稅",
+      "扣稅",
+      "轉工"
+    ],
+    "hk-employment-contract-decoder": [
+      "聘書",
+      "僱傭合約",
+      "年假",
+      "工時"
+    ],
+    "tw-labour-standards": [
+      "特休",
+      "勞基法",
+      "加班費",
+      "資遣"
+    ],
+    "cn-kaoyan-planner": [
+      "考研",
+      "在职考研",
+      "复习计划",
+      "择校"
+    ],
+    "cn-soe-interview": [
+      "国企面试",
+      "央企",
+      "国网",
+      "结构化面试"
+    ],
+    "cn-severance-calculator": [
+      "裁员",
+      "N+1",
+      "经济补偿",
+      "赔偿金",
+      "2N"
+    ],
+    "cn-social-insurance-explainer": [
+      "社保",
+      "五险一金",
+      "灵活就业",
+      "断缴",
+      "缴费基数"
+    ],
+    "cross-border-listing": [
+      "跨境商品页",
+      "亚马逊 listing",
+      "详情页",
+      "海外文案"
+    ],
+    "crossborder-platform-playbook": [
+      "SHEIN",
+      "Temu",
+      "亚马逊",
+      "TikTok Shop",
+      "平台模式",
+      "跨境平台"
+    ],
+    "douyin-script": [
+      "抖音脚本",
+      "短视频脚本",
+      "口播稿"
+    ],
+    "resume": [
+      "简历",
+      "机器筛选",
+      "ATS",
+      "改简历"
+    ],
+    "career-inventory": [
+      "工作经历梳理",
+      "经历盘点"
+    ],
+    "cover-letter": [
+      "求职信",
+      "自荐信"
+    ],
+    "interview-prep": [
+      "面试准备",
+      "常见面试问题",
+      "面试题"
+    ],
+    "salary-negotiation": [
+      "谈薪",
+      "薪资谈判",
+      "压价",
+      "还价"
+    ],
+    "benefits-decoder": [
+      "员工福利",
+      "补充医疗",
+      "企业年金",
+      "福利手册"
+    ],
+    "technical-spec-template": [
+      "技术方案",
+      "技术文档",
+      "设计文档"
+    ],
+    "competitive-analysis": [
+      "竞品分析",
+      "竞品对比"
+    ],
+    "user-research-synthesis": [
+      "用户访谈总结",
+      "调研结论",
+      "访谈发现"
+    ],
+    "go-to-market": [
+      "上市推广",
+      "推广策略",
+      "新品上市"
+    ],
+    "stakeholder-update": [
+      "项目进展同步",
+      "进度邮件",
+      "同步各部门"
+    ],
+    "incident-postmortem": [
+      "事故复盘",
+      "线上事故",
+      "故障复盘",
+      "不追责"
+    ],
+    "self-review": [
+      "绩效自评",
+      "自我评价"
+    ],
+    "performance-review": [
+      "绩效考核",
+      "他评",
+      "年度绩效"
+    ],
+    "security-deposit-recovery": [
+      "押金",
+      "清洁费",
+      "房东扣钱"
+    ],
+    "lease-decoder": [
+      "租房合同",
+      "租约条款",
+      "有没有坑"
+    ],
+    "loan-decoder": [
+      "贷款合同",
+      "提前还款",
+      "违约金"
+    ],
+    "severance-agreement-decoder": [
+      "离职补偿协议",
+      "离职协议",
+      "签字前"
+    ],
+    "tos-decoder": [
+      "用户协议",
+      "霸王条款",
+      "服务条款",
+      "隐私政策"
+    ],
+    "cn-year-end-review": [
+      "年终总结",
+      "述职报告",
+      "年度总结"
+    ],
+    "cn-shuzhi-deck": [
+      "述职 PPT",
+      "述职讲稿"
+    ],
+    "cn-medical-insurance-claim": [
+      "医保报销",
+      "异地就医",
+      "备案",
+      "门诊报销"
+    ],
+    "xiaohongshu-note": [
+      "小红书笔记",
+      "种草文",
+      "广告法",
+      "违禁词"
+    ],
+    "chuhai-market-entry": [
+      "出海",
+      "选哪个国家",
+      "海外市场选择",
+      "品牌出海"
+    ],
+    "executive-summary": [
+      "摘要",
+      "给投资人",
+      "汇报摘要",
+      "高层摘要"
+    ],
+    "ab-test-planner": [
+      "A/B 测试",
+      "AB 实验",
+      "对照实验"
+    ],
+    "cn-promotion-defence": [
+      "晋升答辩",
+      "升 P8",
+      "答辩问题",
+      "评委提问"
+    ],
+    "cn-official-document": [
+      "公文",
+      "通知",
+      "通告",
+      "请示",
+      "函"
+    ],
+    "cn-mlps-checklist": [
+      "等保",
+      "等级保护",
+      "二级",
+      "三级",
+      "测评"
+    ],
+    "cn-data-export-assessment": [
+      "数据出境",
+      "安全评估",
+      "标准合同"
+    ],
+    "cn-second-opinion-brief": [
+      "第二意见",
+      "再找一家医院",
+      "专家会诊",
+      "要不要手术"
+    ],
+    "cn-deposit-dispute-letter": [
+      "退租",
+      "押金不退",
+      "房东不还",
+      "中介扣押金"
+    ],
+    "cn-property-handover-inspection": [
+      "交房",
+      "收房",
+      "验房",
+      "开发商",
+      "先签字"
+    ],
+    "cn-elder-care-plan": [
+      "我妈一个人住",
+      "照顾父母",
+      "异地养老",
+      "日常照顾",
+      "独居老人"
+    ],
+    "cn-family-care-rota": [
+      "照顾老人排班",
+      "兄弟姐妹分工",
+      "花销分摊",
+      "轮流照顾"
+    ],
+    "cn-elder-home-safety-check": [
+      "防摔",
+      "卫生间防滑",
+      "扶手",
+      "适老化改造"
+    ],
+    "cn-freelance-invoice-request": [
+      "稿费",
+      "劳务报酬",
+      "扣税",
+      "开发票",
+      "代开"
+    ],
+    "cn-payment-chase-script": [
+      "催款",
+      "尾款",
+      "甲方拖款",
+      "走流程",
+      "欠款"
+    ],
+    "cn-video-hook-bank": [
+      "开头",
+      "第一句话",
+      "前三秒",
+      "黄金三秒"
+    ],
+    "cn-video-series-plan": [
+      "栏目",
+      "连续更新",
+      "选题排期",
+      "系列视频"
+    ],
+    "cn-video-shot-list": [
+      "分镜",
+      "镜头怎么拍",
+      "拍摄脚本",
+      "机位"
+    ],
+    "cn-xhs-keyword-plan": [
+      "搜不到",
+      "标题标签",
+      "关键词",
+      "搜索流量"
+    ],
+    "cn-xhs-brand-collab-brief": [
+      "找博主",
+      "达人合作",
+      "种草",
+      "brief",
+      "博主要求"
+    ],
+    "cn-xhs-comment-dm-scripts": [
+      "评论区",
+      "私信",
+      "差评回复",
+      "售后"
+    ],
+    "cn-community-activity-sop": [
+      "群接龙",
+      "团购接龙",
+      "群活动",
+      "小区群"
+    ],
+    "cn-wecom-customer-welcome-flow": [
+      "加了企业微信",
+      "欢迎语",
+      "新客户",
+      "自动回复",
+      "没下文"
+    ],
+    "cn-chuhai-gtm-plan": [
+      "进美国市场",
+      "打开局面",
+      "海外首发",
+      "头三个月"
+    ],
+    "cn-cross-border-logistics-compare": [
+      "带电池",
+      "海运空运",
+      "运输方式",
+      "头程",
+      "海外仓"
+    ],
+    "cn-cross-border-review-reply": [
+      "外国客户",
+      "英语回复",
+      "差评",
+      "货到破损"
+    ],
+    "cn-product-compliance-question-list": [
+      "检测报告",
+      "认证",
+      "CE",
+      "FCC",
+      "合规",
+      "儿童玩具"
+    ],
+    "cn-cross-border-ad-brief": [
+      "海外广告",
+      "投放",
+      "ROAS",
+      "投多少不亏"
+    ],
+    "cn-audit-busy-season-plan": [
+      "忙季",
+      "加班到半夜",
+      "年审",
+      "几个项目"
+    ],
+    "cn-recruitment-season-calendar": [
+      "笔试日期",
+      "面试日期",
+      "截止时间",
+      "排成一张表"
+    ],
+    "cn-group-interview-drill": [
+      "群面",
+      "无领导小组",
+      "管培生",
+      "插不上话"
+    ],
+    "cn-internship-to-offer-plan": [
+      "实习",
+      "转正",
+      "导师",
+      "被看到"
+    ],
+    "cn-family-farm-ledger": [
+      "种地记账",
+      "农资花销",
+      "收成",
+      "一亩"
+    ],
+    "cn-village-notice": [
+      "通知全村",
+      "村里广播",
+      "村民",
+      "交医保"
+    ],
+    "cn-overseas-trade-show-plan": [
+      "展会",
+      "参展",
+      "经销商",
+      "名片",
+      "摊位"
+    ],
+    "cn-next-year-plan": [
+      "明年个人 OKR",
+      "个人发展计划",
+      "IDP"
+    ],
+    "cn-year-end-bonus": [
+      "年终奖",
+      "13 薪",
+      "单独计税"
+    ],
+    "cn-help-parents-admin": [
+      "帮爸妈办",
+      "代办",
+      "医保社保手续"
+    ],
+    "cn-home-buying-checklist": [
+      "买房流程",
+      "看房",
+      "定金",
+      "网签"
+    ]
+  }
 }

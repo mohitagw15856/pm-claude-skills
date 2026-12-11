@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 220,
-  "skills": 1772,
+  "bundles": 225,
+  "skills": 1798,
   "items": [
     {
       "bundle": "pm-2027",
@@ -1558,6 +1558,76 @@
       ]
     },
     {
+      "bundle": "pm-china-factory-floor",
+      "description": "The Chinese factory floor: shift handover, a production daily report, supplier delivery chasers, equipment checks, the pre-shift safety talk and first article inspection.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-factory-floor@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-factory-floor"
+      },
+      "skills": [
+        {
+          "name": "cn-equipment-maintenance-log",
+          "description": "Set up a daily equipment check sheet and maintenance log for a Chinese workshop (设备点检表与保养记录): what the operator checks each shift, what counts as abnormal, who to call, and a record of faults and repairs."
+        },
+        {
+          "name": "cn-factory-shift-handover",
+          "description": "Write a shift handover record for a Chinese factory line (交接班记录): output against plan, quality problems, equipment state, material shortages, safety matters and what the next shift must do first."
+        },
+        {
+          "name": "cn-first-article-inspection",
+          "description": "Set up a first article inspection record for a Chinese factory (首件检验记录): what is checked on the first piece after a start-up, changeover or adjustment, against which drawing or standard, who signs and what happens if it fails."
+        },
+        {
+          "name": "cn-production-daily-report",
+          "description": "Write a production daily report for a Chinese factory (生产日报): output against plan by line, first-pass yield, downtime with causes, staffing, material and the plan for tomorrow, in the form a plant manager reads in two minutes."
+        },
+        {
+          "name": "cn-supplier-delivery-chaser",
+          "description": "Write messages that chase a supplier for late or at-risk deliveries in China (催交货): a first reminder, a firm follow-up and an escalation, each stating the order, the agreed date, the effect on your line and what you need by when."
+        },
+        {
+          "name": "cn-workshop-safety-briefing",
+          "description": "Write a five-minute pre-shift safety talk for a Chinese workshop (班前会安全讲话): today's work and its specific hazards, one recent incident or near miss, the protective equipment needed and what to do if something goes wrong."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-family-learning",
+      "description": "Chinese families and school: a 中考 plan, a screen-time agreement, a holiday study plan, the talk after exam results, parent-group messages and a study-habit plan.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-family-learning@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-family-learning"
+      },
+      "skills": [
+        {
+          "name": "cn-exam-results-talk",
+          "description": "Prepare a parent's conversation with a child after exam results in China (考后谈话): what to say first, how to read the paper together for causes, what to change in the next weeks and what not to say."
+        },
+        {
+          "name": "cn-holiday-study-plan",
+          "description": "Make a winter or summer holiday plan for a school child in China (寒暑假计划): homework spread across the weeks, one or two things to catch up or get ahead on, reading, exercise, family time and real rest."
+        },
+        {
+          "name": "cn-parent-group-etiquette",
+          "description": "Write and reply to messages in a Chinese class parent group (家长群): replying to the teacher's notices, raising a concern without starting a pile-on, declining a request, handling a dispute between parents and knowing what belongs in a private message."
+        },
+        {
+          "name": "cn-screen-time-agreement",
+          "description": "Write a family agreement on phone and game use for a child in China (手机使用约定): when and where the phone is used, what for, what happens when the rule is broken, what parents commit to and how the agreement is reviewed."
+        },
+        {
+          "name": "cn-study-habit-plan",
+          "description": "Build one study habit with a primary or junior high child in China (学习习惯养成): starting homework without a fight, checking work, packing the bag, reading daily or reviewing mistakes, with a small first step, a cue, a record and a plan for bad days."
+        },
+        {
+          "name": "cn-zhongkao-planner",
+          "description": "Plan the years before the senior high school entrance exam in China (中考规划): where the child stands, the routes after junior high (普通高中, 职业高中, 中专, 综合高中 and others available locally), a subject plan, the physical education and experiment components, and the questions to ask the school."
+        }
+      ]
+    },
+    {
       "bundle": "pm-china-finance-careers",
       "description": "Finance careers in mainland China: a CPA study planner, a securities and fund qualification planner, bank interview and written-test prep, a finance CV and an audit busy-season plan.",
       "category": "productivity",
@@ -1943,6 +2013,41 @@
       ]
     },
     {
+      "bundle": "pm-china-public-sector",
+      "description": "Daily writing inside Chinese government bodies and public institutions: meeting minutes, work summaries, rectification reports, speech drafts, bulletins and field research reports.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-public-sector@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-public-sector"
+      },
+      "skills": [
+        {
+          "name": "cn-field-research-report",
+          "description": "Write a field research report for a Chinese government body, public institution or enterprise (调研报告): what was studied and how, what was found with the evidence, the causes and proposals that someone can act on."
+        },
+        {
+          "name": "cn-leader-speech-draft",
+          "description": "Draft a speech for a leader in a Chinese government body, public institution or enterprise (领导讲话稿): an opening that fits the occasion, three or four points each with a claim, a reason and a requirement, and a close, written to be spoken in the time given."
+        },
+        {
+          "name": "cn-official-meeting-minutes",
+          "description": "Write the minutes of a meeting inside a Chinese government body, public institution or state-owned enterprise (会议纪要): who met, what was decided item by item (议定事项), who is responsible and by when, in the fixed register these documents use."
+        },
+        {
+          "name": "cn-rectification-report",
+          "description": "Write a rectification report in reply to an inspection, audit or supervision finding in a Chinese public body or enterprise (整改报告): each finding answered with cause, measures taken, evidence, the responsible person, the deadline and what prevents a repeat."
+        },
+        {
+          "name": "cn-unit-work-summary",
+          "description": "Write a work summary for a department in a Chinese government body or public institution (单位工作总结): the year's or half-year's work grouped under a few headings, results shown with the unit's own figures, problems stated plainly and next steps."
+        },
+        {
+          "name": "cn-work-bulletin",
+          "description": "Write a work bulletin or information submission for a Chinese government body or public institution (工作简报、信息报送): one event or practice reported in the short factual form used for 简报 and 政务信息, with a headline that carries the news."
+        }
+      ]
+    },
+    {
       "bundle": "pm-china-rural",
       "description": "Rural China: a farmers' cooperative plan, farm-produce online listings, a village project application, a 民宿 plan, a family farm ledger and a plain-language village notice.",
       "category": "productivity",
@@ -2009,6 +2114,41 @@
         {
           "name": "cn-video-shot-list",
           "description": "Turn a short-video script into a shot list and shooting plan in Chinese (分镜与拍摄清单): each shot's framing, action, line, on-screen text, sound and the props and locations needed."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-china-small-shop",
+      "description": "The Chinese small shop and restaurant owner: review replies, group-buying offers, a staff rota, daily takings, an opening plan and messages to regulars.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-china-small-shop@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-china-small-shop"
+      },
+      "skills": [
+        {
+          "name": "cn-group-buying-offer",
+          "description": "Design a group-buying set offer for a Chinese shop or restaurant on Meituan, Dianping or Douyin (团购套餐): what goes in the set, the price logic worked from your own costs, the rules for use and the listing copy."
+        },
+        {
+          "name": "cn-shop-daily-takings",
+          "description": "Keep a daily takings sheet for a Chinese shop or restaurant (每日流水): income by channel (cash, WeChat, Alipay, platform orders), what was spent, what the day really made and a weekly view."
+        },
+        {
+          "name": "cn-shop-member-messages",
+          "description": "Write messages from a Chinese shop to its regular customers (老顾客消息): a WeChat group or Moments notice for a new item, a quiet-day offer, a holiday closure, a stored-value card reminder and a win-back note, in a voice that sounds like the owner."
+        },
+        {
+          "name": "cn-shop-opening-plan",
+          "description": "Plan the opening of a small shop or restaurant in China (开店筹备计划): the licences and filings to ask about, fit-out, equipment, hiring, suppliers, platform listings, a soft opening and a budget with a reserve."
+        },
+        {
+          "name": "cn-shop-review-reply",
+          "description": "Reply to customer reviews for a Chinese shop or restaurant on Meituan, Dianping or Douyin (评价回复): thanks that sound like a person, replies to bad reviews that own the fault and say what changed, and a response to a review that looks unfair."
+        },
+        {
+          "name": "cn-shop-staff-rota",
+          "description": "Build a weekly staff rota for a Chinese shop or restaurant (排班表): cover for busy and quiet hours, rest days, part-timers and holidays, with the hours each person works added up."
         }
       ]
     },
@@ -2195,6 +2335,10 @@
         {
           "name": "cn-promotion-defence",
           "description": "Prepare a promotion defence (晋升答辩) for a level-based promotion process common at Chinese technology companies: the materials, the presentation structure, the evidence for the next level, and a rehearsal of the committee's questions."
+        },
+        {
+          "name": "cn-register-switch",
+          "description": "Rewrite a Chinese text in a different register (语体转换): formal written Chinese (书面语), everyday workplace tone, a warm WeChat message, a script to be read aloud as a voice message, or plain words for an older reader, keeping the facts unchanged."
         },
         {
           "name": "cn-weekly-report",
@@ -4530,7 +4674,7 @@
     },
     {
       "bundle": "pm-essentials",
-      "description": "Core PM skills: PRD Template, Meeting Notes, Stakeholder Update, User Research Synthesis, Competitive Analysis, Word Doc Tracked Changes. The essentials every PM needs first.",
+      "description": "Core skills to start with: PRD template, meeting notes and action items, stakeholder update, user research synthesis, competitive analysis, a decision journal, voice notes to a document, tracked changes in Word, a writing style fingerprint, and which-skill to find the rest",
       "category": "productivity",
       "install": {
         "claude_code": "/plugin install pm-essentials@pm-claude-skills",
@@ -9233,6 +9377,218 @@
         {
           "name": "token-diet",
           "description": "Cut LLM output tokens 40–70% by stripping grammatical scaffolding while preserving every fact — telegraphic output modes, when they pay (pipelines, long sessions) and when they don't (single shots, human-facing prose), with the mode lines to switch on demand."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-top-50",
+      "description": "Fifty skills with the most behind them: every one is production-ready and has an eval case kept with it. One small plugin to install first, and the one submitted to plugin directories that limit size",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-top-50@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-top-50"
+      },
+      "skills": [
+        {
+          "name": "ab-test-planner",
+          "description": "Design statistically rigorous A/B tests for product features, UI changes, onboarding flows, and pricing experiments."
+        },
+        {
+          "name": "api-docs-writer",
+          "description": "Write clear, developer-facing API documentation."
+        },
+        {
+          "name": "architecture-decision-record",
+          "description": "Create an Architecture Decision Record (ADR) for any technical decision."
+        },
+        {
+          "name": "assumption-mapper",
+          "description": "Extract and risk-rate hidden assumptions in a product brief or PRD."
+        },
+        {
+          "name": "changelog-generator",
+          "description": "Convert a git log, commit list, or release notes into a polished, user-facing changelog."
+        },
+        {
+          "name": "churn-analysis",
+          "description": "Produce a structured churn analysis that separates avoidable from unavoidable churn."
+        },
+        {
+          "name": "code-review-checklist",
+          "description": "Generate a tailored code review checklist for any pull request based on the language, type of change, and risk level."
+        },
+        {
+          "name": "cohort-analysis",
+          "description": "Structure a cohort analysis for retention, LTV, or behavioural patterns."
+        },
+        {
+          "name": "cohort-curve-model",
+          "description": "Fit a retention curve to observed cohort data and project LTV — computed, not estimated."
+        },
+        {
+          "name": "competitive-analysis",
+          "description": "Analyze competitors and create competitive landscape documentation with feature matrices, positioning maps, and strategic recommendations."
+        },
+        {
+          "name": "competitor-teardown",
+          "description": "Produce a structured competitive analysis for any product or market."
+        },
+        {
+          "name": "content-repurposer",
+          "description": "Turn one piece of content into a full multi-platform pack — X/Twitter thread, LinkedIn post, newsletter section, Instagram carousel, and a short-form video script — each rewritten natively for its platform, not copy-pasted."
+        },
+        {
+          "name": "creator-brand-kit",
+          "description": "Define a creator's brand foundation — niche, audience, positioning, content pillars, voice/tone, and bio — so every post is consistent and on-brand."
+        },
+        {
+          "name": "cs-escalation-brief",
+          "description": "Write a structured escalation brief for an at-risk customer account."
+        },
+        {
+          "name": "cs-health-scorecard",
+          "description": "Build a customer health scorecard for a specific account."
+        },
+        {
+          "name": "customer-journey-map",
+          "description": "Build a customer journey map for a product, service, or experience."
+        },
+        {
+          "name": "customer-success-plan",
+          "description": "Build a joint customer success plan for a specific account."
+        },
+        {
+          "name": "data-analysis-standard",
+          "description": "Structure a product data analysis, metric deep-dive, funnel analysis, or cohort study."
+        },
+        {
+          "name": "discovery-interview-guide",
+          "description": "Create a structured user discovery interview guide with screener questions, a discussion guide, and a synthesis framework."
+        },
+        {
+          "name": "executive-summary",
+          "description": "Write an executive summary for any document, report, or proposal."
+        },
+        {
+          "name": "feature-prioritisation",
+          "description": "Apply prioritisation frameworks (RICE, MoSCoW, Kano, ICE, Opportunity Scoring) to rank features and backlog items."
+        },
+        {
+          "name": "go-to-market",
+          "description": "Create go-to-market assets for any product or feature."
+        },
+        {
+          "name": "incident-postmortem",
+          "description": "Write a structured incident postmortem or post-incident review."
+        },
+        {
+          "name": "job-story-mapper",
+          "description": "Write Jobs-to-be-Done (JTBD) job stories and map customer jobs across functional, social, and emotional dimensions."
+        },
+        {
+          "name": "meeting-notes",
+          "description": "Structure and format meeting notes following PM best practices."
+        },
+        {
+          "name": "metrics-framework",
+          "description": "Build a metrics framework for any product, team, or business."
+        },
+        {
+          "name": "okr-builder",
+          "description": "Create well-structured OKRs (Objectives and Key Results) for product teams, startups, and individuals."
+        },
+        {
+          "name": "outcome-tracker",
+          "description": "Record the testable predictions inside a decision, then score them against reality later — so frameworks earn trust from outcomes, not vibes."
+        },
+        {
+          "name": "pixel-gif-maker",
+          "description": "Generate retro pixel-text animated GIFs for Slack, Teams, or a PR comment — scrolling marquees, heartbeat pulses, confetti parties, twinkling sparkles — from a bundled pure-stdlib Python script (no PIL, no dependencies, byte-exact deterministic)."
+        },
+        {
+          "name": "prd-template",
+          "description": "Create a Product Requirements Document following proven PM template structure."
+        },
+        {
+          "name": "press-release",
+          "description": "Write a professional press release for any announcement."
+        },
+        {
+          "name": "pricing-sensitivity-model",
+          "description": "Van Westendorp price sensitivity, computed from real survey answers — crossings found by interpolation, not read off a chart by eye."
+        },
+        {
+          "name": "product-health-analysis",
+          "description": "Interpret product metrics against goals and surface actionable signals."
+        },
+        {
+          "name": "product-launch-checklist",
+          "description": "Generate a comprehensive pre-launch, launch day, and post-launch checklist for any product release."
+        },
+        {
+          "name": "product-positioning-doc",
+          "description": "Write a product positioning document and messaging framework."
+        },
+        {
+          "name": "qbr-deck",
+          "description": "Build a Quarterly Business Review (QBR) deck structure and narrative for a customer account."
+        },
+        {
+          "name": "renewal-playbook",
+          "description": "Build a structured renewal playbook for a customer account."
+        },
+        {
+          "name": "retention-analysis",
+          "description": "Structure a retention analysis, churn investigation, or engagement deep-dive for any product team."
+        },
+        {
+          "name": "retro-analysis",
+          "description": "Analyses sprint delivery data and produces a structured retrospective brief."
+        },
+        {
+          "name": "rice-impact-matrix",
+          "description": "Scores features using both RICE and strategic alignment for nuanced prioritisation."
+        },
+        {
+          "name": "rice-prioritisation",
+          "description": "Scores and ranks product initiatives using the RICE framework."
+        },
+        {
+          "name": "roadmap-narrative",
+          "description": "Transform a prioritised initiative list into a compelling strategic roadmap narrative."
+        },
+        {
+          "name": "runbook-writer",
+          "description": "Write an operational runbook for a service, incident type, or deployment procedure."
+        },
+        {
+          "name": "runway-monte-carlo",
+          "description": "Cash runway as a distribution, not a number — Monte Carlo simulated."
+        },
+        {
+          "name": "schedule-monte-carlo",
+          "description": "Project completion as a distribution, not a date — Monte Carlo over the task graph."
+        },
+        {
+          "name": "skill-security-auditor",
+          "description": "Audit a Claude/Agent SKILL.md (or any AI skill / system prompt) for safety before installing or merging it."
+        },
+        {
+          "name": "sprint-planning",
+          "description": "Structure and facilitate sprint planning sessions."
+        },
+        {
+          "name": "stakeholder-update",
+          "description": "Create concise executive stakeholder updates using the BLUF (Bottom Line Up Front) framework.",
+          "duet_ready": "designed-for-duet"
+        },
+        {
+          "name": "user-story-writer",
+          "description": "Write well-structured user stories with acceptance criteria and edge cases."
+        },
+        {
+          "name": "win-loss-analysis",
+          "description": "Analyze why deals are won and lost and turn it into an action plan."
         }
       ]
     },

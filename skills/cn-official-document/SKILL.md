@@ -6,7 +6,7 @@ version: 1.0.0
 
 # Official Document (公文)
 
-> **Not quite this?** Use `cn-official-account-content-calendar` when you are planning topics for a WeChat official account (公众号).
+> **Not quite this?** Use `cn-official-account-content-calendar` when you are planning topics for a WeChat official account (公众号). Use `cn-official-meeting-minutes` when the document is the minutes of a meeting (会议纪要) and you need the decisions, owners and deadlines drawn out of the discussion.
 
 Government bodies, public institutions and state-owned enterprises in China write official documents to a national standard: the document type follows the 党政机关公文处理工作条例 (2012), and the layout follows GB/T 9704-2012 党政机关公文格式. Readers notice a wrong type, a missing element or a 请示 that asks for two things before they read the content. This skill picks the right type, drafts the text in the expected register, and lays it out to the standard.
 

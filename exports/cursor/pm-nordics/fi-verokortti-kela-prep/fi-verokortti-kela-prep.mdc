@@ -90,5 +90,5 @@ Rates and limits on vero.fi; conditions and amounts on kela.fi.
 - "Update my Finnish tax card"
 - "Sort out tax and Kela after moving to Finland"
 
-<!-- pm-claude-skills v87.0.0 | skill: fi-verokortti-kela-prep | source: skills/fi-verokortti-kela-prep/SKILL.md | sha256: 0f662e487d040561ee5a91f0c78ba2f3e381ce9cb4c89d508f8b1c24d72217ae | licence: MIT
+<!-- pm-claude-skills v88.0.0 | skill: fi-verokortti-kela-prep | source: skills/fi-verokortti-kela-prep/SKILL.md | sha256: 0f662e487d040561ee5a91f0c78ba2f3e381ce9cb4c89d508f8b1c24d72217ae | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
