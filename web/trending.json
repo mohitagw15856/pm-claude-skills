@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-07T20:52:38.297Z",
+  "generatedAt": "2026-12-15T03:50:14.123Z",
   "window": "7d",
   "skills": [
     {
       "name": "youtube-script-writer",
-      "count": 4
+      "count": 2
     },
     {
       "name": "meeting-notes",
       "count": 2
     },
     {
-      "name": "agent-negotiation-brief",
+      "name": "process-documentation",
       "count": 1
     },
     {
-      "name": "cash-flow-forecast",
+      "name": "data-broker-removal",
       "count": 1
     },
     {
-      "name": "xiaohongshu-note",
+      "name": "model-selection-advisor",
       "count": 1
     },
     {
-      "name": "model-prompt-pack",
+      "name": "substack-notes-scraper",
       "count": 1
     },
     {
-      "name": "chart-choice",
+      "name": "press-release",
       "count": 1
     },
     {
-      "name": "summarize-anything",
+      "name": "grief-admin",
       "count": 1
     }
   ]
