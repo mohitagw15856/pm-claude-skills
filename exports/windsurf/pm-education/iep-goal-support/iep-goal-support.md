@@ -59,8 +59,10 @@ What data is collected, how often, and what counts as on-track vs needs-revision
 - "Draft special-education goals."
 - "List accommodations."
 - "Write a present-levels statement."
+- "Make this goal measurable."
+- "Draft annual goals for a student with a 504 plan."
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/iep-goal-support.html
 
-<!-- pm-claude-skills v90.0.0 | skill: iep-goal-support | source: skills/iep-goal-support/SKILL.md | sha256: f243eb286f989c6cb29c9d31bcb3869b78ec6b5248f012e2cf579b895af85c9c | licence: MIT
+<!-- pm-claude-skills v91.0.0 | skill: iep-goal-support | source: skills/iep-goal-support/SKILL.md | sha256: bc584f48186cea4f1c58f6d5ccd880e339d9cd1e6969e7065a203b610f815144 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

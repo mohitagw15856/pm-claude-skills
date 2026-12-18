@@ -2,6 +2,17 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Evidence and plumbing (v91.0.0)
+
+The legal skills get evidence behind them, and the release machinery gets repaired.
+
+- **A sample matter:** twenty-one of the forty-nine legal skills run against [an invented matter](../examples/matters/kestrel-ridge/README.md) on a laptop model, outputs published unedited, [what was counted and what was not](LEGAL-MEASUREMENT.md) beside them.
+- **Easier to try and review:** a [browser demo](https://mohitagw15856.github.io/pm-claude-skills/law-demo.html) on your own machine, Word output with tracked changes (`npx pm-claude-skills docx`), a [review form](https://mohitagw15856.github.io/pm-claude-skills/review.html) with no account, and [Chinese translations](../skills-i18n/zh/README.md).
+- **Two packs:** in-house counsel, and contract managers on site.
+- **One file per profession**, a held-out Chinese routing test, and evaluation cases for every bundle that had none.
+- **Corrections:** [what we got wrong this quarter](corrections/2026-Q4.md). Four duplicate skills retired.
+- **Plumbing:** one release workflow in place of fourteen, link checks on release notes, deploys that survive a signing outage.
+
 ## Construction and investment law (v90.0.0)
 
 Twenty-one more skills for cross-border legal teams, in four bundles.

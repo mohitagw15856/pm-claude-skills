@@ -957,7 +957,7 @@ Usage:
   npx pm-claude-skills install <owner/repo>   # install skills from ANY GitHub repo — security-scanned + SkillSpec-graded
   npx pm-claude-skills install @<namespace>/<skill>   # by name from the signed community registry (hash-pinned; --verify-signature)
   npx pm-claude-skills prove --skill <dir> --tasks <file>  # A/B-verify a skill: on vs off, real token counts\n  npx pm-claude-skills mcp-audit [--connect]        # your MCP servers are charging you rent - measure it
-  npx pm-claude-skills skillcheck [--dir <path>]    # validate your own SKILL.md files (--strict, --json)\n  npx pm-claude-skills team init                    # start a team setup: .pm-skills.json, CONTEXT.md and an onboarding checklist (--name, --agents, --bundles, --dry-run)\n  npx pm-claude-skills team check                   # is the team setup complete: valid config, filled-in context with an owner, matching version\n  npx pm-claude-skills lint <file.md>               # lint a finished document: placeholders, PRD metrics with no number, unowned actions (--type, --strict, --json)\n  npx pm-claude-skills verify                 # integrity check: detect drift in anything "install" brought in
+  npx pm-claude-skills skillcheck [--dir <path>]    # validate your own SKILL.md files (--strict, --json)\n  npx pm-claude-skills docx <file.md>               # a skill's output as a Word file (--compare old.md for tracked changes)\n  npx pm-claude-skills team init                    # start a team setup: .pm-skills.json, CONTEXT.md and an onboarding checklist (--name, --agents, --bundles, --dry-run)\n  npx pm-claude-skills team check                   # is the team setup complete: valid config, filled-in context with an owner, matching version\n  npx pm-claude-skills lint <file.md>               # lint a finished document: placeholders, PRD metrics with no number, unowned actions (--type, --strict, --json)\n  npx pm-claude-skills verify                 # integrity check: detect drift in anything "install" brought in
   npx pm-claude-skills chain <workflow>       # run a whole multi-skill pipeline (chain --list to see them)
   npx pm-claude-skills pipeline list|validate|run <id> --input in.json   # typed chains: each step bound to the next by contract
   npx pm-claude-skills mission list|plan|run <id> --input in.json        # pipelines chained into one long run with checkpoints and resume
@@ -1147,6 +1147,11 @@ else if (cmd === 'lint') {
   // Deterministic checks on a finished document (placeholders, a PRD with no number
   // in its metrics, action items with no owner). No model call.
   const { run } = await import('./doclint.mjs');
+  process.exit(run(process.argv.slice(3)));
+}
+else if (cmd === 'docx') {
+  // Markdown output to a Word file, with tables and tracked changes. No model call.
+  const { run } = await import('./docx.mjs');
   process.exit(run(process.argv.slice(3)));
 }
 else if (cmd === 'verify') {

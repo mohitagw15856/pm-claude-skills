@@ -10,8 +10,8 @@ name: Publish router model to ModelScope
 #   3. Add the variable MODELSCOPE_MODEL (owner/name).
 
 on:
-  release:
-    types: [published]
+  # Called by release.yml when a release is published, so one run covers every publish step.
+  workflow_call:
   workflow_dispatch:
 
 permissions:

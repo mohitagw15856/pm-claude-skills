@@ -9,6 +9,30 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [91.0.0] - Evidence and plumbing - 2026-12-18
+
+### Added
+- **The legal skills, on a sample matter.** Twenty-one of the forty-nine were run against an invented wind farm dispute on a laptop model, and each output is published unedited beside the papers; they contain 96 percent of the sections the skills ask for. The other twenty-eight, and the comparison with and without the skill, have not been run: a full pass takes about four hours on a laptop and is one command. Method and limits are in [LEGAL-MEASUREMENT.md](docs/LEGAL-MEASUREMENT.md).
+- **A sample matter** (`examples/matters/kestrel-ridge/`) with nine papers and one request per legal skill, `scripts/run-matter.mjs` to run them on a local model and `scripts/judge-matter.mjs` to score the outputs.
+- **A held-out Chinese routing test** of one hundred requests (`evals/zh-routing-heldout.json`, `node scripts/zh-routing-eval.mjs --heldout`).
+- **468 evaluation cases** for the fifty-seven bundles that had none; coverage of skill folders is now 79 percent.
+- **`npx pm-claude-skills docx`**: Word output with tables, and tracked changes with `--compare`.
+- **`web/law-demo.html`** (clause alignment on a model on your own machine) and **`web/review.html`** (a review form that needs no account).
+- **Chinese translations of the forty-nine legal skills** in `skills-i18n/zh/`.
+- **Two bundles, twelve skills:** `pm-inhouse-counsel` and `pm-contract-manager`.
+- **One file per profession:** `scripts/build-single-file-packs.mjs` writes forty packs at deploy time, linked from each profession page.
+- **`docs/corrections/2026-Q4.md`**, the first quarterly note on what we got wrong, and `docs/COMMUNITY-LISTING-RULES.md`.
+
+### Changed
+- **One release workflow.** `release.yml` calls the eleven release jobs; a release starts three workflow runs, down from fourteen. The tools package publishes from `npm-publish.yml`, and `publish-tools.yml` is removed.
+- `release-create.mjs` refuses release notes with relative links; `--fix-links` rewrites them to the tag.
+- The playground deploy no longer fails when the signing service is down; it records whether each deploy was signed.
+- `check-community-skills.mjs` fails on a table row outside the table.
+- Chinese routing after these changes: `find` 80% first and 94% in the top three on the tuned set of 418, and 82% and 94% on the held-out hundred.
+
+### Deprecated
+- `late-invoice-escalation` (use `late-invoice-chaser`), `iep-goal-writer` (use `iep-goal-support`), `lesson-plan-builder` (use `lesson-plan`), `experiment-designer` (use `ab-test-planner`). The old names keep working.
+
 ## [90.0.0] - Construction and investment law - 2026-12-12
 
 ### Added

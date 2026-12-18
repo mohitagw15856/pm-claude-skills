@@ -26,7 +26,7 @@ Ask for (if not already provided):
 
 1. **Name the artifact.** What lands on someone's desk when this is done — a PRD, a ranked list, a briefing, a plan? Route on the deliverable, not on topic keywords.
 2. **Search the catalog — never route from memory.** Read `SKILLS.md` (the auto-generated listing grouped by domain), or search with `npx pm-claude-skills list` / the MCP `search_skills` tool. Match the user's phrasing against skill `description` trigger phrases.
-3. **Prefer the specific skill over the general one.** A skill built for the exact artifact (e.g. `ab-test-readout` for analysing a finished test) beats a broader neighbour (`experiment-designer`).
+3. **Prefer the specific skill over the general one.** A skill built for the exact artifact (e.g. `ab-test-readout` for analysing a finished test) beats a broader neighbour (`ab-test-planner`).
 4. **Check the disambiguation table below** for the known look-alike clusters before answering.
 5. **Escalate to a workflow recipe** (see `WORKFLOWS.md`, e.g. `/ship-a-feature`, `/launch-a-product`) when the ask needs 3+ chained skills — don't recommend the skills one by one.
 6. **Recommend, don't interrogate.** Ask at most one clarifying question, and only when the answer would change the pick.
@@ -95,5 +95,5 @@ Ask for (if not already provided):
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/which-skill.html
 
-<!-- pm-claude-skills v90.0.0 | skill: which-skill | source: skills/which-skill/SKILL.md | sha256: 0edc811083183e90788e4f484ab7c6e7ee9f6c6619a72158a2552fc7447452ed | licence: MIT
+<!-- pm-claude-skills v91.0.0 | skill: which-skill | source: skills/which-skill/SKILL.md | sha256: b84740a434bfe87958ef4c4ed7e71160c6a49f04fc5c482832c8da454c962e21 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

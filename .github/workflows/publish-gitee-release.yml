@@ -10,8 +10,13 @@ name: Publish Chinese release notes to Gitee
 # already set for the mirror).
 
 on:
-  release:
-    types: [published]
+  # Called by release.yml when a release is published, so one run covers every publish step.
+  workflow_call:
+    inputs:
+      tag:
+        description: 'Release tag, for example v81.1.0'
+        required: false
+        type: string
   workflow_dispatch:
     inputs:
       tag:

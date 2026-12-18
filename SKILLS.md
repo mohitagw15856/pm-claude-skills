@@ -1,23 +1,22 @@
-# 🗂️ All 1868 Skills — full catalog
+# 🗂️ All 1876 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
 > _Auto-generated from `web/skills.json` by `scripts/build-skills-md.mjs` — do not edit by hand; run `node scripts/build-skills-md.mjs`._
 
-> _12 retired skills are not listed here; their names still resolve and point to a successor — see [docs/DEPRECATION.md](docs/DEPRECATION.md)._
+> _16 retired skills are not listed here; their names still resolve and point to a successor — see [docs/DEPRECATION.md](docs/DEPRECATION.md)._
 
 **Jump to:** [🚀 Product](#product) · [📣 Marketing & Growth](#marketing-growth) · [💻 Engineering & AI](#engineering-ai) · [📊 Data & Analytics](#data-analytics) · [🎨 Design & Content](#design-content) · [🤝 Customers & Sales](#customers-sales) · [💰 Finance, Ops & Business](#finance-ops-business) · [⚖️ Legal & Compliance](#legal-compliance) · [🧑 You & Career](#you-career) · [🌍 Industries & Public Sector](#industries-public-sector)
 
-## 🚀 Product (51 skills)
+## 🚀 Product (50 skills)
 
-### `pm-advanced` — 6 skills · 1 eval-scored
+### `pm-advanced` — 5 skills · 1 eval-scored
 
 | Skill | What it does | Eval |
 |---|---|---|
 | **AI Ethics Review** (`ai-ethics-review`) | Conduct a structured ethical review of an AI or ML feature, model, or product. | — |
 | **AI Product Canvas** (`ai-product-canvas`) | Structure AI and ML product decisions with the rigour of any product decision. | — |
 | **Design Handoff Brief** (`design-handoff-brief`) | Transform feature briefs into structured design briefs that give designers the context they need before opening Figma. | — |
-| **Experiment Designer** (`experiment-designer`) | Design statistically rigorous A/B tests and interpret experiment results. | — |
 | **Multi-Source Signal Synthesiser** (`multi-source-signal-synthesiser`) | Synthesises user signals from multiple research sources into a unified, weighted insight brief. | — |
 | **Skill Fusion** (`skill-fusion`) | Fuse two skills from this library into one hybrid brief for a task that sits between them — the meta-skill. | ✅ 4.8/5 |
 
@@ -575,7 +574,7 @@
 | **Vendor Evaluation** (`vendor-evaluation`) | Create a structured vendor evaluation framework for any procurement decision. | — |
 | **Workshop Facilitation Guide** (`workshop-facilitation-guide`) | Design and facilitate any workshop, working session, or collaborative meeting. | — |
 
-## ⚖️ Legal & Compliance (74 skills)
+## ⚖️ Legal & Compliance (80 skills)
 
 ### `pm-compliance` — 7 skills
 
@@ -588,6 +587,17 @@
 | **Security Questionnaire Autofill** (`security-questionnaire-autofill`) | Draft answers to a vendor security questionnaire (SIG, CAIQ, or a custom sheet) from your real controls — fast, consistent, and honest about gaps. | — |
 | **SOC 2 Readiness** (`soc2-readiness`) | Assess SOC 2 readiness across the Trust Services Criteria and produce a gap remediation plan. | — |
 | **Vendor Security Review** (`vendor-security-review`) | Run a third-party / vendor security review and assign a risk tier with required controls. | — |
+
+### `pm-inhouse-counsel` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Contract Intake Triage** (`counsel-contract-intake-triage`) | Sort an incoming contract request from the business into a route: sign on the standard form, review by a paralegal against the playbook, review by… | — |
+| **Legal Team Workload Report** (`counsel-legal-workload-report`) | Turn a list of matters and requests into a report on the legal team's workload: volume by type and business unit, time to first response and to… | — |
+| **Contract Obligations Register** (`counsel-obligations-register`) | Turn a signed contract into a register of what each party must do after signature: obligation, who owes it, when or on what trigger, the internal… | — |
+| **Outside Counsel Instruction Letter** (`counsel-outside-instruction-letter`) | Draft the letter that instructs a law firm on a new matter: background, the questions to answer, what is out of scope, the people, the… | — |
+| **Outside Counsel Invoice Review** (`counsel-outside-invoice-review`) | Review a law firm's invoice against the engagement letter and billing guidelines: rates, staffing, block billing, vague narratives, duplicated… | — |
+| **Contract Playbook Check** (`counsel-playbook-check`) | Compare a draft contract with the company's negotiation playbook, clause by clause: where the draft matches the preferred position, where it sits… | — |
 
 ### `pm-law-arbitration` — 6 skills
 
@@ -828,7 +838,7 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (1346 skills)
+## 🌍 Industries & Public Sector (1349 skills)
 
 ### `other` — 21 skills · 11 eval-scored
 
@@ -1519,6 +1529,17 @@
 | **Site Safety Briefing** (`site-safety-briefing`) | Produce a toolbox talk or pre-task safety briefing from the day's planned construction work. | — |
 | **Subcontractor Scorecard** (`subcontractor-scorecard`) | Score a subcontractor's performance across schedule reliability, quality, safety, paperwork, and change-order behaviour with weighted anchors. | — |
 
+### `pm-contract-manager` — 6 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Site Daily Record** (`site-daily-record`) | Turn a site team's rough notes, messages and photo captions into a daily record that will stand up later: weather, labour and plant by activity… | — |
+| **Early Warning Notice** (`site-early-warning-notice`) | Draft an early warning or first notification of an event on site that may affect time, cost or quality: what happened, when the team became aware… | — |
+| **Confirmation of Verbal Instruction** (`site-instruction-confirmation`) | Write the same-day confirmation of an instruction given orally or by message on site: who said what, when and where, what the team understands it… | — |
+| **Monthly Site Record Pack** (`site-monthly-record-pack`) | Assemble the month's site records into one indexed pack for the contract file: progress against programme, labour and plant histograms, events and… | — |
+| **Site Notices Register** (`site-notices-register`) | Build and maintain the register of notices on a construction contract from the site side: every notice sent and received, the clause it was given… | — |
+| **Payment Application Check** (`site-payment-application-check`) | Check an interim payment application before it is submitted, or a certificate or pay-less notice when it comes back: quantities and percentages… | — |
+
 ### `pm-cowork` — 97 skills
 
 | Skill | What it does | Eval |
@@ -2029,7 +2050,7 @@
 | **Fr Mise En Demeure** (`fr-mise-en-demeure`) | Draft a French formal notice (mise en demeure) demanding that a person or company perform an obligation or pay a sum: the facts, the obligation… | — |
 | **Fr Rupture Conventionnelle Prep** (`fr-rupture-conventionnelle-prep`) | Prepare an employee or employer for a French rupture conventionnelle: the facts, what to discuss in the meetings, the elements of the agreement… | — |
 
-### `pm-freelance` — 10 skills
+### `pm-freelance` — 9 skills
 
 | Skill | What it does | Eval |
 |---|---|---|
@@ -2039,7 +2060,6 @@
 | **Client Red Flags** (`client-red-flags`) | Spot a bad client before you sign — the warning signs of the projects that turn into unpaid, scope-creeping nightmares, and how to screen, price… | — |
 | **Cold Outreach That Isn't Spam** (`cold-outreach-that-isnt-spam`) | Write cold outreach to potential clients that gets replies — specific, useful, and about them — instead of the templated pitch that gets deleted. | — |
 | **Late-Invoice Chaser** (`late-invoice-chaser`) | Chase an overdue invoice and actually get paid — a firm-but-friendly escalation ladder that protects the client relationship until it's clear the… | — |
-| **Late Invoice Escalation** (`late-invoice-escalation`) | Collect overdue invoices with a graduated escalation ladder — friendly nudge to firm notice to work-stop to final demand, each with send-ready… | — |
 | **Pricing Your Services** (`pricing-your-services`) | Design a freelance/consulting pricing structure — hourly vs day-rate vs project vs retainer chosen per engagement type, anchored packages, and the… | — |
 | **Scope Creep Response** (`scope-creep-response`) | Handle scope creep on client work without torching the relationship — classify the ask against the agreement, respond with the… | — |
 | **Testimonial Request** (`testimonial-request`) | Ask happy clients for a testimonial or review the right way — timed well, easy to give, and specific enough to actually persuade future clients. | — |
@@ -2862,13 +2882,11 @@
 | **Tabletop Negotiator** (`tabletop-negotiator`) | Practice the table-talk that wins negotiation board games — play out a Catan-style trade, a Diplomacy-style alliance, or a Monopoly-style deal… | ✅ 2.3/5 |
 | **Teach The Game** (`teach-the-game`) | Build a 5-minute teach script for any board game so the table starts playing instead of listening — theme first, goal second, a turn third… | ✅ 5/5 |
 
-### `pm-teaching` — 4 skills
+### `pm-teaching` — 2 skills
 
 | Skill | What it does | Eval |
 |---|---|---|
 | **Behavior Intervention Plan** (`behavior-intervention-plan`) | Build a tiered classroom behavior intervention plan (BIP) for a K-12 student, grounded in the function of the behavior. | — |
-| **IEP Goal Writer** (`iep-goal-writer`) | Write measurable IEP goals and matching accommodations for a K-12 student with an IEP or 504 plan. | — |
-| **Lesson Plan Builder** (`lesson-plan-builder`) | Build a standards-aligned K-12 lesson plan with clear objectives, a timed activity sequence, checks for understanding, and differentiation. | — |
 | **Parent Conference Prep** (`parent-conference-prep`) | Prepare for a K-12 parent-teacher conference — including the hard ones. | — |
 
 ### `pm-team-setup` — 3 skills
@@ -3068,4 +3086,4 @@
 
 ---
 
-_1868 skills across 234 bundles · 399 eval-scored (21%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1876 skills across 236 bundles · 399 eval-scored (21%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

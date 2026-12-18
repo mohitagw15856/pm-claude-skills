@@ -66,6 +66,12 @@ Ask for these if not provided:
 
 **Keep for the record:** invoice · signed terms/agreement · delivery proof · every message + reply.
 
+**If they cannot pay in full:** one payment plan, offered once, in writing, with dates and what happens if a date is missed.
+
+**Prevention for the next client:** a deposit before work starts · milestone billing instead of monthly in arrears · a late-fee clause and a stop-work clause in the agreement, where lawful · for a large company, the purchase order number and the accounts-payable contact before work begins.
+
+> Whether a late fee can be enforced, the form of a final demand and small-claims limits differ by place: check locally. For a large amount or a disputed contract, a lawyer's letter early can cost less than months of chasing.
+
 ## Quality Checks
 - [ ] The first message assumes good faith and is genuinely friendly
 - [ ] Each step is firmer and includes invoice #, amount, and a specific new pay-by date

@@ -7,8 +7,13 @@ name: Publish Chinese skills to ModelScope Skills Central
 # account in MODELSCOPE_DATASET (owner/name).
 
 on:
-  release:
-    types: [published]
+  # Called by release.yml when a release is published, so one run covers every publish step.
+  workflow_call:
+    inputs:
+      limit:
+        description: 'Publish at most this many new skills (0 = all)'
+        required: false
+        type: string
   workflow_dispatch:
     inputs:
       limit:

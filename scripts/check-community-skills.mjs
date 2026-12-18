@@ -7,7 +7,8 @@
 //
 // Checks each contributor row has: 4 columns, a markdown link in the name column, an
 // http(s) repo URL in the last column, and no duplicate repo URLs. The placeholder
-// "Be the first" row and empty rows are ignored.
+// "Be the first" row and empty rows are ignored. A row that sits below the table, cut
+// off from it by a blank line, fails: it renders as plain text and used to go uncounted.
 import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -24,14 +25,36 @@ if (headerIdx === -1) {
   errors.push('Could not find the directory table header ("| Skill / pack | …").');
 }
 
+// Rows cut off from a table: a run of pipe lines whose second line is not a separator
+// (|---|---|) is not a table at all, so its rows render as text. Returns the line numbers.
+export function strayRows(all, from) {
+  const stray = [];
+  let comment = false, fence = false;
+  for (let i = from; i < all.length; i++) {
+    // Example rows inside an HTML comment or a code block are not part of the page.
+    if (/^\s*(```|~~~)/.test(all[i])) { fence = !fence; continue; }
+    if (!comment && all[i].includes('<!--')) comment = true;
+    if (comment) { if (all[i].includes('-->')) comment = false; continue; }
+    if (fence || !all[i].trim().startsWith('|')) continue;
+    let end = i;
+    while (end + 1 < all.length && all[end + 1].trim().startsWith('|')) end++;
+    const isTable = end > i && /^\|[\s:|-]+\|\s*$/.test(all[i + 1].trim()) && all[i + 1].includes('-');
+    if (!isTable) for (let k = i; k <= end; k++) stray.push(k + 1);
+    i = end;
+  }
+  return stray;
+}
+
 const rows = [];
 if (headerIdx !== -1) {
   // header at headerIdx, separator at headerIdx+1, data rows follow
-  for (let i = headerIdx + 2; i < lines.length; i++) {
+  let i = headerIdx + 2;
+  for (; i < lines.length; i++) {
     const line = lines[i];
     if (!line.trim().startsWith('|')) break; // table ended
     rows.push({ n: i + 1, line });
   }
+  for (const n of strayRows(lines, i)) errors.push(`Line ${n}: this row is outside the table (a blank line above it ends the table). Remove the blank line so the row joins the table.`);
 }
 
 const seenRepos = new Map();

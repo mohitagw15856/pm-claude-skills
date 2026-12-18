@@ -147,13 +147,44 @@
     <tr><td><a href="skill/law-regional-counsel-question-pack.html">law-regional-counsel-question-pack</a></td><td>The same questions for counsel in each region, none answered</td></tr>
   </tbody></table>
 
+  <h2>In-house counsel · 公司法务</h2>
+  <p class="hint">Bundle: <code>pm-inhouse-counsel</code>. For the client's legal team; not counted in the forty-nine.</p>
+  <table><thead><tr><th scope="col">Skill</th><th scope="col">What it does</th></tr></thead><tbody>
+    <tr><td><a href="skill/counsel-contract-intake-triage.html">counsel-contract-intake-triage</a></td><td>Sorts an incoming contract request by risk and route before a lawyer reads it</td></tr>
+    <tr><td><a href="skill/counsel-playbook-check.html">counsel-playbook-check</a></td><td>Checks a draft against your own playbook, clause by clause</td></tr>
+    <tr><td><a href="skill/counsel-outside-invoice-review.html">counsel-outside-invoice-review</a></td><td>Reads a law firm invoice against the engagement terms you supply</td></tr>
+    <tr><td><a href="skill/counsel-outside-instruction-letter.html">counsel-outside-instruction-letter</a></td><td>An instruction letter to outside counsel with scope, questions and fee basis</td></tr>
+    <tr><td><a href="skill/counsel-obligations-register.html">counsel-obligations-register</a></td><td>A register of what a signed contract obliges the business to do, and when</td></tr>
+    <tr><td><a href="skill/counsel-legal-workload-report.html">counsel-legal-workload-report</a></td><td>A plain report of the legal team's workload from its own matter list</td></tr>
+  </tbody></table>
+
+  <h2>Contract managers on site · 现场合同管理</h2>
+  <p class="hint">Bundle: <code>pm-contract-manager</code>. For the site team, so that the records a lawyer later asks for exist.</p>
+  <table><thead><tr><th scope="col">Skill</th><th scope="col">What it does</th></tr></thead><tbody>
+    <tr><td><a href="skill/site-daily-record.html">site-daily-record</a></td><td>A daily site record that will stand up as evidence later</td></tr>
+    <tr><td><a href="skill/site-notices-register.html">site-notices-register</a></td><td>A register of notices sent and received against what the contract requires</td></tr>
+    <tr><td><a href="skill/site-early-warning-notice.html">site-early-warning-notice</a></td><td>An early warning notice from the site facts, in the contract's form</td></tr>
+    <tr><td><a href="skill/site-instruction-confirmation.html">site-instruction-confirmation</a></td><td>Written confirmation of a verbal instruction, sent the same day</td></tr>
+    <tr><td><a href="skill/site-monthly-record-pack.html">site-monthly-record-pack</a></td><td>The month's records gathered into one pack with an index</td></tr>
+    <tr><td><a href="skill/site-payment-application-check.html">site-payment-application-check</a></td><td>A payment application checked against the contract before it goes in</td></tr>
+  </tbody></table>
+
+  <h2>See them work</h2>
+  <ul>
+    <li><a href="law-demo.html">Paste two clauses</a>, English and Chinese, and get the alignment table from a model on your own machine.</li>
+    <li><a href="https://github.com/mohitagw15856/pm-claude-skills/tree/main/examples/matters/kestrel-ridge" rel="noopener">A sample matter</a>: an invented wind farm dispute, with the unedited output of twenty-one of the skills beside the papers.</li>
+    <li><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/LEGAL-MEASUREMENT.md" rel="noopener">What was measured</a> in those outputs, and what has not been measured yet.</li>
+    <li>Word output: <code>npx pm-claude-skills docx output.md --compare earlier.md</code> gives a document with tables and tracked changes.</li>
+    <li><a href="https://github.com/mohitagw15856/pm-claude-skills/tree/main/skills-i18n/zh" rel="noopener">All forty-nine in Chinese</a> · 四十九个技能的简体中文译本。</li>
+  </ul>
+
   <h2>Run one without sending anything out</h2>
   <pre><code>ollama pull qwen2.5:7b
 npx pm-claude-skills run law-bilingual-clause-aligner --local qwen2.5:7b --input contract.txt</code></pre>
-  <p class="hint">Not yet measured on a local model by the maintainers. A small model misses more than a large one; treat the output as a first read. The full note on confidential use is in <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/LAW-FIRMS.md" rel="noopener">the guide for law firms</a>.</p>
+  <p class="hint">Twenty-one of these have been run on a small local model against a sample matter, with the outputs published; the rest have not. A small model misses more than a large one; treat the output as a first read. The full note on confidential use is in <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/LAW-FIRMS.md" rel="noopener">the guide for law firms</a>.</p>
 
   <h2>Review one</h2>
-  <p class="lead">The <a href="verified.html">verified list</a> is empty. If you practise in this area, read one skill and tell us what is wrong with it; it takes about twenty minutes. You are named only if you want to be, and your firm is not named unless you ask. <a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=expert-review.yml" rel="noopener">Open a review</a>, or see what is on file for any skill on the <a href="proof.html">proof page</a>.</p>
+  <p class="lead">The <a href="verified.html">verified list</a> is empty. If you practise in this area, read one skill and tell us what is wrong with it; it takes about twenty minutes, and the <a href="review.html">review form</a> needs no account. You are named only if you want to be, and your firm is not named unless you ask. <a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=expert-review.yml" rel="noopener">Open a review</a>, or see what is on file for any skill on the <a href="proof.html">proof page</a>.</p>
 </main>
 
 <script>

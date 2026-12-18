@@ -13,8 +13,8 @@ name: Publish playground to ModelScope Studio
 # to keep the Studio small; links to them fall back to GitHub Pages.
 
 on:
-  release:
-    types: [published]
+  # Called by release.yml when a release is published, so one run covers every publish step.
+  workflow_call:
   workflow_dispatch:
 
 permissions:

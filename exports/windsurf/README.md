@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1880 skills exported. Copy a `.md rule` into the tool to use it.
+1892 skills exported. Copy a `.md rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -523,6 +523,12 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Core Loop And Progression Spec | `pm-gamedev` | `pm-gamedev/core-loop-and-progression-spec/core-loop-and-progression-spec.md` |
 | Corrective Action Report | `pm-manufacturing` | `pm-manufacturing/corrective-action-report/corrective-action-report.md` |
 | Couch-to-Goal Runner | `pm-wellbeing` | `pm-wellbeing/couch-to-goal-runner/couch-to-goal-runner.md` |
+| Contract Intake Triage | `pm-inhouse-counsel` | `pm-inhouse-counsel/counsel-contract-intake-triage/counsel-contract-intake-triage.md` |
+| Legal Team Workload Report | `pm-inhouse-counsel` | `pm-inhouse-counsel/counsel-legal-workload-report/counsel-legal-workload-report.md` |
+| Contract Obligations Register | `pm-inhouse-counsel` | `pm-inhouse-counsel/counsel-obligations-register/counsel-obligations-register.md` |
+| Outside Counsel Instruction Letter | `pm-inhouse-counsel` | `pm-inhouse-counsel/counsel-outside-instruction-letter/counsel-outside-instruction-letter.md` |
+| Outside Counsel Invoice Review | `pm-inhouse-counsel` | `pm-inhouse-counsel/counsel-outside-invoice-review/counsel-outside-invoice-review.md` |
+| Contract Playbook Check | `pm-inhouse-counsel` | `pm-inhouse-counsel/counsel-playbook-check/counsel-playbook-check.md` |
 | Counteroffer Decoder | `pm-resignation` | `pm-resignation/counteroffer-decoder/counteroffer-decoder.md` |
 | Country CV Format | `pm-cv` | `pm-cv/country-cv-format/country-cv-format.md` |
 | Court Report Structure | `pm-social-work` | `pm-social-work/court-report-structure/court-report-structure.md` |
@@ -1589,6 +1595,12 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Singapore Employment Act Guide | `pm-sea` | `pm-sea/singapore-employment-act/singapore-employment-act.md` |
 | Site Analysis Report | `pm-architecture` | `pm-architecture/site-analysis-report/site-analysis-report.md` |
 | Site Check | `pm-live` | `pm-live/site-check/site-check.md` |
+| Site Daily Record | `pm-contract-manager` | `pm-contract-manager/site-daily-record/site-daily-record.md` |
+| Early Warning Notice | `pm-contract-manager` | `pm-contract-manager/site-early-warning-notice/site-early-warning-notice.md` |
+| Confirmation of Verbal Instruction | `pm-contract-manager` | `pm-contract-manager/site-instruction-confirmation/site-instruction-confirmation.md` |
+| Monthly Site Record Pack | `pm-contract-manager` | `pm-contract-manager/site-monthly-record-pack/site-monthly-record-pack.md` |
+| Site Notices Register | `pm-contract-manager` | `pm-contract-manager/site-notices-register/site-notices-register.md` |
+| Payment Application Check | `pm-contract-manager` | `pm-contract-manager/site-payment-application-check/site-payment-application-check.md` |
 | Site Safety Briefing | `pm-construction` | `pm-construction/site-safety-briefing/site-safety-briefing.md` |
 | Site Survey Job Scope | `pm-local-services` | `pm-local-services/site-survey-job-scope/site-survey-job-scope.md` |
 | Skill Fusion | `pm-advanced` | `pm-advanced/skill-fusion/skill-fusion.md` |

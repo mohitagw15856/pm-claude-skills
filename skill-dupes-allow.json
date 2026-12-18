@@ -360,6 +360,11 @@
       "a": "contract-review",
       "b": "law-epc-red-flag-review",
       "reason": "A general commercial contract review, vs the risk allocation points particular to EPC and design-and-build contracts."
+    },
+    {
+      "a": "site-check",
+      "b": "site-payment-application-check",
+      "reason": "Name overlap on the words site and check only: diagnosing whether a website is down, vs checking a construction payment application before it is submitted."
     }
   ]
 }

@@ -7,8 +7,8 @@ name: Publish dataset to Hugging Face
 # One-time setup: create the dataset repo on HF (default: <HF_USERNAME>/pm-skills-instruct),
 # then add repo secrets HF_TOKEN (write) and optionally HF_DATASET_REPO to override the id.
 on:
-  release:
-    types: [published]
+  # Called by release.yml when a release is published, so one run covers every publish step.
+  workflow_call:
   workflow_dispatch: {}
 
 jobs:

@@ -86,5 +86,5 @@ Work from what is given. If any of these is missing, still produce the complete 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/experiment-designer.html
 
-<!-- pm-claude-skills v90.0.0 | skill: experiment-designer | source: skills/experiment-designer/SKILL.md | sha256: 63eff237a006279fae4e6a4859f538c42d648ee526baf81ef8615857feaf0d41 | licence: MIT
+<!-- pm-claude-skills v91.0.0 | skill: experiment-designer | source: skills/experiment-designer/SKILL.md | sha256: 3627c2840e53dfc50f3a478f5582c6cea387c72dbfcfe2afd186ec07b857eb81 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -70,13 +70,27 @@ Manual dispatches of benchmark workflows still run when you start them. The PM-8
 
 1. Open the package `pm-claude-skills`, then Settings, then Trusted publishing.
 2. Choose GitHub Actions and enter: user `mohitagw15856`, repository `pm-claude-skills`, workflow filename `npm-publish.yml`, environment left empty.
-3. Repeat for the package `pm-skills-tools` with workflow filename `publish-tools.yml`.
+3. Repeat for the package `pm-skills-tools` with the same workflow filename, `npm-publish.yml`. Since v91 both packages publish from that one workflow (the old `publish-tools.yml` is gone), so a trusted publisher set up earlier under the old file name must be changed.
+
+To check it worked after the next release: `npm view pm-claude-skills dist.attestations` prints a provenance address when the publish came from the workflow, and the run's log says "Published with npm trusted publishing (OIDC)".
 
 After that, publishing a GitHub release publishes to npm by itself and no two-factor code is needed at release time. Once one release has gone out this way, delete the `NPM_TOKEN` secret.
+
+## One run per release
+
+Publishing a release starts three workflow runs, not fourteen:
+
+- `release.yml` calls eleven publish workflows as jobs: the offline bundle, release verify, MCP Registry, Gitee, four ModelScope targets, the Hugging Face dataset, ClawHub and the newsletter draft.
+- `npm-publish.yml` publishes both npm packages. It stays separate because npm ties trusted publishing to the workflow's file name.
+- `publish-python.yml` stays separate because PyPI trusted publishing does not accept a called workflow.
+
+Each called workflow can still be started alone from the Actions tab. When one job in the release run fails, rerun only that job with `gh run rerun <run id> --failed`; do not rerun the whole run. The first release cut this way is v91.0.0, so treat it as the test of the arrangement.
 
 ## Cutting a release with its files attached
 
 A published release here cannot take new files, so the offline bundle has to be attached while the release is still a draft. `node scripts/release-create.mjs --notes <file>` shows the plan and changes nothing; add `--yes` and it pushes the tag, creates a draft, runs the Release assets workflow against it, checks a file was attached, and only then publishes. If the bundle fails, the release stays a draft and nothing is published. The script was written after v86.0.0 and has not yet been used for a real release.
+
+The script also refuses notes that contain relative links such as `(docs/GUIDE.md)`, because they are dead links on the release page. Add `--fix-links` and it rewrites them to full links at the tag.
 
 For the release notes, `node scripts/build-sponsor-block.mjs --release-line` prints the "supported by" line for the current sponsors.
 

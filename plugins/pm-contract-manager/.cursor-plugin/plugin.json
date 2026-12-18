@@ -1,0 +1,21 @@
+{
+  "name": "pm-contract-manager",
+  "displayName": "PM Skills: Contract Manager",
+  "version": "1.0.0",
+  "description": "Six skills for the site side of a construction contract: daily records, a notices register, early warnings, confirmation of instructions, a monthly record pack and payment application checks.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "contract management",
+    "site records",
+    "commercial management"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

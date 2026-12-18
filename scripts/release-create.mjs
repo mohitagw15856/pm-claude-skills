@@ -12,18 +12,38 @@
 //   node scripts/release-create.mjs --notes notes.md            show the plan, change nothing
 //   node scripts/release-create.mjs --notes notes.md --yes      do it
 //   options: --title "v86.1.0: Name"   --skip-assets (publish without the bundle)
+//            --fix-links   rewrite relative links in the notes to full links at the tag
+//
+// A release page is not inside the repository, so a link such as (docs/GUIDE.md) is a 404
+// there. The notes are checked for such links before anything is pushed.
 //
 // The version comes from package.json. Run it on an up-to-date main with nothing uncommitted.
 import { execFileSync } from 'node:child_process';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const run = (cmd, args, opts = {}) => execFileSync(cmd, args, { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], ...opts }).trim();
 
+// Markdown links and images in release notes that point at a path, not a full address.
+const LINK = /(!?\[[^\]]*\]\()([^)\s]+)((?:\s+"[^"]*")?\))/g;
+const isRelative = (href) => !/^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(href);
+export function relativeLinks(md) {
+  return [...String(md || '').matchAll(LINK)].map((m) => m[2]).filter(isRelative);
+}
+// The same notes with each relative link pointed at the file as it is at the tag.
+export function absolutise(md, repo, tag) {
+  return String(md || '').replace(LINK, (all, open, href, close) => {
+    if (!isRelative(href)) return all;
+    const path = href.replace(/^\.?\//, '');
+    const kind = open.startsWith('!') ? 'raw' : (/\/$/.test(path) || !/\.[a-z0-9]+(?:#.*)?$/i.test(path) ? 'tree' : 'blob');
+    return `${open}https://github.com/${repo}/${kind}/${tag}/${path}${close}`;
+  });
+}
+
 // What must be true before a release is cut. Each entry is [label, ok, detail].
-export function preflight({ version, branch, dirty, behind, tagExists, notes }) {
+export function preflight({ version, branch, dirty, behind, tagExists, notes, badLinks = [] }) {
   return [
     ['version in package.json looks like 1.2.3', /^\d+\.\d+\.\d+$/.test(String(version)), String(version)],
     ['on the main branch', branch === 'main', branch],
@@ -31,6 +51,7 @@ export function preflight({ version, branch, dirty, behind, tagExists, notes }) 
     ['main is level with origin', behind === 0, behind ? `${behind} commit(s) differ` : ''],
     ['the tag is not already used', !tagExists, tagExists ? 'a tag name cannot be reused, even after deleting the release' : ''],
     ['release notes file exists and is not empty', Boolean(notes), 'pass --notes <file>'],
+    ['release notes use full links', badLinks.length === 0, `${badLinks.length} relative link(s) would 404 on the release page: ${badLinks.slice(0, 5).join(', ')}. Add --fix-links to rewrite them.`],
   ];
 }
 
@@ -51,6 +72,12 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const notesFile = opt('--notes');
   const title = opt('--title') || tag;
   const skipAssets = argv.includes('--skip-assets');
+  if (argv.includes('--fix-links') && notesFile && existsSync(notesFile)) {
+    const repo = run('gh', ['repo', 'view', '--json', 'nameWithOwner', '--jq', '.nameWithOwner']);
+    const before = readFileSync(notesFile, 'utf8');
+    const after = absolutise(before, repo, tag);
+    if (after !== before) { writeFileSync(notesFile, after); console.log(`Rewrote ${relativeLinks(before).length} relative link(s) in ${notesFile} to point at ${tag}.`); }
+  }
   run('git', ['fetch', 'origin', 'main', '--tags', '--quiet']);
   const checks = preflight({
     version,
@@ -59,6 +86,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     behind: +run('git', ['rev-list', '--count', 'HEAD...origin/main']),
     tagExists: run('git', ['tag', '-l', tag]) === tag || run('git', ['ls-remote', '--tags', 'origin', tag]).length > 0,
     notes: notesFile && existsSync(notesFile) && readFileSync(notesFile, 'utf8').trim().length > 0,
+    badLinks: notesFile && existsSync(notesFile) ? relativeLinks(readFileSync(notesFile, 'utf8')) : [],
   });
   for (const [label, ok, detail] of checks) console.log(`  ${ok ? '✓' : '✗'} ${label}${!ok && detail ? `: ${detail}` : ''}`);
   if (checks.some(([, ok]) => !ok)) { console.error('\nNot ready. Nothing was changed.'); process.exit(1); }

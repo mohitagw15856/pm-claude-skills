@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Review one skill in twenty minutes | PM Skills</title>
+<meta name="description" content="If you practise in a field, read one skill and answer five questions. No account is needed: the page writes your review as text for you to send. Reviewers are named only if they ask to be." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/review.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .wrap { max-width: 760px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  form label, fieldset legend { display: block; font-weight: 600; font-size: 14.5px; margin: 18px 0 6px; }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  fieldset label { font-weight: 400; margin: 4px 0; }
+  input[type=text], textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 15px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  textarea { min-height: 92px; line-height: 1.5; }
+  .box { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 14px 18px; margin: 12px 0; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0; }
+  .row button, .row a.btn { font: inherit; font-size: 14.5px; padding: 10px 16px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); cursor: pointer; text-decoration: none; }
+  .row button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  #out { white-space: pre-wrap; font-family: ui-monospace, Menlo, monospace; font-size: 13px; line-height: 1.5; min-height: 60px; }
+  #status { font-size: 13.5px; min-height: 20px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>Review one skill</h1><p class="tagline">Twenty minutes · five questions · no account needed</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="wrap">
+  <p class="lead">Nobody who does the work for a living has yet read most of the skills in this library. If you practise in a field, one review from you is worth more than a hundred new skills. Read one skill, answer five questions, and send the result. You do not need a GitHub account, and nothing you type is sent anywhere by this page.</p>
+
+  <section class="box">
+    <h2 style="margin-top:4px">How it works</h2>
+    <ol style="line-height:1.8;font-size:14.5px;margin:6px 0 0;padding-left:20px">
+      <li>Enter the name of the skill and open it in a new tab.</li>
+      <li>Answer the five questions below. Short answers are fine.</li>
+      <li>Press <b>Write my review</b>, then copy the text or save it as a file, and send it to the person who invited you. If you have a GitHub account you can post it there instead.</li>
+    </ol>
+    <p class="hint">What happens next: a maintainer makes the changes you ask for and shows you the result. The skill is marked as reviewed only when you say it is right, and your name appears only if you ask for that.</p>
+  </section>
+
+  <form id="f" novalidate>
+    <label for="skill">Which skill are you reviewing?</label>
+    <input type="text" id="skill" name="skill" autocomplete="off" spellcheck="false" placeholder="for example law-bilingual-clause-aligner" aria-describedby="skillhint" />
+    <p class="hint" id="skillhint">The name is in the address of the skill's page. <a id="open" href="catalog.html" target="_blank" rel="noopener">Browse the catalogue</a></p>
+
+    <label for="q1">1. What is your role, and how long have you done this work?</label>
+    <input type="text" id="q1" name="q1" placeholder="for example: construction disputes lawyer, 12 years, qualified in England and Wales" />
+
+    <label for="q2">2. Is anything in the skill wrong, out of date or unsafe? Quote the line if you can.</label>
+    <textarea id="q2" name="q2"></textarea>
+
+    <label for="q3">3. What is missing that someone in your field would always include?</label>
+    <textarea id="q3" name="q3"></textarea>
+
+    <fieldset>
+      <legend>4. Would you use what this skill produces in your own work?</legend>
+      <label><input type="radio" name="q4" value="Yes, as a first draft" /> Yes, as a first draft</label>
+      <label><input type="radio" name="q4" value="Only after the changes above" /> Only after the changes above</label>
+      <label><input type="radio" name="q4" value="No" /> No</label>
+    </fieldset>
+
+    <label for="q5">5. If only one thing could be changed, what should it be?</label>
+    <textarea id="q5" name="q5"></textarea>
+
+    <fieldset>
+      <legend>How should you be credited?</legend>
+      <label><input type="radio" name="credit" value="anonymous" checked /> Not named: "reviewed by a practitioner in this field"</label>
+      <label><input type="radio" name="credit" value="named" /> By name and role, as written here:</label>
+      <input type="text" id="creditname" name="creditname" aria-label="Name and role for the credit" placeholder="for example: J. Chen, construction disputes lawyer" />
+    </fieldset>
+
+    <div class="row">
+      <button type="submit" class="primary">Write my review</button>
+    </div>
+  </form>
+
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="result" hidden>
+    <h2>Your review</h2>
+    <div class="box"><div id="out" tabindex="0" aria-label="Your review as text"></div></div>
+    <div class="row">
+      <button type="button" id="copy">Copy the text</button>
+      <button type="button" id="save">Save as a file</button>
+      <a class="btn" id="gh" target="_blank" rel="noopener" href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=expert-review.yml">Post it on GitHub (needs an account)</a>
+    </div>
+    <p class="hint">Send the text to the person who invited you to review. It contains only what you typed above.</p>
+  </section>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  var ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  var $ = function (id) { return document.getElementById(id); };
+  var skill = $('skill'), open = $('open'), status = $('status'), out = $('out');
+  function clean(s) { return String(s || '').replace(/\s+$/g, '').slice(0, 4000); }
+  function name() { var v = skill.value.trim().toLowerCase(); return ID.test(v) && v.length <= 80 ? v : ''; }
+  function link() {
+    var n = name();
+    open.href = n ? 'skill/' + n + '.html' : 'catalog.html';
+    open.textContent = n ? 'Open ' + n + ' in a new tab' : 'Browse the catalogue';
+  }
+  var given = new URLSearchParams(location.search).get('skill') || '';
+  if (ID.test(given) && given.length <= 80) skill.value = given;
+  link();
+  skill.addEventListener('input', link);
+
+  function compose() {
+    var f = $('f'), n = name();
+    var pick = function (k) { var r = f.querySelector('input[name="' + k + '"]:checked'); return r ? r.value : ''; };
+    var credit = pick('credit') === 'named' && clean($('creditname').value) ? clean($('creditname').value) : 'Not named';
+    return [
+      'SKILL REVIEW',
+      'Skill: ' + n,
+      'Date: ' + new Date().toISOString().slice(0, 10),
+      'Credit: ' + credit,
+      '',
+      '1. Role and experience',
+      clean($('q1').value) || '(not answered)',
+      '',
+      '2. Wrong, out of date or unsafe',
+      clean($('q2').value) || '(nothing reported)',
+      '',
+      '3. Missing',
+      clean($('q3').value) || '(nothing reported)',
+      '',
+      '4. Would use the output',
+      pick('q4') || '(not answered)',
+      '',
+      '5. The one change',
+      clean($('q5').value) || '(not answered)',
+      ''
+    ].join('\n');
+  }
+  $('f').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!name()) { status.textContent = 'Enter the skill name first: lowercase letters, digits and hyphens.'; skill.focus(); return; }
+    if (!clean($('q1').value)) { status.textContent = 'Please answer question 1, so the review can be weighed.'; $('q1').focus(); return; }
+    out.textContent = compose();
+    $('result').hidden = false;
+    status.textContent = 'Your review is written below. Nothing has been sent.';
+    out.focus();
+  });
+  $('copy').addEventListener('click', function () {
+    var t = out.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { status.textContent = 'Copied.'; }, function () { status.textContent = 'Could not copy. Select the text and copy it by hand.'; });
+    else status.textContent = 'Select the text and copy it by hand.';
+  });
+  $('save').addEventListener('click', function () {
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([out.textContent], { type: 'text/plain;charset=utf-8' }));
+    a.download = 'review-' + (name() || 'skill') + '.txt';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    status.textContent = 'Saved.';
+  });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

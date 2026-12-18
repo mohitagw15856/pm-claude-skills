@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-inhouse-counsel",
+  "version": "1.0.0",
+  "description": "Six skills for an in-house legal team: contract intake triage, playbook checks, outside-counsel invoice review, instruction letters, an obligations register and a workload report.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "in-house counsel",
+    "contracts",
+    "legal operations"
+  ]
+}

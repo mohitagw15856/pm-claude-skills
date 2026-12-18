@@ -77,5 +77,7 @@ A short, purposeful task that reinforces the objective.
 - "Plan a class."
 - "Design a teaching session."
 - "Structure instruction for a topic."
+- "Align a lesson to a standard."
+- "Turn a topic into a class period."
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/lesson-plan.html
