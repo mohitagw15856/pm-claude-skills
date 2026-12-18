@@ -99,7 +99,7 @@ async function init(){
   el('claimBtn').addEventListener('click',claim);
   el('title').addEventListener('keydown',e=>{ if(e.key==='Enter') add(); });
   LEDGER=load();
-  try{ SKILLS=(await (await fetch('skills.json')).json()).skills; SKILLS.sort((a,b)=>a.title.localeCompare(b.title)); for(const s of SKILLS){ const o=document.createElement('option'); o.value=s.name; o.textContent=s.title; el('skill').appendChild(o);} }catch(e){}
+  try{ SKILLS=(await (await fetch('skills-index.json')).json()).skills; SKILLS.sort((a,b)=>a.title.localeCompare(b.title)); for(const s of SKILLS){ const o=document.createElement('option'); o.value=s.name; o.textContent=s.title; el('skill').appendChild(o);} }catch(e){}
   const want=new URLSearchParams(location.search).get('skill'); if(want) el('skill').value=want;
   render();
 }

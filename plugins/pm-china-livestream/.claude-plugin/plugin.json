@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-china-livestream",
+  "version": "1.0.0",
+  "description": "Live commerce in mainland China beyond the script: a session run sheet, product selection and line-up, a post-stream review, a claims check, host training and a traffic plan.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "livestream",
+    "live-commerce",
+    "douyin",
+    "ecommerce"
+  ]
+}

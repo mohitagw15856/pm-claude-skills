@@ -1,0 +1,22 @@
+{
+  "name": "pm-china-wechat-ops",
+  "displayName": "PM Skills: China Wechat Ops",
+  "version": "1.0.0",
+  "description": "Operating on WeChat: a 私域 community plan, an official-account content calendar, 朋友圈 copy, a community activity SOP, a 企业微信 welcome flow and mini-programme launch notes.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "wechat",
+    "private-domain",
+    "community",
+    "wecom"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

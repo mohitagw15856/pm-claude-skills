@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="t d">
+<title id="t">Pricing Strategy: what the skill produces</title>
+<desc id="d">A request, "Set pricing.", loads the pricing-strategy skill, which produces: Current State; Problem to Solve; Recommended Pricing Model; Value Metric; Proposed Tiers. An illustration from the skill's own text, not a recorded model run.</desc>
+<style>text{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}.bg{fill:#ffffff}.pn{fill:#f6f8fa;stroke:#d0d7de}.t{fill:#1f2328;font-size:14px}.m{fill:#656d76;font-size:12px}.ok{fill:#1a7f37;font-size:14px;font-weight:700}.sk{fill:#8250df;font-size:13px;font-family:ui-monospace,Menlo,monospace}.h{fill:#1f2328;font-size:15px;font-weight:700}@media (prefers-color-scheme: dark){.bg{fill:#0d1117}.pn{fill:#161b22;stroke:#30363d}.t,.h{fill:#e6edf3}.m{fill:#8b949e}.ok{fill:#3fb950}.sk{fill:#d2a8ff}}@keyframes k0{0%,2.0%{opacity:0}5.5%,96%{opacity:1}100%{opacity:0}}@keyframes k1{0%,14.0%{opacity:0}17.5%,96%{opacity:1}100%{opacity:0}}@keyframes k2{0%,24.0%{opacity:0}27.5%,96%{opacity:1}100%{opacity:0}}@keyframes k3{0%,30.0%{opacity:0}33.5%,96%{opacity:1}100%{opacity:0}}@keyframes k4{0%,36.0%{opacity:0}39.5%,96%{opacity:1}100%{opacity:0}}@keyframes k5{0%,42.0%{opacity:0}45.5%,96%{opacity:1}100%{opacity:0}}@keyframes k6{0%,48.0%{opacity:0}51.5%,96%{opacity:1}100%{opacity:0}}.a0{animation:k0 10.0s linear infinite}.a1{animation:k1 10.0s linear infinite}.a2{animation:k2 10.0s linear infinite}.a3{animation:k3 10.0s linear infinite}.a4{animation:k4 10.0s linear infinite}.a5{animation:k5 10.0s linear infinite}.a6{animation:k6 10.0s linear infinite}@media (prefers-reduced-motion: reduce){[class^="a"]{animation:none;opacity:1}}</style>
+<rect class="bg" width="640" height="300" rx="14"/>
+<rect class="pn" x="16" y="16" width="608" height="268" rx="10"/>
+<g class="a0"><text x="36" y="50" class="m">You</text><text x="36" y="74" class="h">Set pricing.</text></g>
+<g class="a1"><text x="36" y="112" class="m">Your assistant loads</text><text x="186" y="112" class="sk">pricing-strategy</text><text x="36" y="132" class="m">and returns</text></g>
+<g class="a2"><text x="44" y="158" class="ok">✓</text><text x="66" y="158" class="t">Current State</text></g>
+<g class="a3"><text x="44" y="188" class="ok">✓</text><text x="66" y="188" class="t">Problem to Solve</text></g>
+<g class="a4"><text x="44" y="218" class="ok">✓</text><text x="66" y="218" class="t">Recommended Pricing Model</text></g>
+<g class="a5"><text x="44" y="248" class="ok">✓</text><text x="66" y="248" class="t">Value Metric</text></g>
+<g class="a6"><text x="44" y="278" class="ok">✓</text><text x="66" y="278" class="t">Proposed Tiers</text></g>
+</svg>

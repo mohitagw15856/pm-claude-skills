@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-france",
+  "version": "1.0.0",
+  "description": "France everyday admin: déclaration de revenus, bulletin de paie, lettre de résiliation, mise en demeure, dépôt de garantie, dossier CAF, rupture conventionnelle, dossier de location and lettre de motivation.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "france",
+    "french",
+    "impots",
+    "caf",
+    "location"
+  ]
+}

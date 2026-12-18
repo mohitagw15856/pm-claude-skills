@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Requests: what people have asked for | PM Skills</title>
+<meta name="description" content="Skills people have asked for, ranked by demand, with the nearest existing skill beside each, and the searches that found nothing. Ask for one, or claim one to write." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/requests.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .wrap { max-width: 920px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  table { border-collapse: collapse; font-size: 14px; margin: 10px 0; width: 100%; }
+  td, th { border: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 14px 0; padding: 0; list-style: none; }
+  .cards li { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 12px 14px; }
+  .cards b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+  .cards span { font-size: 12.5px; color: var(--muted); }
+  input[type=search] { width: 100%; max-width: 420px; box-sizing: border-box; font-size: 15px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  .box { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 14px 18px; margin: 12px 0; }
+  .box ul { margin: 6px 0 0; padding-left: 20px; line-height: 1.8; font-size: 14.5px; }
+  .no { color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>Requests</h1><p class="tagline">What people have asked for, and what nobody has written yet</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="wrap">
+  <p class="lead">A library this size should grow from what people ask for. This board has two lists: requests people have made, each with the nearest skill that exists, and searches on the hosted server that matched nothing.</p>
+  <p class="lead"><a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=skill-request.yml" rel="noopener">Ask for a skill</a> &nbsp; <a href="https://github.com/mohitagw15856/pm-claude-skills/issues?q=is%3Aissue+is%3Aopen+label%3Askill-request+sort%3Areactions-%2B1-desc" rel="noopener">Vote on open requests</a> (a thumbs-up on the issue is a vote)</p>
+
+  <h2>Asked for</h2>
+  <div id="asked" aria-live="polite"><p class="hint">Loading…</p></div>
+  <p class="hint">"Nearest skill" is a word match against names and descriptions. It says where to look first, not that the request is met. If the nearest skill does not do the job, say so on the request.</p>
+
+  <h2>Searched for and not found</h2>
+  <div id="gaps" aria-live="polite"><p class="hint">Loading…</p></div>
+  <p class="hint">From the hosted server: short keyword searches that matched no skill, counted by month. Nothing about who searched is kept.</p>
+
+  <h2>Write one</h2>
+  <p class="lead">Pick a row with no good nearest skill, check <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/CONTRIBUTING.md" rel="noopener">how to contribute</a>, and open a pull request. A new skill arrives with an eval case, so it starts with evidence: see <a href="proof.html">proof</a>.</p>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text !== undefined && text !== null) e.textContent = text; if (cls) e.className = cls; return e; }
+  var ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  var WORKER = 'https://pm-skills-mcp.pm-claude-skills.workers.dev';
+  function table(heads, rows) {
+    var t = el('table'), thead = el('thead'), tr = el('tr');
+    heads.forEach(function (h) { var th = el('th', h); th.scope = 'col'; tr.appendChild(th); });
+    thead.appendChild(tr); t.appendChild(thead);
+    var b = el('tbody'); rows.forEach(function (r) { b.appendChild(r); }); t.appendChild(b);
+    return t;
+  }
+  fetch('requests.json').then(function (r) { return r.json(); }).then(function (d) {
+    var box = document.getElementById('asked'); box.textContent = '';
+    var rows = (d.requests || []).map(function (q) {
+      var tr = el('tr');
+      tr.appendChild(el('td', String(Number(q.demand) || 1)));
+      var td = el('td'); td.appendChild(el('strong', String(q.topic || ''))); td.appendChild(document.createElement('br')); td.appendChild(document.createTextNode(String(q.ask || ''))); tr.appendChild(td);
+      var n = el('td');
+      if (q.nearest && ID.test(q.nearest)) { var a = el('a', q.nearest); a.href = 'skill/' + q.nearest + '.html'; n.appendChild(a); } else n.appendChild(el('span', 'none: open', 'no'));
+      tr.appendChild(n);
+      return tr;
+    });
+    if (!rows.length) { box.appendChild(el('p', 'No requests on file yet.', 'hint')); return; }
+    box.appendChild(table(['Demand', 'The request', 'Nearest skill'], rows));
+  }).catch(function () { document.getElementById('asked').textContent = 'The requests did not load.'; });
+  fetch(WORKER + '/stats/gaps').then(function (r) { return r.json(); }).then(function (d) {
+    var box = document.getElementById('gaps'); box.textContent = '';
+    var months = d && d.months && typeof d.months === 'object' ? d.months : {};
+    var keys = Object.keys(months).filter(function (m) { return /^\d{4}-\d{2}$/.test(m); }).sort().reverse().slice(0, 3);
+    var rows = [];
+    keys.forEach(function (m) {
+      (Array.isArray(months[m]) ? months[m] : []).slice(0, 15).forEach(function (g) {
+        var tr = el('tr'); tr.appendChild(el('td', m)); tr.appendChild(el('td', String(g.query || '').slice(0, 80))); tr.appendChild(el('td', String(Number(g.count) || 0))); rows.push(tr);
+      });
+    });
+    if (!rows.length) { box.appendChild(el('p', 'No unmatched searches recorded yet' + (d && d.note === 'gap counting not configured' ? ' (counting is not switched on).' : '.'), 'hint')); return; }
+    box.appendChild(table(['Month', 'Search', 'Times'], rows));
+  }).catch(function () { document.getElementById('gaps').textContent = 'The hosted server did not answer. This list needs it; the one above does not.'; });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

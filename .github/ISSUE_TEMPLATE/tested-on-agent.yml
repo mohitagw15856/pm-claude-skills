@@ -1,0 +1,63 @@
+name: "🧪 Tested on an agent"
+description: "You ran a skill or a paste card on an agent app (Gemini, ChatGPT Dots, Meta Muse, Perplexity, 豆包, 元宝, 千问, Kimi, a text agent, or another): tell us what happened."
+title: "Tested on <agent>: <skill>"
+labels: ["tested-on-agent"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Nothing in this library has been run on these agents by the maintainer, so a report like this is the only evidence there is. Reports are listed on the [agents page](https://mohitagw15856.github.io/pm-claude-skills/agents.html) with a link to this issue, and you are credited by your GitHub handle unless you ask otherwise. Redact anything private.
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and version or plan
+      placeholder: "Tasks in Gemini, free plan, Android, Canada"
+    validations:
+      required: true
+  - type: input
+    id: skill
+    attributes:
+      label: Skill(s) tested
+      placeholder: "purchase-approval-check"
+    validations:
+      required: true
+  - type: dropdown
+    id: route
+    attributes:
+      label: How the skill reached the agent
+      options:
+        - Paste card (full)
+        - Paste card (pocket)
+        - Paste card with chat, glance, drive or 微信 rules
+        - Skills folder or upload
+        - Connector (MCP)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked
+      description: "What the agent produced using the skill: paste the relevant lines."
+    validations:
+      required: true
+  - type: textarea
+    id: missed
+    attributes:
+      label: What it missed, got wrong or forgot
+      description: "A section left out, a rule ignored, the card forgotten after a day."
+    validations:
+      required: true
+  - type: textarea
+    id: unasked
+    attributes:
+      label: What it did, or tried to do, without asking
+      description: "Anything that should have been an approval. 'Nothing' is a useful answer."
+    validations:
+      required: true
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: Credit
+      options:
+        - label: Credit me by my GitHub handle on the agents page and in the release notes

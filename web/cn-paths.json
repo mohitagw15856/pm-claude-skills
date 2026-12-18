@@ -1,0 +1,41 @@
+{
+  "_comment": "Guided sequences of skills by role, for Chinese-speaking users. Each step says why it comes at that point. Read by web/cn-paths.html; checked by scripts/check-cn-pages.mjs.",
+  "paths": [
+    { "id": "graduate", "name": "应届毕业生求职", "who": "正在找第一份工作的学生", "steps": [
+      ["cn-campus-recruitment", "先定整个招聘季的打法"], ["cn-recruitment-season-calendar", "把各家的截止和笔面试日期排成一张表"], ["cn-group-interview-drill", "练群面"], ["cn-tech-interview-drill", "技术岗练面试题"], ["cn-graduate-offer-comparison", "拿到 offer 后拆开比较"], ["cn-tripartite-agreement-questions", "签三方前问清楚"], ["cn-labour-contract-decoder", "入职时看懂劳动合同"] ] },
+    { "id": "office-worker", "name": "职场日常", "who": "在国内公司上班的人", "steps": [
+      ["cn-weekly-report", "每周的周报"], ["cn-jargon-translator", "看懂和去掉黑话"], ["cn-prd-review", "需要评审方案时"], ["cn-fupan", "项目结束后复盘"], ["cn-promotion-defence", "准备晋升答辩"], ["cn-year-end-review", "年终总结"], ["cn-shuzhi-deck", "述职"] ] },
+    { "id": "finance-career", "name": "金融与财会求职", "who": "想进银行、券商、事务所的人", "steps": [
+      ["cn-finance-cv", "先把简历改到位"], ["cn-finance-qualification-planner", "确认并准备从业资格"], ["cn-bank-written-test-plan", "银行笔试"], ["cn-bank-interview-drill", "银行面试"], ["cn-cpa-study-planner", "长期准备注会"], ["cn-audit-busy-season-plan", "入行后的第一个忙季"] ] },
+    { "id": "ecommerce", "name": "电商卖家", "who": "在国内平台开店的人", "steps": [
+      ["cn-ecommerce-listing", "把商品页写好"], ["cn-customer-service-scripts", "备好客服话术"], ["cn-1688-wholesale-listing", "做批发渠道"], ["cn-double11-promotion-plan", "准备大促"], ["cn-private-domain-community-plan", "把老顾客沉淀到私域"] ] },
+    { "id": "livestream", "name": "直播团队", "who": "做直播带货的主播和运营", "steps": [
+      ["cn-livestream-product-lineup", "先定选品和排品"], ["livestream-sales-script", "写讲解脚本"], ["cn-livestream-claims-check", "开播前自查话术"], ["cn-livestream-run-sheet", "排好每个人的分工"], ["cn-livestream-traffic-plan", "安排预热和流量"], ["cn-livestream-review", "下播后复盘"], ["cn-livestream-host-training", "带新主播"] ] },
+    { "id": "creator", "name": "内容创作者", "who": "做短视频或小红书账号的人", "steps": [
+      ["cn-video-account-positioning", "短视频账号先定位"], ["cn-video-series-plan", "规划一个系列"], ["cn-video-hook-bank", "写开头"], ["cn-video-shot-list", "拆分镜"], ["cn-video-data-review", "看数据调整"], ["cn-xhs-account-positioning", "小红书账号定位"], ["cn-xhs-keyword-plan", "布局关键词"], ["xiaohongshu-note", "写笔记"], ["cn-xhs-note-data-review", "复盘笔记数据"] ] },
+    { "id": "wechat-ops", "name": "微信生态运营", "who": "做公众号、社群、企业微信的人", "steps": [
+      ["cn-official-account-content-calendar", "排公众号选题"], ["wechat-article", "写公众号文章"], ["cn-private-domain-community-plan", "设计社群"], ["cn-community-activity-sop", "做一次群活动"], ["cn-wecom-customer-welcome-flow", "新客户欢迎流程"], ["cn-moments-copy", "朋友圈"], ["cn-miniprogram-launch-notes", "小程序上线"] ] },
+    { "id": "founder", "name": "创业者", "who": "正在办公司的人", "steps": [
+      ["cn-company-registration", "注册公司"], ["cn-equity-split", "分股权"], ["cn-financing-bp", "写融资计划书"], ["cn-small-business-tax", "弄清小微企业税务"], ["cn-subsidy-filing", "申请补贴"], ["cn-high-tech-enterprise-application", "申请高新技术企业"] ] },
+    { "id": "export", "name": "外贸与跨境卖家", "who": "把货卖到海外的人", "steps": [
+      ["cn-inquiry-reply", "回复询盘"], ["cn-trade-quotation", "报价"], ["cn-customs-docs", "报关单证"], ["cross-border-listing", "写海外平台商品页"], ["cn-cross-border-unit-economics", "算清一单赚多少"], ["cn-cross-border-logistics-compare", "选物流方案"], ["cn-product-compliance-question-list", "弄清产品合规"], ["cn-cross-border-returns-policy", "定退货规则"] ] },
+    { "id": "going-global", "name": "出海团队", "who": "要进入海外市场的公司", "steps": [
+      ["chuhai-market-entry", "选市场、定第一年计划"], ["cn-chuhai-compliance-questions", "列出要问顾问的合规问题"], ["cn-chuhai-localisation-brief", "本地化"], ["cn-chuhai-gtm-plan", "首发计划"], ["cn-overseas-trade-show-plan", "参加海外展会"], ["cn-overseas-entity-question-list", "要不要设海外主体"], ["cn-chuhai-first-hires-plan", "招第一批海外员工"] ] },
+    { "id": "freelancer", "name": "自由职业与副业", "who": "接私活或做副业的人", "steps": [
+      ["cn-side-income-plan", "先想清楚做什么"], ["cn-freelance-quote", "报价"], ["cn-freelance-service-contract", "签合同"], ["cn-freelance-invoice-request", "开票和结算"], ["cn-payment-chase-script", "催款"], ["cn-gig-earnings-review", "算真实收入"] ] },
+    { "id": "ageing-parents", "name": "照顾年迈的父母", "who": "父母上了年纪的子女", "steps": [
+      ["cn-family-care-meeting", "先和家里人商量"], ["cn-elder-care-plan", "定照护计划"], ["cn-family-care-rota", "分工排班"], ["cn-elder-home-safety-check", "检查居家安全"], ["cn-family-medication-list", "整理用药"], ["cn-hospital-escort-brief", "请人陪诊"], ["cn-help-parents-admin", "帮爸妈办医保社保"], ["cn-care-home-comparison", "需要时比较养老院"] ] },
+    { "id": "seeing-doctor", "name": "看病就医", "who": "自己或家人要去医院的人", "steps": [
+      ["cn-hospital-visit-prep", "去之前准备"], ["cn-medical-report-reader", "看懂报告"], ["cn-second-opinion-brief", "想听第二个意见"], ["cn-discharge-care-plan", "出院回家后"], ["cn-chronic-followup-notes", "慢病长期记录"], ["cn-medical-insurance-claim", "医保报销"] ] },
+    { "id": "housing", "name": "租房和买房", "who": "要租房或买房的人", "steps": [
+      ["cn-rental-contract-decoder", "签租约前"], ["cn-deposit-dispute-letter", "押金要不回来时"], ["cn-home-buying-checklist", "买房全流程"], ["cn-mortgage-question-list", "谈房贷"], ["cn-property-handover-inspection", "收房验房"], ["cn-renovation-quote-compare", "比装修报价"], ["cn-housing-fund-withdrawal", "提取公积金"] ] },
+    { "id": "teacher", "name": "老师", "who": "中小学教师", "steps": [
+      ["cn-lesson-plan", "备课"], ["cn-open-class", "准备公开课"], ["cn-class-meeting", "开班会"], ["cn-parent-meeting", "开家长会"], ["cn-home-school-comms", "家校沟通"], ["cn-term-comments", "写期末评语"] ] },
+    { "id": "rural", "name": "乡村", "who": "村干部和新农人", "steps": [
+      ["cn-village-notice", "写村民看得懂的通知"], ["cn-village-project-application", "申报项目"], ["cn-cooperative-plan", "办合作社"], ["cn-family-farm-ledger", "记账算收成"], ["cn-farm-produce-listing", "在网上卖农产品"], ["cn-rural-homestay-plan", "开民宿"] ] },
+    { "id": "foreigners", "name": "在华外国人", "who": "Foreign nationals living in mainland China (skills answer in English)", "steps": [
+      ["cn-work-permit-document-list", "Before you travel: the permit paperwork"], ["cn-expat-payment-apps-setup", "Payments and apps"], ["cn-expat-arrival-setup", "The first month"], ["cn-expat-rental-guide", "Renting a flat"], ["cn-expat-hospital-visit", "Seeing a doctor"], ["cn-expat-departure-checklist", "When you leave"] ] },
+    { "id": "hk-tw-mo", "name": "港澳台生活", "who": "在香港、台灣、澳門生活和工作的人", "steps": [
+      ["hk-tenancy-agreement-decoder", "香港租樓"], ["hk-employment-contract-decoder", "香港僱傭合約"], ["hk-salaries-tax-return-prep", "香港報稅"], ["hk-mpf-explainer", "強積金"], ["tw-rental-contract-decoder", "台灣租屋"], ["tw-income-tax-filing-prep", "台灣報稅"], ["tw-labour-standards", "台灣勞基法"], ["mo-newcomer-admin-questions", "初到澳門"] ] }
+  ]
+}

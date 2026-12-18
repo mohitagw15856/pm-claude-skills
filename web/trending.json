@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-30T20:22:24.475Z",
+  "generatedAt": "2026-12-15T03:50:14.123Z",
   "window": "7d",
   "skills": [
     {
       "name": "youtube-script-writer",
-      "count": 8
-    },
-    {
-      "name": "clip-factory",
       "count": 2
     },
     {
-      "name": "explain-simply",
+      "name": "meeting-notes",
+      "count": 2
+    },
+    {
+      "name": "process-documentation",
       "count": 1
     },
     {
-      "name": "flight-tracker",
+      "name": "data-broker-removal",
       "count": 1
     },
     {
-      "name": "sop-writer",
+      "name": "model-selection-advisor",
       "count": 1
     },
     {
-      "name": "board-game-designer",
+      "name": "substack-notes-scraper",
       "count": 1
     },
     {
-      "name": "sycophancy-challenger",
+      "name": "press-release",
       "count": 1
     },
     {
-      "name": "entity-relationship-diagram",
+      "name": "grief-admin",
       "count": 1
     }
   ]

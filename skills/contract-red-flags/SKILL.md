@@ -7,6 +7,8 @@ description: "Scan a contract you're about to sign in plain language — surface
 
 Most people sign contracts they haven't really read — and the damage lives in the clauses they skimmed: auto-renewals, one-sided termination, liability waivers, IP grabs, hidden fees. This reads the agreement as a wary friend would, translates the risky bits into plain language, and tells you what to question or push back on before you sign — while being clear it's not legal advice and some contracts warrant a lawyer.
 
+> **Not quite this?** Use `law-epc-red-flag-review` when the contract is an EPC or design-and-build contract for a plant or infrastructure project.
+
 ## What This Skill Produces
 
 - **A plain-English flag list** — the clauses that could hurt you, translated out of legalese

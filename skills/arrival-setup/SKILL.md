@@ -14,6 +14,8 @@ instead of getting stuck in them. It's the after-you've-arrived companion to the
 ([[immigration-document-checklist]]) and the move ([[relocation-planner]]); the specific
 offices and rules are local, so everything routes to the official source.
 
+> **Not quite this?** Use `anz-arrival-setup-checklist` when you are arriving in Australia or New Zealand and want the steps with the agencies named.
+
 ## What This Skill Produces
 
 - A **sequenced arrival checklist**: the essentials (residence registration, tax/social

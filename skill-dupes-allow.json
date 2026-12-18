@@ -2,6 +2,11 @@
   "_comment": "Skill pairs that score as near-duplicates but are deliberately separate. Every entry is a reviewed decision — see docs/DEPRECATION.md, 'When not to deprecate'. Regenerate the report with `node scripts/skill-dupes.mjs`.",
   "pairs": [
     {
+      "a": "agent-scheduled-task-spec",
+      "b": "agent-spec",
+      "reason": "Name overlap only: agent-spec specifies a whole agent for builders, while this one writes a single recurring task for a consumer agent's built-in scheduler, with a silence rule and an end date."
+    },
+    {
       "a": "open-house-plan",
       "b": "the-open-house",
       "reason": "Opposite sides of the same event: planning an open house as the seller's agent vs simulating one as the buyer being read by that agent."
@@ -245,6 +250,116 @@
       "a": "agent-design-review",
       "b": "agent-output-review",
       "reason": "Reviewing how an agent is designed (tools, permissions, autonomy) before it runs, vs checking the work one agent actually produced after it ran."
+    },
+    {
+      "a": "agent-negotiation-brief",
+      "b": "agent-to-agent-brief",
+      "reason": "A brief for bargaining over price or terms with another party's agent, vs a brief for a routine exchange (booking, rescheduling, a support request) where nothing is negotiated and the risk is oversharing."
+    },
+    {
+      "a": "agent-subscription-audit",
+      "b": "subscription-audit",
+      "reason": "An audit of AI assistant and agent plans only, judged by what each was used for last month and where two plans do the same job, vs an audit of every recurring payment a person has."
+    },
+    {
+      "a": "agent-kill-switch-plan",
+      "b": "agent-switch-plan",
+      "reason": "Name overlap only: a runbook for stopping an agent quickly when it misbehaves, vs a plan for moving from one agent app to another."
+    },
+    {
+      "a": "agent-to-agent-brief",
+      "b": "parallel-agent-brief",
+      "reason": "A brief for one's own agent dealing with someone else's agent, vs a brief for running one job across several of one's own agents at once."
+    },
+    {
+      "a": "agent-fleet-cost-review",
+      "b": "agent-output-review",
+      "reason": "A company-level review of what each agent costs and returns, vs checking the correctness of one piece of work an agent produced."
+    },
+    {
+      "a": "agent-to-agent-brief",
+      "b": "cn-agent-errand-brief",
+      "reason": "A brief for an exchange with another party's agent, vs a brief for errands on mainland China platforms where verification codes, real-name checks and payment stay with the person."
+    },
+    {
+      "a": "fit-for-work-statement",
+      "b": "statement-of-work",
+      "reason": "Name collision only: wording a clinician's fit note about what a patient can do at work, vs a commercial statement of work that defines a project's scope and deliverables."
+    },
+    {
+      "a": "anz-arrival-setup-checklist",
+      "b": "arrival-setup",
+      "reason": "The general order of setup after moving to any country, vs the Australia and New Zealand chain with the named agencies (tax file or IRD number, super or KiwiSaver, Medicare)."
+    },
+    {
+      "a": "the-school-appeal",
+      "b": "uk-school-admission-appeal",
+      "reason": "Rehearsing against a simulated appeal panel, vs preparing the written case, evidence table and hearing script for a UK admission appeal."
+    },
+    {
+      "a": "complaint-letter",
+      "b": "uk-nhs-complaint-letter",
+      "reason": "A complaint to a company about a product or service, vs a complaint about NHS care with a clinical timeline, numbered questions and the route for each UK nation."
+    },
+    {
+      "a": "app-review-rejection-response",
+      "b": "review-response",
+      "reason": "Name overlap only: replying to an app store reviewer who rejected a build, vs replying to a customer's public review of a business."
+    },
+    {
+      "a": "cn-deposit-dispute-letter",
+      "b": "dispute-letter",
+      "reason": "A demand to a mainland China landlord or agency for a rental deposit, with the 12345 and mediation route, vs a letter disputing a charge, bill or credit-record error."
+    },
+    {
+      "a": "cn-graduate-offer-comparison",
+      "b": "offer-comparison",
+      "reason": "A fresh graduate's offers in mainland China (hukou, five insurances and housing fund, probation, the tripartite agreement), vs a four-year total-compensation model with equity vesting and 401(k)."
+    },
+    {
+      "a": "cn-second-opinion-brief",
+      "b": "the-second-opinion",
+      "reason": "Name collision only: a brief for a second doctor's opinion at a Chinese hospital, vs a debate partner that argues against your own leaning."
+    },
+    {
+      "a": "cn-official-account-content-calendar",
+      "b": "content-calendar",
+      "reason": "A topic schedule for one WeChat official account (push slots, headline and secondary articles, menu and keyword replies), vs a multi-channel content calendar for any brand."
+    },
+    {
+      "a": "cn-chuhai-first-hires-plan",
+      "b": "first-hire-plan",
+      "reason": "A Chinese company's first employees in an overseas market (employer of record or entity, local lead or expatriate), vs a small business deciding whether and how to make its first hire at all."
+    },
+    {
+      "a": "cn-cross-border-unit-economics",
+      "b": "unit-economics",
+      "reason": "Profit per order for a cross-border seller (landed cost, platform fees, freight, returns, exchange rate), vs CAC, LTV and payback for a business model."
+    },
+    {
+      "a": "cn-official-account-content-calendar",
+      "b": "cn-official-document",
+      "reason": "Name overlap on the word official only: a WeChat official account topic schedule, vs a formal government-style document (公文) laid out to GB/T 9704."
+    },
+    {
+      "a": "cn-xhs-note-data-review",
+      "b": "xiaohongshu-note",
+      "reason": "Reviewing how published Xiaohongshu notes performed and what to change, vs writing a new note."
+    },
+    {
+      "a": "cn-official-document",
+      "b": "cn-official-meeting-minutes",
+      "reason": "Laying out any formal document (通知, 请示, 报告, 函) to the format standard, vs turning a meeting's discussion into minutes that state decisions, owners and deadlines."
+    },
+    {
+      "a": "contract-red-flags",
+      "b": "law-epc-red-flag-review",
+      "reason": "An everyday contract a person is about to sign, vs a lawyer's first-pass risk read of an EPC or design-and-build contract (ground risk, liquidated damages, performance guarantees, caps)."
+    },
+    {
+      "a": "contract-review",
+      "b": "law-epc-red-flag-review",
+      "reason": "A general commercial contract review, vs the risk allocation points particular to EPC and design-and-build contracts."
     }
   ]
 }

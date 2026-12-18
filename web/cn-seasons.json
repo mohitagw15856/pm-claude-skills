@@ -1,0 +1,20 @@
+{
+  "_comment": "Which skills are most useful at which time of year in mainland China. 'months' is the usual window (1 to 12), a recurring pattern and not a promise: exam dates, filing windows and shopping festivals are set each year by the body named in 'confirm'. Read by web/cn-now.html and integrations/cn-group-webhooks/push.mjs --season; checked by scripts/check-cn-pages.mjs.",
+  "windows": [
+    { "id": "year-end", "name": "年终总结与述职", "months": [12, 1], "note": "写年终总结、准备述职、定明年目标。", "confirm": "以所在单位的安排为准", "skills": ["cn-year-end-review", "cn-shuzhi-deck", "cn-year-end-bonus", "cn-next-year-plan", "cn-fupan"] },
+    { "id": "spring-festival", "name": "春节回家", "months": [1, 2], "note": "回家过年，是和家人商量父母养老、检查老人居家安全的时机。", "confirm": "", "skills": ["cn-family-care-meeting", "cn-elder-home-safety-check", "cn-elder-care-plan", "cn-family-medication-list", "cn-help-parents-admin"] },
+    { "id": "audit-busy-season", "name": "审计忙季", "months": [1, 2, 3, 4], "note": "年报审计集中的几个月。", "confirm": "以事务所和项目排期为准", "skills": ["cn-audit-busy-season-plan"] },
+    { "id": "spring-recruitment", "name": "春招", "months": [3, 4], "note": "春季校园招聘和补录。", "confirm": "各单位招聘公告", "skills": ["cn-campus-recruitment", "cn-recruitment-season-calendar", "cn-group-interview-drill", "cn-finance-cv", "cn-bank-interview-drill"] },
+    { "id": "iit-reconciliation", "name": "个税年度汇算", "months": [3, 4, 5, 6], "note": "综合所得年度汇算通常在上半年办理。", "confirm": "国家税务总局当年公告、个人所得税 App", "skills": ["cn-iit-reconciliation", "cn-freelance-invoice-request", "cn-side-income-plan"] },
+    { "id": "graduation", "name": "毕业季", "months": [5, 6, 7], "note": "签约、比较 offer、租房、离校手续。", "confirm": "学校就业指导中心和用人单位", "skills": ["cn-tripartite-agreement-questions", "cn-graduate-offer-comparison", "cn-rental-contract-decoder", "cn-graduate-gap-year-plan", "cn-labour-contract-decoder"] },
+    { "id": "618", "name": "年中大促", "months": [5, 6], "note": "电商平台年中促销前后。", "confirm": "各平台当年的活动规则", "skills": ["cn-livestream-run-sheet", "cn-livestream-product-lineup", "cn-livestream-claims-check", "cn-ecommerce-listing", "cn-customer-service-scripts"] },
+    { "id": "gaokao", "name": "高考与志愿填报", "months": [6, 7], "note": "高考后查分、填报志愿。", "confirm": "各省教育考试院", "skills": ["cn-gaokao-planner"] },
+    { "id": "summer-internship", "name": "暑期实习", "months": [6, 7, 8], "note": "暑期实习和转正答辩。", "confirm": "实习单位的正式说明", "skills": ["cn-internship-to-offer-plan", "cn-weekly-report"] },
+    { "id": "back-to-school", "name": "开学季", "months": [8, 9], "note": "新学期开学、入学和家校沟通。", "confirm": "学校和当地教育部门", "skills": ["cn-school-entry", "cn-lesson-plan", "cn-parent-meeting", "cn-home-school-comms", "cn-class-meeting"] },
+    { "id": "autumn-recruitment", "name": "秋招", "months": [8, 9, 10, 11], "note": "秋季校园招聘，网申、笔试、面试集中的几个月。", "confirm": "各单位招聘公告", "skills": ["cn-campus-recruitment", "cn-recruitment-season-calendar", "cn-group-interview-drill", "cn-bank-written-test-plan", "cn-soe-interview", "cn-tech-interview-drill", "cn-graduate-offer-comparison"] },
+    { "id": "harvest", "name": "秋收上市", "months": [9, 10], "note": "应季农产品集中上市，也是算一年收成的时候。", "confirm": "", "skills": ["cn-farm-produce-listing", "cn-family-farm-ledger"] },
+    { "id": "double11", "name": "双十一", "months": [10, 11], "note": "年度最大的电商促销前后。", "confirm": "各平台当年的活动规则", "skills": ["cn-double11-promotion-plan", "cn-livestream-run-sheet", "cn-livestream-review", "cn-livestream-claims-check", "cn-customer-service-scripts"] },
+    { "id": "exams", "name": "考研冲刺与公务员考试", "months": [10, 11, 12], "note": "研究生考试初试和公务员考试笔试前的备考阶段。", "confirm": "中国研究生招生信息网、国家公务员局和各省考试公告", "skills": ["cn-kaoyan-planner", "cn-civil-exam-essay", "cn-civil-exam-interview"] },
+    { "id": "resident-insurance", "name": "城乡居民医保集中缴费", "months": [9, 10, 11, 12], "note": "很多地方在下半年集中办理下一年度的缴费。", "confirm": "当地医保部门和乡镇、社区的通知", "skills": ["cn-village-notice", "cn-help-parents-admin", "cn-medical-insurance-claim"] }
+  ]
+}

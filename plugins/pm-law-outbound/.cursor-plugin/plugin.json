@@ -1,0 +1,22 @@
+{
+  "name": "pm-law-outbound",
+  "displayName": "PM Skills: Law Outbound",
+  "version": "1.0.0",
+  "description": "Cross-border work for Chinese clients going abroad: instructing local counsel, multi-jurisdiction question matrices, outbound approval questions, data transfer questions and sanctions screening questions.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "cross-border",
+    "outbound",
+    "china",
+    "local-counsel"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

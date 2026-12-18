@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-china-public-sector",
+  "version": "1.0.0",
+  "description": "Daily writing inside Chinese government bodies and public institutions: meeting minutes, work summaries, rectification reports, speech drafts, bulletins and field research reports.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "public-sector",
+    "government",
+    "official-writing",
+    "shiye-danwei"
+  ]
+}

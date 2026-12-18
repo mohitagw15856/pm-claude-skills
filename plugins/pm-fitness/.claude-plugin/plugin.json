@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-fitness",
+  "version": "1.0.0",
+  "description": "Personal trainers, coaches and studio owners: client intake summaries, training block plans, session plans, exercise swaps, progress reviews, class timetables, pricing packages, retention plans and incident reports.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "fitness",
+    "personal-training",
+    "gym",
+    "studio",
+    "coaching"
+  ]
+}

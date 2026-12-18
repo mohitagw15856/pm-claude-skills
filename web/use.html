@@ -55,6 +55,7 @@
 <script src="nav.js" defer></script>
 <script src="easy-read.js"></script>
 <script src="teach-mode.js"></script>
+<script src="skills-data.js"></script>
 <script>
 // The app itself. This one function runs on this page and, serialised with the
 // skill as data, inside the downloaded single-file app, so the two never drift.
@@ -107,9 +108,9 @@ function skillApp(skill, opts) {
   if (!name) return showPicker();
   if (!/^[a-z0-9-]{2,80}$/.test(name)) return showPicker('That is not a skill name. Skill names look like security-deposit-recovery.');
 
-  // The API serves one skill; skills.json is the fallback for an offline copy or a box.
+  // The API serves one skill; the split catalogue is the fallback for an offline copy or a box.
   fetch(API + '/v1/skills/' + encodeURIComponent(name)).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .catch(function () { return fetch('skills.json').then(function (r) { return r.json(); }).then(function (j) { return (j.skills || []).filter(function (s) { return s.name === name; })[0]; }); })
+    .catch(function () { return PMSkillsData.index().then(function (j) { var s = (j.skills || []).filter(function (x) { return x.name === name; })[0]; return s ? PMSkillsData.body(s).then(function () { return s; }) : s; }); })
     .then(function (s) {
       if (!s || !s.instructions) throw new Error('missing');
       var skill = { name: s.name, title: s.title || s.name, description: s.description || '', inputs: (s.inputs || []).slice(0, 8), instructions: s.instructions };

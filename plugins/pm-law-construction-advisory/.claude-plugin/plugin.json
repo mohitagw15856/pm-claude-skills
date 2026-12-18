@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-law-construction-advisory",
+  "version": "1.0.0",
+  "description": "Advisory work on international construction contracts: particular conditions comparison, back-to-back subcontract checks, bond calls, force majeure notices, interface risk and payment tracking.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "construction",
+    "advisory",
+    "epc",
+    "subcontract",
+    "bonds"
+  ]
+}

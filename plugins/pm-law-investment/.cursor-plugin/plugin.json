@@ -1,0 +1,23 @@
+{
+  "name": "pm-law-investment",
+  "displayName": "PM Skills: Law Investment",
+  "version": "1.0.0",
+  "description": "Cross-border investment in energy and infrastructure: due diligence request lists and red-flag reports, share purchase and joint venture issues lists, concession and offtake reviews, and financing questions.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "investment",
+    "cross-border",
+    "energy",
+    "infrastructure",
+    "due-diligence"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

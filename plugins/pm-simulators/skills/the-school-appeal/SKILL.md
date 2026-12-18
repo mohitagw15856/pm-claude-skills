@@ -7,6 +7,8 @@ description: "Simulate a school-place appeal panel before you face the real one 
 
 The panel is sympathetic — genuinely — and sympathy is not what they are allowed to decide on. In the common two-stage shape, an appeal turns on two questions: was the admission process applied correctly, and does the harm to your child from refusal outweigh the harm to the school from one more pupil? Most parents arrive with love and leave having answered neither. This skill runs the hearing against your actual case: the panel's gentle probe that is really a grounds test, the admission authority's prejudice evidence and where it goes soft, the moment your strongest point lands only if it is attached to paper. The debrief rebuilds your case as grounds with evidence — because feelings fill the room, and grounds win it.
 
+> **Not quite this?** Use `uk-school-admission-appeal` when you have a UK admission appeal and need the written case, evidence table and hearing script.
+
 ## What This Skill Produces
 
 - **The hearing transcript** — the authority's case, your slot, panel questions, with the panel's *deliberation note* after each exchange

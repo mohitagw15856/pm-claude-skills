@@ -7,6 +7,7 @@ duet:
   default_action: draft
   requires_approval: send
   cadence: few-hours
+  action_class: read
 ---
 
 # Interrupt Rules Skill

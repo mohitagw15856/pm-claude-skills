@@ -1,5 +1,5 @@
 {
-  "pages": ["pages/index/index", "pages/skill/skill"],
+  "pages": ["pages/index/index", "pages/skill/skill", "pages/bundles/bundles"],
   "window": {
     "navigationBarTitleText": "PM Skills 技能查找",
     "navigationBarBackgroundColor": "#ffffff",

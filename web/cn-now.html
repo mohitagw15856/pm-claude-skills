@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>这个时节用什么 · 按月份找技能 | PM Skills</title>
+<meta name="description" content="按月份列出这个时节最用得上的中文技能：年终述职、春招秋招、个税汇算、毕业季、高考志愿、大促、考研和公务员考试。时间是常见规律，以当年官方公告为准。" />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/cn-now.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .cn-wrap { max-width: 860px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  h3 { font-size: 15.5px; margin: 0 0 4px; }
+  .box { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 14px 18px; margin: 12px 0; }
+  .box.now { border-color: var(--accent); }
+  .box ul, .box ol { margin: 8px 0 0; padding-left: 22px; line-height: 1.8; font-size: 14.5px; }
+  .tag { display: inline-block; font-size: 12px; border: 1px solid var(--border); border-radius: 999px; padding: 1px 9px; margin-left: 8px; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>这个时节用什么</h1><p class="tagline">What to use at this time of year: skills by month for mainland China</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="cn-wrap">
+  <p class="lead">一年里总有几个时候大家都在忙同一件事：年底写总结，三月办个税汇算，夏天毕业签约，秋天找工作。这一页按月份把用得上的技能排好。</p>
+  <p class="hint">下面的时间是往年的常见规律，不是承诺。考试日期、申报期限和促销活动每年都由主管部门或平台另行公布，请以当年的官方公告为准。 <span lang="en">Months are the usual pattern, not a promise: confirm each date with the body named.</span></p>
+
+  <h2 id="nowTitle">现在</h2>
+  <div id="now" aria-live="polite"><p class="hint">加载中…</p></div>
+
+  <h2>全年</h2>
+  <div id="all"></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+  var NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  function skillLink(name) {
+    var a = el('a', name);
+    if (NAME.test(name)) a.href = 'skill/' + name + '.html';
+    return a;
+  }
+  function box(w, current) {
+    var b = el('section', '', 'box' + (current ? ' now' : ''));
+    var h = el('h3', w.name);
+    h.appendChild(el('span', w.months.map(function (m) { return m + ' 月'; }).join('、'), 'tag'));
+    b.appendChild(h);
+    if (w.note) b.appendChild(el('p', w.note, 'hint'));
+    var ul = el('ul');
+    (w.skills || []).forEach(function (n) { var li = el('li'); li.appendChild(skillLink(n)); ul.appendChild(li); });
+    b.appendChild(ul);
+    if (w.confirm) b.appendChild(el('p', '时间以这里为准：' + w.confirm, 'hint'));
+    return b;
+  }
+  fetch('cn-seasons.json').then(function (r) { return r.json(); }).then(function (d) {
+    var month = new Date().getMonth() + 1;
+    var windows = (d.windows || []).filter(function (w) { return w && Array.isArray(w.months) && Array.isArray(w.skills); });
+    var now = document.getElementById('now');
+    now.textContent = '';
+    document.getElementById('nowTitle').textContent = '现在（' + month + ' 月）';
+    var current = windows.filter(function (w) { return w.months.indexOf(month) !== -1; });
+    if (!current.length) now.appendChild(el('p', '这个月没有特别集中的事项，可以看看下面全年的安排。', 'hint'));
+    current.forEach(function (w) { now.appendChild(box(w, true)); });
+    var all = document.getElementById('all');
+    windows.slice().sort(function (a, b) { return a.months[0] - b.months[0]; }).forEach(function (w) { all.appendChild(box(w, false)); });
+  }).catch(function () { document.getElementById('now').textContent = '数据暂时加载不出来。'; });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

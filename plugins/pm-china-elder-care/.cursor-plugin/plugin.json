@@ -1,0 +1,22 @@
+{
+  "name": "pm-china-elder-care",
+  "displayName": "PM Skills: China Elder Care",
+  "version": "1.0.0",
+  "description": "Caring for ageing parents in mainland China: a home care plan, care-home comparison, a family care rota, a hospital escort brief, a family care meeting and a home safety check.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "elder-care",
+    "ageing-parents",
+    "family",
+    "care-home"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

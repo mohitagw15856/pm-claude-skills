@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>长辈语音模式 · 点一下，说出来 | PM Skills</title>
+<meta name="description" content="给不方便打字的长辈用的大字语音页：点一件要办的事，听它念出来，说出自己的情况，再把整理好的话交给 AI 助手。" />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/cn-voice.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .cn-wrap { max-width: 860px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  .btn { border: 1px solid var(--accent); background: var(--accent); color: #fff; border-radius: 10px; padding: 9px 16px; cursor: pointer; font-size: 14.5px; }
+  .btn.ghost { background: transparent; color: var(--text); border-color: var(--border); }
+  .cn-wrap { font-size: 20px; }
+  .big { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; margin: 16px 0; padding: 0; list-style: none; }
+  .big button { width: 100%; min-height: 84px; font-size: 22px; border-radius: 16px; border: 2px solid var(--border); background: var(--panel); color: var(--text); cursor: pointer; padding: 10px; }
+  .big button[aria-pressed="true"] { border-color: var(--accent); }
+  .panel { border: 2px solid var(--accent); border-radius: 16px; padding: 18px; margin: 18px 0; background: var(--panel); }
+  .panel p { font-size: 21px; line-height: 1.8; }
+  textarea { width: 100%; min-height: 150px; font-size: 21px; line-height: 1.7; border-radius: 12px; border: 2px solid var(--border); padding: 12px; background: var(--panel); color: var(--text); box-sizing: border-box; }
+  .btn { font-size: 21px; padding: 14px 22px; margin: 6px 8px 6px 0; }
+  .hint { font-size: 16px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>长辈语音模式</h1><p class="tagline">Voice mode for older users: tap, listen, speak</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="cn-wrap">
+  <p class="lead" style="font-size:21px">不用打字。点下面一件要办的事，它会念给您听；然后您说出自己的情况，它帮您整理成一段话，拿去问 AI 助手。</p>
+  <p class="hint">子女可以先帮父母打开这一页并放到手机桌面。朗读和听写用的是手机自带的功能：朗读大多数手机都能用；听写在微信内置浏览器里通常不能用，请改用手机输入法上的话筒键。 <span lang="en">Reading aloud uses the phone's own voice. Dictation depends on the browser and usually does not work inside WeChat; the keyboard's microphone key does.</span></p>
+
+  <h2 style="font-size:24px">您想办哪件事？</h2>
+  <ul class="big" id="tasks"><li class="hint">加载中…</li></ul>
+
+  <div class="panel" id="panel" hidden>
+    <h2 id="pTitle" style="font-size:26px;margin-top:0"></h2>
+    <p id="pText"></p>
+    <button type="button" class="btn" id="read">再念一遍</button>
+    <button type="button" class="btn ghost" id="quiet">停止朗读</button>
+    <p><label for="say">请说说您的情况（点输入框，再点键盘上的话筒）：</label></p>
+    <textarea id="say" placeholder="例如：我有高血压，每天吃三种药，下周要去医院复查。"></textarea>
+    <p><button type="button" class="btn ghost" id="mic" hidden>按一下开始说话</button>
+    <button type="button" class="btn" id="make">整理好，复制</button></p>
+    <p class="hint" id="state" role="status" aria-live="polite"></p>
+    <p class="hint">复制以后，打开您常用的 AI 助手（豆包、通义、元宝、Kimi 都可以），粘贴发送。涉及看病、用药、钱和手续的事，请以医生和办事窗口的答复为准。</p>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+  var NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  function load() { return fetch('cn-lite.json').then(function (r) { return r.json(); }).then(function (d) { return (d.skills || []).filter(function (s) { return s && NAME.test(s.name); }); }); }
+  function copy(text, button) {
+    var done = function () { var old = button.textContent; button.textContent = '已复制'; setTimeout(function () { button.textContent = old; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { button.textContent = '复制失败，请长按文字手动复制'; });
+    else button.textContent = '请长按文字手动复制';
+  }
+  // Everyday tasks an older person is likely to need, in plain words.
+  var TASKS = ['cn-hospital-visit-prep', 'cn-medical-report-reader', 'cn-family-medication-list', 'cn-chronic-followup-notes', 'cn-medical-insurance-claim', 'cn-help-parents-admin', 'cn-elder-home-safety-check', 'cn-discharge-care-plan', 'cn-hospital-escort-brief', 'cn-care-home-comparison', 'cn-village-notice', 'cn-register-switch'];
+  var current = null, synth = window.speechSynthesis || null;
+  function speak(text) {
+    if (!synth || typeof SpeechSynthesisUtterance !== 'function') { document.getElementById('state').textContent = '这部手机不支持朗读，请直接看文字。'; return; }
+    synth.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN'; u.rate = 0.85;
+    synth.speak(u);
+  }
+  function script(s) { return s.title + '。' + s.first + '。' + (s.says[0] ? '比如您可以说：' + s.says[0] : '') + ' 现在，请说说您的情况。'; }
+  function open(s, button) {
+    current = s;
+    Array.prototype.forEach.call(document.querySelectorAll('#tasks button'), function (b) { b.setAttribute('aria-pressed', b === button ? 'true' : 'false'); });
+    document.getElementById('panel').hidden = false;
+    document.getElementById('pTitle').textContent = s.title;
+    document.getElementById('pText').textContent = s.first + '。';
+    document.getElementById('state').textContent = '';
+    speak(script(s));
+    document.getElementById('panel').scrollIntoView({ block: 'start' });
+  }
+  load().then(function (list) {
+    var ul = document.getElementById('tasks');
+    ul.textContent = '';
+    TASKS.forEach(function (name) {
+      var s = list.filter(function (x) { return x.name === name; })[0];
+      if (!s) return;
+      var li = el('li'), b = el('button', s.title);
+      b.type = 'button'; b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () { open(s, b); });
+      li.appendChild(b); ul.appendChild(li);
+    });
+  }).catch(function () { document.getElementById('tasks').textContent = '内容没有加载出来，请稍后再试。'; });
+  document.getElementById('read').addEventListener('click', function () { if (current) speak(script(current)); });
+  document.getElementById('quiet').addEventListener('click', function () { if (synth) synth.cancel(); });
+  // Dictation where the browser offers it; otherwise the keyboard's microphone does the job.
+  var Rec = window.SpeechRecognition || window.webkitSpeechRecognition, mic = document.getElementById('mic'), box = document.getElementById('say');
+  if (typeof Rec === 'function') {
+    mic.hidden = false;
+    var rec = null;
+    mic.addEventListener('click', function () {
+      if (rec) { rec.stop(); return; }
+      if (synth) synth.cancel();
+      rec = new Rec(); rec.lang = 'zh-CN'; rec.interimResults = false;
+      rec.onresult = function (e) { for (var i = e.resultIndex; i < e.results.length; i++) box.value += e.results[i][0].transcript; };
+      rec.onerror = function () { document.getElementById('state').textContent = '没有听清，或者没有话筒权限。可以点输入框，用键盘上的话筒键。'; };
+      rec.onend = function () { rec = null; mic.textContent = '按一下开始说话'; };
+      mic.textContent = '正在听…再按一下结束';
+      rec.start();
+    });
+  }
+  document.getElementById('make').addEventListener('click', function () {
+    if (!current) return;
+    var mine = box.value.trim();
+    var text = '请帮我做这件事：' + current.title + '（' + current.first + '）。\n\n我的情况：' + (mine || '（我还没有说明，请先用简单的话一条一条问我）') + '\n\n请用大白话回答，句子短一些，分成几条。不确定的地方请直接说不确定，并告诉我该去问谁。';
+    copy(text, this);
+    document.getElementById('state').textContent = '已经整理好并复制。请打开 AI 助手，粘贴发送。';
+    speak('已经复制好了。请打开您常用的 AI 助手，粘贴，然后发送。');
+  });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

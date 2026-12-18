@@ -1,0 +1,23 @@
+{
+  "name": "pm-law-construction",
+  "displayName": "PM Skills: Law Construction",
+  "version": "1.0.0",
+  "description": "Construction, infrastructure and energy contracts for lawyers and contract managers: notice obligations, claim notices, delay chronologies, variation logs, overseas bid risk and EPC review.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "construction",
+    "infrastructure",
+    "energy",
+    "epc",
+    "claims"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

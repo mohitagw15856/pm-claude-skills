@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-libraries-museums",
+  "version": "1.0.0",
+  "description": "Libraries, museums and archives: weeding rationales, finding aids, exhibition labels, condition reports, loan checklists, acquisition proposals, enquiry replies, programme plans and digitisation briefs.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "libraries",
+    "museums",
+    "archives",
+    "collections",
+    "heritage"
+  ]
+}

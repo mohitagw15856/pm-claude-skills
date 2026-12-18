@@ -1,0 +1,22 @@
+{
+  "name": "pm-china-healthcare",
+  "displayName": "PM Skills: China Healthcare",
+  "version": "1.0.0",
+  "description": "Seeing a doctor in mainland China: hospital visit prep, a plain-language reader for reports, chronic-illness follow-up notes, a second-opinion brief, a discharge plan and a family medication list.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "healthcare",
+    "hospital",
+    "patient",
+    "chronic-illness"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

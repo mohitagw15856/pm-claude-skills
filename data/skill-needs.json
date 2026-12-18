@@ -1,0 +1,25 @@
+{
+  "_comment": "Skills whose output is much better with live data, and which kind. 'search' means a few web search results on the topic; 'page' means the text of a page the user names. integrations/live-data/run.mjs reads this to say what a skill would use; a skill not listed can still be run with --search or --url. Checked by the script's --check: every skill named must exist.",
+  "needs": {
+    "competitive-analysis": ["search", "page"],
+    "competitor-teardown": ["search", "page"],
+    "competitive-intelligence-monitor": ["search"],
+    "competitor-signal-tracker": ["search"],
+    "last-30-days-research": ["search"],
+    "seo-content-brief": ["search", "page"],
+    "pricing-strategy": ["search", "page"],
+    "product-positioning-doc": ["page"],
+    "sales-battlecard": ["search", "page"],
+    "discovery-call-prep": ["search", "page"],
+    "account-plan": ["search"],
+    "media-pitch": ["search"],
+    "vendor-evaluation": ["search", "page"],
+    "job-application": ["page"],
+    "cross-border-listing": ["page"],
+    "cn-ecommerce-listing": ["page"],
+    "chuhai-market-entry": ["search"],
+    "cn-shop-review-reply": ["page"],
+    "tos-decoder": ["page"],
+    "summarize-anything": ["page"]
+  }
+}

@@ -14,7 +14,7 @@ I am writing because [their product] is something our readers reach for straight
 
 The numbers, as of [date]: [stars] GitHub stars, [views] repository views and [uniques] unique visitors in the last 14 days, and [npm] npm downloads in the last 30 days. Most visitors arrive from search.
 
-The README banner is open for [month]. It sits directly under the title, is exclusive for the month, and comes with a report of views and referrers at the end of the term. The full list of placements and terms is here: https://github.com/mohitagw15856/pm-claude-skills/blob/main/SPONSORS.md
+A main sponsor place at the top of the README is open for [month]. It sits directly under the title, is one of at most three shown side by side at equal size, and comes with a report of views and referrers at the end of the term. The full list of placements and terms is here: https://github.com/mohitagw15856/pm-claude-skills/blob/main/SPONSORS.md
 
 Would a month be worth a look? I can send pricing and the banner spec.
 

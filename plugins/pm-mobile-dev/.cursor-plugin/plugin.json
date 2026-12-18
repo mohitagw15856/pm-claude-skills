@@ -1,0 +1,22 @@
+{
+  "name": "pm-mobile-dev",
+  "displayName": "PM Skills: Mobile Dev",
+  "version": "1.0.0",
+  "description": "Mobile app teams: review rejection responses, phased rollout plans, crash triage, permission rationales, push strategy, deep link maps, offline and sync specs, performance regressions and OS support decisions.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "mobile",
+    "ios",
+    "android",
+    "apps",
+    "release"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

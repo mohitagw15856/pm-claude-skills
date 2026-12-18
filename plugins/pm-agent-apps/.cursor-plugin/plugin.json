@@ -1,0 +1,24 @@
+{
+  "name": "pm-agent-apps",
+  "displayName": "PM Skills: Agent Apps",
+  "version": "1.0.0",
+  "description": "Skills for the agent apps people are using now, whichever one you picked: set up an agent you text, choose between agent apps, switch from one to another, give it a wallet with limits enforced at the bank, audit the AI plans you pay for, hand over a long task, run a job on several agents at once, check the numbers it reports, brief it for a translated call or for dealing with another party's agent, and agree rules at home and for children. Also a brief and a launch audit for apps built with prompt-to-app tools. Vendor-neutral; nothing here asserts how a named product works.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "ai-agents",
+    "assistant",
+    "gemini",
+    "chatgpt",
+    "muse",
+    "vibe-coding"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

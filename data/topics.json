@@ -1,0 +1,11 @@
+{
+  "$comment": "Topic pages: a handful of skills grouped by the job a reader has, each with links to run them free. One sponsor may hold a topic page: an entry in sponsors.json with placement \"topic-page\" and \"topic\" set to the id below. Pages are written by scripts/build-topic-pages.mjs, which fails if a skill named here does not exist.",
+  "topics": [
+    { "id": "web-research", "title": "Web and competitor research", "lead": "Skills that turn pages, search results and competitor moves into a brief you can act on.", "skills": ["competitor-teardown", "competitor-signal-tracker", "competitive-analysis", "last-30-days-research", "seo-content-brief", "keyword-cluster-map"] },
+    { "id": "images-and-video", "title": "Images, thumbnails and video", "lead": "Skills for the planning and writing around visual work: the thumbnail concept, the script, the clip sheet.", "skills": ["thumbnail-creator", "youtube-script-writer", "short-form-script", "demo-video-kit", "viral-content-framework"] },
+    { "id": "code-review-and-testing", "title": "Code review and testing", "lead": "Skills for the checks around a change: the review, the pull request description, the test strategy and the threat model.", "skills": ["code-review-checklist", "pr-description-writer", "test-strategy-doc", "security-threat-model", "load-testing-plan"] },
+    { "id": "founders", "title": "Founders and fundraising", "lead": "Skills for the documents a founder owes other people: the deck, the investor update, the pricing and the launch plan.", "skills": ["investor-pitch-deck", "investor-update", "pricing-strategy", "go-to-market", "product-launch-checklist"] },
+    { "id": "ai-agents", "title": "AI agents that act for you", "lead": "Skills for an agent that can send, book and pay: limits before it buys, a receipt after it acts, and a plan for long tasks.", "skills": ["agent-wallet-setup", "purchase-approval-check", "action-receipt", "long-task-handoff", "agent-mistake-recovery"] },
+    { "id": "launch", "title": "Shipping and launch", "lead": "Skills for the week before a release: the readiness review, the checklist and the plan for telling people.", "skills": ["launch-readiness", "product-launch-checklist", "go-to-market", "press-release", "incident-postmortem"] }
+  ]
+}

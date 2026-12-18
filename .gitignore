@@ -21,6 +21,7 @@ web/badge/small-model/
 # Rule-change watcher state for local runs (the workflow keeps it in its issue)
 data/rule-sources-state.json
 web/skill/
+web/card/
 web/sitemap.xml
 web/robots.txt
 # Live README cards (rebuilt on every deploy and daily by deploy-playground.yml)

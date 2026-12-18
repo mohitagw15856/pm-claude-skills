@@ -1,0 +1,22 @@
+{
+  "name": "pm-maritime",
+  "displayName": "PM Skills: Maritime",
+  "version": "1.0.0",
+  "description": "Shipping and port teams: port call briefs, voyage report digests, charter party decodes, laytime statement checks, crew change plans, incident reports, inspection responses, bunker and cargo letters, berth-delay notices.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "maritime",
+    "shipping",
+    "ports",
+    "vessel",
+    "chartering"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

@@ -17,6 +17,16 @@ compatibility_date = "2025-01-01"
 #   2. paste the printed id below and uncomment the block
 #   3. npx wrangler secret put ANTHROPIC_API_KEY     # your Claude key
 #   4. npx wrangler deploy
+# Runs on a sponsor's credits (optional). A sponsor who gives API credit can serve the
+# free runs in place of your own key. All four secrets must be set, the id must be one
+# of the ids in SPONSOR_LINKS, and the address must be https, or it stays off and the
+# key above is used as before. The same caps apply. The page names the sponsor beside
+# each answer, and /stats/sponsors counts the answers by month.
+#   npx wrangler secret put SPONSOR_RUN_ID      # the sponsor's id, as in SPONSOR_LINKS
+#   npx wrangler secret put SPONSOR_RUN_BASE    # their OpenAI-compatible address, ending /v1
+#   npx wrangler secret put SPONSOR_RUN_KEY
+#   npx wrangler secret put SPONSOR_RUN_MODEL
+# Not yet run against a real sponsor endpoint.
 # Tune caps in src/index.js (the TRY object). Kill switch without redeploy:
 #   npx wrangler secret put TRY_ENABLED   → enter: false
 #

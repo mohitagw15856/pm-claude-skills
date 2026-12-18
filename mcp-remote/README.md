@@ -8,6 +8,8 @@ It exposes the same surface as the local server — `list_skills` / `search_skil
 tools, every skill as an MCP **prompt** and **resource** — and fetches the live catalog from the
 public site (cached at the edge), so it stays current automatically.
 
+`get_card` returns a skill as a paste card (pocket or full, with optional chat, glance or drive rules) for agent apps that have no skill upload. It is read-only.
+
 ## Deploy (2 minutes, free)
 
 ```bash
@@ -115,7 +117,7 @@ Deploys automatically: any push to `main` touching `mcp-remote/**` triggers the
 every other request is MCP JSON-RPC over HTTP POST, returning JSON results for `initialize`,
 `tools/*`, `prompts/*`, `resources/*`, and `ping`. CORS is open so browser-based clients can
 reach it. Skills come from
-[`skills.json`](https://mohitagw15856.github.io/pm-claude-skills/skills.json) and are cached, so
+[`skills-index.json`](https://mohitagw15856.github.io/pm-claude-skills/skills-index.json) and the per-bundle files under `skills-body/`, and are cached, so
 updates to the library appear automatically without redeploying.
 
 No secrets, no state, no database — and the Cloudflare free tier comfortably covers it.

@@ -7,6 +7,7 @@ duet:
   default_action: ask
   requires_approval: send
   cadence: on-demand
+  action_class: act
 ---
 
 # Send Approval Check Skill

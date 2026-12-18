@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>技能长图 · 一键生成可分享的图片 | PM Skills</title>
+<meta name="description" content="把任意一个中文技能做成一张带二维码的长图，保存后发到微信、朋友圈或小红书。图片在你的浏览器里生成，不上传任何内容。" />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/cn-long-image.html" />
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" integrity="sha384-mZT2gIty7ZDdOGkxfP6joZcYdMW1Jvj9dRlfpTmaJAKKXTqzygtB22k7FLe+KZC1" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+<style>
+  .cn-wrap { max-width: 860px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  .btn { border: 1px solid var(--accent); background: var(--accent); color: #fff; border-radius: 10px; padding: 9px 16px; cursor: pointer; font-size: 14.5px; }
+  .btn.ghost { background: transparent; color: var(--text); border-color: var(--border); }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0; }
+  select { font-size: 15px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); max-width: 100%; }
+  canvas { width: 100%; max-width: 420px; height: auto; border: 1px solid var(--border); border-radius: 12px; display: block; margin: 14px 0; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>技能长图</h1><p class="tagline">Long share images for WeChat: one skill, one picture, with a QR code</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="cn-wrap">
+  <p class="lead">链接在微信里常常打不开，图片不会。选一个技能，生成一张带二维码的长图，保存后直接发群、发朋友圈或小红书。</p>
+  <p class="hint">图片在你的浏览器里画出来，不上传任何内容。文字全部来自技能本身的说明。 <span lang="en">The image is drawn in your browser from the skill's own text; nothing is uploaded.</span></p>
+  <div class="row">
+    <label for="pick">选择技能</label>
+    <select id="pick"><option value="">加载中…</option></select>
+    <label for="to">二维码指向</label>
+    <select id="to"><option value="gitee">Gitee 镜像（国内）</option><option value="site">在线试用页</option></select>
+  </div>
+  <canvas id="img" width="1080" height="1600" role="img" aria-label="技能长图预览"></canvas>
+  <div class="row"><button type="button" class="btn" id="save">保存图片</button><span class="hint" id="state" role="status" aria-live="polite"></span></div>
+  <p class="hint">手机上如果点“保存图片”没有反应，请长按上面的图片保存。想要 3:4 的小红书封面卡，请用<a href="card.html">分享卡</a>。</p>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+  var NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  function load() { return fetch('cn-lite.json').then(function (r) { return r.json(); }).then(function (d) { return (d.skills || []).filter(function (s) { return s && NAME.test(s.name); }); }); }
+  function copy(text, button) {
+    var done = function () { var old = button.textContent; button.textContent = '已复制'; setTimeout(function () { button.textContent = old; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { button.textContent = '复制失败，请长按文字手动复制'; });
+    else button.textContent = '请长按文字手动复制';
+  }
+  var W = 1080, PAD = 80, canvas = document.getElementById('img'), g = canvas.getContext('2d');
+  var FONT = '"PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Hiragino Sans GB", sans-serif';
+  var skills = [], pickEl = document.getElementById('pick'), toEl = document.getElementById('to');
+  function font(weight, size) { return weight + ' ' + size + 'px ' + FONT; }
+  // Break a line of mixed Chinese and Latin text to a width, one character at a time.
+  function wrap(text, size, weight, width) {
+    g.font = font(weight, size);
+    var lines = [], line = '';
+    Array.from(String(text)).forEach(function (ch) {
+      if (ch === '\n') { lines.push(line); line = ''; return; }
+      if (g.measureText(line + ch).width > width && line) { lines.push(line); line = ch; } else line += ch;
+    });
+    if (line) lines.push(line);
+    return lines;
+  }
+  function target(name) { return toEl.value === 'site' ? 'https://mohitagw15856.github.io/pm-claude-skills/skill/' + name + '.html' : 'https://gitee.com/mohitagw/pm-claude-skills/blob/main/skills/' + name + '/SKILL.md'; }
+  // Lay the picture out twice: once to measure the height, once to draw.
+  function layout(s, draw) {
+    var y = 0, inner = W - PAD * 2;
+    function block(text, size, weight, color, gap, indent) {
+      var lines = wrap(text, size, weight, inner - (indent || 0));
+      lines.forEach(function (l) { y += size * 1.5; if (draw) { g.font = font(weight, size); g.fillStyle = color; g.fillText(l, PAD + (indent || 0), y); } });
+      y += gap;
+    }
+    y = 110;
+    block('PM Skills · 开源技能', 34, 600, '#c2410c', 30);
+    block(s.title, 84, 700, '#1c1917', 26);
+    if (draw) { g.fillStyle = '#c2410c'; g.fillRect(PAD, y, 140, 10); }
+    y += 50;
+    block(s.first + '。', 40, 400, '#44403c', 50);
+    if (s.says.length) {
+      block('可以这样说', 36, 700, '#1c1917', 14);
+      s.says.forEach(function (q) { block('「' + q.replace(/[。.]$/, '') + '」', 38, 400, '#292524', 10, 20); });
+      y += 40;
+    }
+    if (s.parts.length) {
+      block('它会给你', 36, 700, '#1c1917', 14);
+      s.parts.forEach(function (p, i) { block((i + 1) + '. ' + p, 38, 400, '#292524', 8, 20); });
+      y += 40;
+    }
+    block('涉及金额、政策、期限的内容，它不替你下结论，会告诉你去哪里核对。', 30, 400, '#78716c', 50);
+    var q = 260;
+    if (draw) {
+      g.fillStyle = '#ffffff'; g.fillRect(PAD - 16, y - 16, q + 32, q + 32);
+      if (typeof window.qrcode === 'function') {
+        var qr = window.qrcode(0, 'M'); qr.addData(target(s.name)); qr.make();
+        var n = qr.getModuleCount(), c = q / n; g.fillStyle = '#1c1917';
+        for (var r = 0; r < n; r++) for (var k = 0; k < n; k++) if (qr.isDark(r, k)) g.fillRect(PAD + k * c, y + r * c, Math.ceil(c), Math.ceil(c));
+      } else { g.fillStyle = '#78716c'; g.font = font(400, 26); g.fillText('二维码没有加载出来', PAD + 10, y + q / 2); }
+      g.fillStyle = '#1c1917'; g.font = font(700, 38); g.fillText('扫码查看和使用', PAD + q + 50, y + 90);
+      g.fillStyle = '#78716c'; g.font = font(400, 30); g.fillText('免费 · 开源 · MIT', PAD + q + 50, y + 150);
+      g.fillText(s.name, PAD + q + 50, y + 205);
+    }
+    y += q + 90;
+    return y;
+  }
+  function render() {
+    var s = skills.filter(function (x) { return x.name === pickEl.value; })[0];
+    if (!s) return;
+    canvas.height = Math.max(1200, Math.ceil(layout(s, false)));
+    g.fillStyle = '#fff7ed'; g.fillRect(0, 0, W, canvas.height);
+    g.textBaseline = 'alphabetic';
+    layout(s, true);
+    canvas.setAttribute('aria-label', '技能长图：' + s.title);
+  }
+  load().then(function (list) {
+    skills = list.filter(function (s) { return s.title && s.first; });
+    pickEl.textContent = '';
+    skills.forEach(function (s) { var o = el('option', s.title + '（' + s.name + '）'); o.value = s.name; pickEl.appendChild(o); });
+    var want = new URLSearchParams(location.search).get('skill');
+    if (want && NAME.test(want) && skills.some(function (s) { return s.name === want; })) pickEl.value = want;
+    // The QR library is deferred; draw once it is there.
+    if (document.readyState === 'complete') render(); else window.addEventListener('load', render);
+    render();
+  }).catch(function () { document.getElementById('state').textContent = '技能列表没有加载出来。'; });
+  pickEl.addEventListener('change', render);
+  toEl.addEventListener('change', render);
+  document.getElementById('save').addEventListener('click', function () {
+    var name = NAME.test(pickEl.value) ? pickEl.value : 'skill';
+    canvas.toBlob(function (blob) {
+      if (!blob) { document.getElementById('state').textContent = '生成失败，请长按图片保存。'; return; }
+      var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name + '.png';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+      document.getElementById('state').textContent = '已生成。';
+    }, 'image/png');
+  });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

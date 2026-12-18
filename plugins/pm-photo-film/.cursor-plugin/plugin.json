@@ -1,0 +1,22 @@
+{
+  "name": "pm-photo-film",
+  "displayName": "PM Skills: Photo Film",
+  "version": "1.0.0",
+  "description": "Photographers and small production crews: shot lists, call sheets, recce reports, release checklists, quotes and licences in plain words, delivery notes, interview plans, budget top sheets and post handovers.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "photography",
+    "film",
+    "video-production",
+    "freelance",
+    "shoots"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

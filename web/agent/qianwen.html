@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>千问 技能卡：把专业技能交给千问 | PM Skills</title>
+<meta name="description" content="给千问装技能的方法：复制技能卡粘贴到对话里。附上手、办事、支付限额和帮爸妈防骗四张卡，以及每条信息的来源和日期。" />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/agent/qianwen.html" />
+<link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"千问能上传技能文件吗？","acceptedAnswer":{"@type":"Answer","text":"本页没有查到官方的技能上传方式。通用做法是把技能卡粘贴到对话里，让它记住。"}},{"@type":"Question","name":"技能卡会让千问自己付款或下单吗？","acceptedAnswer":{"@type":"Answer","text":"不会。每张卡开头都写明：技能不授权助理自行发送、付款、下单或预约，每次都要先问你，也不索取验证码或密码。"}},{"@type":"Question","name":"这些内容在这款助理上实测过吗？","acceptedAnswer":{"@type":"Answer","text":"没有。维护者没有实测过，欢迎提交实测报告。"}}]}</script>
+<style>
+  .al-wrap { max-width: 860px; margin: 0 auto; padding: 22px 22px 70px; }
+  .al-wrap h1 { font-size: 30px; margin-bottom: 6px; }
+  .al-wrap h2 { font-size: 20px; margin: 26px 0 8px; }
+  .lead, .muted { color: var(--muted); line-height: 1.6; }
+  .note { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 10px; padding: 10px 14px; background: var(--panel); margin: 14px 0; line-height: 1.6; }
+  .cmd { display: block; font-family: ui-monospace, monospace; font-size: 13px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; margin: 8px 0; overflow-x: auto; white-space: nowrap; }
+  .al-wrap li { line-height: 1.6; margin: 4px 0; }
+  .src { color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="al-wrap">
+  <h1>给千问装上专业技能</h1>
+  <p class="lead">千问 (Qwen) (Alibaba): personal agent. 能否代办: reported.</p>
+  <div class="note"><b>如实说明：</b>维护者没有在下面任何一款助理里实测过。大部分信息只来自一个第三方来源，并已标明；一切以厂商官方页面为准。如果你试用了，<a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=tested-on-agent.yml">欢迎告诉我们结果</a>。</div>
+  <h2>怎么把技能装进去</h2>
+  <code class="cmd" tabindex="0">npx pm-claude-skills agents card &lt;skill&gt; --for qianwen</code>
+  <p class="lead">把输出的文字整段粘贴到对话里，等它回复“已记住”。加 <code>--pocket</code> 得到一条消息就能发完的短卡。手机上直接用：<a href="../cards-zh.html">中文技能卡</a>。</p>
+  <p class="lead">技能文件夹: <code>npx pm-claude-skills add --agent qwen (Qwen Code only)</code></p>
+  <h2>先装这几张</h2>
+  <p class="lead"><b>个人 AI 助理（中国大陆）.</b> 刚开通会办事的 AI 助理：先立规矩，再授权，支付最后开。 <code>npx pm-claude-skills agents pack china --pocket</code></p>
+  <ul>
+    <li><a href="../skill/cn-ai-assistant-setup.html">cn-ai-assistant-setup</a>: set up a personal AI assistant in mainland China that can act for the user (book, order, pay, send).</li>
+    <li><a href="../skill/cn-agent-errand-brief.html">cn-agent-errand-brief</a>: brief an AI assistant in mainland China to carry out an errand such as a hospital registration, train or flight tickets, a restaurant or hotel booking, a delivery order or an online government service</li>
+    <li><a href="../skill/cn-agent-payment-limits.html">cn-agent-payment-limits</a>: set limits before an AI assistant in mainland China may pay through 微信支付, 支付宝 or a bank card.</li>
+    <li><a href="../skill/cn-parents-ai-assistant-guide.html">cn-parents-ai-assistant-guide</a>: help an adult child set up and explain an AI assistant for ageing parents in mainland China.</li>
+  </ul>
+  <h2>已知信息</h2>
+  <ul>
+    <li>Reported to have grown on features that get errands done; QwenWork is described as a work agent for documents, websites and computer tasks. <span class="src">(单一来源，未证实, 查阅于 2026-12-07: <a href="https://www.secondtalent.com/resources/chinese-ai-agents/" rel="noopener">secondtalent.com</a>)</span></li>
+  </ul>
+  <h2>常见问题</h2>
+  <h3>千问能上传技能文件吗？</h3>
+  <p class="lead">本页没有查到官方的技能上传方式。通用做法是把技能卡粘贴到对话里，让它记住。</p>
+  <h3>技能卡会让千问自己付款或下单吗？</h3>
+  <p class="lead">不会。每张卡开头都写明：技能不授权助理自行发送、付款、下单或预约，每次都要先问你，也不索取验证码或密码。</p>
+  <h3>这些内容在这款助理上实测过吗？</h3>
+  <p class="lead">没有。维护者没有实测过，欢迎提交实测报告。</p>
+  <p class="muted">全部助理: <a href="../agents-zh.html">agents-zh.html</a></p>
+</main>
+<script src="../nav.js" defer></script>
+</body>
+</html>

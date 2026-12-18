@@ -11,14 +11,18 @@
 //   node scripts/sponsor-report.mjs --month 2026-11 --out report.md
 //   node scripts/sponsor-report.mjs --no-fetch --month 2026-11    report from the log only
 //   node scripts/sponsor-report.mjs --update-docs                 also refresh the reach table in SPONSORS.md and every README language
+//   node scripts/sponsor-report.mjs --month 2026-11 --pdf report.pdf   the same report as a PDF (needs Chrome; writes report.html if it is missing)
 //   node scripts/sponsor-report.mjs --selftest
+//
+// When the sponsor's link goes through the click counter ("track": true in sponsors.json),
+// the report adds the month's clicks. It also lists the most-run skills from opt-in usage pings.
 //
 // It reports views, not clicks: GitHub does not record outbound clicks, so the sponsor
 // reads those from its own analytics under its UTM campaign. No dependencies.
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const LOG = join(ROOT, 'data', 'sponsor-traffic.json');
@@ -56,7 +60,7 @@ export function monthTotals(log, month) {
 
 const num = (n) => Number(n).toLocaleString('en-GB');
 
-export function render({ month, sponsor, totals, paths, referrers, npm, generated }) {
+export function render({ month, sponsor, totals, paths, referrers, npm, generated, clicks, usage }) {
   const partial = totals.daysRecorded < totals.daysInMonth;
   const lines = [
     `# Sponsor report: ${sponsor || 'PM Skills'} · ${month}`,
@@ -73,6 +77,12 @@ export function render({ month, sponsor, totals, paths, referrers, npm, generate
   ];
   if (npm != null) lines.push(`| npm downloads in the month | ${num(npm)} |`);
   if (partial) lines.push('', `Note: ${totals.daysInMonth - totals.daysRecorded} day(s) of this month are not on record, so the true totals are higher. GitHub keeps traffic for 14 days only.`);
+  if (clicks != null) lines.push('', '## Clicks on your link', '', `${num(clicks)} click(s) in ${month} through the counting address. This includes automated visits, so read it beside your own analytics.`);
+  if (usage && usage.skills && usage.skills.length) {
+    lines.push('', '## Most-run skills (opt-in usage pings, all time)', '', '| Skill | Runs |', '|---|---:|');
+    for (const u of usage.skills.slice(0, 10)) lines.push(`| \`${String(u.skill).replace(/\|/g, '\\|')}\` | ${num(u.count)} |`);
+    lines.push('', 'Only people who switched usage pings on are counted, so this shows which skills are used, not how many people use them.');
+  }
   if (paths && paths.length) {
     lines.push('', '## Most viewed pages (latest 14 days)', '', '| Page | Views | Unique |', '|---|---:|---:|');
     for (const p of paths) lines.push(`| \`${String(p.path).replace(/\|/g, '\\|')}\` | ${num(p.count)} | ${num(p.uniques)} |`);
@@ -83,6 +93,53 @@ export function render({ month, sponsor, totals, paths, referrers, npm, generate
   }
   lines.push('', '## What this does not show', '', 'These are views of pages that carry the placement. GitHub does not record clicks on outbound links, so clicks are in your own analytics under the UTM campaign on your link.', '');
   return lines.join('\n');
+}
+
+// The report as a printable page: headings, tables, paragraphs and code spans are all it uses.
+export function toHtml(md, title = 'Sponsor report') {
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const inline = (s) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
+  const out = []; let table = null;
+  const flush = () => { if (table) { out.push(`<table><thead><tr>${table.head.map((c) => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${table.rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`); table = null; } };
+  const cells = (l) => l.replace(/^\||\|$/g, '').split(/(?<!\\)\|/).map((c) => c.trim().replace(/\\\|/g, '|'));
+  for (const line of md.split('\n')) {
+    if (/^\|/.test(line)) {
+      if (/^\|[\s:|-]+\|$/.test(line)) continue;
+      if (!table) table = { head: cells(line), rows: [] }; else table.rows.push(cells(line));
+      continue;
+    }
+    flush();
+    if (/^# /.test(line)) out.push(`<h1>${inline(line.slice(2))}</h1>`);
+    else if (/^## /.test(line)) out.push(`<h2>${inline(line.slice(3))}</h2>`);
+    else if (line.trim()) out.push(`<p>${inline(line)}</p>`);
+  }
+  flush();
+  return `<!DOCTYPE html>\n<html lang="en"><head><meta charset="UTF-8"><title>${esc(title)}</title><style>body{font:14px/1.5 -apple-system,Segoe UI,sans-serif;color:#1f2328;max-width:760px;margin:32px auto;padding:0 24px}h1{font-size:22px}h2{font-size:16px;margin-top:26px}table{border-collapse:collapse;width:100%;margin:10px 0}th,td{border:1px solid #d0d7de;padding:6px 10px;text-align:left;font-size:13px}th{background:#f6f8fa}td:not(:first-child),th:not(:first-child){text-align:right}code{font:12px ui-monospace,Menlo,monospace}</style></head><body>\n${out.join('\n')}\n</body></html>\n`;
+}
+
+const CHROMES = ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'];
+function writePdf(html, file) {
+  const page = file.replace(/\.pdf$/i, '') + '.html';
+  writeFileSync(page, html);
+  const chrome = process.env.CHROME_PATH || CHROMES.find((c) => existsSync(c));
+  if (!chrome) { console.log(`Chrome was not found, so no PDF was made. Wrote ${page}: open it and print to PDF.`); return; }
+  try {
+    execFileSync(chrome, ['--headless', '--disable-gpu', '--no-pdf-header-footer', `--print-to-pdf=${resolve(file)}`, pathToFileURL(resolve(page)).href], { stdio: 'ignore', timeout: 60000 });
+    console.log(`Wrote ${file} (and ${page}).`);
+  } catch (e) { console.log(`Chrome could not make the PDF (${e.message.split('\n')[0]}). Wrote ${page}: open it and print to PDF.`); }
+}
+
+const WORKER = 'https://pm-skills-mcp.pm-claude-skills.workers.dev';
+const getJson = async (path) => { try { const r = await fetch(WORKER + path, { signal: AbortSignal.timeout(8000) }); return r.ok ? await r.json() : null; } catch { return null; } };
+// Clicks for one sponsor in one month, or null when its link is not counted.
+async function clicksFor(month, sponsor) {
+  if (!sponsor) return null;
+  let entry;
+  try { entry = (JSON.parse(readFileSync(join(ROOT, 'sponsors.json'), 'utf8')).sponsors || []).find((s) => s.name === sponsor); } catch { return null; }
+  if (!entry || entry.track !== true) return null;
+  const stats = await getJson('/stats/sponsors');
+  const id = sponsor.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return stats && stats.months ? ((stats.months[month] || {})[id] || 0) : null;
 }
 
 // The reach table shown to possible sponsors. One block, written into every file that carries the markers.
@@ -245,7 +302,10 @@ async function main() {
     }
     return 0;
   }
-  const report = render({ month, sponsor: opt('--sponsor'), totals: monthTotals(log, month), paths, referrers, npm: await npmDownloads(month), generated: new Date().toISOString().slice(0, 10) });
+  const offline = argv.includes('--no-fetch');
+  const report = render({ month, sponsor: opt('--sponsor'), totals: monthTotals(log, month), paths, referrers, npm: await npmDownloads(month), generated: new Date().toISOString().slice(0, 10), clicks: offline ? null : await clicksFor(month, opt('--sponsor')), usage: offline ? null : await getJson('/stats/skills') });
+  const pdf = opt('--pdf');
+  if (pdf) writePdf(toHtml(report, `Sponsor report ${month}`), pdf);
   const out = opt('--out');
   if (out) { writeFileSync(out, report); console.log(`Wrote ${out}`); } else console.log(report);
   return 0;

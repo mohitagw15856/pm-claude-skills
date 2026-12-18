@@ -75,14 +75,35 @@ export function terms(text) {
   const latin = String(text).toLowerCase().replace(/[^a-z0-9]+/g, ' ').split(' ').filter((w) => w.length >= minLen && !STOP.has(w));
   return [...new Set([...latin, ...zhTerms(text)])];
 }
+// How many skills mention a term, cached per catalogue array. Used to weigh Chinese
+// two-character pieces: 问题, 工作 or 方案 appear in hundreds of skills and say little
+// about which one is wanted, while 押金 or 述职 point at a few.
+const DF = new WeakMap();
+function docFreq(skills) {
+  let c = DF.get(skills);
+  if (!c) {
+    c = { hay: skills.map((s) => `${s.name} ${s.title || ''} ${s.description || ''} ${s.descriptionZh || ''}`.toLowerCase()), df: new Map() };
+    DF.set(skills, c);
+  }
+  return (t) => {
+    if (!c.df.has(t)) { let n = 0; for (const h of c.hay) if (h.includes(t)) n++; c.df.set(t, n); }
+    return c.df.get(t);
+  };
+}
+
 export function keywordRank(prompt, skills, { topK = 5 } = {}) {
   const ts = terms(prompt);
   if (!ts.length) return [];
+  const df = docFreq(skills);
+  const logN = Math.log(Math.max(skills.length, 2));
+  // English terms keep a weight of 1. A Chinese piece found in every skill counts a
+  // quarter; one found in a single skill counts one and a quarter.
+  const weight = ts.map((t) => (/[\u4e00-\u9fff]/.test(t) ? 0.25 + Math.log(skills.length / Math.max(df(t), 1)) / logN : 1));
   const scored = skills.map((s) => {
     const name = s.name.toLowerCase(), title = (s.title || '').toLowerCase(), desc = `${s.description || ''} ${s.descriptionZh || ''}`.toLowerCase();
     let score = 0;
-    for (const t of ts) { if (name.includes(t)) score += 3; else if (title.includes(t)) score += 2; else if (desc.includes(t)) score += 1; }
-    return { skill: s.name, score };
+    ts.forEach((t, i) => { if (name.includes(t)) score += 3 * weight[i]; else if (title.includes(t)) score += 2 * weight[i]; else if (desc.includes(t)) score += weight[i]; });
+    return { skill: s.name, score: Math.round(score * 1000) / 1000 };
   }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score || a.skill.localeCompare(b.skill));
   return scored.slice(0, topK);
 }

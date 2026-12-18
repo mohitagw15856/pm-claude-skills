@@ -1,0 +1,93 @@
+{
+  "$comment": "Starter packs by situation, for any agent app: three or four skills that belong together. Print one as paste cards: pm-claude-skills agents pack <id> [--pocket] [--zh]. tests/checks/agents.mjs checks every skill exists.",
+  "packs": [
+    {
+      "id": "first-week",
+      "title": "First week with an agent that acts",
+      "for": "You have just connected an agent that can send, book or buy.",
+      "skills": [
+        "agent-wallet-setup",
+        "purchase-approval-check",
+        "action-receipt",
+        "agent-memory-audit"
+      ]
+    },
+    {
+      "id": "text-agent",
+      "title": "An agent you text",
+      "for": "Your agent lives in iMessage, SMS or WhatsApp and has no settings page in view.",
+      "skills": [
+        "text-agent-setup",
+        "agent-inbox-rules",
+        "third-party-consent-check",
+        "action-receipt"
+      ]
+    },
+    {
+      "id": "staying-safe",
+      "title": "Staying safe",
+      "for": "Knowing a real request from a fake one, and what to do when something goes wrong.",
+      "skills": [
+        "agent-impersonation-check",
+        "agent-mistake-recovery",
+        "send-approval-check",
+        "third-party-consent-check"
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Family and home",
+      "for": "More than one person, or a child, shares calendars, shopping and a card.",
+      "skills": [
+        "shared-household-agent-rules",
+        "family-agent-rules",
+        "agent-wallet-setup",
+        "agent-subscription-audit"
+      ]
+    },
+    {
+      "id": "small-business",
+      "title": "Small business",
+      "for": "A shop or practice whose customers, ads and bookings now pass through agents.",
+      "skills": [
+        "agent-ready-business-page",
+        "agent-ads-guardrails",
+        "agent-metrics-verifier",
+        "business-call-brief"
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Long research",
+      "for": "You hand an agent hours of work, or run several at once.",
+      "skills": [
+        "long-task-handoff",
+        "parallel-agent-brief",
+        "agent-metrics-verifier",
+        "morning-brief-designer"
+      ]
+    },
+    {
+      "id": "builder",
+      "title": "Building with prompt-to-app tools",
+      "for": "You are making an app from prompts and want to share it.",
+      "skills": [
+        "vibe-app-prd",
+        "vibe-app-launch-audit",
+        "agent-store-listing"
+      ]
+    },
+    {
+      "id": "china",
+      "title": "个人 AI 助理（中国大陆）",
+      "for": "刚开通会办事的 AI 助理：先立规矩，再授权，支付最后开。",
+      "zh": true,
+      "skills": [
+        "cn-ai-assistant-setup",
+        "cn-agent-errand-brief",
+        "cn-agent-payment-limits",
+        "cn-parents-ai-assistant-guide"
+      ]
+    }
+  ]
+}

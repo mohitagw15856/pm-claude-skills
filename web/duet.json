@@ -1,6 +1,54 @@
 {
- "count": 21,
+ "count": 34,
  "skills": [
+  {
+   "name": "action-receipt",
+   "title": "Action Receipt",
+   "summary": "Write the receipt an agent owes you after it acts: what was done, where, as whom, what it cost, what it changed, and exactly how to undo it.",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "6 lines",
+    "cite_sources": "true",
+    "default_action": "summarise",
+    "requires_approval": "send, post, pay, sign, delete, book",
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "agent-ads-guardrails",
+   "title": "Agent Ads Guardrails",
+   "summary": "Write the rules an AI agent must follow before it touches an advertising account: what it may read, what it may change within limits (bids…",
+   "plugin": "pm-agent-product",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "10 lines",
+    "cite_sources": "true",
+    "default_action": "ask",
+    "requires_approval": "change budget, change bid, pause, launch, edit audience, edit billing",
+    "cadence": "on-demand",
+    "action_class": "act"
+   }
+  },
+  {
+   "name": "agent-inbox-rules",
+   "title": "Agent Inbox Rules",
+   "summary": "Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "draft",
+    "requires_approval": "send, post, pay, sign, delete, book",
+    "cadence": "on-demand",
+    "action_class": "act"
+   }
+  },
   {
    "name": "agent-kill-switch-plan",
    "title": "Agent Kill Switch Plan",
@@ -13,7 +61,72 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "agent-memory-audit",
+   "title": "Agent Memory Audit",
+   "summary": "Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "summarise",
+    "requires_approval": "send, post, pay, sign, delete, book",
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "agent-metrics-verifier",
+   "title": "Agent Metrics Verifier",
+   "summary": "Check the numbers an AI agent reports from a dashboard, such as web analytics, an ads account or a shop, against the source before anyone acts on…",
+   "plugin": "pm-agent-apps",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "10 lines",
+    "cite_sources": "true",
+    "default_action": "draft",
+    "requires_approval": "send, post, change",
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "agent-scheduled-task-spec",
+   "title": "Agent Scheduled Task Spec",
+   "summary": "Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "draft",
+    "requires_approval": "send, post, pay, sign, delete, book",
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "agent-to-agent-brief",
+   "title": "Agent To Agent Brief",
+   "summary": "Brief your AI agent for an exchange with another party's agent that is not a negotiation, such as booking, rescheduling or a support request: what…",
+   "plugin": "pm-agent-apps",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "10 lines",
+    "cite_sources": "true",
+    "default_action": "ask",
+    "requires_approval": "share, agree, book, pay",
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -28,7 +141,24 @@
     "cite_sources": "false",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "business-call-brief",
+   "title": "Business Call Brief",
+   "summary": "Write the brief an AI agent follows when it phones a business for you: the one objective, the line that says it is an AI calling on your behalf…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "ask",
+    "requires_approval": "pay, book, sign",
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -43,7 +173,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -58,7 +189,24 @@
     "cite_sources": "true",
     "default_action": "summarise",
     "requires_approval": "send, post",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "creator-weekly-review",
+   "title": "Creator Weekly Review",
+   "summary": "Run a creator's weekly review from the past seven days of posts: what earned saves and shares, which hook and format carried it, what to repeat…",
+   "plugin": "pm-creator",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "12 lines",
+    "cite_sources": "true",
+    "default_action": "draft",
+    "requires_approval": "send, post",
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   },
   {
@@ -73,7 +221,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "act"
    }
   },
   {
@@ -88,7 +237,8 @@
     "cite_sources": "true",
     "default_action": "summarise",
     "requires_approval": "send, post",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -103,7 +253,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -118,7 +269,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "act"
    }
   },
   {
@@ -133,7 +285,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, delete",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "act"
    }
   },
   {
@@ -148,7 +301,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "few-hours"
+    "cadence": "few-hours",
+    "action_class": "read"
    }
   },
   {
@@ -163,7 +317,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -178,7 +333,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -193,7 +349,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
    }
   },
   {
@@ -208,7 +365,40 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "prepare-for-muse",
+   "title": "Prepare For Muse",
+   "summary": "A readiness audit before you hand accounts to an agent that acts and buys, written for Meta Muse: which connectors get read only and which may…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "12 lines",
+    "cite_sources": "true",
+    "default_action": "summarise",
+    "requires_approval": "send, post, pay, sign, delete, book",
+    "cadence": "on-demand",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "purchase-approval-check",
+   "title": "Purchase Approval Check",
+   "summary": "The gate before an agent pays for anything on your behalf: one card showing merchant, item, total with every fee, payment method, whether it…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "10 lines",
+    "cite_sources": "true",
+    "default_action": "ask",
+    "requires_approval": "pay",
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -223,7 +413,8 @@
     "cite_sources": "true",
     "default_action": "ask",
     "requires_approval": "send",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -238,7 +429,8 @@
     "cite_sources": "false",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   },
   {
@@ -253,7 +445,24 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "spoken-brief",
+   "title": "Spoken Brief",
+   "summary": "Rewrite a written brief, report or update so it works when heard and not read: a 30-second spoken version for a voice assistant or wearable, and…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "draft",
+    "requires_approval": "send, post",
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   },
   {
@@ -283,7 +492,8 @@
     "cite_sources": "false",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   },
   {
@@ -298,7 +508,24 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send, post, pay, sign, delete, book",
-    "cadence": "daily"
+    "cadence": "daily",
+    "action_class": "read"
+   }
+  },
+  {
+   "name": "third-party-consent-check",
+   "title": "Third Party Consent Check",
+   "summary": "The check before an agent shares someone else's details: an address, phone number, email, date of birth, photo or diary entry belonging to a…",
+   "plugin": "pm-muse",
+   "tier": "designed-for-duet",
+   "since": "2026-12-07",
+   "settings": {
+    "brief_length": "8 lines",
+    "cite_sources": "true",
+    "default_action": "ask",
+    "requires_approval": "send, post, book",
+    "cadence": "on-demand",
+    "action_class": "act"
    }
   },
   {
@@ -313,7 +540,8 @@
     "cite_sources": "true",
     "default_action": "draft",
     "requires_approval": "send",
-    "cadence": "on-demand"
+    "cadence": "on-demand",
+    "action_class": "read"
    }
   }
  ],
@@ -371,6 +599,28 @@
     "signature-pipeline-watch",
     "cash-watch",
     "approval-policy-designer"
+   ]
+  },
+  {
+   "id": "muse-first-week",
+   "title": "First week with an agent that buys",
+   "for": "You have just connected an agent that can act and check out, such as Meta Muse: set the access, gate every charge, keep receipts and review what it remembers.",
+   "skills": [
+    "prepare-for-muse",
+    "purchase-approval-check",
+    "action-receipt",
+    "agent-memory-audit"
+   ]
+  },
+  {
+   "id": "muse-small-business",
+   "title": "Small business with an acting agent",
+   "for": "A small shop or practice letting an agent chase invoices and place supplier orders, with a yes from you before any money moves.",
+   "skills": [
+    "store-watch",
+    "late-invoice-chaser",
+    "purchase-approval-check",
+    "action-receipt"
    ]
   }
  ]

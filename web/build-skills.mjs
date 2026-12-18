@@ -6,7 +6,11 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const ZH_ALIASES = (() => { try { return JSON.parse(readFileSync(join(__dirname, '..', 'data', 'zh-aliases.json'), 'utf8')).aliases || {}; } catch { return {}; } })();
+const ZH_FILE = (() => { try { return JSON.parse(readFileSync(join(__dirname, '..', 'data', 'zh-aliases.json'), 'utf8')); } catch { return {}; } })();
+const ZH_ALIASES = ZH_FILE.aliases || {};
+// Everyday Chinese words for a skill that its description does not use. They are added to
+// the Chinese description so search finds 周报 or 押金 as well as the formal wording.
+const ZH_SYNONYMS = ZH_FILE.synonyms || {};
 const root = join(__dirname, '..');
 const skillsDir = join(root, 'skills');
 const pluginsDir = join(root, 'plugins');
@@ -242,9 +246,11 @@ for (const name of readdirSync(skillsDir)) {
   // else a short alias from data/zh-aliases.json for common skills not yet translated.
   const zhFile = join(__dirname, '..', 'skills-i18n', 'zh', name, 'SKILL.md');
   const twFile = join(__dirname, '..', 'skills-i18n', 'zh-TW', name, 'SKILL.md');
-  const descriptionZh = existsSync(zhFile) ? (parseFrontmatter(readFileSync(zhFile, 'utf8')).meta.description || '')
+  const descriptionZhBase = existsSync(zhFile) ? (parseFrontmatter(readFileSync(zhFile, 'utf8')).meta.description || '')
     : existsSync(twFile) ? (parseFrontmatter(readFileSync(twFile, 'utf8')).meta.description || '')
     : (ZH_ALIASES[name] || '');
+  const zhSyn = Array.isArray(ZH_SYNONYMS[name]) ? ZH_SYNONYMS[name].filter((w) => typeof w === 'string' && w && !descriptionZhBase.includes(w)) : [];
+  const descriptionZh = descriptionZhBase && zhSyn.length ? `${descriptionZhBase}（也可以这样说：${zhSyn.join('、')}）` : descriptionZhBase;
   skills.push({
     name: meta.name || name,
     title: (titleHeading ? titleHeading[1] : titleFromName(meta.name || name)).replace(/\s+Skill$/i, ''),

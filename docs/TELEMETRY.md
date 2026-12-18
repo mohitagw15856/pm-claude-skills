@@ -27,6 +27,16 @@ the request. The handler is ~15 lines you can read:
 - **The public counter** — `GET /stats/skills` returns the top skills by opt-in
   count, and feeds a "most-used this month" section when there's enough signal.
 
+## Searches that found nothing
+
+The hosted server keeps one more count, separate from the opt-in pings: when its
+`search_skills` tool returns no match, the query is counted so the library can grow
+towards what people look for. Only a short keyword query is kept (lower-cased; at
+most four words and forty characters; nothing with a long run of digits). A whole
+sentence is dropped, and nothing about the caller is stored. `GET /stats/gaps`
+shows the counts, public. `node scripts/gap-report.mjs` ranks them and drops any
+query a skill now answers (`mcp-remote/src/scan.js`, `recordMiss`).
+
 ## Opt in / out
 
 ```bash

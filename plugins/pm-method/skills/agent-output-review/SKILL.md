@@ -7,7 +7,7 @@ description: "Review work that another AI agent produced, the way a careful supe
 
 An agent's report reads the same whether the work was done or only described. It arrives fluent, confident and summarised, and a second agent asked to review it tends to agree with it. Supervising well means reading the report as a set of claims, and checking the ones that matter against the files, the output or the source. This skill does that review. It is for one agent checking another, or a person checking an agent. To design how work is split in the first place, use `subagent-orchestration`.
 
-> **Not quite this?** Use `agent-design-review` to review how an agent is set up (its tools, permissions and autonomy) before it runs. This skill checks the work an agent has already produced.
+> **Not quite this?** Use `agent-design-review` to review how an agent is set up (its tools, permissions and autonomy) before it runs. This skill checks the work an agent has already produced. Use `agent-fleet-cost-review` to judge what a company's agents cost and return.
 
 ## What This Skill Produces
 

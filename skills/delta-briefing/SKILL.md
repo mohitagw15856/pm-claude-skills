@@ -7,6 +7,7 @@ duet:
   default_action: summarise
   requires_approval: send, post
   cadence: daily
+  action_class: read
 ---
 
 # Delta Briefing Skill

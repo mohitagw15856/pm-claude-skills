@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Proof: what has been checked for each skill | PM Skills</title>
+<meta name="description" content="Look up any skill and see the evidence on file: an eval case, a with-and-without measurement, tester reports, a practitioner review, long-term support. Nothing is inferred." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/proof.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .wrap { max-width: 920px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  table { border-collapse: collapse; font-size: 14px; margin: 10px 0; width: 100%; }
+  td, th { border: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 14px 0; padding: 0; list-style: none; }
+  .cards li { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 12px 14px; }
+  .cards b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+  .cards span { font-size: 12.5px; color: var(--muted); }
+  input[type=search] { width: 100%; max-width: 420px; box-sizing: border-box; font-size: 15px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  .box { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 14px 18px; margin: 12px 0; }
+  .box ul { margin: 6px 0 0; padding-left: 20px; line-height: 1.8; font-size: 14.5px; }
+  .no { color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>Proof</h1><p class="tagline">What has been checked for each skill, and what has not</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="wrap">
+  <p class="lead">A catalogue says what exists. This page says what has been checked. Each figure comes from a file in the repository; a skill with no entry has no evidence, and is shown that way.</p>
+  <ul class="cards" id="totals"><li><span>Loading…</span></li></ul>
+  <p class="hint">An eval case is a realistic request kept with the skill, not a score. "Measured" means the skill was run with and without its instructions and judged. "Reviewed" means a practitioner in the field read it; no skill has that yet. Usage is from opt-in pings, a small sample.</p>
+
+  <h2>Look up a skill</h2>
+  <p><label for="q" class="hint">Skill name, or part of it</label><br /><input type="search" id="q" autocomplete="off" placeholder="for example prd-template" /></p>
+  <div id="result" aria-live="polite"></div>
+
+  <h2>Skills with the most behind them</h2>
+  <div id="top"><p class="hint">Loading…</p></div>
+
+  <p class="lead">Skills with nothing on file are listed for attention in <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/RETIREMENT-CANDIDATES.md" rel="noopener">the retirement candidates report</a>. Practitioner-reviewed skills: <a href="verified.html">the verified list</a>.</p>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text !== undefined && text !== null) e.textContent = text; if (cls) e.className = cls; return e; }
+  var ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  var KINDS = ['eval', 'uplift', 'tested', 'small', 'reviewed', 'lts'];
+  function count(e) { return KINDS.filter(function (k) { return e && e[k]; }).length; }
+  function lines(e) {
+    var out = [];
+    out.push([!!e.eval, e.eval ? 'An eval case is kept with it' : 'No eval case']);
+    out.push([!!e.uplift, e.uplift ? 'Measured with and without, ' + Number(e.uplift.runs || 0) + ' run(s): judge preferred it ' + Number(e.uplift.wins || 0) + ' time(s), the plain answer ' + Number(e.uplift.losses || 0) + ', tie ' + Number(e.uplift.ties || 0) + ' (latest ' + String(e.uplift.last || '').slice(0, 10) + ')' : 'Not measured with and without']);
+    out.push([!!e.tested, e.tested ? Number(e.tested) + ' tester report(s) on a named agent' : 'No tester report']);
+    out.push([!!e.small, e.small ? 'Scored on a small local model, ' + Number(e.small) + ' run(s)' : 'Not scored on a small model']);
+    out.push([!!e.reviewed, e.reviewed ? 'Reviewed by a practitioner on ' + String(e.reviewed).slice(0, 10) : 'Not reviewed by a practitioner']);
+    out.push([!!e.lts, e.lts ? 'Frozen under long-term support' : 'Not under long-term support']);
+    return out;
+  }
+  function card(name, e) {
+    var b = el('section', '', 'box'), h = el('h3'), a = el('a', name);
+    a.href = 'skill/' + name + '.html'; h.appendChild(a); b.appendChild(h);
+    var ul = el('ul');
+    lines(e || {}).forEach(function (l) { ul.appendChild(el('li', (l[0] ? '✓ ' : '– ') + l[1], l[0] ? '' : 'no')); });
+    b.appendChild(ul);
+    var extra = [];
+    if (e && e.tier === 'production') extra.push('production-ready tier');
+    if (e && e.zh) extra.push('full Chinese translation');
+    if (e && typeof e.runs === 'number') extra.push(e.runs + ' opt-in run(s) recorded');
+    if (extra.length) b.appendChild(el('p', 'Also: ' + extra.join(', ') + '.', 'hint'));
+    return b;
+  }
+  fetch('skill-proof.json').then(function (r) { return r.json(); }).then(function (d) {
+    var proof = d.skills || {}, t = d.totals || {};
+    // Names with evidence are known at once. The full list of names is 3 MB, so it is
+    // fetched only when someone starts a lookup.
+    var names = Object.keys(proof).filter(function (n) { return ID.test(n); }), full = null;
+    function allNames() {
+      if (!full) full = fetch('skills-index.json').then(function (r) { return r.json(); }).then(function (x) { names = (x.skills || x).filter(function (s) { return s && ID.test(s.name) && !s.deprecated; }).map(function (s) { return s.name; }); }).catch(function () { /* keep the short list */ });
+      return full;
+    }
+    var ul = document.getElementById('totals'); ul.textContent = '';
+    [['skills', 'skills'], ['eval', 'with an eval case'], ['uplift', 'measured with and without'], ['tested', 'with a tester report'], ['reviewed', 'reviewed by a practitioner'], ['lts', 'under long-term support'], ['none', 'with no check at all']].forEach(function (x) {
+      var li = el('li'); li.appendChild(el('b', typeof t[x[0]] === 'number' ? t[x[0]].toLocaleString('en-GB') : '–')); li.appendChild(el('span', x[1])); ul.appendChild(li);
+    });
+    var top = document.getElementById('top'); top.textContent = '';
+    Object.keys(proof).filter(function (n) { return ID.test(n); }).sort(function (a, b) { return count(proof[b]) - count(proof[a]) || a.localeCompare(b); }).slice(0, 12).forEach(function (n) { top.appendChild(card(n, proof[n])); });
+    var q = document.getElementById('q'), out = document.getElementById('result');
+    function show() {
+      var v = q.value.trim().toLowerCase(); out.textContent = '';
+      if (v.length < 2) return;
+      var hits = names.filter(function (n) { return n.indexOf(v) !== -1; }).sort(function (a, b) { return (a === v ? -1 : 0) - (b === v ? -1 : 0) || a.length - b.length; }).slice(0, 6);
+      if (!hits.length) { out.appendChild(el('p', 'No skill with that in its name.', 'hint')); return; }
+      hits.forEach(function (n) { out.appendChild(card(n, Object.prototype.hasOwnProperty.call(proof, n) ? proof[n] : {})); });
+    }
+    q.addEventListener('input', function () { show(); allNames().then(show); });
+    var want = new URLSearchParams(location.search).get('skill');
+    if (want && ID.test(want)) { q.value = want; show(); allNames().then(show); }
+  }).catch(function () { document.getElementById('top').textContent = 'The evidence file did not load.'; });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

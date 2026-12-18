@@ -1,0 +1,24 @@
+{
+  "_comment": "Hand-written notes for docs/zh/models.md. Endpoints and model ids are NOT kept here: they come from web/providers.js. status says only what the maintainers have verified themselves. Update 'checked' when the model lists in web/providers.js are rechecked.",
+  "checked": "2026-10-04",
+  "providers": {
+    "deepseek": { "status": "在线试用页已接入；命令行脚本未用真实密钥跑过" },
+    "qwen": { "status": "在线试用页已接入；命令行脚本未用真实密钥跑过" },
+    "kimi": { "status": "在线试用页已接入；命令行脚本未用真实密钥跑过" },
+    "glm": { "status": "在线试用页已接入；命令行脚本未用真实密钥跑过" },
+    "doubao": { "status": "未用真实密钥验证。出错时响应不带跨域头，浏览器里只有密钥有效且模型已开通时才能用" },
+    "modelscope": { "status": "在线试用页已接入；命令行脚本未用真实密钥跑过" }
+  },
+  "tips": [
+    "技能里的“先问清缺少的信息”一条，有些模型会直接开始写。希望它先提问时，在任务前加一句“信息不全时先向我提问，不要自行假设”。",
+    "带推理过程的模型可能把思考内容放在 `<think>` 标签里一起返回。脚本会去掉这部分，只留正文。",
+    "技能说明较长。免费或轻量模型的上下文窗口较小时，优先用有中文版的技能，或只粘贴“输出格式”和“质量检查”两节。",
+    "涉及金额标准、期限和政策条款的技能都要求“不要当作事实写出”。不同模型遵守程度不同，拿到结果后请按技能里列出的官方渠道核对。",
+    "需要联网查询最新政策时，请使用平台自带的联网搜索功能；脚本本身不联网搜索。"
+  ],
+  "open": [
+    "还没有用同一组中文任务对这些模型逐个评测，`web/modelbench-zh.json` 目前是空的。评测需要各家的付费或免费额度，由维护者决定是否进行。",
+    "文心（ERNIE）和 MiniMax 目前只通过魔搭 ModelScope 的免费推理接口提供，没有单独接入百度千帆和 MiniMax 的官方接口。",
+    "讯飞星火、腾讯混元、阶跃星辰、百川等未内置。它们多数也提供 OpenAI 兼容接口，可以用 `--base-url` 和 `--model` 自行指定，我们没有验证过。"
+  ]
+}

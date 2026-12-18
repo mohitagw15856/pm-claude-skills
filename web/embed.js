@@ -44,7 +44,7 @@
     var hosts = [].slice.call(document.querySelectorAll('[data-pm-skill]'));
     if (!hosts.length) return;
     injectCSS();
-    fetch(BASE + '/skills.json').then(function (r) { return r.json(); }).then(function (d) { render(hosts, d.skills || []); })
+    fetch(BASE + '/skills-index.json').then(function (r) { return r.json(); }).then(function (d) { render(hosts, d.skills || []); })
       .catch(function () { hosts.forEach(function (h) { h.innerHTML = '<div class="pmskill"><a class="pmrun" href="' + BASE + '/">▶ Open PM Skills</a></div>'; }); });
   }
 

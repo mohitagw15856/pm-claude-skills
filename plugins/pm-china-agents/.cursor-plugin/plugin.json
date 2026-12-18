@@ -1,0 +1,27 @@
+{
+  "name": "pm-china-agents",
+  "displayName": "PM Skills: China Agents",
+  "version": "1.0.0",
+  "description": "个人 AI 助理（会办事的 AI）在中国大陆的用法：上手与授权顺序、让 AI 办事的交代清单（验证码、实名、付款必须本人）、支付限额与免密设置、帮爸妈安全使用并防 AI 拟声换脸诈骗，以及拟人化互动服务新规的逐条自查（只依据用户提供的官方文本，不是法律意见）。Personal AI assistants that act, for mainland China: setup and authorisation order, an errand brief, payment limits, a guide for ageing parents, and a clause-by-clause self-check against the human-like interaction rules.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "ai-assistant",
+    "agents",
+    "doubao",
+    "yuanbao",
+    "qwen",
+    "kimi",
+    "payment",
+    "elderly",
+    "compliance"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

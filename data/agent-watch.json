@@ -1,0 +1,54 @@
+{
+  "$comment": "Launches and rumours to look at again. Each has a date to re-check by. List what is due: pm-claude-skills agents watch --due. There is no scheduled workflow behind this on purpose; it is read by a person.",
+  "items": [
+    {
+      "id": "apple-agent-store",
+      "what": "Apple's reported App Store for AI agents",
+      "why": "If it ships, agent-store-listing needs its real fields and review rules.",
+      "recheck": "2027-01-15",
+      "source": "https://dataconomy.com/2026/12/07/apple-weighs-dedicated-app-store-for-ai-agents/"
+    },
+    {
+      "id": "gemini-tasks-countries",
+      "what": "Which countries have Tasks in Gemini, and where calls and payments work",
+      "why": "docs/GEMINI-TASKS.md states no country list because none was read on a Google page.",
+      "recheck": "2027-01-07",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
+      "id": "dots-actions",
+      "what": "Whether ChatGPT Dots can act, and how ChatGPT Wallet approvals work",
+      "why": "The repo describes Dots as read-only; a wallet is reported by one source.",
+      "recheck": "2027-01-07",
+      "source": "https://ashutoshai.com/ai-compass/2026/12/02/"
+    },
+    {
+      "id": "muse-unknowns",
+      "what": "Muse phone calls, an agent email address and free plan limits",
+      "why": "All three are marked unknown in data/muse-availability.json.",
+      "recheck": "2027-01-07",
+      "source": "https://dev.meta.ai/"
+    },
+    {
+      "id": "agent-365-format",
+      "what": "Whether Microsoft Agent 365 accepts skills or instructions in a documented file format",
+      "why": "No export was built for it because no format was verified.",
+      "recheck": "2027-01-31",
+      "source": "https://tooldirectory.ai/blog/ai-tools-news-november-2026"
+    },
+    {
+      "id": "text-agent-limits",
+      "what": "Message length and memory limits of text-thread agents (Poke, Instinct)",
+      "why": "Cards for them use the chat-sized rules as a guess, not a documented limit.",
+      "recheck": "2027-01-31",
+      "source": "https://a16z.com/100-gen-ai-apps-7/"
+    },
+    {
+      "id": "perplexity-code-mode",
+      "what": "Perplexity Agent API Code Mode documentation",
+      "why": "The parallel script cookbook is written for any MCP client and was not run on Perplexity.",
+      "recheck": "2027-01-15",
+      "source": "https://en.wikipedia.org/wiki/Perplexity_AI"
+    }
+  ]
+}

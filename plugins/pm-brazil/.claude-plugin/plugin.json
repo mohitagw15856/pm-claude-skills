@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-brazil",
+  "version": "1.0.0",
+  "description": "Brazil everyday admin: holerite, férias and décimo terceiro, MEI obligations, FGTS and seguro-desemprego, contrato de aluguel, Procon complaints, INSS requests, documents setup and Juizado Especial prep.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "brazil",
+    "brasil",
+    "clt",
+    "mei",
+    "inss"
+  ]
+}

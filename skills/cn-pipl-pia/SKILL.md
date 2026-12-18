@@ -59,3 +59,5 @@ Proceed, proceed with conditions, or do not proceed; the conditions; reviewers; 
 - "Write a PIPL impact assessment for our recommendation engine."
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/cn-pipl-pia.html
+
+> **Confirm with the official source (官方核对渠道):** 网信部门（国家互联网信息办公室及各地网信办）。Rules change: the official source's latest notice prevails over anything written here.

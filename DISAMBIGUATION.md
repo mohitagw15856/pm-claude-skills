@@ -1,7 +1,7 @@
 # 🧭 Disambiguation — you want *this* one, not that one
 
 > **Generated — do not edit.** Run `node scripts/build-disambiguation.mjs`.
-> 1419 live skills across 175 bundles, plus 12 retired names that still resolve.
+> 1868 live skills across 232 bundles, plus 12 retired names that still resolve.
 
 At this size the hard part is not finding *a* skill — it is telling two similar ones apart, and
 knowing whether the thing you are about to write already exists under a different noun.
@@ -21,22 +21,43 @@ choosing between them.
 | Acquirer Red Team / Red-Team My Plan | `acquirer-red-team` | `red-team-my-plan` | Modelling how an acquirer will attack your numbers in diligence vs general plan stress-testing. |
 | Agent Design Review / Agent Output Review | `agent-design-review` | `agent-output-review` | Reviewing how an agent is designed (tools, permissions, autonomy) before it runs, vs checking the work one agent actually produced after it ran. |
 | Agent Design Review / Design Doc Review | `agent-design-review` | `design-doc-review` | Reviewing the design of an AI agent (tools, permissions, autonomy) vs reviewing any engineering design document or RFC. |
+| Agent Fleet Cost Review / Agent Output Review | `agent-fleet-cost-review` | `agent-output-review` | A company-level review of what each agent costs and returns, vs checking the correctness of one piece of work an agent produced. |
 | Agent Incident Postmortem / Incident Postmortem | `agent-incident-postmortem` | `incident-postmortem` | Agent incidents have failure modes (runaway tool use, shipped hallucinations) that a general postmortem does not prompt for. |
+| Agent Kill Switch Plan / Agent Switch Plan | `agent-kill-switch-plan` | `agent-switch-plan` | Name overlap only: a runbook for stopping an agent quickly when it misbehaves, vs a plan for moving from one agent app to another. |
+| Agent Negotiation Brief / Agent To Agent Brief | `agent-negotiation-brief` | `agent-to-agent-brief` | A brief for bargaining over price or terms with another party's agent, vs a brief for a routine exchange (booking, rescheduling, a support request) where nothing is negotiated and the risk is oversharing. |
 | Agent Observability Spec / Agent Spec | `agent-observability-spec` | `agent-spec` | Specifying an agent's behaviour before building vs specifying its tracing and alerting in production. |
+| Agent Scheduled Task Spec / Agent Spec | `agent-scheduled-task-spec` | `agent-spec` | Name overlap only: agent-spec specifies a whole agent for builders, while this one writes a single recurring task for a consumer agent's built-in scheduler, with a silence rule and an end date. |
+| Agent Subscription Audit / Subscription Audit | `agent-subscription-audit` | `subscription-audit` | An audit of AI assistant and agent plans only, judged by what each was used for last month and where two plans do the same job, vs an audit of every recurring payment a person has. |
+| Agent To Agent Brief / Briefing an AI Assistant for an Errand (让 AI 助理办事的交代清单) | `agent-to-agent-brief` | `cn-agent-errand-brief` | A brief for an exchange with another party's agent, vs a brief for errands on mainland China platforms where verification codes, real-name checks and payment stay with the person. |
+| Agent To Agent Brief / Parallel Agent Brief | `agent-to-agent-brief` | `parallel-agent-brief` | A brief for one's own agent dealing with someone else's agent, vs a brief for running one job across several of one's own agents at once. |
 | AI-Assisted Performance Review / Performance Review | `ai-assisted-performance-review` | `performance-review` | Judging performance when output is AI-assisted raises attribution questions a standard review does not. |
 | AI Code Review / Code Review Guide | `ai-code-review` | `code-review-guide` | AI-authored code has its own failure modes (hallucinated APIs, plausible-but-wrong logic) that a general review guide does not cover. |
+| Anz Arrival Setup Checklist / Arrival Setup | `anz-arrival-setup-checklist` | `arrival-setup` | The general order of setup after moving to any country, vs the Australia and New Zealand chain with the named agencies (tax file or IRD number, super or KiwiSaver, Medicare). |
+| App Review Rejection Response / Review Response | `app-review-rejection-response` | `review-response` | Name overlap only: replying to an app store reviewer who rejected a build, vs replying to a customer's public review of a business. |
 | Async Decision Memo / Decision Memo | `async-decision-memo` | `decision-memo` | Running a decision asynchronously (read window, comment protocol, deadline) vs writing the memo itself. |
 | Build My Memory File / Memory-File Maintenance | `build-my-memory-file` | `memory-file-maintenance` | Creating a memory file from scratch vs pruning and maintaining one that has drifted. |
 | Car Lease Decoder / Lease Decoder | `car-lease-decoder` | `lease-decoder` | Name collision only: a car lease's money factor and cap cost vs a residential tenancy agreement. |
 | Car Lease Decoder / Used Car Decoder | `car-lease-decoder` | `used-car-decoder` | Leasing terms vs reading a used-car listing before viewing it. |
 | Care-Decision Family Meeting / Decision Meeting Format | `care-decision-family-meeting` | `decision-meeting-format` | A family care decision with its own emotional dynamics vs a general decision-meeting format. |
+| 出海首批招聘计划 (First Overseas Hires Plan) / First-Hire Plan | `cn-chuhai-first-hires-plan` | `first-hire-plan` | A Chinese company's first employees in an overseas market (employer of record or entity, local lead or expatriate), vs a small business deciding whether and how to make its first hire at all. |
+| 跨境单件利润核算 (Cross-Border Unit Economics) / Unit Economics | `cn-cross-border-unit-economics` | `unit-economics` | Profit per order for a cross-border seller (landed cost, platform fees, freight, returns, exchange rate), vs CAC, LTV and payback for a business model. |
+| 押金退还函 (Deposit Dispute Letter) / Dispute Letter | `cn-deposit-dispute-letter` | `dispute-letter` | A demand to a mainland China landlord or agency for a rental deposit, with the 12345 and mediation route, vs a letter disputing a charge, bill or credit-record error. |
+| Offer 对比 (Graduate Offer Comparison) / Offer Comparison | `cn-graduate-offer-comparison` | `offer-comparison` | A fresh graduate's offers in mainland China (hukou, five insurances and housing fund, probation, the tripartite agreement), vs a four-year total-compensation model with equity vesting and 401(k). |
 | Medical Insurance Claims (医保报销) / Insurance Claim | `cn-medical-insurance-claim` | `insurance-claim` | China's public basic medical insurance (医保): scheme, local deductible and cap, cross-region registration and manual reimbursement, vs filing and escalating a claim with a private insurer. |
+| 公众号内容日历 (Official Account Content Calendar) / Official Document (公文) | `cn-official-account-content-calendar` | `cn-official-document` | Name overlap on the word official only: a WeChat official account topic schedule, vs a formal government-style document (公文) laid out to GB/T 9704. |
+| 公众号内容日历 (Official Account Content Calendar) / Content Calendar | `cn-official-account-content-calendar` | `content-calendar` | A topic schedule for one WeChat official account (push slots, headline and secondary articles, menu and keyword replies), vs a multi-channel content calendar for any brand. |
+| Official Document (公文) / 机关会议纪要 (Official Meeting Minutes) | `cn-official-document` | `cn-official-meeting-minutes` | Laying out any formal document (通知, 请示, 报告, 函) to the format standard, vs turning a meeting's discussion into minutes that state decisions, owners and deadlines. |
+| 第二诊疗意见准备 (Second Opinion Brief) / The Second Opinion | `cn-second-opinion-brief` | `the-second-opinion` | Name collision only: a brief for a second doctor's opinion at a Chinese hospital, vs a debate partner that argues against your own leaning. |
 | Work Instruction (作业指导书 / SOP) / SOP Writer | `cn-sop-writer` | `sop-writer` | A one-station shop-floor work instruction (作业指导书) for a Chinese factory, with key points and reasons, control-plan checks and photo placeholders, vs a formal business or office SOP. |
+| 小红书笔记数据复盘 (Xiaohongshu Note Data Review) / 小红书 Note | `cn-xhs-note-data-review` | `xiaohongshu-note` | Reviewing how published Xiaohongshu notes performed and what to change, vs writing a new note. |
 | Chinese Year-End Review (述职报告 / 年终总结) / Year in Review | `cn-year-end-review` | `year-in-review` | A Chinese employer's formal annual self-review (述职报告 / 年终总结) scored against OKR or KPI, vs a personal reflection on the year. |
 | Code Review Checklist / Code Review Guide | `code-review-checklist` | `code-review-guide` | Generating a checklist tailored to a change vs conducting the review with senior judgment. |
 | Code Review Guide / Infrastructure-as-Code Review | `code-review-guide` | `infra-as-code-review` | Terraform/CloudFormation review is a different risk surface from application-code review. |
 | Cold Email / Investor Cold Email | `cold-email` | `investor-cold-email` | Investor outreach is traction-forward with a different ask structure from B2B sales outreach. |
+| Complaint Letter / Uk Nhs Complaint Letter | `complaint-letter` | `uk-nhs-complaint-letter` | A complaint to a company about a product or service, vs a complaint about NHS care with a clinical timeline, numbered questions and the route for each UK nation. |
 | Context Budget / Context Switch Budget | `context-budget` | `context-switch-budget` | Name collision only: an LLM context window vs human attention fragmentation across a week. |
+| Contract Red Flags / EPC Contract Red Flag Review (EPC 合同风险初审) | `contract-red-flags` | `law-epc-red-flag-review` | An everyday contract a person is about to sign, vs a lawyer's first-pass risk read of an EPC or design-and-build contract (ground risk, liquidated damages, performance guarantees, caps). |
+| Contract Review / EPC Contract Red Flag Review (EPC 合同风险初审) | `contract-review` | `law-epc-red-flag-review` | A general commercial contract review, vs the risk allocation points particular to EPC and design-and-build contracts. |
 | Contract Review / Venue Contract Review | `contract-review` | `venue-contract-review` | General contract review vs the venue-specific commercial exposure — minimum spend, attrition, cancellation ladder — that a general review does not look for. |
 | Crop Insurance Claim / Insurance Claim | `crop-insurance-claim` | `insurance-claim` | Crop and livestock policies work differently from household and personal claims: index or area-based payouts on weather or yield triggers, field evidence before replanting, and enrolment through banks or cooperatives. |
 | Design Critique / Figma Design Critique — PM Perspective | `design-critique` | `figma-design-critique-pm` | General UX critique frameworks vs a PM-lens critique run against a Figma file. |
@@ -48,6 +69,7 @@ choosing between them.
 | Figma Design Brief / Figma Design QA | `figma-design-brief` | `figma-design-qa` | Briefing a design before it exists vs QA-ing one that does. |
 | Figma Design Critique — PM Perspective / Figma Design QA | `figma-design-critique-pm` | `figma-design-qa` | Product-outcome critique vs implementation-fidelity QA. |
 | Figma Design QA / Figma Design Review | `figma-design-qa` | `figma-design-review` | Spec-conformance QA vs holistic design review. |
+| Fit For Work Statement / Statement of Work | `fit-for-work-statement` | `statement-of-work` | Name collision only: wording a clinician's fit note about what a patient can do at work, vs a commercial statement of work that defines a project's scope and deliverables. |
 | Frontend Design / Frontend Design (pointer) | `frontend-design` | `frontend-design-pointer` | This library's own UI-building skill vs a pointer to Anthropic's separate upstream skill of the same name: install command, fit and attribution only, no design guidance. |
 | Go-To-Market / Go-to-Market Planner | `go-to-market` | `go-to-market-planner` | Assets vs plan: one writes the launch collateral, the other sequences the launch itself. |
 | Informational-Interview Prep / Interview Prep | `informational-interview-prep` | `interview-prep` | A career-advice chat you requested vs a job interview you are being assessed in. |
@@ -67,6 +89,7 @@ choosing between them.
 | Red-Team My Plan / Red-Team Review | `red-team-my-plan` | `red-team-review` | Stress-testing your own plan vs running a structured red-team review of someone else's. |
 | Second Opinion Request / The Second Opinion | `second-opinion-request` | `the-second-opinion` | Name collision only: requesting a second medical opinion vs a thinking tool that argues against your own position. |
 | Security Review / Vendor Security Review | `security-review` | `vendor-security-review` | Reviewing your own design vs assessing a third party and assigning a risk tier. |
+| The School Appeal / Uk School Admission Appeal | `the-school-appeal` | `uk-school-admission-appeal` | Rehearsing against a simulated appeal panel, vs preparing the written case, evidence table and hearing script for a UK admission appeal. |
 
 ## Retired names that still work
 
@@ -92,6 +115,94 @@ point at their successor. See [docs/DEPRECATION.md](docs/DEPRECATION.md).
 
 Groups sharing a first word — where a guessed name usually lands. Skim the family before
 assuming the skill you want is missing.
+
+**`law-*`** (49)
+
+- `law-arbitral-institution-comparison` · pm-law-arbitration — Prepare a comparison sheet of arbitral institutions for a deal or dispute: for each institution the points a client asks about (rules edition, how the tribunal is appointed, emergency and expedited procedures, language defaults, fees basis, scrutiny of awards, typical users), set out as a table of questions with the official source to check for each, and filled only from material supplied.
+- `law-arbitration-clause-check` · pm-law-arbitration — Read an arbitration clause and report what it fixes and what it leaves open: institution and rules, seat, language, number and appointment of arbitrators, governing law of the contract and of the clause, pre-arbitration steps, interim relief, confidentiality, joinder and multi-contract issues, with the wording quoted.
+- `law-bilingual-clause-aligner` · pm-law-bilingual — Set the English and Chinese versions of a contract side by side, clause by clause, and flag every place where the two say different things: an obligation in one and not the other, a different party, number, date, condition or degree of duty.
+- `law-board-risk-memo-zh` · pm-law-chinese-clients — Write a one-page risk memo in Chinese for a client's directors or senior managers who are not lawyers: the matter in two lines, the three to five risks that matter with the likely consequence and the amount at stake as advised, what management must decide or do and by when, and what is still uncertain, drawn from the legal advice supplied.
+- `law-bond-call-response` · pm-law-construction-advisory — Organise the response when a performance bond, advance payment guarantee or retention bond is called or a call is threatened: read the instrument's own terms, set out the facts and dates, list immediate practical steps, the questions for counsel in the place of the bank and the governing law, the communications to prepare and the evidence to secure.
+- `law-chinese-document-summary` · pm-law-bilingual — Summarise a Chinese document in English for a colleague or client who cannot read it: what the document is, who issued it and when, what it says point by point, what it requires and by when, with uncertain passages, seals, handwriting and formulaic phrases marked.
+- `law-claim-notice-drafter` · pm-law-construction — Draft a first notice of claim under a construction or engineering contract from the site facts: the event, when the party became aware, the clause relied on, what is claimed in time and money so far as known, the records being kept and the reservation of rights, in the form the contract requires.
+- `law-client-alert-drafter` · pm-law-practice — Draft a client alert on a new law, regulation, case or policy document in English and Chinese from the source text supplied: what changed, who is affected, what to do and by when, with every statement tied to an article or paragraph of the source and anything the source does not say marked as open.
+- `law-client-explainer-zh` · pm-law-bilingual — Turn an English advice note, term sheet or contract summary into a plain Chinese explanation that a Chinese client's business team can act on: what it means for them, what they must do and by when, what they must decide, and what is still open, with the legal terms kept alongside in both languages.
+- `law-concession-offtake-review` · pm-law-investment — Give a concession, power purchase or offtake agreement a first read for an investor or contractor: term and conditions to effectiveness, tariff or payment and adjustment, availability and performance, take-or-pay, change in law and political events, termination and compensation on termination, government support and step-in, and how it lines up with the construction contract.
+- `law-contract-notice-tracker` · pm-law-construction — Pull every notice obligation out of a construction or engineering contract into one table: who must notify whom, of what, in what form, within what period as the contract words it, and what the contract says happens if the notice is late.
+- `law-data-transfer-questions` · pm-law-outbound — Prepare the fact-finding questions and the questions for PRC counsel on a transfer of data out of mainland China in a deal, dispute, investigation or group project: what data, whose, how much, where it goes and why, who can access it, what route may be needed, and what this means for disclosure, due diligence or document review.
+- `law-dd-red-flag-report` · pm-law-investment — Turn due diligence findings into a red-flag report for a client's decision-makers: each issue with what was found and where, why it matters to value or risk, how it can be dealt with in the deal (price, condition, indemnity, warranty, walk away), and what remains unreviewed.
+- `law-dd-request-list` · pm-law-investment — Draft a legal due diligence request list for an overseas energy or infrastructure target, tailored to the asset: corporate and title, the project agreements (concession, offtake, construction, operation, land), permits, financing and security, disputes, employment, environmental and social matters, each as a numbered request with why it is asked and its priority.
+- `law-delay-chronology` · pm-law-construction — Build a dated chronology of a delay or disruption on a project from emails, letters, site diaries, minutes and programmes, in English or Chinese: one row per event with the source document beside it, the party acting, and gaps or contradictions between sources marked.
+- `law-dispute-board-referral-outline` · pm-law-construction-disputes — Outline a referral to a dispute adjudication or avoidance board, or a response to one, from the contract and the facts: the dispute as it has crystallised, the board's jurisdiction under the clause, the decision sought, the facts with documents, the contractual argument by issue, the relief, and the procedural steps and periods as the contract words them.
+- `law-document-review-protocol` · pm-law-arbitration — Write a first-pass review protocol for a bilingual document set in a dispute or investigation: the issues, the tags and what each means, how to handle Chinese-language items, chat messages, mixed-language threads and scanned documents, privilege and confidentiality flags, escalation, and quality checks.
+- `law-enforcement-question-list` · pm-law-arbitration — Prepare the questions to put to local counsel about recognising and enforcing an arbitral award or judgment in a given place: the regime that applies, the procedure and court, documents and translations needed, time limits, grounds on which enforcement is resisted in practice, interim measures over assets, costs and likely duration, and what is known about the debtor's assets.
+- `law-eot-claim-narrative` · pm-law-construction-disputes — Draft the narrative of an extension of time claim from a chronology and the contract: each delay event with what happened, the contractual ground relied on, the notices given, the effect on the works as the programme records show it, and the documents in support, leaving the delay analysis and the number of days to the delay expert.
+- `law-epc-red-flag-review` · pm-law-construction — Give an EPC or design-and-build contract a first-pass risk read for one party: scope and employer's requirements, ground and design risk, time and liquidated damages, performance guarantees, caps and exclusions, payment and security, variations, termination, and disputes, each with the clause, the wording and why it needs attention.
+- `law-financing-bankability-questions` · pm-law-investment — Prepare the questions lenders and export credit providers are likely to ask about a project's contracts, and check the documents supplied against them: completion risk and contractor credit, caps and securities, relief and compensation events, direct agreements and step-in, assignment by way of security, insurance, and termination payments.
+- `law-force-majeure-notice-drafter` · pm-law-construction-advisory — Draft a notice of force majeure, exceptional event or change in law under a project contract from the facts: the event, the obligations affected, the contract's own definition and notice requirements, the relief claimed, mitigation steps and the evidence, in the form the contract requires.
+- `law-governing-language-check` · pm-law-bilingual — Find and test the governing-language clause in a bilingual contract: which version prevails, whether the two versions agree about that, whether schedules, notices and amendments are covered, and where the contract is silent.
+- `law-interface-risk-matrix` · pm-law-construction-advisory — Map the interfaces across a project's contracts (civil works, equipment supply, installation, grid or utility connection, operation and maintenance, fuel or feedstock) and show for each interface who carries the risk when one party's delay or defect affects another, what each contract says, and where nobody carries it.
+- `law-jv-consortium-review` · pm-law-investment — Review a joint venture or bidding consortium agreement for a project from one member's side: scope split and interfaces, joint and several liability to the employer, how liability is shared inside, bonds and guarantees, decision-making, cash and profit sharing, default and step-in, exit, and consistency with the main contract.
+- `law-listed-disclosure-questions` · pm-law-chinese-clients — Prepare the fact sheet and the questions for securities counsel when a listed client signs, varies, disputes or loses an overseas contract or investment: the facts that drive disclosure, timing against the counterparty's announcements, conflicting confidentiality clauses, and consistency with positions in the dispute.
+- `law-local-counsel-instruction` · pm-law-outbound — Draft an instruction letter to local counsel in another jurisdiction: background, the client and the conflict check requested, the exact questions, assumptions, documents enclosed, the form of answer wanted, deadline, fee basis and cap requested, reporting line and confidentiality.
+- `law-matter-glossary` · pm-law-bilingual — Build and maintain an English and Chinese term list for one matter: defined terms, party names, project and technical terms and recurring legal phrases, each with the chosen rendering, where it came from and what not to use.
+- `law-matter-opening-checklist` · pm-law-practice — Prepare the papers to open a new matter: a party list for the conflict search with names in English and Chinese as officially written, corporate group and counterparties, a summary of what the search returned for the partner to decide, engagement scope, client identification items outstanding and the fee arrangement to record.
+- `law-multi-jurisdiction-matrix` · pm-law-outbound — Set one set of legal questions across several jurisdictions in a single comparable table: the questions framed so each can be answered briefly, a column per jurisdiction filled only from local counsel's answers supplied, sources and confidence recorded, and differences that affect the deal drawn out.
+- `law-outbound-approval-questions` · pm-law-outbound — Prepare the questions a Chinese company's team and its PRC counsel need to settle on approvals and filings for an outbound investment or overseas project: which authorities may be involved, what triggers each, sequence against signing and closing, foreign exchange steps, state-owned asset procedures where relevant, and how these become conditions in the deal documents.
+- `law-overseas-bid-risk-questions` · pm-law-construction — Prepare the question list a Chinese contractor or investor should work through before bidding for an infrastructure or energy project abroad: the contract and its risk allocation, payment security, the employer and funding, local law and licensing, tax, labour and visas, currency, security and insurance, disputes and enforcement, each framed as a question with who can answer it.
+- `law-particular-conditions-comparison` · pm-law-construction-advisory — Compare a contract's particular conditions against the standard form general conditions you supply, clause by clause: what was deleted, added or reworded, which party each change favours, and which changes touch time, money, risk or notices.
+- `law-payment-certificate-tracker` · pm-law-construction-advisory — Build a tracker of applications, certificates and payments on a construction contract from the documents: each application with date and amount, what was certified and when, what was paid and when, deductions and the reason given, retention held and released, advance payment recovered, and where the contract's own periods were missed as worded.
+- `law-pitch-tailoring` · pm-law-practice — Tailor a pitch or credentials statement to a request for proposal: read what the client asks for, match it to the firm's experience from the matter list supplied, choose and order the examples, draft the response sections in English and Chinese, and flag requirements the firm cannot evidence.
+- `law-procedural-timetable-builder` · pm-law-arbitration — Turn a procedural order, tribunal directions or agreed timetable into a working task plan: each step with its date as ordered, the party responsible, what must be filed and in what form and language, the internal tasks and lead times behind it, and conflicts with holidays or other deadlines the team has listed.
+- `law-quantum-claim-schedule` · pm-law-construction-disputes — Build a schedule of the money claimed in a construction dispute: each head of claim with the contractual basis, how the figure is made up, the documents that prove it, what is still estimated, and overlaps between heads, using only figures supplied.
+- `law-regional-counsel-question-pack` · pm-law-chinese-clients — Assemble the questions to put to local counsel for a project or investment in a given region (the United Kingdom, continental Europe, the Middle East, Southeast Asia or Africa), organised by topic and by what tends to differ between legal traditions, so that a team working across several countries asks each the same things: every item a question, none answered.
+- `law-research-memo` · pm-law-practice — Structure a research memo from the materials a trainee or paralegal has gathered: the question as asked, a short answer with its confidence, the facts assumed, the sources found with what each says, the analysis, what was not checked and what would change the answer.
+- `law-sanctions-screening-questions` · pm-law-outbound — Prepare the screening questions for a transaction, counterparty or shipment that may touch sanctions or export controls: parties and ownership, goods, technology and end use, places, payment route and currency, the nexus to each regime that might apply, contract protections, and the points at which to stop and escalate.
+- `law-settlement-options-paper` · pm-law-construction-disputes — Write an options paper for a client deciding whether and how to settle a project dispute: where the dispute stands, each option (continue, negotiate, mediate, settle on stated terms) with what it would cost, take and risk as the lawyer has assessed them, non-money terms that could be traded, the approvals the client needs, and the decision required, in English and Chinese.
+- `law-soe-approval-paper` · pm-law-chinese-clients — Draft, in Chinese, the legal section of the paper a state-owned enterprise's team submits to its decision-making meeting for an overseas investment or project: the transaction, the contract structure, the main legal risks with the measures proposed for each, open points and conditions, and the external counsel's advice attributed and dated.
+- `law-spa-sha-issues-list` · pm-law-investment — Build an issues list from a draft share purchase agreement or shareholders' agreement for one side: price mechanics, conditions and long-stop, warranties and limits, indemnities, governance and reserved matters, funding obligations, transfer restrictions, deadlock and exit, with the clause, the draft's position, the proposed position and fallback.
+- `law-subcontract-back-to-back-check` · pm-law-construction-advisory — Check a subcontract against the main contract for gaps in the back-to-back position: scope, time and notice periods, payment and pay-when-paid, liability caps and damages, bonds, defects period, variations, termination, flow-down of main contract obligations and dispute resolution.
+- `law-termination-notice-check` · pm-law-construction-disputes — Check a notice of termination, given or received, against the contract's own procedure: the ground relied on, prior notices and cure periods required, who must give it and to whom, form and method, timing as worded, and what the contract says each party must then do.
+- `law-time-narrative-cleaner` · pm-law-practice — Turn rough time notes into clear billing narratives: one entry per task with what was done, on what and for what purpose, in the firm's or the client's required style, without changing the time recorded and without adding work that the notes do not show.
+- `law-translation-review` · pm-law-bilingual — Review a legal translation between English and Chinese for shifts in meaning, not style: obligations strengthened or weakened, conditions dropped, defined terms broken, numbers, dates and party names changed, and ambiguity resolved one way without saying so.
+- `law-variation-log` · pm-law-construction — Build a log of variations and change orders on a project from instructions, emails, minutes and quotations: what was instructed, by whom and with what authority, when, whether in the form the contract requires, whether priced, agreed, paid or disputed, and what notice was given.
+- `law-witness-interview-guide` · pm-law-arbitration — Prepare an interview guide for taking a witness's account in Chinese for use in English-language proceedings, or the reverse: open questions in the witness's language by topic and document, the points each must cover, how the account will be recorded and translated, and what the interviewer must not do.
+
+**`agent-*`** (33)
+
+- `agent-access-policy-writer` · pm-agent-product — Draft the policy a business publishes for AI agents that visit its site or API on behalf of customers: what agents may read, what they may do, the checkout and account rules, rate limits, how an agent should identify itself, and where to ask.
+- `agent-ads-guardrails` · pm-agent-product — Write the rules an AI agent must follow before it touches an advertising account: what it may read, what it may change within limits (bids, budgets, pausing) and what always needs a person (new campaigns, audiences, creative, billing), with daily caps, a change log and a rollback.
+- `agent-checkout-readiness` · pm-muse — Review whether an AI agent buying for a customer can complete a purchase in your shop and report it truthfully: total and fees readable before payment, stock and delivery in text, refund terms findable, no pre-ticked extras, and a confirmation it can quote.
+- `agent-chooser` · pm-agent-apps — Choose which AI agent app to use for a set of jobs: list what you need done, score each agent on whether it can do the job, act or only read, where it runs, what it costs and what it can reach, and name the one to start with and what to leave to a second.
+- `agent-design-review` · pm-ai — Review an LLM agent design and find where it will be unreliable, expensive, or unsafe.
+- `agent-era-pricing` · pm-agentnative — Redesign seat-based pricing for the agent era — when one human runs ten agents, per-seat models collapse.
+- `agent-fleet-cost-review` · pm-agent-product — Review what a company's AI agents cost and what they return, agent by agent: spend, runs, tasks completed, human time saved or added, failure and rework rate, and an owner for each, ending in keep, fix, merge or retire.
+- `agent-hiring-panel` · pm-2027 — Hire an AI agent the way you'd hire an employee — a role spec with success criteria, a structured work-sample interview run on your real tasks, reference checks (what do actual users report), probation KPIs, and termination criteria written before day one.
+- `agent-impersonation-check` · pm-agent-apps — Check whether a message, call or approval request that claims to come from your AI agent, or from a business's agent, is real before you act on it: where it arrived, whether it matches something you asked for, what it wants, and how to confirm through a channel you already trust.
+- `agent-inbox-rules` · pm-muse — Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a holding line, and what it must never agree to.
+- `agent-incident-postmortem` · pm-agentops — Run a blameless postmortem for an incident caused by an AI agent or LLM feature — hallucinated facts shipped to users, runaway tool use, prompt injection, cost blowouts, or wrong actions taken autonomously.
+- `agent-kill-switch-plan` · pm-duet — Prepare, before you need it, the runbook for stopping a proactive agent that is misbehaving: how to pause it in seconds, which connections to revoke in what order, how to check what it did, who to tell, and how to restart safely.
+- `agent-memory-audit` · pm-muse — Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never store, and write the exact requests that make the agent do it.
+- `agent-metrics-verifier` · pm-agent-apps — Check the numbers an AI agent reports from a dashboard, such as web analytics, an ads account or a shop, against the source before anyone acts on them: same date range, same metric definition, same filters, same currency and time zone.
+- `agent-mistake-recovery` · pm-agent-apps — Recover when your AI agent has done the wrong thing in the world: booked the wrong date, bought the wrong item, sent a message to the wrong person, or cancelled something it should not have.
+- `agent-negotiation-brief` · pm-agentnative — Brief an AI agent that will negotiate for you with another party's agent or a person (a refund, a price, a meeting time, a contract term): your goal, your opening, your limits, your walk-away point, what it must never reveal, and when it must come back to you.
+- `agent-observability-spec` · pm-agentops — Specify the tracing, metrics, and alerting for an AI agent or LLM feature in production.
+- `agent-output-review` · pm-method — Review work that another AI agent produced, the way a careful supervisor would: check it against the task, verify its claims instead of trusting its summary, and decide whether to accept, send back or escalate.
+- `agent-project-file` · pm-agentnative — Set up the project file an AI agent keeps for work that runs over days or weeks: the goal, the definition of done, milestones, the current state, decisions made, open questions, and the exact point to resume from after an interruption.
+- `agent-query-letter` · pm-authors — Write a query letter to a literary agent from the author's own book: the hook, a short pitch that shows character, stakes and voice, the book's category and length, and a brief biography with only true credentials.
+- `agent-readiness-audit` · pm-agentnative — Audit whether AI agents can actually use your product — docs, APIs, onboarding, errors, and discoverability, evaluated from a non-human user's perspective.
+- `agent-ready-business-page` · pm-agent-product — Write the facts page a small business publishes so AI agents and assistants give customers the right answers about it: opening hours with exceptions, prices, what is and is not offered, booking and cancellation terms, contact routes, and the date each fact was checked.
+- `agent-scheduled-task-spec` · pm-muse — Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts as nothing to report, the budget, the stop condition and the review date.
+- `agent-severance` · pm-2027 — Offboard an AI agent the way you'd offboard an employee — inventory what it knew and touched, export then purge its memory, revoke every credential and access grant, and write the handover for its successor (human or agent).
+- `agent-spec` · pm-ai — Specify an autonomous or tool-using AI agent before building it.
+- `agent-spending-mandate` · pm-agentnative — Write a spending mandate that lets an AI agent buy things for you within strict limits: what it may buy, from whom, up to how much per purchase and in total, until when, and what needs your yes.
+- `agent-store-listing` · pm-agent-product — Write the listing for an AI agent, connector or skill in an agent directory or app store: the one-line promise, what it does and does not do, every permission it asks for with the reason, what it costs, screenshots to take and the review notes.
+- `agent-subscription-audit` · pm-agent-apps — Audit the AI assistant and agent plans you pay for: list each with its price and what you used it for in the last month, find where two plans do the same job, and decide what to keep, downgrade or cancel.
+- `agent-switch-plan` · pm-agent-apps — Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the scheduled tasks it runs, the accounts it can reach and the payment methods it holds, what to recreate, what to drop, and the order to switch off.
+- `agent-to-agent-brief` · pm-agent-apps — Brief your AI agent for an exchange with another party's agent that is not a negotiation, such as booking, rescheduling or a support request: what it may share about you, what it must get in writing, how it checks who it is dealing with, and when it hands back to you.
+- `agent-traffic-metrics` · pm-agent-product — Write the measurement plan for AI agents that visit your product on behalf of customers: how to tell them from people and from crawlers, the funnel an agent goes through, the success and harm metrics, and what to log.
+- `agent-usage-budgeter` · pm-muse — Rank the recurring jobs you have given an AI agent by how much of your plan each one uses and what it gives back, then say what to cut, slow down or merge first.
+- `agent-wallet-setup` · pm-agent-apps — Set up the payment method an AI agent may use before it buys anything: which card or token to give it, a cap per purchase and per month, which merchants and categories it covers, when it expires, the alerts to switch on at the bank, and what to do if it is misused.
 
 **`the-*`** (32)
 
@@ -128,41 +239,27 @@ assuming the skill you want is missing.
 - `the-worry-decompiler` · pm-focus — Turn an anxious spiral into a concrete list — separate the specific worries from the vague dread, sort what you can act on from what you can't, and get one action.
 - `the-year-of-firsts` · pm-grief — Get through the first year after losing someone — the birthdays, holidays, and ordinary triggers that ambush you — with a gentle plan for the hard days instead of being blindsided.
 
-**`agent-*`** (13)
+**`data-*`** (11)
 
-- `agent-design-review` · pm-ai — Review an LLM agent design and find where it will be unreliable, expensive, or unsafe.
-- `agent-era-pricing` · pm-agentnative — Redesign seat-based pricing for the agent era — when one human runs ten agents, per-seat models collapse.
-- `agent-hiring-panel` · pm-2027 — Hire an AI agent the way you'd hire an employee — a role spec with success criteria, a structured work-sample interview run on your real tasks, reference checks (what do actual users report), probation KPIs, and termination criteria written before day one.
-- `agent-incident-postmortem` · pm-agentops — Run a blameless postmortem for an incident caused by an AI agent or LLM feature — hallucinated facts shipped to users, runaway tool use, prompt injection, cost blowouts, or wrong actions taken autonomously.
-- `agent-kill-switch-plan` · pm-duet — Prepare, before you need it, the runbook for stopping a proactive agent that is misbehaving: how to pause it in seconds, which connections to revoke in what order, how to check what it did, who to tell, and how to restart safely.
-- `agent-negotiation-brief` · pm-agentnative — Brief an AI agent that will negotiate for you with another party's agent or a person (a refund, a price, a meeting time, a contract term): your goal, your opening, your limits, your walk-away point, what it must never reveal, and when it must come back to you.
-- `agent-observability-spec` · pm-agentops — Specify the tracing, metrics, and alerting for an AI agent or LLM feature in production.
-- `agent-output-review` · pm-method — Review work that another AI agent produced, the way a careful supervisor would: check it against the task, verify its claims instead of trusting its summary, and decide whether to accept, send back or escalate.
-- `agent-project-file` · pm-agentnative — Set up the project file an AI agent keeps for work that runs over days or weeks: the goal, the definition of done, milestones, the current state, decisions made, open questions, and the exact point to resume from after an interruption.
-- `agent-readiness-audit` · pm-agentnative — Audit whether AI agents can actually use your product — docs, APIs, onboarding, errors, and discoverability, evaluated from a non-human user's perspective.
-- `agent-severance` · pm-2027 — Offboard an AI agent the way you'd offboard an employee — inventory what it knew and touched, export then purge its memory, revoke every credential and access grant, and write the handover for its successor (human or agent).
-- `agent-spec` · pm-ai — Specify an autonomous or tool-using AI agent before building it.
-- `agent-spending-mandate` · pm-agentnative — Write a spending mandate that lets an AI agent buy things for you within strict limits: what it may buy, from whom, up to how much per purchase and in total, until when, and what needs your yes.
-
-**`data-*`** (10)
-
-- `data-analysis-standard` · pm-analytics — Structure a product data analysis, metric deep-dive, funnel analysis, or cohort study.
+- `data-analysis-standard` · pm-top-50 — Structure a product data analysis, metric deep-dive, funnel analysis, or cohort study.
 - `data-breach-response` · pm-scam-defense — Respond to your data being breached — triage by what actually leaked, the freeze/rotate/monitor ladder in the right order, and the calibrated watchfulness that follows, without panic or paralysis.
 - `data-broker-removal` · pm-digital-safety — Get your personal info off people-search and data-broker sites — a prioritized opt-out plan that targets the sites that matter and keeps them from reappearing.
 - `data-cleaning-pass` · pm-cowork — Clean a messy dataset methodically — the profiling pass that finds what's actually wrong (dupes, format drift, phantom spaces, mixed types), the fix order that doesn't corrupt while correcting, and the log that makes the cleaning defensible.
 - `data-contract` · pm-dataeng — Define a data contract between a producer and consumers of a dataset/event/API.
+- `data-labelling-guideline` · pm-ml-engineering — Write a labelling guideline for an annotation task: the label definitions, decision rules for hard cases, worked examples and counter-examples, what to do when unsure, and how disagreements are adjudicated and measured.
 - `data-pipeline-spec` · pm-data — Design an ETL/ELT data pipeline specification.
 - `data-quality-audit` · pm-data — Audit a dataset for the quality problems that silently break analysis — missingness, duplicates, outliers, type and range errors, consistency, and freshness — and produce a prioritised fix list.
 - `data-quality-checks` · pm-dataeng — Design the data quality checks for a table or pipeline across the standard dimensions.
 - `data-retention-policy` · pm-compliance — Build a data retention and deletion schedule grounded in legal basis.
 - `data-slide-design` · pm-cowork — Design slides where the data makes the argument — the takeaway-titled chart, the one-chart-per-slide rule, the annotation layer that guides the eye to the point, and the honesty pass on projected data.
 
-**`decision-*`** (10)
+**`decision-*`** (11)
 
 - `decision-autopsy` · pm-warroom — Judge a past decision by its PROCESS, not its outcome — because good decisions lose and bad decisions win, and teams that can't tell the difference learn the wrong lessons.
 - `decision-forensics` · pm-method — Reconstruct the decision actually made in a messy Slack, email, or meeting thread into a proper decision record — commitments named, silent assumptions surfaced, non-decisions called out.
 - `decision-helper` · pm-personal — Help me decide between options with a weighted pros/cons that actually reaches a recommendation — not just two lists.
 - `decision-journal` · pm-essentials — Record decisions the way good judgment compounds — the reasoning, the alternatives, the probabilities, and what would change your mind, written down BEFORE the outcome arrives, then reviewed against reality.
+- `decision-letter-to-family` · pm-social-work — Write a letter to a person or family explaining a decision made about them in plain words: what was decided, why, what it means for them from tomorrow, what they can do if they disagree and who to talk to.
 - `decision-log-setup` · pm-cowork — Set up the team decision log that ends relitigation — the one-line-per-decision format (what, why, who, when, reopening rule), the capture moments wired into existing rituals, and the lookup habit that makes it pay.
 - `decision-meeting-format` · pm-cowork — Run meetings that actually decide — the pre-read-then-decide format, the options-on-the-table rule, the decider named before debate starts, and the recorded-or-it-didn't-happen close.
 - `decision-memo` · pm-business — Write a crisp decision memo that drives a clear decision, not a discussion.
@@ -183,6 +280,28 @@ assuming the skill you want is missing.
 - `figma-user-flow-planner` · pm-figma — Plan user flows and screen states for a Figma design before any designing starts.
 - `figma-variant-matrix` · pm-figma — Define component variants and states systematically for Figma.
 
+**`podcast-*`** (8)
+
+- `podcast-edit-notes` · pm-podcasters — Write edit notes for a recorded episode: what to keep, cut and move, with timestamps, the structure after the edit, pickups to record, and the technical clean-up required.
+- `podcast-episode-outline` · pm-podcasters — Outline a podcast episode before recording: the one thing the listener takes away, a cold open, segments with timings, the questions or beats in each, transitions, and the close with a single call to action.
+- `podcast-guest-pitch` · pm-podcasters — Write a pitch inviting someone to be a guest on your podcast, or pitching yourself as a guest on another show: why them, why this show, the specific conversation proposed, what it asks of them, and an easy way to say yes.
+- `podcast-guest-prep-brief` · pm-podcasters — Prepare for a podcast interview: a research summary from supplied sources, the story you want from this guest, a question plan with follow-ups, and the note sent to the guest beforehand.
+- `podcast-season-plan` · pm-podcasters — Plan a podcast season: the theme or question for the season, the episode list with the job each does, guest and research needs, the production calendar and the batch-recording schedule.
+- `podcast-show-concept` · pm-podcasters — Define a podcast before launch or at a relaunch: who it is for, the promise of every episode, the format and length, what makes it different in practice, and whether the host can sustain it.
+- `podcast-show-notes` · pm-video — Turn a podcast episode transcript into show notes: a summary that makes someone want to listen, timestamped chapters, the guest's details, links mentioned, and quotes pulled exactly.
+- `podcast-trailer-script` · pm-podcasters — Write a trailer for a podcast or a new season: under a set length, opening on a moment, saying who it is for and what they will get, when it starts, and how to follow.
+
+**`therapy-*`** (8)
+
+- `therapy-ending-summary` · pm-therapists — Write an ending or discharge summary at the close of therapy: what the client came with, what was worked on, what changed with any measures, what the client will keep doing, warning signs and how to return.
+- `therapy-enquiry-replies` · pm-therapists — Write a set of replies for a therapist's enquiries and waiting list: first response to a new enquiry, no current availability, offer of an initial session, enquiry outside your competence with signposting, waiting-list update and a reply to someone who seems to be in crisis.
+- `therapy-intake-summary` · pm-therapists — Turn intake or assessment notes into a structured summary a therapist can work from: presenting concerns in the client's words, history relevant to them, risk as assessed, strengths, the client's goals and a working formulation marked as provisional.
+- `therapy-practice-policies` · pm-therapists — Draft a private practice's client-facing policies in plain language: fees and payment, cancellation and missed sessions, contact between sessions, confidentiality and its limits, record keeping, online sessions and endings.
+- `therapy-referrer-letter` · pm-therapists — Write a letter from a therapist to a GP or referrer with the client's consent: reason for contact, a brief summary of the work, anything the referrer needs to act on, and what the client has agreed can be shared.
+- `therapy-safety-plan-record` · pm-therapists — Document a safety plan made with a client and the risk conversation around it: what was asked, what the client said, the plan in the client's own words, who was informed and the follow-up agreed.
+- `therapy-session-note` · pm-therapists — Write a therapy session note from rough jottings in the note format the practitioner uses (for example DAP, SOAP or BIRP): what was covered, what the client said and did, the practitioner's assessment, and the plan.
+- `therapy-treatment-plan` · pm-therapists — Draft a treatment plan from an assessment: the problems to work on, goals the client would recognise, how progress will be measured, the interventions planned in the practitioner's model, session frequency and a review date.
+
 **`context-*`** (7)
 
 - `context-bankruptcy` · pm-2027 — Declare bankruptcy on a long-lived AI agent's accumulated memory — audit what it currently believes, separate ground truth from stale and wrong, purge deliberately, restate the truths that survive, and log what was lost.
@@ -193,24 +312,52 @@ assuming the skill you want is missing.
 - `context-switch-budget` · pm-cowork — Treat context switches as the budget line they are — the switch census (how fragmented the week really is), the batching moves that consolidate scattered same-kind work, the calendar defrag that turns Swiss cheese into slabs, and the switch-cost line for saying no.
 - `context-switch-recovery` · pm-focus — Reconstruct where you were and what's next after an interruption, so a broken focus doesn't cost you the whole thread.
 
+**`first-*`** (7)
+
+- `first-100k-plan` · pm-wealth — Build a realistic plan to reach your first major savings/investing milestone — the hardest one — by focusing on the levers that actually move it: income, savings rate, and time.
+- `first-90-days-out` · pm-reentry — Build a concrete plan for the first 90 days after release from incarceration — the ID, benefits, housing, check-ins, and money moves that have to happen in order, before they cascade into a crisis.
+- `first-article-inspection-summary` · pm-manufacturing — Summarise a first-article or first-off inspection from the measurement results: each characteristic against its requirement, what passed, what failed or is marginal, the measurement method, and a recommendation for the approver.
+- `first-client-contract` · pm-sidehustle — Put your first client agreement in writing — the eight clauses a simple service contract must have, in plain language a non-lawyer can use, with the blanks filled from your actual deal.
+- `first-hire-plan` · pm-career — Plan your first hire — whether to hire at all yet, contractor vs employee, what role to hire, and how to do it right when you've never hired before.
+- `first-issue-designer` · pm-oss-launch — Use when asked to create good first issues, prepare a repo for new contributors, turn a roadmap into starter tasks, or write issues that newcomers can actually finish.
+- `first-maintainer-month` · pm-maintainer — Set up a new open-source project's first month so it can grow without eating its maintainer — the README that routes people correctly, CONTRIBUTING boundaries written before there are contributors, issue templates that pre-triage, a release rhythm, and the sustainability defaults (what you owe no one).
+
 **`product-*`** (7)
 
 - `product-description` · pm-ecommerce — Write a product description / listing that sells and ranks.
-- `product-health-analysis` · pm-analytics — Interpret product metrics against goals and surface actionable signals.
+- `product-health-analysis` · pm-top-50 — Interpret product metrics against goals and surface actionable signals.
 - `product-knowledge-graph` · pm-fieldwork — Turn a folder of PRDs, specs, research notes and decision records into a graph of documents and the links between them, built by the bundled script from real links and named terms, then answer questions by walking it.
-- `product-launch-checklist` · pm-delivery — Generate a comprehensive pre-launch, launch day, and post-launch checklist for any product release.
+- `product-launch-checklist` · pm-top-50 — Generate a comprehensive pre-launch, launch day, and post-launch checklist for any product release.
 - `product-naming` · pm-uxwriting — Generate and evaluate names for a product, feature, or release.
-- `product-positioning-doc` · pm-gtm — Write a product positioning document and messaging framework.
+- `product-positioning-doc` · pm-top-50 — Write a product positioning document and messaging framework.
 - `product-recall-check` · pm-lifeadmin — Find out whether something you own — a car, appliance, car seat, food item, or gadget — is under a safety recall, and what to do about it.
+
+**`client-*`** (6)
+
+- `client-discharge-notes` · pm-veterinary — Write clear at-home care instructions for a pet owner after a veterinary visit, procedure, or hospitalization.
+- `client-discovery` · pm-consulting — Run a consulting client discovery session — uncover the real problem, scope, and decision process.
+- `client-offboarding` · pm-freelance — Wrap up a client project the right way — a clean handoff, a strong final impression, and the moves that turn a finished project into referrals and repeat work.
+- `client-onboarding-kit` · pm-freelance — Build a smooth client-onboarding process that starts projects on the right foot — clear expectations, the info you need, and a professional first impression that prevents problems later.
+- `client-progress-review` · pm-fitness — Write a progress review for a training client: what was planned, attendance, changes in the agreed measures, what the training log shows, what the client says, and the plan for the next block.
+- `client-red-flags` · pm-freelance — Spot a bad client before you sign — the warning signs of the projects that turn into unpaid, scope-creeping nightmares, and how to screen, price, or decline them.
 
 **`customer-*`** (6)
 
 - `customer-advisory-board` · pm-pmm — Plan and run a customer advisory board (CAB).
 - `customer-incident-update` · pm-crisis — Write the customer-facing incident update during an outage — status-page post or email — that's honest about impact without over-promising.
-- `customer-journey-map` · pm-discovery — Build a customer journey map for a product, service, or experience.
+- `customer-journey-map` · pm-top-50 — Build a customer journey map for a product, service, or experience.
 - `customer-kickoff-plan` · pm-cs — Plan the start of work with a new customer: the kickoff meeting agenda, who does what on both sides, what success means and by when, the first two weeks day by day, and the risks to raise before they bite.
 - `customer-outage-notice` · pm-crisis — Write clear customer-facing outage and service-disruption notifications.
-- `customer-success-plan` · pm-cs — Build a joint customer success plan for a specific account.
+- `customer-success-plan` · pm-top-50 — Build a joint customer success plan for a specific account.
+
+**`design-*`** (6)
+
+- `design-critique` · pm-design — Give structured, constructive feedback on any design using UX frameworks.
+- `design-doc-review` · pm-fieldwork — Review a technical design document or RFC the way a careful senior reviewer would: restate what it proposes, test the problem statement, probe the alternatives, find the unhandled failure cases, and return comments ranked by how much they should block.
+- `design-fee-proposal` · pm-interior-design — Write a fee proposal and scope letter for an interior design project: what the studio will do by stage, what is excluded, the fee and how it is calculated, expenses, procurement terms, the client's responsibilities and what triggers additional fees.
+- `design-handoff-brief` · pm-advanced — Transform feature briefs into structured design briefs that give designers the context they need before opening Figma.
+- `design-system-audit` · pm-design — Audit a design system for consistency, coverage, and quality.
+- `design-system-generate` · pm-design — Generate a complete, accessibility-checked design system from scratch — colour ramps, type scale, spacing, elevation, and exports for CSS, Tailwind, design tokens, Figma, VS Code and PowerPoint.
 
 **`email-*`** (6)
 
@@ -230,31 +377,32 @@ assuming the skill you want is missing.
 - `financial-model-narrative` · pm-finance — Turn financial model outputs into a clear written narrative.
 - `financial-statement-explainer` · pm-accounting — Explain a financial statement (P&L, balance sheet, or cash flow) in plain English.
 
-**`first-*`** (6)
+**`job-*`** (6)
 
-- `first-100k-plan` · pm-wealth — Build a realistic plan to reach your first major savings/investing milestone — the hardest one — by focusing on the levers that actually move it: income, savings rate, and time.
-- `first-90-days-out` · pm-reentry — Build a concrete plan for the first 90 days after release from incarceration — the ID, benefits, housing, check-ins, and money moves that have to happen in order, before they cascade into a crisis.
-- `first-client-contract` · pm-sidehustle — Put your first client agreement in writing — the eight clauses a simple service contract must have, in plain language a non-lawyer can use, with the blanks filled from your actual deal.
-- `first-hire-plan` · pm-career — Plan your first hire — whether to hire at all yet, contractor vs employee, what role to hire, and how to do it right when you've never hired before.
-- `first-issue-designer` · pm-oss-launch — Use when asked to create good first issues, prepare a repo for new contributors, turn a roadmap into starter tasks, or write issues that newcomers can actually finish.
-- `first-maintainer-month` · pm-maintainer — Set up a new open-source project's first month so it can grow without eating its maintainer — the README that routes people correctly, CONTRIBUTING boundaries written before there are contributors, issue templates that pre-triage, a release rhythm, and the sustainability defaults (what you owe no one).
+- `job-application` · pm-business — Tailors a CV and cover letter to a specific job description.
+- `job-completion-report` · pm-local-services — Write the completion report handed to a customer after a job: what was done, what was found, parts and materials used, photos indexed, advice for looking after it, anything recommended next, and guarantee terms as the business gives them.
+- `job-costing-review` · pm-local-services — Compare what a job was quoted at with what it actually cost: hours, materials, travel and extras, the margin achieved, why it differed, and what to change in future quotes.
+- `job-description-writer` · pm-hr — Write a clear, inclusive, and structured job description for any role.
+- `job-search-with-a-record` · pm-reentry — Run a job search when you have a criminal record — where to apply, when and how to disclose, and how to turn the question into a short, confident answer instead of a dealbreaker.
+- `job-story-mapper` · pm-top-50 — Write Jobs-to-be-Done (JTBD) job stories and map customer jobs across functional, social, and emotional dimensions.
 
 **`meeting-*`** (6)
 
 - `meeting-action-extractor` · pm-essentials — Pull the action items and decisions out of meeting notes or a transcript — each with an owner, a due date, and enough context to become a ticket — plus the open questions.
 - `meeting-cost-meter` · pm-cowork — Price meetings in money and focus — the attendee-hours × loaded-rate math, the recurring multiplier that turns a weekly 30-minutes into a real annual number, and the cost-vs-outcome read that decides what the price buys.
-- `meeting-notes` · pm-essentials — Structure and format meeting notes following PM best practices.
+- `meeting-notes` · pm-top-50 — Structure and format meeting notes following PM best practices.
 - `meeting-prep-live` · pm-cowork-live — Prepare the user for a REAL upcoming meeting by pulling the actual Calendar event, its attendees, the linked Drive docs, and the last email/Slack thread — then producing a brief.
 - `meeting-prep-pack` · pm-cowork — Arrive at a meeting armed in fifteen minutes — the prep pack: what this meeting decides, your position with its reasons, the other attendees' likely stances, the questions to ask, and the outcome you're steering toward.
 - `meeting-room-etiquette` · pm-cowork — Set the shared-space norms that end the small daily frictions — meeting room booking discipline (the ghost-booking cure), hybrid-call room behavior, the shared kitchen/space contracts, and the enforcement that works without a hall monitor.
 
-**`client-*`** (5)
+**`social-*`** (6)
 
-- `client-discharge-notes` · pm-veterinary — Write clear at-home care instructions for a pet owner after a veterinary visit, procedure, or hospitalization.
-- `client-discovery` · pm-consulting — Run a consulting client discovery session — uncover the real problem, scope, and decision process.
-- `client-offboarding` · pm-freelance — Wrap up a client project the right way — a clean handoff, a strong final impression, and the moves that turn a finished project into referrals and repeat work.
-- `client-onboarding-kit` · pm-freelance — Build a smooth client-onboarding process that starts projects on the right foot — clear expectations, the info you need, and a professional first impression that prevents problems later.
-- `client-red-flags` · pm-freelance — Spot a bad client before you sign — the warning signs of the projects that turn into unpaid, scope-creeping nightmares, and how to screen, price, or decline them.
+- `social-ad-campaign` · pm-social — Plan and write a paid social advertising campaign.
+- `social-media-audit` · pm-social — Audit an existing social media presence across all active platforms.
+- `social-media-strategy` · pm-gtm — Build a social media strategy for a brand, product, or creator.
+- `social-work-assessment-writeup` · pm-social-work — Structure a social work assessment from visit notes and agency information: what was seen and said, what it means for the person or child, strengths and risks set side by side, the views of those involved, and analysis that leads to a recommendation.
+- `social-work-case-note` · pm-social-work — Write a case note from a visit, call or meeting in a clear factual format: date, who, purpose, what was seen and said, the worker's analysis in a separate paragraph, and actions with owners.
+- `social-work-supervision-prep` · pm-social-work — Prepare a social worker for case supervision: which cases to bring and why, the decision or dilemma in each, what has changed since last time, overdue actions and the worker's own wellbeing and caseload pressures.
 
 **`deck-*`** (5)
 
@@ -271,14 +419,6 @@ assuming the skill you want is missing.
 - `dental-insurance-preauth` · pm-dentistry — Write a dental pre-authorisation request or claim narrative that gets approved the first time — the diagnosis, the documented failure of lesser treatment, and the attachments a reviewer needs, assembled in the order they assess them.
 - `dental-recall-reactivation` · pm-dentistry — Build a dental recall and reactivation system that brings lapsed patients back without nagging — the segments worth contacting, the message that works for each, the cadence, and the measure that tells you whether it is working.
 - `dental-referral-letter` · pm-dentistry — Write a dental referral letter a specialist can act on without ringing you back — the question you are actually asking, the findings and images that support it, and what you have already tried.
-
-**`design-*`** (5)
-
-- `design-critique` · pm-design — Give structured, constructive feedback on any design using UX frameworks.
-- `design-doc-review` · pm-fieldwork — Review a technical design document or RFC the way a careful senior reviewer would: restate what it proposes, test the problem statement, probe the alternatives, find the unhandled failure cases, and return comments ranked by how much they should block.
-- `design-handoff-brief` · pm-advanced — Transform feature briefs into structured design briefs that give designers the context they need before opening Figma.
-- `design-system-audit` · pm-design — Audit a design system for consistency, coverage, and quality.
-- `design-system-generate` · pm-design — Generate a complete, accessibility-checked design system from scratch — colour ramps, type scale, spacing, elevation, and exports for CSS, Tailwind, design tokens, Figma, VS Code and PowerPoint.
 
 **`expense-*`** (5)
 
@@ -308,7 +448,7 @@ assuming the skill you want is missing.
 
 - `pricing-calculator` · pm-calculators — Model pricing scenarios — tiers, margins, break-even, and the revenue impact of a price change.
 - `pricing-page-copy` · pm-pmm — Write pricing page copy that helps buyers self-select the right plan and convert.
-- `pricing-sensitivity-model` · pm-calculators — Van Westendorp price sensitivity, computed from real survey answers — crossings found by interpolation, not read off a chart by eye.
+- `pricing-sensitivity-model` · pm-top-50 — Van Westendorp price sensitivity, computed from real survey answers — crossings found by interpolation, not read off a chart by eye.
 - `pricing-strategy` · pm-planning — Structure pricing strategy decisions, packaging options, and tier design for SaaS and digital products.
 - `pricing-your-services` · pm-freelance — Design a freelance/consulting pricing structure — hourly vs day-rate vs project vs retainer chosen per engagement type, anchored packages, and the rules for saying the number out loud without flinching.
 
@@ -354,7 +494,7 @@ assuming the skill you want is missing.
 
 **`api-*`** (4)
 
-- `api-docs-writer` · pm-engineering — Write clear, developer-facing API documentation.
+- `api-docs-writer` · pm-top-50 — Write clear, developer-facing API documentation.
 - `api-for-yourself` · pm-2027 — Publish 'how to work with me' as a literal API spec — endpoints (what to ask me for and what you'll get back), rate limits (meeting and interrupt tolerance), error codes (what happens when you surprise me Friday 5pm), auth (how to earn trust), and a changelog.
 - `api-test-plan` · pm-qa — Plan tests for an API endpoint or service — functional, negative, and contract.
 - `api-versioning-strategy` · pm-engineering — Write an API versioning strategy document for a service or API platform.
@@ -380,19 +520,40 @@ assuming the skill you want is missing.
 - `career-ladder-map` · pm-career — Map where you are against the next level and build a concrete plan to close the gap.
 - `career-pivot-plan` · pm-career — Build a realistic plan to change careers — mapping your transferable skills, the real gaps, and a bridge that doesn't require torching your income overnight.
 
+**`case-*`** (4)
+
+- `case-chronology-builder` · pm-social-work — Build a chronology from case notes, emails and reports: significant events in date order, each with its source and its significance for the person, so that patterns become visible.
+- `case-closure-summary` · pm-social-work — Write a closure or transfer summary for a case file: why the service was involved, what was done, what changed, the risks that remain and who holds them, what the person has been told, and what should trigger a new referral.
+- `case-for-support` · pm-nonprofit — Write a fundraising case for support that makes donors want to give.
+- `case-study-writeup` · pm-consulting — Write a client case study that sells future work — challenge, approach, results.
+
 **`changelog-*`** (4)
 
 - `changelog-for-humans` · pm-cowork — Write changelogs and release notes readers actually benefit from — changes translated to so-whats, grouped by reader impact (breaking first, gifts second, plumbing last), with the upgrade path stated and the marketing kept honest.
 - `changelog-from-commits` · pm-cowork-live — Write a human changelog from the REAL commit history — read the actual commit range via the GitHub connector, not a template.
-- `changelog-generator` · pm-engineering — Convert a git log, commit list, or release notes into a polished, user-facing changelog.
+- `changelog-generator` · pm-top-50 — Convert a git log, commit list, or release notes into a polished, user-facing changelog.
 - `changelog-writer` · pm-devrel — Turn a list of changes, commits, or PRs into clean release notes / a changelog entry.
+
+**`clinical-*`** (4)
+
+- `clinical-case-summary` · pm-research — Write a structured clinical case summary or case presentation.
+- `clinical-complaint-response` · pm-doctors — Draft a response to a patient complaint about clinical care: acknowledge, set out what happened from the record in date order, answer each point raised, say what has changed, and explain the next step if the patient remains unhappy.
+- `clinical-supervision-prep` · pm-therapists — Prepare a therapist or counsellor for a supervision session: choose which clients to bring, frame a clear question for each, summarise only what the supervisor needs, and note the practitioner's own reactions worth exploring.
+- `clinical-trial-protocol` · pm-health — Draft a clinical trial protocol synopsis with the elements regulators and IRBs expect.
 
 **`code-*`** (4)
 
 - `code-explainer` · pm-engineering — Explain what a piece of code does in plain English, at the depth the reader needs.
-- `code-review-checklist` · pm-engineering — Generate a tailored code review checklist for any pull request based on the language, type of change, and risk level.
+- `code-review-checklist` · pm-top-50 — Generate a tailored code review checklist for any pull request based on the language, type of change, and risk level.
 - `code-review-guide` · pm-craft — Review a pull request or diff like a thoughtful senior engineer — prioritized, kind, and focused on what matters.
 - `code-simplification` · pm-method — Simplify code that works — remove speculative abstraction, dead flexibility, and needless indirection while keeping behaviour identical and verified.
+
+**`community-*`** (4)
+
+- `community-appeal-and-thanks` · pm-faith-community — Write a fundraising or giving appeal letter for a community or faith group, and the thank-you that follows: the need in concrete terms, what a gift does, how to give, and thanks that say what the money did.
+- `community-event-risk-checklist` · pm-faith-community — Build a practical risk checklist and day plan for a community event run by volunteers: what could go wrong, who is watching for it, what is in place, and who decides to stop or change the event.
+- `community-management-playbook` · pm-social — Build a community management playbook for a brand's social media channels.
+- `community-moderation-policy` · pm-social — Write a fair, enforceable community moderation policy.
 
 **`company-*`** (4)
 
@@ -401,12 +562,26 @@ assuming the skill you want is missing.
 - `company-event-ops` · pm-cowork — Run a company event — the launch party, the customer day, the team celebration — as the operation it is: the goal that shapes every choice, the budget with its forgotten lines, the vendor and venue coordination, the run-of-show with owners, and the day-of roles that keep hosts hosting.
 - `company-tailored-cv` · pm-cv — Produce a CV shaped for one target company and role: its applicant tracking system, the country's conventions, the sector's norms, its published values and the job ad, with every choice explained.
 
+**`content-*`** (4)
+
+- `content-calendar` · pm-gtm — Generate a structured content calendar for any brand, product, or creator.
+- `content-pillar-audit` · pm-creator — Audit a creator's or brand's content pillars against what was actually posted and what performed: which pillars are fed, starved, or dead, which posts belong to no pillar, and whether to merge, cut or add one.
+- `content-repurposer` · pm-top-50 — Turn one piece of content into a full multi-platform pack — X/Twitter thread, LinkedIn post, newsletter section, Instagram carousel, and a short-form video script — each rewritten natively for its platform, not copy-pasted.
+- `content-style-guide` · pm-uxwriting — Create a content style guide / voice & tone guide so everyone writes consistently.
+
 **`contract-*`** (4)
 
 - `contract-red-flags` · pm-legal — Scan a contract you're about to sign in plain language — surface the clauses that could bite you, what they mean, and what to question or renegotiate.
 - `contract-renewal-brief` · pm-procurement — Write the decision brief for one supplier contract coming up for renewal: what was bought and used, how the supplier performed, what the market now offers, the options to renew, renegotiate, re-tender or exit with the cost and risk of each, a recommendation and a negotiation position.
 - `contract-renewal-tracker` · pm-procurement — Never get auto-renewed into another year again — the contract inventory with the dates that matter (notice deadlines, not renewal dates), the calendar system with decision-time buffers, and the renewal-decision ritual that renegotiates instead of rubber-stamping.
 - `contract-review` · pm-legal — Review and summarise any contract or legal agreement.
+
+**`creator-*`** (4)
+
+- `creator-brand-kit` · pm-top-50 — Define a creator's brand foundation — niche, audience, positioning, content pillars, voice/tone, and bio — so every post is consistent and on-brand.
+- `creator-deal-decoder` · pm-newgen — Decode a brand deal or UGC contract before signing — usage rights, exclusivity windows, whitelisting, payment terms, and kill clauses ranked 🔴🟡🟢 by what they can cost a creator, plus the counter-ask email.
+- `creator-media-kit` · pm-creator — Build a creator's sponsorship media kit and brand-deal outreach — the one-pager brands ask for, plus a pitch email and a rate card.
+- `creator-weekly-review` · pm-creator — Run a creator's weekly review from the past seven days of posts: what earned saves and shares, which hook and format carried it, what to repeat, what to stop, and three posts to make next week.
 
 **`event-*`** (4)
 
@@ -419,8 +594,15 @@ assuming the skill you want is missing.
 
 - `executive-cv` · pm-cv — Write an executive or senior leadership CV and the matching board biography: scope, business results and governance up front, two to three pages, written for search firms and boards.
 - `executive-presence` · pm-comms — Sharpen how you show up in high-stakes rooms — communicate with gravitas, concision, and confidence.
-- `executive-summary` · pm-daily-ten — Write an executive summary for any document, report, or proposal.
+- `executive-summary` · pm-top-50 — Write an executive summary for any document, report, or proposal.
 - `executive-update` · pm-strategy — Transform detailed product updates into concise executive briefings.
+
+**`feature-*`** (4)
+
+- `feature-definition-spec` · pm-ml-engineering — Write the specification for a machine learning feature or feature group so that training and serving compute the same thing: definition, source, entity and time semantics, freshness, defaults, ownership and tests.
+- `feature-flag-guide` · pm-engineering — Write a feature flag management guide and lifecycle playbook for a service or team — covering flag taxonomy, creation checklist, rollout strategy, monitoring requirements, cleanup policy, and governance.
+- `feature-prioritisation` · pm-top-50 — Apply prioritisation frameworks (RICE, MoSCoW, Kano, ICE, Opportunity Scoring) to rank features and backlog items.
+- `feature-sunset-plan` · pm-planning — Plan the retirement of a product feature — the kill decision made honest, user migration, data handling, comms sequencing, and the code actually deleted.
 
 **`interview-*`** (4)
 
@@ -429,12 +611,12 @@ assuming the skill you want is missing.
 - `interview-question-bank` · pm-recruiting — Build a structured, role-specific interview question bank with what good answers look like.
 - `interview-synthesis` · pm-cowork — Turn a pile of interview notes into findings that survive scrutiny — the code-then-theme pass, the counting discipline (how many actually said it), the quote selection that illustrates instead of cherry-picks, and the confidence lines a small sample earns.
 
-**`job-*`** (4)
+**`lab-*`** (4)
 
-- `job-application` · pm-business — Tailors a CV and cover letter to a specific job description.
-- `job-description-writer` · pm-hr — Write a clear, inclusive, and structured job description for any role.
-- `job-search-with-a-record` · pm-reentry — Run a job search when you have a criminal record — where to apply, when and how to disclose, and how to turn the question into a short, confident answer instead of a dealbreaker.
-- `job-story-mapper` · pm-discovery — Write Jobs-to-be-Done (JTBD) job stories and map customer jobs across functional, social, and emotional dimensions.
+- `lab-deviation-record` · pm-biotech-lab — Document a deviation, out-of-specification result or unexpected event in a lab or facility: what happened against what should have happened, immediate containment, impact assessment on samples and data, cause analysis and proposed actions for the quality lead.
+- `lab-meeting-data-update` · pm-biotech-lab — Prepare a short data update for lab meeting or a supervisor: the question, what was done since last time, the key result with one figure described, what it means, what is uncertain and what you want from the group.
+- `lab-notebook-entry` · pm-biotech-lab — Turn messy bench notes into a complete lab notebook entry: aim, materials with lot numbers, what was actually done including changes from plan, raw observations, results with file locations, and what it means for the next step.
+- `lab-sop-from-practice` · pm-biotech-lab — Draft a standard operating procedure for a routine lab or facility task from the way the team already does it: purpose, scope, responsibilities, materials, numbered procedure, records and what to do when something deviates.
 
 **`layoff-*`** (4)
 
@@ -442,6 +624,13 @@ assuming the skill you want is missing.
 - `layoff-communication` · pm-crisis — Plan and write the communications for a layoff or restructure with clarity and dignity.
 - `layoff-financial-triage` · pm-layoff — The first-72-hours money plan after a layoff — runway computed, deadlines caught, bleeding stopped, in priority order.
 - `layoff-first-72-hours` · pm-career — Steady the first 72 hours after being laid off — the practical, financial, and emotional moves in the right order, before panic-applying to everything.
+
+**`long-*`** (4)
+
+- `long-distance-relationship-plan` · pm-family — Build a plan to keep a long-distance relationship close and healthy — communication rhythms, visits, shared experiences, and a shared sense of the finish line.
+- `long-running-task-plan` · pm-method — Plan a task that an AI agent will work on for hours or across several sessions: the goal as a checkable end state, milestones, what to write down at each checkpoint, when to stop and ask, and what the agent may and may not do unattended.
+- `long-task-handoff` · pm-agent-apps — Hand a long task to an autonomous AI agent that will work for hours without you: the goal, what done looks like, the budget in time and money, checkpoints where it must stop and report, what it may not touch, and when to give up.
+- `long-term-care-options` · pm-caregiving — Understand the long-term care options for an older or ill loved one — from in-home care to assisted living to nursing care.
 
 **`model-*`** (4)
 
@@ -485,6 +674,20 @@ assuming the skill you want is missing.
 - `property-offer-letter` · pm-realestate — Write a buyer's offer cover letter to a seller to strengthen a real-estate bid.
 - `property-tax-appeal` · pm-legal — Challenge an over-assessed property tax bill — check whether your assessment is too high, build the evidence, and file the appeal before the deadline.
 
+**`public-*`** (4)
+
+- `public-comment` · pm-gov — Draft a persuasive public comment on a proposed rule, regulation, or plan.
+- `public-holidays` · pm-live — Look up public holidays for any country and year with zero API keys — the Nager.Date API via curl, with long-weekend detection and cross-country planning.
+- `public-programme-plan` · pm-libraries-museums — Plan a public programme session for a library, museum or archive: audience, aim, the running order minute by minute, materials, staffing, access needs, how it will be promoted and how you will know it worked.
+- `public-speaking-prep` · pm-comms — Prepare for a specific talk, presentation, or speech — a clear structure, a strong open and close, delivery and nerves handling, and a rehearsal plan — so you land it.
+
+**`reference-*`** (4)
+
+- `reference-check-script` · pm-recruiting — Run a rigorous candidate reference check that surfaces real signal.
+- `reference-enquiry-reply` · pm-libraries-museums — Write a reply to a research or reference enquiry: restate the question, give the answer or what was found, list the sources searched including those that yielded nothing, and suggest next steps and other places to try.
+- `reference-letter` · pm-lifeadmin — Write a credible, specific letter of recommendation or reference.
+- `reference-request-kit` · pm-layoff — Secure strong references after a departure — who to ask, the ask messages, the briefing sheet that makes their reference specific, and the LinkedIn recommendation swap.
+
 **`security-*`** (4)
 
 - `security-deposit-recovery` · pm-renters — Get your security deposit back — the move-out documentation that wins disputes before they start, the itemized-deduction challenge, the demand-letter ladder, and the small-claims decision point.
@@ -492,11 +695,25 @@ assuming the skill you want is missing.
 - `security-questionnaire-autofill` · pm-compliance — Draft answers to a vendor security questionnaire (SIG, CAIQ, or a custom sheet) from your real controls — fast, consistent, and honest about gaps.
 - `security-review` · pm-security — Review a design, PR, or feature for security issues before it ships.
 
+**`service-*`** (4)
+
+- `service-catalog-entry` · pm-engineering — Write a service catalog entry for a microservice or internal platform service — covering service identity, purpose, architecture context, SLAs, API contract summary, data classification, dependencies, operational runbooks, and known limitations.
+- `service-complaint-recovery` · pm-local-services — Handle a customer complaint for a local service business: understand what went wrong from both sides, decide the remedy, and write the reply and the follow-up, with a note for the business on what to change.
+- `service-enquiry-reply` · pm-local-services — Reply to a new customer enquiry for a local service business: acknowledge the job, ask only the questions needed to quote, say what happens next and when, and offer a time.
+- `service-round-schedule` · pm-local-services — Plan the week's jobs for a small service team: group by area, fit job lengths and arrival windows into working days, allow travel and buffer, assign people and kit, and produce the day sheets.
+
+**`site-*`** (4)
+
+- `site-analysis-report` · pm-architecture — Analyse a site before designing on it — what is physically there, what the law and the neighbours allow, and which constraints will actually shape the building.
+- `site-check` · pm-live — Answer 'is this site down or is it just me' properly — curl status/timing diagnostics, DNS cross-check, and TLS certificate reads, assembled into a where-it's-broken diagnosis.
+- `site-safety-briefing` · pm-construction — Produce a toolbox talk or pre-task safety briefing from the day's planned construction work.
+- `site-survey-job-scope` · pm-local-services — Turn site visit notes into a written job scope for a domestic service job: what was found, what will be done, what is excluded, access and preparation, materials, time, and the questions still open before pricing.
+
 **`skill-*`** (4)
 
 - `skill-fusion` · pm-advanced — Fuse two skills from this library into one hybrid brief for a task that sits between them — the meta-skill.
 - `skill-plateau-breaker` · pm-learning — Diagnose why you've stopped improving at something and get a plan to break through the plateau.
-- `skill-security-auditor` · pm-engineering — Audit a Claude/Agent SKILL.md (or any AI skill / system prompt) for safety before installing or merging it.
+- `skill-security-auditor` · pm-top-50 — Audit a Claude/Agent SKILL.md (or any AI skill / system prompt) for safety before installing or merging it.
 - `skill-vetting` · pm-security — Vet an agent skill before installing it — read the SKILL.md and any scripts for the red-flag patterns (credential access, obfuscation, exfiltration, prompt injection), audit its blast radius, and produce a risk-tiered verdict.
 
 **`spreadsheet-*`** (4)
@@ -509,7 +726,7 @@ assuming the skill you want is missing.
 **`sprint-*`** (4)
 
 - `sprint-brief` · pm-delivery — Generate a structured sprint brief from sprint data and goals.
-- `sprint-planning` · pm-delivery — Structure and facilitate sprint planning sessions.
+- `sprint-planning` · pm-top-50 — Structure and facilitate sprint planning sessions.
 - `sprint-retro-facilitator` · pm-delivery — Run a sprint retrospective that produces real change — themes from what actually happened, honest start/stop/continue, and owned action items, not a vent session.
 - `sprint-velocity-analysis` · pm-engineering — Analyze sprint velocity data and produce an engineering team health report covering delivery trends, capacity utilization, and improvement recommendations.
 
@@ -518,5 +735,12 @@ assuming the skill you want is missing.
 - `user-interview-synthesis` · pm-discovery — Synthesises user interview transcripts into structured research findings.
 - `user-journey-map` · pm-visuals — Map a user's journey through a product or experience, phase by phase, with their actions and how they feel.
 - `user-research-synthesis` · pm-essentials — Analyze and synthesize user research findings into structured, actionable insights.
-- `user-story-writer` · pm-delivery — Write well-structured user stories with acceptance criteria and edge cases.
+- `user-story-writer` · pm-top-50 — Write well-structured user stories with acceptance criteria and edge cases.
+
+**`weekly-*`** (4)
+
+- `weekly-notice-sheet` · pm-faith-community — Turn a pile of submitted notices into a weekly notice sheet or bulletin people will read: this week first, each item with what, when, where and who to contact, in the group's own voice and within a set length.
+- `weekly-review-ritual` · pm-cowork — Install the weekly review that keeps work from managing you — the 30-minute Friday ritual: close the week's loops, sweep the capture points, choose next week's big three before the calendar chooses for you, and the two questions that compound.
+- `weekly-rollup` · pm-duet — Roll a week of daily reports and agent activity into one honest weekly summary: trajectory against goals, what shipped with proof, the recurring blocker, and what to change next week.
+- `weekly-unstuck` · pm-focus — A short weekly ritual that clears the mental backlog, picks the one thing that matters, and keeps you honest about your dependence on autopilot.
 

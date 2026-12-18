@@ -1,0 +1,22 @@
+{
+  "name": "pm-law-arbitration",
+  "displayName": "PM Skills: Law Arbitration",
+  "version": "1.0.0",
+  "description": "International arbitration support for cross-border disputes: clause checks, institution comparison, bilingual witness interviews, document review protocols, procedural timetables and enforcement questions.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "arbitration",
+    "disputes",
+    "cross-border",
+    "china"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

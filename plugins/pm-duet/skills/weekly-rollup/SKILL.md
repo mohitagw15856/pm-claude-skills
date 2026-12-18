@@ -7,6 +7,7 @@ duet:
   default_action: draft
   requires_approval: send
   cadence: on-demand
+  action_class: read
 ---
 
 # Weekly Rollup Skill

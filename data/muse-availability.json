@@ -1,0 +1,36 @@
+{
+  "$comment": "Where and on what Meta Muse is reported to be available. Every cell carries the date it was read and how sure the source is; nothing here is from Meta's own country list, because none was found. Print it or list stale cells with: node scripts/muse-availability.mjs [--md | --due]. A cell is due for re-checking after reverify_days.",
+  "product": "Meta Muse",
+  "reverify_days": 30,
+  "confidence_scale": {
+    "official": "stated on a Meta page",
+    "reported": "reported by a news outlet or more than one independent source",
+    "single": "one third-party source; treat as unconfirmed",
+    "conflicting": "sources disagree; the note says how"
+  },
+  "countries": [
+    { "country": "United States", "status": "available", "since": "2026-09-08", "confidence": "reported", "checked": "2026-12-07", "source": "https://techcrunch.com/2026/09/10/metas-ai-agent-muse-is-now-the-no-2-app-in-the-us/", "note": "Launch market." },
+    { "country": "Canada", "status": "available", "since": "2026-09-18", "confidence": "single", "checked": "2026-12-07", "source": "https://www.usecarly.com/blog/meta-muse-availability/", "note": "Another guide also lists the US and Canada as of October 2026." },
+    { "country": "Japan", "status": "available", "since": "2026-10-23", "confidence": "conflicting", "checked": "2026-12-07", "source": "https://www.usecarly.com/blog/meta-muse-availability/", "note": "One source gives this date; an older guide lists only the US and Canada as of October 2026." },
+    { "country": "Singapore", "status": "available", "since": "2026-10-27", "confidence": "conflicting", "checked": "2026-12-07", "source": "https://www.usecarly.com/blog/meta-muse-availability/", "note": "Same disagreement as Japan." },
+    { "country": "Australia", "status": "available", "since": null, "confidence": "single", "checked": "2026-12-07", "source": "https://www.usecarly.com/blog/meta-muse-availability/", "note": "Listed as live by 18 November 2026 in one source; no start date given." }
+  ],
+  "surfaces": [
+    { "surface": "iOS, Android and web", "status": "available", "since": "2026-09-08", "confidence": "reported", "checked": "2026-12-07", "source": "https://en.wikipedia.org/wiki/Muse_(AI_agent)", "note": "" },
+    { "surface": "Mac app", "status": "available", "since": "2026-09-17", "confidence": "reported", "checked": "2026-12-07", "source": "https://techcrunch.com/2026/10/07/metas-muse-launches-on-ipad-just-a-month-after-its-mobile-debut/", "note": "Third-party guides describe file and app access on the Mac through system permissions." },
+    { "surface": "iPad app", "status": "available", "since": "2026-10-07", "confidence": "reported", "checked": "2026-12-07", "source": "https://techcrunch.com/2026/10/07/metas-muse-launches-on-ipad-just-a-month-after-its-mobile-debut/", "note": "" },
+    { "surface": "Windows app", "status": "not available", "since": null, "confidence": "conflicting", "checked": "2026-12-07", "source": "https://www.usecarly.com/blog/meta-muse-availability/", "note": "One source says a native app was announced as coming; another says none has been announced. The web version works on Windows." },
+    { "surface": "Chrome side panel extension", "status": "available", "since": null, "confidence": "single", "checked": "2026-12-07", "source": "https://shiftdelete.net/en/meta-muse-chrome-extension", "note": "Described as an official extension. An unrelated extension with a similar name also exists; check the publisher." },
+    { "surface": "WhatsApp", "status": "available", "since": null, "confidence": "single", "checked": "2026-12-07", "source": "https://www.aiformortals.co/blog/muse-agents", "note": "" },
+    { "surface": "Muse Charm device", "status": "announced", "since": null, "confidence": "single", "checked": "2026-12-07", "source": "https://www.taskade.com/blog/history-of-meta-muse", "note": "Reported as US only, shipping in December 2026." }
+  ],
+  "features": [
+    { "feature": "Custom connectors (API or MCP), reviewed by Meta", "status": "available", "since": "2026-09", "confidence": "reported", "checked": "2026-12-07", "source": "https://runtimewire.com/article/meta-opens-muse-connectors-developers", "note": "Sources differ on the day in September." },
+    { "feature": "Scheduled tasks and goals", "status": "available", "since": null, "confidence": "single", "checked": "2026-12-07", "source": "https://dev.to/ying_liao_0a481102ff971b4/automating-real-work-with-muse-connectors-scheduled-tasks-58co", "note": "Limits on how many or how often were not found." },
+    { "feature": "Spaces", "status": "available", "since": "2026-11-06", "confidence": "reported", "checked": "2026-12-07", "source": "https://www.marketscale.com/industries/software-and-technology/meta-muse-spaces-ai-agent-trackers-planners", "note": "Personal workspaces; sharing with other people was reported as not yet available." },
+    { "feature": "Uploading your own skills in the app", "status": "not available", "since": null, "confidence": "single", "checked": "2026-12-07", "source": "https://www.aiagentslibrary.com/blog/meta-muse-skills/", "note": "Muse Code, the coding agent, does read skill folders (dev.meta.ai/docs/muse-code/extending)." },
+    { "feature": "Phone calls to businesses", "status": "unknown", "since": null, "confidence": "single", "checked": "2026-12-07", "source": "", "note": "Searched for and not confirmed on 7 December 2026." },
+    { "feature": "An email address of the agent's own", "status": "unknown", "since": null, "confidence": "single", "checked": "2026-12-07", "source": "", "note": "Searched for and not confirmed on 7 December 2026." },
+    { "feature": "Free plan limits", "status": "unknown", "since": null, "confidence": "single", "checked": "2026-12-07", "source": "", "note": "A free tier and paid plans are reported; the limits were not found." }
+  ]
+}

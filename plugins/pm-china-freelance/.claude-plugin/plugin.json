@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-china-freelance",
+  "version": "1.0.0",
+  "description": "Freelance and side income in mainland China: a service contract, a quote, invoice and payment paperwork, a payment-chasing script, a side-income plan and a gig earnings review.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "freelance",
+    "side-income",
+    "gig-work",
+    "contracts"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "pm-gamedev",
+  "displayName": "PM Skills: Gamedev",
+  "version": "1.0.0",
+  "description": "Game developers and small studios: design pitches, core loop specs, level briefs, playtest plans and synthesis, balance notes, economy tables, vertical slice definitions, live event briefs and patch notes.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "games",
+    "game-design",
+    "indie",
+    "playtest",
+    "live-ops"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

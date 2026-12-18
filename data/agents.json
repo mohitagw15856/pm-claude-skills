@@ -1,0 +1,429 @@
+{
+  "$comment": "Agent apps this library is set up for, and what is known about each. Nothing here was read on a vendor's own page unless the confidence says official; most facts come from one third-party source and are marked single. Routes say how a skill reaches the agent: paste (a card pasted into a chat), folder (a command that installs SKILL.md folders, where the vendor's coding tool reads them) and connector (an MCP server). Used by: pm-claude-skills agents, scripts/build-agents-page.mjs, tests/checks/agents.mjs.",
+  "reverify_days": 30,
+  "confidence_scale": {
+    "official": "stated on the vendor's own page",
+    "repo": "taken from a page in this repository, which carries its own sources",
+    "reported": "a news outlet or more than one independent source",
+    "single": "one third-party source; treat as unconfirmed"
+  },
+  "connector": "https://pm-skills-mcp.pm-claude-skills.workers.dev/",
+  "agents": [
+    {
+      "id": "claude-duet",
+      "name": "Claude Duet",
+      "maker": "Anthropic",
+      "kind": "personal agent",
+      "acts": "yes, with approval",
+      "default_style": null,
+      "routes": {
+        "paste": true,
+        "folder": "npx pm-claude-skills add --agent claude",
+        "connector": "yes"
+      },
+      "hub": "docs/duet/README.md",
+      "facts": [
+        {
+          "claim": "Launched 21 October 2026 as a US research preview; skills are uploaded to the Claude account.",
+          "confidence": "repo",
+          "source": "docs/duet/proactive-agents.md",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "muse",
+      "name": "Meta Muse",
+      "maker": "Meta",
+      "kind": "personal agent",
+      "acts": "yes, including purchases",
+      "default_style": null,
+      "routes": {
+        "paste": true,
+        "folder": "npx pm-claude-skills add --agent muse (Muse Code only)",
+        "connector": "reported"
+      },
+      "hub": "docs/MUSE.md",
+      "facts": [
+        {
+          "claim": "Launched 8 September 2026; no skill upload in the consumer app; Muse Code reads skill folders.",
+          "confidence": "repo",
+          "source": "docs/MUSE.md",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "dots",
+      "name": "ChatGPT Dots",
+      "maker": "OpenAI",
+      "kind": "personal agent",
+      "acts": "reported as read-only research",
+      "default_style": null,
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": "docs/DOTS.md",
+      "facts": [
+        {
+          "claim": "Announced 29 September 2026; always-on agents inside ChatGPT with read-only tools.",
+          "confidence": "repo",
+          "source": "docs/duet/proactive-agents.md",
+          "checked": "2026-12-07"
+        },
+        {
+          "claim": "Opened worldwide at the start of December 2026.",
+          "confidence": "single",
+          "source": "https://ashutoshai.com/ai-compass/2026/12/02/",
+          "checked": "2026-12-07"
+        },
+        {
+          "claim": "A ChatGPT Wallet lets agents complete purchases with card tokens.",
+          "confidence": "single",
+          "source": "https://dev.to/byteforgehq/the-latest-ai-tools-of-late-2026-explained-what-just-launched-what-it-actually-does-and-which-10j5",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "gemini-tasks",
+      "name": "Tasks in Gemini",
+      "maker": "Google",
+      "kind": "personal agent",
+      "acts": "reported: calls and payments in the US",
+      "default_style": null,
+      "routes": {
+        "paste": true,
+        "folder": "npx pm-claude-skills add --agent gemini (Gemini CLI only)",
+        "connector": "unknown"
+      },
+      "hub": "docs/GEMINI-TASKS.md",
+      "facts": [
+        {
+          "claim": "Rolling out free in several countries, with US features that make calls and payments for the user.",
+          "confidence": "single",
+          "source": "https://ashutoshai.com/ai-compass/2026/12/02/",
+          "checked": "2026-12-07"
+        },
+        {
+          "claim": "Gemini 4 Live and Live Translate, real-time audio models, were released on 2 December 2026.",
+          "confidence": "single",
+          "source": "https://ashutoshai.com/ai-compass/2026/12/02/",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "perplexity-computer",
+      "name": "Perplexity Computer",
+      "maker": "Perplexity",
+      "kind": "computer agent",
+      "acts": "reported",
+      "default_style": null,
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": "docs/cookbooks/parallel-agents-and-scripts.md",
+      "facts": [
+        {
+          "claim": "Runs up to 16 agents on different models at once, works inside Chrome through an extension, and takes voice calls on iOS, Android and CarPlay (24 November 2026).",
+          "confidence": "single",
+          "source": "https://en.wikipedia.org/wiki/Perplexity_AI",
+          "checked": "2026-12-07"
+        },
+        {
+          "claim": "The Agent API gained a Code Mode on 2 December 2026: one script that runs tool calls in parallel.",
+          "confidence": "single",
+          "source": "https://en.wikipedia.org/wiki/Perplexity_AI",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot",
+      "name": "Grok Bot",
+      "maker": "xAI",
+      "kind": "personal agent",
+      "acts": "unknown",
+      "default_style": null,
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": null,
+      "facts": [
+        {
+          "claim": "Reported to have arrived around 20 November 2026 with Google Ads and Analytics access.",
+          "confidence": "single",
+          "source": "https://hellogrowth.ai/en/blog/ai-news-november-2026",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "siri-ai",
+      "name": "Siri AI",
+      "maker": "Apple",
+      "kind": "assistant",
+      "acts": "unknown",
+      "default_style": "drive",
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": null,
+      "facts": [
+        {
+          "claim": "A rebuilt Siri entered beta on 14 September 2026 in English and added five languages on 26 October.",
+          "confidence": "single",
+          "source": "https://note.com/chotto_bit/n/n5c717867e9f7?hl=en",
+          "checked": "2026-12-07"
+        },
+        {
+          "claim": "Apple is reported to be weighing an App Store for AI agents; nothing is confirmed.",
+          "confidence": "reported",
+          "source": "https://dataconomy.com/2026/12/07/apple-weighs-dedicated-app-store-for-ai-agents/",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "agent-365",
+      "name": "Microsoft Agent 365",
+      "maker": "Microsoft",
+      "kind": "enterprise agent management",
+      "acts": "not applicable",
+      "default_style": null,
+      "routes": {
+        "paste": false,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": null,
+      "facts": [
+        {
+          "claim": "Cost Management and Business Analytics for Agent 365 were announced at Ignite 2026.",
+          "confidence": "single",
+          "source": "https://tooldirectory.ai/blog/ai-tools-news-november-2026",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "poke",
+      "name": "Poke",
+      "maker": "Poke",
+      "kind": "text-thread agent",
+      "acts": "unknown",
+      "default_style": "chat",
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": "docs/TEXT-AGENTS.md",
+      "facts": [
+        {
+          "claim": "Named among startup agents reporting hundreds of thousands of users.",
+          "confidence": "single",
+          "source": "https://a16z.com/100-gen-ai-apps-7/",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "instinct",
+      "name": "Instinct",
+      "maker": "Instinct",
+      "kind": "text-thread agent",
+      "acts": "unknown",
+      "default_style": "chat",
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": "docs/TEXT-AGENTS.md",
+      "facts": [
+        {
+          "claim": "Launched in August 2026 on iMessage.",
+          "confidence": "single",
+          "source": "https://a16z.com/100-gen-ai-apps-7/",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "lindy",
+      "name": "Lindy",
+      "maker": "Lindy",
+      "kind": "personal agent",
+      "acts": "unknown",
+      "default_style": null,
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": null,
+      "facts": [
+        {
+          "claim": "Named among startup agents reporting hundreds of thousands of users.",
+          "confidence": "single",
+          "source": "https://a16z.com/100-gen-ai-apps-7/",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "manus",
+      "name": "Manus",
+      "maker": "Manus",
+      "kind": "autonomous task agent",
+      "acts": "unknown",
+      "default_style": null,
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": null,
+      "facts": [
+        {
+          "claim": "Named as a 2026 breakout agent in one roundup.",
+          "confidence": "single",
+          "source": "https://www.bolderapps.com/blog-posts/a16z-top-100-ai-consumer-apps-2026",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "genspark",
+      "name": "Genspark",
+      "maker": "Genspark",
+      "kind": "autonomous task agent",
+      "acts": "unknown",
+      "default_style": null,
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": null,
+      "facts": [
+        {
+          "claim": "Named as a 2026 breakout agent in one roundup.",
+          "confidence": "single",
+          "source": "https://www.bolderapps.com/blog-posts/a16z-top-100-ai-consumer-apps-2026",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "xiaodou",
+      "name": "豆包 小豆 (Doubao Xiaodou)",
+      "maker": "ByteDance",
+      "kind": "personal agent",
+      "acts": "reported",
+      "default_style": "weixin",
+      "region": "cn",
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": "docs/zh/agent-apps.md",
+      "facts": [
+        {
+          "claim": "A personal AI assistant from Doubao opened an invite-only public test on 24 November 2026.",
+          "confidence": "reported",
+          "source": "https://juejin.cn/post/7715394391154114600",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "xiaoyuan",
+      "name": "元宝 小元 (Yuanbao Xiaoyuan)",
+      "maker": "Tencent",
+      "kind": "personal agent",
+      "acts": "unknown",
+      "default_style": "weixin",
+      "region": "cn",
+      "routes": {
+        "paste": true,
+        "folder": null,
+        "connector": "unknown"
+      },
+      "hub": "docs/zh/agent-apps.md",
+      "facts": [
+        {
+          "claim": "The Yuanbao team began recruiting first testers for a personal AI assistant on 27 November 2026.",
+          "confidence": "single",
+          "source": "https://juejin.cn/post/7715394391154114600",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "qianwen",
+      "name": "千问 (Qwen)",
+      "maker": "Alibaba",
+      "kind": "personal agent",
+      "acts": "reported",
+      "default_style": "weixin",
+      "region": "cn",
+      "routes": {
+        "paste": true,
+        "folder": "npx pm-claude-skills add --agent qwen (Qwen Code only)",
+        "connector": "unknown"
+      },
+      "hub": "docs/zh/agent-apps.md",
+      "facts": [
+        {
+          "claim": "Reported to have grown on features that get errands done; QwenWork is described as a work agent for documents, websites and computer tasks.",
+          "confidence": "single",
+          "source": "https://www.secondtalent.com/resources/chinese-ai-agents/",
+          "checked": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "kimi-work",
+      "name": "Kimi Work",
+      "maker": "Moonshot AI",
+      "kind": "work agent",
+      "acts": "unknown",
+      "default_style": null,
+      "region": "cn",
+      "routes": {
+        "paste": true,
+        "folder": "npx pm-claude-skills add --agent kimi (Kimi CLI only)",
+        "connector": "unknown"
+      },
+      "hub": "docs/zh/agent-apps.md",
+      "facts": [
+        {
+          "claim": "Described as offering plugins and custom skills, scheduled tasks, a daily research briefing, local folders and a browser agent; the skill file format was not confirmed.",
+          "confidence": "single",
+          "source": "https://blog.sandbase.ai/china-personal-ai-assistants-2026-xiaodou/",
+          "checked": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "context": [
+    {
+      "claim": "Rules on human-like AI interaction services took effect in mainland China on 15 July 2026; Yuanbao, Doubao and Qwen announced the removal of user-made agent features around that date.",
+      "confidence": "reported",
+      "source": "https://finance.sina.com.cn/jjxw/2026-07-05/doc-iniftwia8955237.shtml",
+      "checked": "2026-12-07"
+    }
+  ]
+}

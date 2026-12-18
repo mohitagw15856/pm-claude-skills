@@ -17,7 +17,7 @@ npx pm-claude-skills setup
 - **Remove it all**: `npx pm-claude-skills uninstall` removes only files this library wrote; your own skills and rules stay. Backups live under `~/.pm-skills/backups/`.
 - **MCP** (optional, Claude Code): `claude mcp add pm-skills -- npx -y -p pm-claude-skills pm-claude-skills-mcp`
 
-Supported agents are the ones `npx pm-claude-skills list` names (Claude Code, Hermes, Codex, OpenClaw, Copilot, Gemini CLI, Cursor, Windsurf, Aider, Kilo Code, Trae, Qoder, Lingma, CodeBuddy); each uses that tool's documented skill or rule format. Tools with no local config folder (ChatGPT, Gemini web) take the copy-paste route via [`exports/`](../exports/) instead, and the OpenAI Agents SDK loads the `exports/openai-agents/` definitions as data. The manual, per-tool steps follow below.
+Supported agents are the ones `npx pm-claude-skills list` names (Claude Code, Hermes, Codex, OpenClaw, Copilot, Gemini CLI, Muse Code, Cursor, Windsurf, Aider, Kilo Code, Trae, Qoder, Lingma, CodeBuddy); each uses that tool's documented skill or rule format. Tools with no local config folder (ChatGPT, Gemini web) take the copy-paste route via [`exports/`](../exports/) instead, and the OpenAI Agents SDK loads the `exports/openai-agents/` definitions as data. The manual, per-tool steps follow below.
 
 ## Other ways in
 

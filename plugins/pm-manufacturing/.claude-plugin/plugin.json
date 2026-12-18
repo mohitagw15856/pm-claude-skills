@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-manufacturing",
+  "version": "1.0.0",
+  "description": "Plant, production and quality teams: shift handovers, work instructions, changeover and OEE analysis, non-conformance and corrective action, gemba actions, kaizen charters and first-article summaries.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "manufacturing",
+    "quality",
+    "lean",
+    "production",
+    "plant"
+  ]
+}

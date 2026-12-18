@@ -5,6 +5,8 @@ description: "Generate a structured content calendar for any brand, product, or 
 
 # Content Calendar Skill
 
+> **Not quite this?** Use `cn-official-account-content-calendar` when the plan is for a WeChat official account (公众号).
+
 This skill generates a structured content calendar from brand inputs. It produces ready-to-use calendar entries with topics, formats, channels, and opening hooks — usable for social media, blogs, newsletters, or multi-channel campaigns.
 
 ## Required Inputs

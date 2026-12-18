@@ -1,0 +1,12 @@
+{
+  "_comment": "Agent stores in mainland China and the field limits of their listing forms. Every limit starts as null because none has been read off a live form by the maintainers: fill a number in only after seeing it on the store's own page, and set 'checked' to the date. integrations/cn-agent-stores/fit.mjs trims a kit to whatever limits are set, and says so when none is.",
+  "stores": [
+    { "id": "coze", "name": "扣子 Coze", "limits": { "name": null, "intro": null, "opener": null, "openers": null, "persona": null }, "checked": null },
+    { "id": "yuanqi", "name": "腾讯元器", "limits": { "name": null, "intro": null, "opener": null, "openers": null, "persona": null }, "checked": null },
+    { "id": "wenxin", "name": "文心智能体平台", "limits": { "name": null, "intro": null, "opener": null, "openers": null, "persona": null }, "checked": null },
+    { "id": "tongyi", "name": "通义智能体", "limits": { "name": null, "intro": null, "opener": null, "openers": null, "persona": null }, "checked": null },
+    { "id": "zhipu", "name": "智谱清言智能体", "limits": { "name": null, "intro": null, "opener": null, "openers": null, "persona": null }, "checked": null },
+    { "id": "kimi", "name": "Kimi+", "limits": { "name": null, "intro": null, "opener": null, "openers": null, "persona": null }, "checked": null },
+    { "id": "doubao", "name": "豆包智能体", "limits": { "name": null, "intro": null, "opener": null, "openers": null, "persona": null }, "checked": null }
+  ]
+}

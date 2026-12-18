@@ -40,6 +40,21 @@ export const GENERATORS = [
   'scripts/build-model-guidance.mjs',
   'scripts/build-trust-numbers.mjs',
   'scripts/build-readme-onboarding.mjs',
+  // The pages for Chinese-speaking users that derive from the catalogue.
+  'scripts/build-cn-model-table.mjs',
+  'scripts/build-cn-agent-listings.mjs',
+  'scripts/check-cn-sources.mjs',
+  'scripts/cn-review-board.mjs',
+  'scripts/zh-trigger-audit.mjs',
+  'scripts/build-cn-lite.mjs',
+  'scripts/zh-translation-queue.mjs',
+  // What stands behind each skill, and the pages that read it.
+  'scripts/build-skill-proof.mjs',
+  'scripts/build-local-pack.mjs',
+  'scripts/retire-report.mjs',
+  'scripts/build-requests.mjs',
+  'scripts/build-works-with.mjs',
+  'scripts/build-china-report.mjs',
 ];
 
 function main() {

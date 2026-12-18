@@ -9,6 +9,296 @@
   },
   "plugins": [
     {
+      "name": "pm-law-chinese-clients",
+      "source": "plugins/pm-law-chinese-clients",
+      "description": "Advising Chinese state-owned and listed companies on overseas projects: internal approval papers, disclosure questions, board risk memos in Chinese and question packs for counsel in each region."
+    },
+    {
+      "name": "pm-law-construction-disputes",
+      "source": "plugins/pm-law-construction-disputes",
+      "description": "Construction disputes on international projects: extension of time narratives, termination notice checks, dispute board referrals, quantum schedules and settlement options papers."
+    },
+    {
+      "name": "pm-law-construction-advisory",
+      "source": "plugins/pm-law-construction-advisory",
+      "description": "Advisory work on international construction contracts: particular conditions comparison, back-to-back subcontract checks, bond calls, force majeure notices, interface risk and payment tracking."
+    },
+    {
+      "name": "pm-law-investment",
+      "source": "plugins/pm-law-investment",
+      "description": "Cross-border investment in energy and infrastructure: due diligence request lists and red-flag reports, share purchase and joint venture issues lists, concession and offtake reviews, and financing questions."
+    },
+    {
+      "name": "pm-law-practice",
+      "source": "plugins/pm-law-practice",
+      "description": "Running a legal practice day to day: matter opening and conflict summaries, time narratives, bilingual client alerts, pitch tailoring and research memos for trainees and paralegals."
+    },
+    {
+      "name": "pm-law-outbound",
+      "source": "plugins/pm-law-outbound",
+      "description": "Cross-border work for Chinese clients going abroad: instructing local counsel, multi-jurisdiction question matrices, outbound approval questions, data transfer questions and sanctions screening questions."
+    },
+    {
+      "name": "pm-law-arbitration",
+      "source": "plugins/pm-law-arbitration",
+      "description": "International arbitration support for cross-border disputes: clause checks, institution comparison, bilingual witness interviews, document review protocols, procedural timetables and enforcement questions."
+    },
+    {
+      "name": "pm-law-construction",
+      "source": "plugins/pm-law-construction",
+      "description": "Construction, infrastructure and energy contracts for lawyers and contract managers: notice obligations, claim notices, delay chronologies, variation logs, overseas bid risk and EPC review."
+    },
+    {
+      "name": "pm-law-bilingual",
+      "source": "plugins/pm-law-bilingual",
+      "description": "Bilingual legal work between English and Chinese: clause alignment, governing-language checks, matter glossaries, translation review and summaries for readers of one language."
+    },
+    {
+      "name": "pm-china-family-learning",
+      "source": "plugins/pm-china-family-learning",
+      "description": "Chinese families and school: a 中考 plan, a screen-time agreement, a holiday study plan, the talk after exam results, parent-group messages and a study-habit plan."
+    },
+    {
+      "name": "pm-china-public-sector",
+      "source": "plugins/pm-china-public-sector",
+      "description": "Daily writing inside Chinese government bodies and public institutions: meeting minutes, work summaries, rectification reports, speech drafts, bulletins and field research reports."
+    },
+    {
+      "name": "pm-china-small-shop",
+      "source": "plugins/pm-china-small-shop",
+      "description": "The Chinese small shop and restaurant owner: review replies, group-buying offers, a staff rota, daily takings, an opening plan and messages to regulars."
+    },
+    {
+      "name": "pm-china-factory-floor",
+      "source": "plugins/pm-china-factory-floor",
+      "description": "The Chinese factory floor: shift handover, a production daily report, supplier delivery chasers, equipment checks, the pre-shift safety talk and first article inspection."
+    },
+    {
+      "name": "pm-greater-china",
+      "source": "plugins/pm-greater-china",
+      "description": "Hong Kong, Taiwan and Macau everyday admin in Traditional Chinese with local terms: tenancy agreements, salaries tax and 綜所稅 prep, employment contracts and a Macau newcomer question list."
+    },
+    {
+      "name": "pm-china-xiaohongshu",
+      "source": "plugins/pm-china-xiaohongshu",
+      "description": "Running a 小红书 account beyond a single note: account positioning, a keyword plan, a brand collaboration brief, cover and title tests, a note data review and comment and message replies."
+    },
+    {
+      "name": "pm-china-wechat-ops",
+      "source": "plugins/pm-china-wechat-ops",
+      "description": "Operating on WeChat: a 私域 community plan, an official-account content calendar, 朋友圈 copy, a community activity SOP, a 企业微信 welcome flow and mini-programme launch notes."
+    },
+    {
+      "name": "pm-china-short-video",
+      "source": "plugins/pm-china-short-video",
+      "description": "Running a short-video account on Douyin, Kuaishou, Bilibili or 视频号: account positioning, a hook bank, a series plan, a shot list, a data review and comment replies."
+    },
+    {
+      "name": "pm-china-rural",
+      "source": "plugins/pm-china-rural",
+      "description": "Rural China: a farmers' cooperative plan, farm-produce online listings, a village project application, a 民宿 plan, a family farm ledger and a plain-language village notice."
+    },
+    {
+      "name": "pm-china-property",
+      "source": "plugins/pm-china-property",
+      "description": "Renting and buying a home in mainland China: rental contract decoder, home-buying checklist, renovation quote comparison, deposit dispute letter, handover inspection and mortgage questions."
+    },
+    {
+      "name": "pm-china-livestream",
+      "source": "plugins/pm-china-livestream",
+      "description": "Live commerce in mainland China beyond the script: a session run sheet, product selection and line-up, a post-stream review, a claims check, host training and a traffic plan."
+    },
+    {
+      "name": "pm-china-healthcare",
+      "source": "plugins/pm-china-healthcare",
+      "description": "Seeing a doctor in mainland China: hospital visit prep, a plain-language reader for reports, chronic-illness follow-up notes, a second-opinion brief, a discharge plan and a family medication list."
+    },
+    {
+      "name": "pm-china-graduate-jobs",
+      "source": "plugins/pm-china-graduate-jobs",
+      "description": "Graduate job hunting in mainland China, in depth: a recruitment-season calendar, group interview drills, offer comparison, 三方协议 questions, an internship-to-offer plan and a gap-year plan."
+    },
+    {
+      "name": "pm-china-going-global",
+      "source": "plugins/pm-china-going-global",
+      "description": "出海 for Chinese companies: an overseas trade show plan, a localisation brief, a compliance question list, an overseas entity question list, a go-to-market plan and a first overseas hires plan."
+    },
+    {
+      "name": "pm-china-freelance",
+      "source": "plugins/pm-china-freelance",
+      "description": "Freelance and side income in mainland China: a service contract, a quote, invoice and payment paperwork, a payment-chasing script, a side-income plan and a gig earnings review."
+    },
+    {
+      "name": "pm-china-foreigners",
+      "source": "plugins/pm-china-foreigners",
+      "description": "For foreign nationals living in mainland China, in English with the Chinese terms: arrival setup, a work-permit document list, payments and apps, a rental guide, a hospital visit guide and a departure checklist."
+    },
+    {
+      "name": "pm-china-finance-careers",
+      "source": "plugins/pm-china-finance-careers",
+      "description": "Finance careers in mainland China: a CPA study planner, a securities and fund qualification planner, bank interview and written-test prep, a finance CV and an audit busy-season plan."
+    },
+    {
+      "name": "pm-china-elder-care",
+      "source": "plugins/pm-china-elder-care",
+      "description": "Caring for ageing parents in mainland China: a home care plan, care-home comparison, a family care rota, a hospital escort brief, a family care meeting and a home safety check."
+    },
+    {
+      "name": "pm-china-cross-border-sellers",
+      "source": "plugins/pm-china-cross-border-sellers",
+      "description": "Cross-border e-commerce for Chinese sellers on Amazon, Temu, TikTok Shop, AliExpress or an own site: unit economics, returns policy, logistics comparison, review replies, compliance questions and an ad brief."
+    },
+    {
+      "name": "pm-uk",
+      "source": "plugins/pm-uk",
+      "description": "United Kingdom everyday admin: Self Assessment records, payslips and tax codes, deposit disputes, council tax, NHS complaints, subject access requests, flexible working, school appeals and money claims."
+    },
+    {
+      "name": "pm-therapists",
+      "source": "plugins/pm-therapists",
+      "description": "Therapists and counsellors: intake summaries, session notes, treatment plans, safety plan records, referrer letters, supervision prep, endings and practice policies."
+    },
+    {
+      "name": "pm-telecoms",
+      "source": "plugins/pm-telecoms",
+      "description": "Telecom operators and ISPs: maintenance change requests, major incident reports, plan-change notices, wayleave letters, porting disputes, cell capacity notes, interconnect terms, field job packs and retention rules."
+    },
+    {
+      "name": "pm-social-work",
+      "source": "plugins/pm-social-work",
+      "description": "Social workers: assessment write-ups, chronologies, case notes, court and panel reports, plans in plain language, meeting minutes, supervision and closure."
+    },
+    {
+      "name": "pm-podcasters",
+      "source": "plugins/pm-podcasters",
+      "description": "Independent podcasters: show concepts, season plans, episode outlines, guest pitches and prep, trailer scripts, edit notes, listener surveys, sponsorship packages from real numbers and episode retrospectives."
+    },
+    {
+      "name": "pm-photo-film",
+      "source": "plugins/pm-photo-film",
+      "description": "Photographers and small production crews: shot lists, call sheets, recce reports, release checklists, quotes and licences in plain words, delivery notes, interview plans, budget top sheets and post handovers."
+    },
+    {
+      "name": "pm-nordics",
+      "source": "plugins/pm-nordics",
+      "description": "Nordic everyday admin: Swedish deklaration, föräldrapenning and sublets, Norwegian skattemelding and NAV, Danish årsopgørelse and a-kasse, Finnish verokortti and Kela, and a move-in registration checklist."
+    },
+    {
+      "name": "pm-mobile-dev",
+      "source": "plugins/pm-mobile-dev",
+      "description": "Mobile app teams: review rejection responses, phased rollout plans, crash triage, permission rationales, push strategy, deep link maps, offline and sync specs, performance regressions and OS support decisions."
+    },
+    {
+      "name": "pm-ml-engineering",
+      "source": "plugins/pm-ml-engineering",
+      "description": "Machine learning engineers: labelling guidelines, split and leakage reviews, experiment write-ups, slice error analysis, offline-online gap investigations, feature specs, retraining policies and reproducibility checks."
+    },
+    {
+      "name": "pm-maritime",
+      "source": "plugins/pm-maritime",
+      "description": "Shipping and port teams: port call briefs, voyage report digests, charter party decodes, laytime statement checks, crew change plans, incident reports, inspection responses, bunker and cargo letters, berth-delay notices."
+    },
+    {
+      "name": "pm-manufacturing",
+      "source": "plugins/pm-manufacturing",
+      "description": "Plant, production and quality teams: shift handovers, work instructions, changeover and OEE analysis, non-conformance and corrective action, gemba actions, kaizen charters and first-article summaries."
+    },
+    {
+      "name": "pm-local-services",
+      "source": "plugins/pm-local-services",
+      "description": "Local service businesses such as cleaners, gardeners and plumbers: enquiry replies, survey notes, booking reminders, completion reports, complaint recovery, service plans, listing copy and job costing."
+    },
+    {
+      "name": "pm-libraries-museums",
+      "source": "plugins/pm-libraries-museums",
+      "description": "Libraries, museums and archives: weeding rationales, finding aids, exhibition labels, condition reports, loan checklists, acquisition proposals, enquiry replies, programme plans and digitisation briefs."
+    },
+    {
+      "name": "pm-interior-design",
+      "source": "plugins/pm-interior-design",
+      "description": "Interior designers and small studios: client briefs, concept statements, FF&E and finishes schedules, fee proposals, procurement trackers, snag lists, lighting briefs, variation notes and handover packs."
+    },
+    {
+      "name": "pm-gamedev",
+      "source": "plugins/pm-gamedev",
+      "description": "Game developers and small studios: design pitches, core loop specs, level briefs, playtest plans and synthesis, balance notes, economy tables, vertical slice definitions, live event briefs and patch notes."
+    },
+    {
+      "name": "pm-france",
+      "source": "plugins/pm-france",
+      "description": "France everyday admin: déclaration de revenus, bulletin de paie, lettre de résiliation, mise en demeure, dépôt de garantie, dossier CAF, rupture conventionnelle, dossier de location and lettre de motivation."
+    },
+    {
+      "name": "pm-fitness",
+      "source": "plugins/pm-fitness",
+      "description": "Personal trainers, coaches and studio owners: client intake summaries, training block plans, session plans, exercise swaps, progress reviews, class timetables, pricing packages, retention plans and incident reports."
+    },
+    {
+      "name": "pm-faith-community",
+      "source": "plugins/pm-faith-community",
+      "description": "Faith and community groups: weekly notices, volunteer rotas and roles, annual meeting packs, hall hire, appeals and thanks, safeguarding records, welcome packs and visiting notes."
+    },
+    {
+      "name": "pm-energy-utilities",
+      "source": "plugins/pm-energy-utilities",
+      "description": "Electricity, gas, water and renewables teams: planned-works notices, asset condition, switching reviews, regulatory narratives, vulnerable-customer plans, billing disputes, grid connection and PPAs."
+    },
+    {
+      "name": "pm-doctors",
+      "source": "plugins/pm-doctors",
+      "description": "Doctors and GPs: referral letters, results letters, clinic letters, fit-for-work statements, safety-netting, handover, complaints, significant events and appraisal."
+    },
+    {
+      "name": "pm-canada",
+      "source": "plugins/pm-canada",
+      "description": "Canada everyday admin: tax slips and return records, notices of assessment, tenancy board applications, EI claims, termination pay, registered accounts, benefits checklists, access requests and demand letters."
+    },
+    {
+      "name": "pm-brazil",
+      "source": "plugins/pm-brazil",
+      "description": "Brazil everyday admin: holerite, férias and décimo terceiro, MEI obligations, FGTS and seguro-desemprego, contrato de aluguel, Procon complaints, INSS requests, documents setup and Juizado Especial prep."
+    },
+    {
+      "name": "pm-biotech-lab",
+      "source": "plugins/pm-biotech-lab",
+      "description": "Life-science labs and trial operations: notebook entries, SOP drafts, experiment plans with controls, deviation records, sample inventories, equipment records, data updates, monitoring reports and consent checks."
+    },
+    {
+      "name": "pm-aviation",
+      "source": "plugins/pm-aviation",
+      "description": "Airline, airport and ground-handling teams: safety reports, disruption notices, recovery briefs, turnaround debriefs, control-centre handovers, audit responses, briefing sheets and baggage replies."
+    },
+    {
+      "name": "pm-authors",
+      "source": "plugins/pm-authors",
+      "description": "Authors of fiction and non-fiction: query letters, synopses, non-fiction proposals, chapter outlines, beta reader briefs, revision plans from editorial notes, cover copy, series bibles and self-publishing launch plans."
+    },
+    {
+      "name": "pm-anz",
+      "source": "plugins/pm-anz",
+      "description": "Australia and New Zealand everyday admin: ATO return records, payslip and super checks, bond disputes, Centrelink claims, dismissal facts, Inland Revenue summaries, Tenancy Tribunal prep, grievances and arrival setup."
+    },
+    {
+      "name": "pm-china-agents",
+      "source": "plugins/pm-china-agents",
+      "description": "个人 AI 助理（会办事的 AI）在中国大陆的用法：上手与授权顺序、让 AI 办事的交代清单（验证码、实名、付款必须本人）、支付限额与免密设置、帮爸妈安全使用并防 AI 拟声换脸诈骗，以及拟人化互动服务新规的逐条自查（只依据用户提供的官方文本，不是法律意见）。Personal AI assistants that act, for mainland China: setup and authorisation order, an errand brief, payment limits, a guide for ageing parents, and a clause-by-clause self-check against the human-like interaction rules."
+    },
+    {
+      "name": "pm-agent-apps",
+      "source": "plugins/pm-agent-apps",
+      "description": "Skills for the agent apps people are using now, whichever one you picked: set up an agent you text, choose between agent apps, switch from one to another, give it a wallet with limits enforced at the bank, audit the AI plans you pay for, hand over a long task, run a job on several agents at once, check the numbers it reports, brief it for a translated call or for dealing with another party's agent, and agree rules at home and for children. Also a brief and a launch audit for apps built with prompt-to-app tools. Vendor-neutral; nothing here asserts how a named product works."
+    },
+    {
+      "name": "pm-agent-product",
+      "source": "plugins/pm-agent-product",
+      "description": "For teams building or serving AI agents that act: an access policy for visiting agents, an approval prompt teardown, a human-in-the-loop disclosure check, agent traffic metrics, usage meter design, a launch gate for features that take real-world actions, and a per-country rollout gate."
+    },
+    {
+      "name": "pm-muse",
+      "source": "plugins/pm-muse",
+      "description": "Skills for personal agents that act and buy on your behalf, written with Meta Muse in mind and usable with any agent of that kind: a readiness audit, a purchase approval gate, an action receipt, a scheduled task spec, a memory audit, a spoken brief, a connector submission brief and a checkout readiness review for the selling side. Also rules for an inbox the agent answers, a brief for phone calls it makes, a consent check before it shares other people's details, a desktop access plan, a usage budget and a live page teardown."
+    },
+    {
       "name": "pm-learning-growth",
       "source": "plugins/pm-learning-growth",
       "description": "Growth for learning and habit products, measured by whether people keep learning: streak design, onboarding experiments, guardrail metrics and a welcome back for learners who have been away"
@@ -721,7 +1011,7 @@
     {
       "name": "pm-essentials",
       "source": "plugins/pm-essentials",
-      "description": "Core PM skills: PRD Template, Meeting Notes, Stakeholder Update, User Research Synthesis, and Competitive Analysis. The 5 skills every PM needs first."
+      "description": "Core skills to start with: PRD template, meeting notes and action items, stakeholder update, user research synthesis, competitive analysis, a decision journal, voice notes to a document, tracked changes in Word, a writing style fingerprint, and which-skill to find the rest"
     },
     {
       "name": "pm-discovery",
@@ -882,6 +1172,11 @@
       "name": "pm-veterinary",
       "source": "plugins/pm-veterinary",
       "description": "The veterinary practice pack: tiered treatment plans with honest owner estimates, the compassionate euthanasia conversation, plain-language discharge notes, and life-stage wellness plans"
+    },
+    {
+      "name": "pm-top-50",
+      "source": "plugins/pm-top-50",
+      "description": "Fifty skills with the most behind them: every one is production-ready and has an eval case kept with it. One small plugin to install first, and the one submitted to plugin directories that limit size"
     }
   ]
 }

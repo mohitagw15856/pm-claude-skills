@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-law-chinese-clients",
+  "version": "1.0.0",
+  "description": "Advising Chinese state-owned and listed companies on overseas projects: internal approval papers, disclosure questions, board risk memos in Chinese and question packs for counsel in each region.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "china",
+    "state-owned",
+    "listed-company",
+    "outbound",
+    "board"
+  ]
+}

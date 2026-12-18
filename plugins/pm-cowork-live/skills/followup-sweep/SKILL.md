@@ -7,6 +7,7 @@ duet:
   default_action: draft
   requires_approval: send
   cadence: daily
+  action_class: act
 ---
 
 # Follow-up Sweep (Live)

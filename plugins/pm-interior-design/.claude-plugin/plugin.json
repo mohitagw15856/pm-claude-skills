@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "pm-interior-design",
+  "version": "1.0.0",
+  "description": "Interior designers and small studios: client briefs, concept statements, FF&E and finishes schedules, fee proposals, procurement trackers, snag lists, lighting briefs, variation notes and handover packs.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "interior-design",
+    "ffe",
+    "fit-out",
+    "residential",
+    "studio"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mohitagw15856.github.io/pm-claude-skills/schemas/spend-ledger.schema.json",
+  "title": "Spend ledger",
+  "description": "Limits and a record of charges for an agent that can buy (docs/SPEND-LEDGER.md). Written and read by: pm-claude-skills spend.",
+  "type": "object",
+  "required": ["version", "currency", "limits", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$", "description": "ISO 4217 code. One ledger, one currency." },
+    "limits": {
+      "type": "object",
+      "required": ["per_purchase", "per_month"],
+      "additionalProperties": false,
+      "properties": {
+        "per_purchase": { "$ref": "#/$defs/amount" },
+        "per_month": { "$ref": "#/$defs/amount" }
+      }
+    },
+    "merchants": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "allow": { "type": "array", "items": { "type": "string", "minLength": 1 }, "description": "If not empty, only these merchants are within limits." },
+        "deny": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "merchant", "amount"],
+        "additionalProperties": false,
+        "properties": {
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "merchant": { "type": "string", "minLength": 1 },
+          "amount": { "$ref": "#/$defs/amount" },
+          "note": { "type": "string" },
+          "approved_by": { "type": "string" },
+          "within_limits": { "type": "boolean" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "amount": { "type": "string", "pattern": "^\\d+\\.\\d{2}$", "description": "An amount with two decimal places, as a string." }
+  }
+}

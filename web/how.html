@@ -53,6 +53,7 @@
 <script src="easy-read.js"></script>
 <script src="teach-mode.js"></script>
 <script src="code-switch.js"></script>
+<script src="skills-data.js"></script>
 <script>
 (function () {
   var WORKER = 'https://pm-skills-mcp.pm-claude-skills.workers.dev';
@@ -76,8 +77,8 @@
   // The skills, plus their descriptions in the visitor's language when published.
   function load() {
     if (SKILLS) return Promise.resolve(SKILLS);
-    return Promise.all([fetch('skills.json').then(function (r) { return r.json(); }), PMi18nDesc.load(), PMCodeSwitch.ready]).then(function (res) {
-      SKILLS = res[0].skills.filter(function (s) { return !s.deprecated && s.instructions; });
+    return Promise.all([fetch('skills-index.json').then(function (r) { return r.json(); }), PMi18nDesc.load(), PMCodeSwitch.ready]).then(function (res) {
+      SKILLS = res[0].skills.filter(function (s) { return !s.deprecated; });
       SKILLS.forEach(function (s) { s.descL10n = res[1].descriptions[s.name] || ''; });
       return SKILLS;
     });
@@ -130,7 +131,7 @@
     return 'You answer "how do I" questions using ONLY the professional skills below. Write at most 180 words: a direct answer, then the few steps that matter most. ' +
       'Cite every step with the number of the skill it comes from, like [1] or [2]. If the skills do not cover the question, say so in one sentence instead of guessing. ' +
       'For legal, medical, tax or money questions add one short line that this is not professional advice. Plain text; no headings. Answer in the language the question is written in.' + (VOICE_ASKED ? ' The question was spoken and the answer will be read aloud: use short spoken sentences, no lists, no symbols, no URLs.' : '') + (q && PMCodeSwitch.mixed(q) ? ' The question mixes languages (for example Hinglish, Taglish or Spanglish): answer in the same natural mix, in the same script.' : '') + (window.PMEasyRead ? PMEasyRead.instruction() : '') + (window.PMTeachMode ? PMTeachMode.instruction() : '') + '\n\n' +
-      src.map(function (s, i) { return '[' + (i + 1) + '] ' + s.title + ' (' + s.name + ')\n' + s.description + '\n' + s.instructions.replace(/^---[\s\S]*?---/, '').slice(0, 3400); }).join('\n\n');
+      src.map(function (s, i) { return '[' + (i + 1) + '] ' + s.title + ' (' + s.name + ')\n' + s.description + '\n' + (s.instructions || '').replace(/^---[\s\S]*?---/, '').slice(0, 3400); }).join('\n\n');
   }
 
   function answerHtml(text, src) {
@@ -152,12 +153,12 @@
       }).join('') + '</div>';
       out.innerHTML = '<div class="answer"><span class="muted">Writing the answer…</span></div>' + sources;
       var key = el('apiKey').value.trim();
-      var call = key
+      var call = PMSkillsData.bodies(src).then(function () { return key
         ? fetch('https://api.anthropic.com/v1/messages', { method: 'POST', headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' },
             body: JSON.stringify({ model: 'claude-haiku-4-5-20251001', max_tokens: 600, system: system(src, q), messages: [{ role: 'user', content: q }] }) })
             .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error((j.error && j.error.message) || r.status); return (j.content || []).map(function (c) { return c.text || ''; }).join(''); }); })
         : fetch(WORKER + '/try', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt: q, system: system(src, q).slice(0, 12000) }) })
-            .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.message || j.error || r.status); return j.text; }); });
+            .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.message || j.error || r.status); return j.text; }); }); });
       call.then(function (text) {
         out.querySelector('.answer').innerHTML = answerHtml(text || '', src);
         if ('speechSynthesis' in window) {

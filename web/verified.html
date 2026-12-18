@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Verified skills: reviewed by a practitioner | PM Skills</title>
+<meta name="description" content="The skills a practitioner in the field has read and signed off, with the reviewer's credential and the date. The list is short on purpose and starts empty." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/verified.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .wrap { max-width: 920px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  table { border-collapse: collapse; font-size: 14px; margin: 10px 0; width: 100%; }
+  td, th { border: 1px solid var(--border); padding: 8px 12px; text-align: left; vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 14px 0; padding: 0; list-style: none; }
+  .cards li { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 12px 14px; }
+  .cards b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+  .cards span { font-size: 12.5px; color: var(--muted); }
+  input[type=search] { width: 100%; max-width: 420px; box-sizing: border-box; font-size: 15px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  .box { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 14px 18px; margin: 12px 0; }
+  .box ul { margin: 6px 0 0; padding-left: 20px; line-height: 1.8; font-size: 14.5px; }
+  .no { color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>Verified skills</h1><p class="tagline">Read and signed off by someone who does the job</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="wrap">
+  <p class="lead">Most skills here were written carefully and tested against a realistic request. That is different from a nurse, a solicitor or an accountant reading one and saying it is right. This page lists only the second kind.</p>
+  <div id="list" aria-live="polite"><p class="hint">Loading…</p></div>
+
+  <h2>What "verified" means here</h2>
+  <ul class="lead">
+    <li>A named practitioner read the whole skill and recorded a review, with their credential in their own words.</li>
+    <li>A review lapses after twelve months, or when the skill changes in substance, and the skill leaves this list until it is read again.</li>
+    <li>A review cannot be bought. Sponsors have no say in it.</li>
+  </ul>
+
+  <h2>Review a skill</h2>
+  <p class="lead">If you do the job a skill is about, an hour of your reading is worth more than another hundred skills. Start with the <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/EXPERT-REVIEW-PROGRAM.md" rel="noopener">expert review programme</a>, or in Chinese, <a href="https://gitee.com/mohitagw/pm-claude-skills/blob/main/docs/zh/reviewers.md" rel="noopener">审阅者计划</a>. The high-stakes skills waiting longest are in the <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/HUMAN-REVIEW-QUEUE.md" rel="noopener">review queue</a>.</p>
+  <p class="hint">Every other kind of evidence for a skill, from eval cases to measurements: <a href="proof.html">proof</a>.</p>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text !== undefined && text !== null) e.textContent = text; if (cls) e.className = cls; return e; }
+  var ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  fetch('skill-proof.json').then(function (r) { return r.json(); }).then(function (d) {
+    var skills = d.skills || {}, list = document.getElementById('list');
+    var names = Object.keys(skills).filter(function (n) { return ID.test(n) && skills[n] && skills[n].reviewed; }).sort();
+    list.textContent = '';
+    if (!names.length) {
+      var b = el('section', '', 'box');
+      b.appendChild(el('h2', 'None yet'));
+      b.appendChild(el('p', 'No skill in this library has been reviewed by a practitioner so far, out of ' + (d.totals && typeof d.totals.skills === 'number' ? d.totals.skills.toLocaleString('en-GB') : 'all of them') + '. That is the honest state, and the reason this page exists: the first reviews will be listed here, with the reviewer\'s credential and the date.'));
+      list.appendChild(b);
+      return;
+    }
+    var t = el('table'), head = el('tr');
+    ['Skill', 'Reviewed'].forEach(function (x) { var th = el('th', x); th.scope = 'col'; head.appendChild(th); });
+    var thead = el('thead'); thead.appendChild(head); t.appendChild(thead);
+    var body = el('tbody');
+    names.forEach(function (n) { var tr = el('tr'), td = el('td'), a = el('a', n); a.href = 'skill/' + n + '.html'; td.appendChild(a); tr.appendChild(td); tr.appendChild(el('td', String(skills[n].reviewed).slice(0, 10))); body.appendChild(tr); });
+    t.appendChild(body); list.appendChild(t);
+  }).catch(function () { document.getElementById('list').textContent = 'The list did not load.'; });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

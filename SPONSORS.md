@@ -16,7 +16,7 @@ This library is free and MIT-licensed. Sponsorship pays for the work that keeps 
   </a>
 </p>
 
-**FocuSee** holds the README banner. It went live on 25 November 2026.
+**FocuSee** is a main sponsor at the top of the README. It went live on 25 November 2026. One of the three main sponsor places is taken; two are open.
 
 ## Who you reach
 
@@ -50,33 +50,60 @@ Most visitors arrive from search. Stars and weekly npm downloads refresh daily i
 
 ## Placements for companies
 
-Each placement is sold by the month, to one sponsor at a time. Pricing is on request: email [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills) with the placement and the months you want.
+The top of the README holds up to three main sponsors. Every other placement goes to one sponsor at a time. All are sold by the month. Pricing is on request: email [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills) with the placement and the months you want.
 
 | Placement | Where it appears | What you supply |
 |---|---|---|
-| **README banner** | Top of the English README, directly under the title, labelled "Sponsored by". Light and dark versions. | Two PNG banners at 1200 by 300, alt text, a link |
+| **Main sponsor** (three places) | Top of the English README, directly under the title, labelled "Sponsored by". Up to three logos sit side by side at equal size, in the order the sponsors joined. Light and dark versions. | Two PNG banners at 1200 by 300 that still read clearly at 260 pixels wide, alt text, a link |
 | **Chinese README banner** | Top of `README.zh-CN.md`. The Gitee and GitCode mirrors show the Chinese README as their front page. | The same, with Chinese alt text |
 | **Playground and site** | Logo and link on the sponsor wall of the community page and in the playground footer | A logo, a link |
 | **Release newsletter** | One labelled sponsor line in the newsletter sent with each release | Up to 30 words and a link |
 | **Skill of the week** | "Supported by" line on the weekly featured-skill post | Up to 20 words and a link |
+| **Text row** (four places) | One line under the main sponsor logos at the top of the English README: your name as a link, then up to 20 words. | A name, a link, up to 20 words |
+| **Topic page** | One labelled line at the top of a [topic page](https://mohitagw15856.github.io/pm-claude-skills/topic/) on the site, such as web research, code review or founders. You do not choose or write the skills on the page. | A name, a link, up to 20 words |
+| **Supported provider** | For companies that sell model access: a named entry in the provider client and a usage guide in [docs/PROVIDERS.md](docs/PROVIDERS.md), labelled as sponsored and never the default | API documentation and a test key |
 | **Sponsored skill or bundle** | A skill about your own product, in a bundle labelled as sponsored. See the rules below. | Product documentation and a reviewer on your side |
+
+### Prices
+
+<!-- sponsor-prices:start (written by scripts/build-sponsor-block.mjs from sponsors.json) -->
+| Placement | Term | Price |
+|---|---|---|
+| Main sponsor | one month | on request |
+| Text row | one month | on request |
+| Chinese README banner | one month | on request |
+| Playground and site | one month | on request |
+| Release newsletter | per issue | on request |
+| Skill of the week | per post | on request |
+| Topic page | one month | on request |
+| Supported provider | one month | on request |
+| Sponsored skill or bundle | one month | on request |
+<!-- sponsor-prices:end -->
+
+Prices are set in `sponsors.json` and this table is written from it, so the page, the media kit and any quote always agree.
 
 The same information as a printable media kit: **[sponsor page](https://mohitagw15856.github.io/pm-claude-skills/sponsor.html)**.
 
-Placements can be combined. A natural pairing is a banner with a sponsored skill: for example a screen recording tool beside [`demo-video-kit`](skills/demo-video-kit/SKILL.md), or a design tool beside [`stitch-design-handoff`](skills/stitch-design-handoff/SKILL.md).
+Placements can be combined. A natural pairing is a main sponsor place with a sponsored skill: for example a screen recording tool beside [`demo-video-kit`](skills/demo-video-kit/SKILL.md), or a design tool beside [`stitch-design-handoff`](skills/stitch-design-handoff/SKILL.md).
 
 ## Terms
 
 - **Fixed term.** A slot runs for a term agreed up front, normally one month from the day it goes live, and carries its month in the repository history, for example "Add FocuSee sponsor banner (Nov 2026)".
-- **One sponsor per slot.** No rotation inside a term and no second banner beside yours.
+- **Three main sponsors at most.** The top of the README never carries more than three logos. They are shown at equal size, with no rotation inside a term. A line under the logos says how many places are open.
+- **How the row is drawn.** One main sponsor is shown as a full-width banner. With two or three, the logos share the row: about 400 pixels wide each for two, about 260 each for three.
+- **Sponsors who joined under the earlier terms.** A term agreed when the top of the README was sold to a single sponsor keeps that position to itself until the term ends, unless the sponsor agrees to share it sooner.
+- **One sponsor per slot everywhere else.** The Chinese README banner, the site wall, the newsletter line, skill of the week and a sponsored skill each go to one sponsor at a time.
 - **Renewal.** The current sponsor has first refusal on the next term until ten days before the current one ends. After that the slot is open to the next sponsor.
-- **Changeover.** The banner goes up on the first day of the term and comes down on the last. Marks are removed promptly when a term ends.
+- **Changeover.** The logo goes up on the first day of the term and comes down on the last. Marks are removed promptly when a term ends.
+- **Click counts, if you want them.** Your link can go through a counting address on the project's own server, which records one number per month and nothing about the visitor, then sends the reader on to your page. It is off unless you ask for it. Counts include automated visits, so read them beside your own analytics.
 - **Links.** UTM parameters are welcome. GitHub strips scripts and tracking pixels, so none are accepted.
 - **A polite no** to crypto, gambling and anything that conflicts with the project's trust model, whatever the budget.
 
 ## What you get back each month
 
-Within five days of the end of each term you receive a short report: repository views and unique visitors, views of the page your placement sits on, top referrers and npm downloads for the term. Clicks are counted on your side under your UTM campaign, since GitHub does not report outbound clicks. The report is produced by [`scripts/sponsor-report.mjs`](scripts/sponsor-report.mjs), so every sponsor gets the same figures from the same sources.
+Within five days of the end of each term you receive a short report, as a PDF if you prefer: repository views and unique visitors, views of the page your placement sits on, top referrers and npm downloads for the term. Clicks are counted on your side under your UTM campaign, since GitHub does not report outbound clicks. The report is produced by [`scripts/sponsor-report.mjs`](scripts/sponsor-report.mjs), so every sponsor gets the same figures from the same sources.
+
+If your link goes through the click counter, the report adds the month's clicks. It also lists the skills people run most, from opt-in usage pings ([docs/TELEMETRY.md](docs/TELEMETRY.md)): skill names and counts only.
 
 ## Sponsored skills: the rules
 
@@ -87,6 +114,7 @@ A sponsor may fund a skill or a bundle about its own product. To keep the librar
 3. **Same gates.** It passes the same SkillCheck, security audit and review as any other skill, and can be declined.
 4. **No bought results.** Sponsorship never buys eval scores, benchmark results, leaderboard position, or a mention inside an unsponsored skill.
 5. **Removable.** When the term ends the skill either becomes a normal community listing in [`COMMUNITY-SKILLS.md`](COMMUNITY-SKILLS.md), maintained by you, or is retired.
+6. **A free route is named.** Where a sponsored skill needs the sponsor's paid product, it also names a way to do the job without it, on a line that starts `> **Free alternative:**`. `scripts/check-sponsored-skills.mjs` enforces rules 1 and 6 for every skill that names a sponsor.
 
 ## Tiers for individuals
 

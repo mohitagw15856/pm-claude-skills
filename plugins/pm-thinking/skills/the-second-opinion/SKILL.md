@@ -7,7 +7,7 @@ description: "Deliberately take the opposite position from your leaning and make
 
 Ask most people (and most AI) for a second opinion and you get the first one again, agreed with more enthusiastically. This is built to disagree: whatever you're leaning toward, it takes the other side and makes you earn your position. Not to be contrarian — to give you the genuine second opinion you can't generate for yourself because you're already inside your own view.
 
-> **Not quite this?** Use `second-opinion-request` when you need to request a second medical opinion.
+> **Not quite this?** Use `second-opinion-request` when you need to request a second medical opinion. Use `cn-second-opinion-brief` when you want a second doctor's opinion on a diagnosis or treatment plan in mainland China.
 
 ## What This Skill Produces
 

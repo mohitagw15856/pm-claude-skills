@@ -10,6 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js" integrity="sha384-NNQgBjjuhtXzPmmy4gurS5X7P4uTt1DThyevz4Ua0IVK5+kazYQI1W27JHjbbxQz" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.9/dist/purify.min.js" integrity="sha384-3HPB1XT51W3gGRxAmZ+qbZwRpRlFQL632y8x+adAqCr4Wp3TaWwCLSTAJJKbyWEK" crossorigin="anonymous"></script>
 <script src="providers.js"></script>
+<script src="skills-data.js"></script>
 <script src="result-card.js"></script>
 <style>
   .grade-wrap { max-width: 820px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 18px 22px 70px; }
@@ -93,7 +94,7 @@ async function init(){
   el('resultBtn').addEventListener('click',shareResult);
   el('skillSelect').addEventListener('change',renderBased);
   document.querySelectorAll('input[name="mode"]').forEach(r=>r.addEventListener('change',applyMode));
-  try{ SKILLS=(await (await fetch('skills.json')).json()).skills; }catch(e){ setStatus('Could not load skills.',true); return; }
+  try{ SKILLS=(await (await fetch('skills-index.json')).json()).skills; }catch(e){ setStatus('Could not load skills.',true); return; }
   SKILLS.sort((a,b)=>a.title.localeCompare(b.title));
   for(const s of SKILLS){ const o=document.createElement('option'); o.value=s.name; o.textContent=s.title; el('skillSelect').appendChild(o); }
   const want=new URLSearchParams(location.search).get('skill');
@@ -144,6 +145,7 @@ async function run(){
     system=VIRAL_SYSTEM(el('platform').value);
   } else {
     const s=current(); if(!draft) return setStatus('Paste a draft to grade.',true);
+    await PMSkillsData.body(s);
     system=`You are a senior reviewer. Grade the user's existing artifact against the standard a top "${s.title}" should meet${s.source?', grounded in the framework it follows ('+s.source.replace(/\\*/g,'')+')':''}. Do NOT rewrite it from scratch — improve THEIR draft.\n\nReturn, in order:\n1. **Score** — rate 1–5 on **structure, completeness, usefulness, grounding**, one line each with why, then an overall /5.\n2. **Top gaps** — the most important specific, actionable problems, ranked.\n3. **Redline** — concrete edits and additions to fix the biggest gaps (quote what to change).\n\nUse the following skill as the rubric for what "good" looks like:\n${s.instructions}`;
   }
   if(window.pmTrack) pmTrack(viral?'grade/viral-score':'grade/'+(current()&&current().name||'skill'));

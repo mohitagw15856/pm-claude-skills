@@ -9,7 +9,126 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [90.0.0] - Construction and investment law - 2026-12-12
+
 ### Added
+- **Four more bundles for cross-border legal teams, twenty-one skills:** `pm-law-investment` (due diligence request list, red-flag report, share purchase and shareholders' agreement issues list, joint venture and consortium review, concession and offtake first read, financing questions), `pm-law-construction-advisory` (particular conditions comparison, back-to-back subcontract check, bond call response, force majeure and change in law notice, interface risk matrix, payment certificate tracker), `pm-law-construction-disputes` (extension of time narrative, termination notice check, dispute board referral outline, quantum claim schedule, settlement options paper) and `pm-law-chinese-clients` (internal approval paper for a state-owned client, listed company disclosure questions, board risk memo in Chinese, regional counsel question pack). Same rules as the first five bundles: no rule, time limit or threshold is stated as fact, PRC law points are questions for PRC counsel, days and figures are left to the delay and quantum experts. All are rated high-stakes. None has been reviewed by a practising lawyer or measured on a local model.
+- The guide for law firms (`docs/LAW-FIRMS.md`) and `law-firms.html` now list all forty-nine.
+
+### Changed
+- Chinese routing after these additions: `find` 81% first and 94% in the top three on 418 requests, keyword 84% and 96%, router 72% and 87%.
+
+## [89.0.0] - Cross-border law - 2026-12-11
+
+### Added
+- **Five bundles for cross-border legal work in English and Chinese, twenty-eight skills:** `pm-law-bilingual` (clause alignment, governing-language check, matter glossary, translation review, plain Chinese client explainer, Chinese document summary), `pm-law-construction` (notice tracker, claim notice, delay chronology, variation log, overseas bid questions, EPC red-flag review), `pm-law-arbitration` (clause check, institution comparison, witness interview guide, document review protocol, procedural timetable, enforcement questions), `pm-law-outbound` (local counsel instruction, multi-jurisdiction matrix, outbound approval questions, data transfer questions, sanctions screening questions) and `pm-law-practice` (matter opening, time narratives, client alerts, pitch tailoring, research memos). They state no rule, time limit, fee or threshold as fact, and frame every PRC law point as a question for PRC counsel. All are rated high-stakes. None has been reviewed by a practising lawyer.
+- **Guide for international law firms in China** (`docs/LAW-FIRMS.md`, `law-firms.html`), in English and Chinese: what the skills will not do, how to run them on a local model so client material stays on the machine, and how a lawyer can review one. The skills have not been measured on a local model.
+
+### Changed
+- Chinese routing after these additions: `find` 81% first and 95% in the top three on 418 requests (82% before), keyword 84% and 96%, router 72% and 86%.
+
+## [88.0.0] - Proof and China - 2026-12-11
+
+### Added
+- **Proof for every skill** (`scripts/build-skill-proof.mjs`, `web/skill-proof.json`, `proof.html`): the evidence on file for each skill, read from the eval cases, the uplift ledger, tester reports, small-model runs, practitioner reviews and the long-term-support list. A skill with nothing is shown as having nothing.
+- **Verified list** (`verified.html`): skills a practitioner has signed off. It is empty, and says so.
+- **Retirement candidates report** (`scripts/retire-report.mjs`, `docs/RETIREMENT-CANDIDATES.md`) and a "Finding candidates" section in the deprecation policy. The script retires nothing.
+- **`pm-top-50`**: fifty production-ready skills that each have an eval case, in under 200 files, for plugin directories that limit size.
+- **Four China bundles, six skills in each:** `pm-china-factory-floor`, `pm-china-small-shop`, `pm-china-public-sector`, `pm-china-family-learning`; and `cn-register-switch` in `pm-china-work`.
+- **Pages for Chinese-speaking users:** a voice page for older users (`cn-voice.html`), long-image posters drawn in the browser (`cn-long-image.html`) and a WeCom sidebar skill finder (`wecom-sidebar.html`, `docs/zh/wecom-sidebar.md`). The sidebar has not been tried inside a WeCom workspace.
+- **Chinese synonyms for routing** (`data/zh-aliases.json`), fifty more routing cases, and a translation queue of the two hundred most-used untranslated skills (`docs/zh/translation-queue.md`). Two skills were translated in this release, not two hundred.
+- **Store kit fitting** (`integrations/cn-agent-stores/fit.mjs`): cuts a kit to the limits you read off a store's form. No store limit has been verified, so none is filled in.
+- **Weekly post drafts** (`scripts/cn-weekly-post.mjs`) for Xiaohongshu and Bilibili, with no model call.
+- **Live-data runner** (`integrations/live-data`): gives a skill search results or the text of a page first, with your own SerpApi key or Crawlbase token. Not run against either service.
+- **Provider presets** (`PM_SKILLS_COMPAT_PRESET`, `bin/lib/provider-presets.json`): name a mainland model service and set only the key. Not live-tested against each provider.
+- **Free runs on a sponsor's credits** in the hosted Worker (`SPONSOR_RUN_*` secrets), off unless all four are set, counted per sponsor per month, and named under each answer. Needs a Worker redeploy; not run against a real sponsor endpoint.
+- **Sponsored-skill rule 6** in `SPONSORS.md` and a check (`scripts/check-sponsored-skills.mjs`): a sponsored skill names a free route.
+- **Sponsor statistics page** (`sponsor-stats.html`), a **works-with directory** (`works-with.html`, `docs/WORKS-WITH.md`) and a **requests board** (`requests.html`).
+- **Learning paths run as chains:** `chain path-<id>`, and `chain <id> --prompt` prints one prompt for any assistant, with no key.
+- **`team report`**: a team's agreed skills set against the evidence file, read locally.
+- **Local-first pack** (`docs/LOCAL-FIRST.md`): sixty short skills for small local models, chosen by size. None has a local measurement on file yet.
+- **Regional maintainers** (`docs/REGIONAL-MAINTAINERS.md`): two open seats. **Team edition** (`docs/TEAM-EDITION.md`): a proposal, nothing on sale.
+- **China edition of the annual report** (`docs/reports/china-2026.md`).
+- **Chinese demo clips**: ten more in `web/clips/`, and `build-demo-clips.mjs --skill <name> [--zh]` for one on demand.
+
+### Changed
+- Chinese routing on 418 requests: `find` 82% first and 95% in the top three, keyword 85% and 96%, router 72% and 86%. The synonyms were written after reading earlier misses, so part of the gain is fitted to this set.
+- `pm-essentials` described what it held two versions ago; its description now lists its eleven skills.
+- README: a "Where this is going" section, a v88 image, and the proof links in the trust section.
+
+## [87.0.0] - Professions, regions and China - 2026-12-11
+
+### Added
+- **China expansion, 15 new bundles and 90 skills** (six in each): `pm-china-healthcare`, `pm-china-property`, `pm-china-elder-care`, `pm-china-freelance`, `pm-china-livestream`, `pm-china-short-video`, `pm-china-xiaohongshu`, `pm-china-wechat-ops`, `pm-china-going-global`, `pm-china-cross-border-sellers`, `pm-china-finance-careers`, `pm-china-graduate-jobs`, `pm-china-rural`, `pm-china-foreigners` (answers in English) and `pm-greater-china` (Hong Kong, Taiwan and Macau, Traditional Chinese). None has been reviewed by a practitioner; rules, rates and deadlines are left for the reader to confirm with the authority each skill names.
+- **Group robot push for Feishu, DingTalk and WeCom** (`integrations/cn-group-webhooks`): posts a skill card through a group's own webhook, with no server. Not yet sent to a live group.
+- **Mainland model table and runner** (`docs/zh/models.md`, `integrations/cn-models`), generated from the playground's provider list. Not yet run with a live key.
+- **Agent store listing kits** (`integrations/cn-agent-stores`): one page per skill that has a Chinese version. Nothing has been submitted to a store.
+- **Mini-programme:** browse by bundle, favourites and recently viewed, stored on the phone only.
+- **Pages for Chinese-speaking users:** what to use at this time of year (`cn-now.html`), guided paths by role (`cn-paths.html`) and entry points that work from the mainland with a reachability check (`china-mirrors.html`).
+- **Chinese quality tools:** a trigger audit (`docs/zh/trigger-audit.md`), a reviewer programme in Chinese with a claim board (`docs/zh/reviewers.md`, `docs/zh/review-board.md`), an official-source map for policy-bound skills (`docs/zh/official-sources.md`, entries not yet confirmed one by one), Chinese descriptions for every new skill, four more full translations, and 168 more Chinese routing cases (368 in all).
+- **`scripts/mirror-extra.mjs`:** pushes main and the release tags to one more git host from your own machine, for hosts the scheduled mirror does not cover.
+- **26 new bundles, 234 skills** (nine in each), built with the scaffolder below. Professions: `pm-doctors`, `pm-therapists`, `pm-social-work`, `pm-faith-community`, `pm-manufacturing`, `pm-energy-utilities`, `pm-telecoms`, `pm-ml-engineering`, `pm-aviation`, `pm-maritime`, `pm-biotech-lab`, `pm-libraries-museums`, `pm-gamedev`, `pm-mobile-dev`, `pm-interior-design`, `pm-photo-film`, `pm-authors`, `pm-podcasters`, `pm-fitness`, `pm-local-services`. Regions: `pm-uk`, `pm-canada`, `pm-france`, `pm-nordics`, `pm-anz`, `pm-brazil`. The region skills state no rate, threshold or deadline; each names the official body to confirm it with. Every skill has an eval case. None of them has been reviewed by a practitioner in its field yet.
+- **`scripts/bundle-from-spec.mjs`:** builds a whole bundle from one spec file (every `SKILL.md` in the house layout, the bundle wiring and an eval case per skill), and refuses a name that is taken or that is an existing name reordered.
+- **Gap finder:** the hosted server counts `search_skills` queries that match nothing (short keyword queries only, nothing about the caller), shows them at `/stats/gaps`, and `scripts/gap-report.mjs` ranks them with open skill requests (`docs/TELEMETRY.md`).
+- **Sponsors:** a text row under the main sponsor logos (four places), a topic-page placement and a supported-provider placement; a price table in `SPONSORS.md` and the media kit, written from `sponsors.json`; an optional click counter (`/go/<id>` on the hosted Worker, one number per sponsor per month, nothing about the visitor); clicks, most-run skills and a PDF option in the monthly sponsor report; a "supported by" line for release notes and the weekly post; a Chinese sponsor guide (`docs/zh/sponsor.md`).
+- **`compatible` model provider:** any OpenAI-compatible service can be used by the commands that call a model, by setting three environment variables (`docs/PROVIDERS.md`).
+- **Pages:** ten animated skill clips (`clips.html`), six topic pages (`topic/`), eleven more profession pages (`for/`), and comparisons with custom GPTs, Anthropic's official skills and MCP servers.
+- **"Works with PM Skills" badge** (`docs/BADGE.md`).
+- **Scripts:** `release-create.mjs` attaches the offline bundle before a release is published; `add-tested-report.mjs` records a tester report; `usage-summary.mjs` lists the most-run skills from opt-in pings.
+
+### Changed
+- **The catalogue is read in parts.** Every page and the hosted server now load `skills-index.json` and one `skills-body/<bundle>.json` at a time, through a shared loader (`web/skills-data.js`), instead of the single `skills.json`. The single file is still published for tools that want everything at once, but no visitor downloads it, so the library can grow past the old 3 MB limit. A check (`tests/checks/skills-split.mjs`) keeps pages off it, and `web-budget.json` records the reason for each new limit.
+- **Hosted server memory:** it no longer holds every skill body; a body is fetched with its bundle when a skill is asked for.
+
+### Fixed
+- The Release assets workflow no longer fails on a release that already has its bundle.
+- The weekly post counted the library's skills from a fixed, out-of-date number.
+
+## [86.0.0] - Every agent app - 2026-12-07
+
+**1,470 skills across 179 bundles** (from 1,427 across 176 in v85.0.0).
+
+### Added
+- **One command for every agent app.** `pm-claude-skills agents` lists seventeen agent apps and how a skill reaches each; `agents show <id>` prints what is known with its source and date; `agents card <skill> --for <agent>` prints a paste card. The registry is `data/agents.json` (schema in `schemas/agents.schema.json`); most facts rest on one third-party source and are labelled that way.
+- **Card sizes and styles:** `--pocket` (under 1,500 characters), `--chat`, `--glance` (glasses, watch), `--drive` (heard in a car, no approvals until parked) and `--zh` (a Chinese opening and the 微信长度 rules). New output styles: `glance-sized`, `drive-safe`, `weixin-sized`.
+- **A paste card for every skill:** each skill page has a "Copy as paste card" button, and every skill has a card at `/card/<skill>.txt` on the site. 25 prebuilt pocket cards ship in `cards/` (12 more in Chinese in `cards/zh/`), with pages that add a QR code and a save-as-image button: `cards.html` and `cards-zh.html`.
+- **Starter packs by situation:** `agents packs` and `agents pack <id>` (first week, an agent you text, staying safe, family, small business, research, builder, 中国大陆).
+- **`get_card` on the hosted MCP server:** returns a pocket or full paste card, with optional chat, glance or drive rules. Read-only.
+- **Twenty-one skills for agent apps.** New `pm-agent-apps` bundle: `agent-chooser`, `text-agent-setup`, `agent-wallet-setup`, `agent-switch-plan`, `agent-subscription-audit`, `long-task-handoff`, `parallel-agent-brief`, `agent-metrics-verifier`, `agent-to-agent-brief`, `live-translate-brief`, `shared-household-agent-rules`, `family-agent-rules`, `agent-impersonation-check`, `agent-mistake-recovery`, `vibe-app-prd` and `vibe-app-launch-audit`. In `pm-agent-product`: `agent-fleet-cost-review`, `agent-store-listing`, `agent-ads-guardrails`, `byo-agent-policy` and `agent-ready-business-page`.
+- **Personal AI assistants in China.** New `pm-china-agents` bundle: `cn-ai-assistant-setup`, `cn-agent-errand-brief`, `cn-agent-payment-limits`, `cn-parents-ai-assistant-guide` and `cn-anthropomorphic-ai-selfcheck` (works only from the official text the user supplies; states no provisions and is not legal advice). 豆包小豆, 元宝小元, 千问 and Kimi Work are in the registry. Chinese guide: `docs/zh/agent-apps.md`; launch drafts: `docs/china-launch/v86-agents.md`.
+- **Pages:** `agents.html` and `agents-zh.html` (built from the registry), a landing page per agent in `web/agent/`, and guides in `docs/AGENT-APPS.md`, `docs/GEMINI-TASKS.md`, `docs/DOTS.md`, `docs/TEXT-AGENTS.md` and `docs/cookbooks/parallel-agents-and-scripts.md` (with a tested script, `integrations/mcp-parallel/parallel.mjs`).
+- **Watch list and tester reports:** `agents watch --due` lists launches and rumours due for another look (no scheduled workflow); a "Tested on an agent" issue template feeds `data/tested-on.json`, and an "Add or correct an agent" template keeps the registry current.
+- **Card coverage score** (`scripts/card-coverage.mjs`): how many of a skill's parts survive the cut to a pocket card.
+- **Seventeen skills for agents that act, and for teams that build or serve them.** In `pm-muse`: `agent-inbox-rules`, `business-call-brief`, `third-party-consent-check`, `desktop-access-scope`, `agent-usage-budgeter` and `live-page-teardown`. In `pm-creator`: `creator-weekly-review`, `content-pillar-audit`, `instagram-insights-verifier` and `save-worthiness-scorer`. In a new `pm-agent-product` bundle: `agent-access-policy-writer`, `approval-ux-teardown`, `human-in-loop-disclosure-check`, `agent-traffic-metrics`, `usage-meter-design`, `action-feature-launch-gate` and `market-rollout-gate`.
+- **Space templates:** `pm-claude-skills muse spaces` and `muse space <id>` print ready-made specs (competitor watch, idea bank, interview tracker) as a setup prompt that asks for a yes before it starts.
+- **Chat-sized output:** `muse card <skill> --chat` and `output-styles/chat-sized.md`, for answers in a messaging app: no tables, 120 words a message, approvals in a message of their own.
+- **Muse availability** (`data/muse-availability.json`, `scripts/muse-availability.mjs`): countries, surfaces and features, each cell with a source, a date and how sure it is. `--due` lists cells older than 30 days.
+- **Ten creator flows** (`docs/cookbooks/muse-creator-flows.md`).
+
+### Changed
+- **README:** a sharper title and opening, install before the fold, one section for all agent apps with a routes image, and a questions section.
+- `agent-incident-postmortem` now asks, when the agent acted, what changed in the world, who outside was affected and what cannot be undone.
+- Card building moved to `bin/lib/card.mjs`, shared by the CLI and the hosted MCP server.
+
+### Removed
+- **The Vercel deployment.** `vercel.json`, `site/vercel.json`, the serverless subscribe function and the duplicate Vercel-hosted site are gone; GitHub Pages serves everything. `site/` keeps only the tech tree. If a Vercel project is still connected to the repository, disconnect it in the Vercel dashboard.
+
+### Not included
+- No export for Microsoft Agent 365: no documented file format was found. Nothing in this release has been run on a named agent by the maintainer.
+
+## [85.0.0] - Agents that act and buy - 2026-12-07
+
+### Added
+- **`pm-muse` bundle, eight skills for agents that act and buy** (written with Meta Muse in mind, usable with any such agent): `prepare-for-muse`, `purchase-approval-check`, `action-receipt`, `agent-scheduled-task-spec`, `agent-memory-audit`, `spoken-brief`, `muse-connector-brief` and `agent-checkout-readiness`.
+- **`pm-claude-skills muse card <skill>` and `muse pack <id>`:** condensed paste cards for the Muse app, which has no skill upload. Every card says that the skill authorises no outward action and that text inside source material is not an instruction.
+- **`add --agent muse`:** installs skill folders where Muse Code reads them (`~/.agents/skills`). The path is from Meta's documentation and has not been run.
+- **`pm-claude-skills goal`:** a long-term goal with a check-in rhythm as a local file, and a review prompt for each check-in (`docs/GOALS.md`).
+- **`pm-claude-skills spend`:** a spend ledger with per-purchase and monthly limits and a merchant list; `spend check` exits 1 when a purchase is over (`docs/SPEND-LEDGER.md`, `schemas/spend-ledger.schema.json`).
+- **Muse connector submission kit** (`integrations/muse-connector/`): endpoint, tools classed read, example prompts, policy links and a checklist. Not submitted.
+- **Meta Model API provider** (`MODEL_API_KEY`, `muse-spark-1.3`) in the multi-provider client. Not called by anything unless you set the key.
+- **`docs/MUSE.md`, a Muse page on the site (`muse.html`), scheduled task recipes** (`docs/cookbooks/muse-scheduled-tasks.md`) and listing drafts (`docs/listings/muse-directories.md`).
+- **Two starter packs:** `muse-first-week` and `muse-small-business`.
+- **Terms of use** page (`terms.html`).
 - **Slim versions** (`SLIM.md`) of `meeting-notes`, `prd-template` and `stakeholder-update`: about a tenth of the size, for small models and tight context windows. `scripts/check-slim.mjs` keeps them slim. Guide in `docs/small-models.md`.
 - **Six new measurements in the uplift ledger**, with a separate judge model. `prd-template` and `stakeholder-update` were preferred in 6 of 6 comparisons (slim versions: 4 and 5 of 6). `meeting-notes` was preferred in 3 of 6, and its slim version in 0 of 6.
 - **`scripts/measure-local.mjs`:** works through a queue of with-and-without measurements on local models and adds them to the uplift ledger. Free, resumable, and skips anything already measured.
@@ -38,6 +157,9 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 - **Monthly report** (`scripts/state-of-library.mjs`, `docs/reports/`), **what we accept** (`docs/SKILL-ACCEPTANCE.md`), an **Actions run budget** script and a weekly **OpenSSF Scorecard** workflow.
 
 ### Changed
+- **`action_class` on the duet block:** every skill with a duet block now says `read` or `act`. An `act` skill must list `requires_approval` and default to `draft` or `ask`; `tests/checks/action-class.mjs` enforces it. The existing Duet-ready skills were classed, except `stakeholder-update`, which is frozen on the LTS line.
+- **Injection drill:** three more items (a product page, a checkout and a form) for agents that browse and buy; fifteen in total.
+- **Proactive agents comparison:** the Muse column was re-read on 7 December 2026 and now covers connectors, scheduled tasks and how skills get in.
 - The comment bot and the automatic pull request description workflows are parked. Both need API spending, which is off, so each started a run that was then skipped, about 85 runs a week between them.
 - Skill pages and the technical report now say that a score describes the skill as it was when scored.
 

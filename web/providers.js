@@ -195,6 +195,8 @@
     var data = await res.json().catch(function () { return {}; });
     if (!res.ok) throw new Error(data.message || 'The free trial is unavailable. Use a free Gemini key or your own key.');
     var text = data.text || '';
+    // A free answer served on a sponsor's credits says so, under the answer.
+    if (text && typeof data.poweredBy === 'string' && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(data.poweredBy)) text += '\n\n(This free answer ran on credits given by ' + data.poweredBy + '.)';
     if (opts.onDelta) opts.onDelta(text);
     return text;
   }

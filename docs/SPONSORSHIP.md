@@ -28,4 +28,4 @@ Raise the free-run cap math, stated plainly: every ~$3/month funds ~10 additiona
 - Marks are removed promptly when sponsorship ends; benches revert to their unsponsored names.
 - Anything crypto, gambling-adjacent, or in conflict with the trust model gets a polite no regardless of tier.
 
-Company placements (README banner, Chinese README, newsletter, skill of the week), reach figures and terms are in [SPONSORS.md](../SPONSORS.md).
+Company placements (three main sponsor places at the top of the README, Chinese README, newsletter, skill of the week), reach figures and terms are in [SPONSORS.md](../SPONSORS.md).

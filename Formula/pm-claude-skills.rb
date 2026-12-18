@@ -7,8 +7,8 @@
 class PmClaudeSkills < Formula
   desc "Professional agent skills for Claude, ChatGPT, Gemini, Cursor and others"
   homepage "https://github.com/mohitagw15856/pm-claude-skills"
-  url "https://registry.npmjs.org/pm-claude-skills/-/pm-claude-skills-84.2.0.tgz"
-  sha256 "00bec377f3211c3a7325733e843fc29d1f99d54aed77ff9b1b15ed49f61ab0bd"
+  url "https://registry.npmjs.org/pm-claude-skills/-/pm-claude-skills-86.0.0.tgz"
+  sha256 "c351056fdcffecd75580179f69df7065263fe70d9dfa5b889bb5407822e3c372"
   license "MIT"
 
   depends_on "node"

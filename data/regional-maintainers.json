@@ -1,0 +1,23 @@
+{
+  "_comment": "Regional maintainers: one person who owns the library's work in a region and language. A seat is listed as open until a real person holds it; never add a name without that person's agreement. 'handle' is a public GitHub or Gitee handle, nothing private. docs/REGIONAL-MAINTAINERS.md explains the role.",
+  "regions": [
+    {
+      "id": "cn-mainland",
+      "name": "Mainland China",
+      "nameZh": "中国大陆",
+      "language": "zh-Hans",
+      "holder": null,
+      "owns": ["plugins/pm-china-*", "skills-i18n/zh", "docs/zh", "data/zh-aliases.json", "evals/zh-routing.json", "web/cn-*.html"],
+      "channels": ["Gitee mirror issues", "GitHub issues with the zh-feedback template"]
+    },
+    {
+      "id": "hk-mo-tw",
+      "name": "Hong Kong, Macau and Taiwan",
+      "nameZh": "港澳台",
+      "language": "zh-Hant",
+      "holder": null,
+      "owns": ["plugins/pm-hk-tw", "plugins/pm-greater-china"],
+      "channels": ["GitHub issues"]
+    }
+  ]
+}

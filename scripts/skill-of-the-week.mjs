@@ -49,16 +49,26 @@ const { meta, title } = parseFrontmatter(readFileSync(join(root, 'skills', name,
 const summary = firstSentence(meta.description);
 const link = `${PLAY}/index.html?skill=${name}`;
 
+// How many skills the library holds, counted here so the post never carries a stale number.
+const total = readdirSync(join(root, 'skills')).filter((n) => existsSync(join(root, 'skills', n, 'SKILL.md'))).length;
+// The sponsor who has booked the weekly post, if any: an entry in sponsors.json whose
+// placement is "skill-of-the-week". Its line is labelled, and absent when nobody has booked.
+let supported = '';
+try {
+  const s = (JSON.parse(readFileSync(join(root, 'sponsors.json'), 'utf8')).sponsors || []).find((x) => x && x.placement === 'skill-of-the-week' && x.name && /^https:\/\//.test(String(x.url || '')));
+  if (s) supported = `\n\nSupported by ${s.name}${s.text ? `: ${String(s.text).trim()}` : ''} ${s.url}`;
+} catch { /* no sponsors file, no line */ }
+
 const xPost =
   `🛠️ Skill of the week: ${title}\n\n${summary}\n\n` +
-  `Run it free in your browser (no install) 👇\n${link}\n\n#ClaudeAI #AItools #ProductManagement`;
+  `Run it free in your browser (no install) 👇\n${link}\n\n#ClaudeAI #AItools #ProductManagement${supported}`;
 
 const liPost =
   `🛠️ Skill of the week: ${title}\n\n${summary}\n\n` +
-  `It's one of 174 open-source AI skills that make Claude, ChatGPT, and Gemini produce real professional work. ` +
-  `Try this one free in the browser — no install:\n${link}\n\n⭐ ${REPO}`;
+  `It's one of ${total} open-source AI skills that make Claude, ChatGPT, and Gemini produce real professional work. ` +
+  `Try this one free in the browser — no install:\n${link}\n\n⭐ ${REPO}${supported}`;
 
-const out = { week: weeks, skill: name, title, summary, link, generatedAt: new Date().toISOString(), posts: { x: xPost, linkedin: liPost } };
+const out = { week: weeks, skill: name, title, summary, link, generatedAt: new Date().toISOString(), posts: { x: xPost, linkedin: liPost }, supportedBy: supported.trim() || null };
 writeFileSync(join(root, 'web', 'skill-of-the-week.json'), JSON.stringify(out, null, 2) + '\n');
 
 console.log(`Skill of the week (#${weeks}): ${title} (${name})\n`);

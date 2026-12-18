@@ -5,6 +5,7 @@ Ways to reach the PM Skills library beyond the CLI, MCP server, and browser play
 | Integration | What it is | Setup |
 |---|---|---|
 | [`right-click/`](right-click/) | **Right-click any file** in Finder, Explorer or a Linux file manager and run a skill on it; free with a local model, or your own key | [README](right-click/README.md) |
+| [`mcp-parallel/`](mcp-parallel/) | **Parallel MCP calls from a script**: one small module that calls several tools on the hosted server at once and returns only the result | Node 18+ |
 | [`fake-apps-mcp/`](fake-apps-mcp/) | **Fake-apps sandbox**: a local MCP server with invented Gmail, Stripe, Xero, Gusto, DocuSign, HubSpot and Shopify data for one shop, to try proactive-agent skills safely; sends, payments and deletions are refused and logged | [README](fake-apps-mcp/README.md) |
 | [`vscode/`](vscode/) | **VS Code extension**: find a skill and copy or insert its instructions. Not yet on the Marketplace | [README](vscode/README.md) |
 | [`n8n/`](n8n/) | **n8n workflow templates**: find and fetch a skill, or run one from a webhook on your own Anthropic credential | [README](n8n/README.md) |

@@ -2,6 +2,74 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Construction and investment law (v90.0.0)
+
+Twenty-one more skills for cross-border legal teams, in four bundles.
+
+- **Investment:** due diligence request lists and red-flag reports, issues lists, joint venture review, concession and offtake first reads, financing questions.
+- **Construction advisory and disputes:** particular conditions comparison, back-to-back checks, bond calls, force majeure notices, interface risk, payment tracking; extension of time narratives, termination notice checks, dispute board referrals, quantum schedules and settlement papers.
+- **State-owned and listed clients:** approval papers and board memos in Chinese, disclosure questions, regional counsel question packs.
+- The full list of forty-nine is in the [guide for law firms](LAW-FIRMS.md). None is lawyer-reviewed yet.
+
+## Cross-border law (v89.0.0)
+
+Twenty-eight skills in five bundles for legal teams working between English and Chinese.
+
+- **Bilingual work, construction, arbitration, outbound clients and practice tasks:** from reading two language versions of a contract against each other to instructing local counsel in several countries. The list is in the [guide for law firms](LAW-FIRMS.md).
+- **They state no law.** Rules, time limits and thresholds are marked for the responsible lawyer to verify, and PRC law points are questions for PRC counsel.
+- **Confidential use:** all are short enough for a small local model. None has been measured on one, and none has been reviewed by a practising lawyer.
+
+## Proof and China (v88.0.0)
+
+Less added, more checked: what stands behind each skill, and four China packs for work away from a desk.
+
+- **Proof:** the [proof page](https://mohitagw15856.github.io/pm-claude-skills/proof.html) shows the evidence on file for any skill, the [verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html) is empty until a practitioner signs one off, and the [retirement candidates report](RETIREMENT-CANDIDATES.md) lists skills with nothing behind them.
+- **China:** factory floor, small shop, public sector and parents packs; a voice page for older users, long-image posters and a WeCom sidebar finder; better Chinese routing, with the caveat stated in the [China report](reports/china-2026.md).
+- **Tools:** skills that search or read a page first ([live data](../integrations/live-data/README.md)), provider presets, learning paths that run as chains, `team report`, a [local-first pack](LOCAL-FIRST.md) and a fifty-skill plugin.
+- **Direction:** a [requests board](https://mohitagw15856.github.io/pm-claude-skills/requests.html), [regional maintainers](REGIONAL-MAINTAINERS.md) and a [team edition proposal](TEAM-EDITION.md).
+
+## Professions, regions and China (v87.0.0)
+
+Forty-one new bundles, a way to build a bundle from one spec file, and a much larger set of tools for Chinese-speaking users.
+
+- **Twenty-six bundles for professions and regions**, nine skills in each, from doctors, therapists and social work to manufacturing, telecoms and aviation. The full list is in the [changelog](../CHANGELOG.md).
+- **Fifteen bundles for China**, six skills in each: healthcare, property, elder care, freelance work, livestream selling, short video, Xiaohongshu, WeChat operations, going global, cross-border selling, finance careers, graduate jobs, rural work, [foreigners in China](../plugins/pm-china-foreigners/) (answers in English) and [Hong Kong, Taiwan and Macau](../plugins/pm-greater-china/).
+- **Pages in Chinese:** [what to use at this time of year](https://mohitagw15856.github.io/pm-claude-skills/cn-now.html), [paths by role](https://mohitagw15856.github.io/pm-claude-skills/cn-paths.html) and [entry points that work from the mainland](https://mohitagw15856.github.io/pm-claude-skills/china-mirrors.html).
+- **Group robot push** for Feishu, DingTalk and WeCom, a mainland model table with a runner, listing kits for agent stores, and browse by bundle in the WeChat mini-programme. The guide is [CHINA.md](CHINA.md).
+- **`scripts/bundle-from-spec.mjs`** builds a whole bundle from one spec file, and a gap finder ranks the searches that matched nothing.
+- **The catalogue is read in parts**, so pages and the hosted server load one bundle at a time.
+
+None of the China skills has been reviewed by a practitioner, and the webhook push, the model runner and the store kits have not been tested live. Chinese routing on the larger test set is 72 to 75 per cent top-1, lower than before. The full notes are in [RELEASE_NOTES.md](RELEASE_NOTES.md).
+
+## Every agent app (v86.0.0)
+
+One command for seventeen agent apps, a paste card for every skill, and forty-three new skills, most of them for agents that act and pay.
+
+- **`npx pm-claude-skills agents`** lists the agents and how a skill reaches each. `agents card <skill> --for <agent>` prints a paste card; `--pocket` keeps it under 1,500 characters, and `--chat`, `--glance`, `--drive` and `--zh` fit it to a messaging thread, a watch, a car or a Chinese assistant.
+- **Every skill page has a "Copy as paste card" button**, and 25 prebuilt cards have a QR code each on the [pocket cards page](https://mohitagw15856.github.io/pm-claude-skills/cards.html).
+- **[pm-agent-apps](../plugins/pm-agent-apps/):** a wallet with limits at the bank, switching agents, long unattended tasks, several agents at once, telling a real approval request from a fake one, the first hour after an agent gets it wrong, rules at home and for children, and two skills for prompt-built apps.
+- **[pm-china-agents](../plugins/pm-china-agents/):** five skills for personal AI assistants in mainland China, with twelve [Chinese cards](https://mohitagw15856.github.io/pm-claude-skills/cards-zh.html).
+- **Pages:** [agents compared](https://mohitagw15856.github.io/pm-claude-skills/agents.html), with a source and date on every fact, and a page per agent.
+- **Removed:** the Vercel deployment. GitHub Pages serves everything.
+
+Nothing here has been run on a named agent by the maintainer. The guide is [AGENT-APPS.md](AGENT-APPS.md); the full notes are in [RELEASE_NOTES.md](RELEASE_NOTES.md).
+
+## Agents that act and buy (v85.0.0)
+
+Eight new skills for personal agents that send, book and check out, three ways to use the library with Meta Muse, and two small local tools.
+
+**Before, during and after an agent acts.** The [pm-muse](../plugins/pm-muse/) bundle: `prepare-for-muse` decides read or act for each account before you connect it; `purchase-approval-check` shows merchant, total with every fee, renewal and refund terms, and asks the charge question separately from the choice of item; `action-receipt` records what was done and how to undo it; `agent-memory-audit` reviews what the agent has stored about you and about other people; `agent-scheduled-task-spec` gives a recurring task a silence rule and an end date; `spoken-brief` rewrites a brief for the ear.
+
+**For teams on the other side.** `muse-connector-brief` plans a product's connector with every tool classed read, act or never. `agent-checkout-readiness` reviews whether a buying agent can complete an honest purchase in your shop.
+
+**Using the library with Muse.** The Muse app has no skill upload, so `npx pm-claude-skills muse card <skill>` prints a condensed card to paste. `add --agent muse` installs for Muse Code. A [connector kit](../integrations/muse-connector/) is ready for the hosted read-only server. Details and sources in [MUSE.md](MUSE.md).
+
+**Local tools.** `npx pm-claude-skills goal` keeps a goal, a check-in rhythm and a review prompt ([GOALS.md](GOALS.md)). `npx pm-claude-skills spend` keeps limits and a ledger and checks a purchase against them ([SPEND-LEDGER.md](SPEND-LEDGER.md)).
+
+**Also in this release.** A `pm-learning-growth` bundle, `prove --local` for free measurements on your own machine, the first rows in the uplift ledger, slim versions of three skills, signed skill packs, a contributors page and a press kit. The injection drill gained three items for agents that browse and buy, and every skill with a duet block now declares whether it reads or acts.
+
+**What is honest to say.** Nothing here has been run on Muse, Muse Code or the Meta Model API. Paths and model names come from Meta's developer documentation; facts about the connector review come from press coverage. The connector has not been submitted. The eight skills are designed for agents of this kind and untested on them.
+
 ## Learning, teams and evidence (v84.2.0)
 
 Twenty-four new skills, a way to set a whole team up, and public records of what has and has not been measured.

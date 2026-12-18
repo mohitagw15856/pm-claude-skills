@@ -1,0 +1,107 @@
+{
+  "asOf": "2026-12-07",
+  "note": "Opt-in usage pings only (PM_SKILLS_TELEMETRY=1): skill names and counts, never content. This shows which skills are run, not how many people use the library.",
+  "total": 508,
+  "skills": [
+    {
+      "skill": "meeting-notes",
+      "count": 62,
+      "share": 12.2
+    },
+    {
+      "skill": "youtube-script-writer",
+      "count": 62,
+      "share": 12.2
+    },
+    {
+      "skill": "clip-factory",
+      "count": 16,
+      "share": 3.1
+    },
+    {
+      "skill": "prd-template",
+      "count": 14,
+      "share": 2.8
+    },
+    {
+      "skill": "dental-clinical-note",
+      "count": 13,
+      "share": 2.6
+    },
+    {
+      "skill": "exam-study-plan",
+      "count": 13,
+      "share": 2.6
+    },
+    {
+      "skill": "short-form-script",
+      "count": 13,
+      "share": 2.6
+    },
+    {
+      "skill": "system-design-interview",
+      "count": 12,
+      "share": 2.4
+    },
+    {
+      "skill": "pricing-strategy",
+      "count": 11,
+      "share": 2.2
+    },
+    {
+      "skill": "board-game-designer",
+      "count": 10,
+      "share": 2
+    },
+    {
+      "skill": "summarize-anything",
+      "count": 9,
+      "share": 1.8
+    },
+    {
+      "skill": "workshop-facilitation-guide",
+      "count": 8,
+      "share": 1.6
+    },
+    {
+      "skill": "youtube-script",
+      "count": 8,
+      "share": 1.6
+    },
+    {
+      "skill": "chart-data-extractor",
+      "count": 7,
+      "share": 1.4
+    },
+    {
+      "skill": "financial-due-diligence",
+      "count": 7,
+      "share": 1.4
+    },
+    {
+      "skill": "personal-statement",
+      "count": 7,
+      "share": 1.4
+    },
+    {
+      "skill": "brief-builder",
+      "count": 6,
+      "share": 1.2
+    },
+    {
+      "skill": "mind-map",
+      "count": 6,
+      "share": 1.2
+    },
+    {
+      "skill": "nt-translator",
+      "count": 6,
+      "share": 1.2
+    },
+    {
+      "skill": "outreach-message",
+      "count": 6,
+      "share": 1.2
+    }
+  ]
+}

@@ -164,14 +164,39 @@ def how(c):
     o.append('</svg>')
     return '\n'.join(o)
 
+def agents(c):
+    W,H=920,400
+    cols=[(20,"Paste card","any agent with a chat box",["Meta Muse · ChatGPT Dots","Tasks in Gemini · Grok","agents you text · 豆包 · 元宝"],"agents card <skill>",c['purple'],"📋"),
+          (320,"Skills folder","coding agents and Claude",["Claude and Claude Duet","Muse Code · Gemini CLI","Qwen Code · Kimi CLI"],"add --agent <name>",c['blue'],"📁"),
+          (620,"Connector","agents that take MCP servers",["read-only hosted server","search, get a skill","get a paste card"],"get_card",c['green'],"🔌")]
+    o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
+       '<title>Three routes for a skill into an AI agent. Paste card: for any agent with a chat box, such as Meta Muse, ChatGPT Dots, Tasks in Gemini and agents you text. Skills folder: for coding agents and Claude. Connector: a read-only hosted MCP server. Every card says the skill never authorises sending, paying or booking.</title>',
+       f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
+       f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">Three routes into an AI agent</text>',
+       f'<text x="{W//2}" y="64" text-anchor="middle" font-size="13" fill="{c["muted"]}">Whichever agent you use, a skill reaches it one of these ways.</text>']
+    for x,t,sub,lines,cmd,col,ic in cols:
+        o.append(f'<g><rect x="{x}" y="92" width="280" height="222" rx="14" fill="{c["panel"]}" stroke="{col}" stroke-width="2"/>'
+                 f'<rect x="{x}" y="92" width="280" height="6" rx="3" fill="{col}"/>'
+                 f'<text x="{x+26}" y="140" font-size="26">{ic}</text>'
+                 f'<text x="{x+66}" y="134" font-size="17" font-weight="700" fill="{c["text"]}">{esc(t)}</text>'
+                 f'<text x="{x+66}" y="153" font-size="11.5" fill="{c["muted"]}">{esc(sub)}</text>')
+        for i,l in enumerate(lines):
+            o.append(f'<text x="{x+26}" y="{190+i*24}" font-size="13" fill="{c["text"]}">{esc(l)}</text>')
+        o.append(f'<rect x="{x+20}" y="262" width="240" height="34" rx="8" fill="{c["soft"]}"/>'
+                 f'<text x="{x+140}" y="284" text-anchor="middle" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="{col}">{esc(cmd)}</text></g>')
+    o.append(f'<rect x="20" y="334" width="880" height="46" rx="12" fill="{c["panel2"]}"/>')
+    o.append(f'<text x="{W//2}" y="362" text-anchor="middle" font-size="13.5" font-weight="600" fill="{c["green"]}">{esc("Every card opens with one rule: the skill never authorises sending, paying, booking or deleting. Ask first, every time.")}</text>')
+    o.append('</svg>')
+    return '\n'.join(o)
+
 def releases(c):
     W,H=920,340
-    rel=[("v83.2.0","23 Oct","Duet support",["21 Duet-ready skills","Small-business watchers","Add to Claude, every skill"],c['muted']),
-         ("v84.0.0","11 Nov","Regions and new models",["Four regional packs","WeChat finder, write-back","Model registry, missions"],c['blue']),
-         ("v84.1.0","27 Nov","Fieldwork and sponsors",["Fieldwork, SEO, investing","Document linter, calculators","Cursor plugins, sponsor kit"],c['purple']),
-         ("v84.2.0","29 Nov","Learning, teams and evidence",["Video, team, learning packs","Team init, Desktop bundle","Uplift ledger, evidence pack"],c['green'])]
+    rel=[("v87.0.0","11 Dec","Professions, regions and China",["41 new bundles","Everyday life in China","Bundle scaffolder, gap finder"],c['muted']),
+         ("v88.0.0","11 Dec","Proof and China",["Evidence for every skill","Four new China packs","Presets, live data, chains"],c['blue']),
+         ("v89.0.0","11 Dec","Cross-border law",["Bilingual legal work","Construction, arbitration","Runs on a local model"],c['purple']),
+         ("v90.0.0","12 Dec","Construction, investment law",["Due diligence, JVs","Bond calls, claims","State-owned clients"],c['green'])]
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
-       '<title>Recent releases: v83.2.0 Duet support (23 October), v84.0.0 Regions and new models (11 November), v84.1.0 Fieldwork and sponsors (27 November) and v84.2.0 Learning, teams and evidence (29 November), the latest.</title>',
+       '<title>Recent releases: v87.0.0 Professions, regions and China (11 December), v88.0.0 Proof and China (11 December), v89.0.0 Cross-border law (11 December) and v90.0.0 Construction and investment law (12 December), the latest.</title>',
        f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
        f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What\'s new, release by release</text>',
        f'<line x1="70" y1="96" x2="850" y2="96" stroke="{c["border"]}" stroke-width="4" stroke-linecap="round"/>']
@@ -182,14 +207,34 @@ def releases(c):
         o.append(f'<text x="{cx}" y="70" text-anchor="middle" font-size="12" fill="{c["muted"]}">{esc(d)}</text>'
                  f'<rect x="{x}" y="126" width="204" height="190" rx="14" fill="{c["panel"]}" stroke="{col if latest else c["border"]}" stroke-width="{2 if latest else 1}"/>'
                  f'<text x="{x+18}" y="156" font-size="13" font-weight="800" font-family="ui-monospace,monospace" fill="{col}">{esc(v)}{"  · latest" if latest else ""}</text>'
-                 f'<text x="{x+18}" y="182" font-size="13.5" font-weight="700" fill="{c["text"]}">{esc(t)}</text>')
+                 f'<text x="{x+18}" y="182" font-size="{13.5 if len(t)<=24 else 10.5}" font-weight="700" fill="{c["text"]}">{esc(t)}</text>')
         for j,ch in enumerate(chips):
             o.append(f'<rect x="{x+18}" y="{200+j*36}" width="168" height="26" rx="13" fill="{c["soft"]}"/>'
                      f'<text x="{x+30}" y="{217+j*36}" font-size="11.5" fill="{c["text"]}">{esc(ch)}</text>')
     o.append('</svg>')
     return '\n'.join(o)
 
-for name,fn in (("skill-flow",how),("releases",releases),("duet-flow",flow),("duet-setup",setup),("duet-brief",brief)):
+def thirty(c):
+    cols=[("For China",c['red'],["Voice page for older users","Long-image skill posters","Register switch skill","Factory floor pack","Small shop owner pack","Public sector pack","Parents' pack","Store kits fitted per platform","Weekly post drafts","Routing synonyms","Translation queue","WeCom sidebar finder"]),
+          ("Learned from new AI companies",c['blue'],["Skills that search first","Skills that read a page first","Provider presets, key only","Demo clips in Chinese","Free runs on sponsor credit","A free route beside every sponsor","Sponsor statistics page","Works-with directory"]),
+          ("For the long run",c['green'],["Proof for every skill","Verified list, empty and honest","Retirement candidates report","A fifty-skill plugin","Learning paths run as chains","Local-first pack","Regional maintainers","Team report","Requests board","China annual report"])]
+    W,H=920,470
+    o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
+       '<title>What v88 adds, in three groups. For China: a voice page for older users, long-image posters, a register switch skill, packs for the factory floor, small shops, the public sector and parents, store kits fitted per platform, weekly post drafts, routing synonyms, a translation queue and a WeCom sidebar finder. Learned from new AI companies: skills that search or read a page first, provider presets, demo clips in Chinese, free runs on sponsor credit, a free route beside every sponsor, a sponsor statistics page and a works-with directory. For the long run: proof for every skill, a verified list, a retirement candidates report, a fifty-skill plugin, learning paths that run as chains, a local-first pack, regional maintainers, a team report, a requests board and a China annual report.</title>',
+       f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
+       f'<text x="{W//2}" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What v88 adds</text>']
+    for i,(title,col,rows) in enumerate(cols):
+        x=20+i*300
+        o.append(f'<rect x="{x}" y="66" width="280" height="384" rx="14" fill="{c["panel"]}" stroke="{c["border"]}"/>'
+                 f'<rect x="{x}" y="66" width="280" height="6" rx="3" fill="{col}"/>'
+                 f'<text x="{x+20}" y="102" font-size="14" font-weight="800" fill="{col}">{esc(title)}</text>')
+        for j,r in enumerate(rows):
+            y=132+j*26
+            o.append(f'<circle cx="{x+26}" cy="{y-4}" r="3.5" fill="{col}"/><text x="{x+40}" y="{y}" font-size="12.5" fill="{c["text"]}">{esc(r)}</text>')
+    o.append('</svg>')
+    return '\n'.join(o)
+
+for name,fn in (("skill-flow",how),("releases",releases),("v88-adds",thirty),("agents-routes",agents),("duet-flow",flow),("duet-setup",setup),("duet-brief",brief)):
     for theme,pal,suf in (("dark",DARK,""),("light",LIGHT,"-light")):
         s=fn(pal)
         assert '—' not in s, name

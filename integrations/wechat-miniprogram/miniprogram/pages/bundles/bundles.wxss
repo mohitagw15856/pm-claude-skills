@@ -1,0 +1,2 @@
+.count { float: right; color: #8a8f98; font-size: 24rpx; }
+.row { padding: 14rpx 0; border-top: 1rpx solid #eceef1; }

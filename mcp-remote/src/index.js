@@ -7,10 +7,17 @@
 // Then add the printed https://…workers.dev/  URL as an MCP/connector endpoint.
 
 import { WIDGETS, UI_TOOLS, runUiTool } from './widgets.js';
-import { handleScan, handlePing, handleStats } from './scan.js';
+import { STYLE_RULES, pocketFrom, wrapCard } from '../../bin/lib/card.mjs';
+import { handleScan, handlePing, handleStats, handleGo, handleSponsorStats, recordMiss, handleGapStats, sponsorBackend, runSponsor, countSponsorRun } from './scan.js';
+import { SPONSOR_LINKS } from './sponsor-links.js';
 
 import { jevConfigured, jevMethod, jevLastProvider, jevProviders, routeSkill, guardInput } from './jev.js';
-const SKILLS_URL = 'https://mohitagw15856.github.io/pm-claude-skills/skills.json';
+// The catalogue comes in two parts: skills-index.json (everything except the
+// skill bodies) and skills-body/<bundle>.json (the bodies of one bundle). A
+// request that needs one skill's text fetches one bundle, not the whole library.
+const SITE = 'https://mohitagw15856.github.io/pm-claude-skills';
+const SKILLS_URL = SITE + '/skills-index.json';
+const BODIES_URL = SITE + '/skills-body/';
 const WORKFLOWS_URL = 'https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/workflows.json';
 const REGISTRY_URL = 'https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/community/registry.json';
 const SERVER = {
@@ -29,8 +36,19 @@ async function getSkills() {
   if (CACHE) return CACHE;
   const r = await fetch(SKILLS_URL, { cf: { cacheTtl: 3600, cacheEverything: true } });
   const j = await r.json();
-  CACHE = (j.skills || []).map((s) => ({ name: s.name, title: s.title, description: s.description, plugin: s.plugin, tier: s.tier || null, inputs: s.inputs || null, source: s.source || null, permissions: s.permissions || null, contract: s.contract || null, body: s.instructions || '' }));
+  CACHE = (j.skills || []).map((s) => ({ name: s.name, title: s.title, description: s.description, plugin: s.plugin, tier: s.tier || null, inputs: s.inputs || null, source: s.source || null, permissions: s.permissions || null, contract: s.contract || null }));
   return CACHE;
+}
+
+const BODY_CACHE = new Map();
+async function bodyOf(s) {
+  const bundle = /^[a-z0-9][a-z0-9-]*$/.test(s.plugin || '') ? s.plugin : 'other';
+  if (!BODY_CACHE.has(bundle)) {
+    const r = await fetch(BODIES_URL + bundle + '.json', { cf: { cacheTtl: 3600, cacheEverything: true } });
+    if (!r.ok) return '';
+    BODY_CACHE.set(bundle, await r.json());
+  }
+  return BODY_CACHE.get(bundle)[s.name] || '';
 }
 
 let WF_CACHE = null;
@@ -129,6 +147,27 @@ const TOOLS = [
     annotations: { title: 'Get a skill', ...READONLY },
   },
   {
+    name: 'get_card',
+    title: 'Get a paste card',
+    description: 'Get a skill as a paste card: text a person pastes into an agent that has no skill upload, opening with "remember this" and a rule that the skill never authorises sending, paying or booking. size "pocket" (default) is under 1,500 characters; "full" is the whole skill. style adds rules for where the answer is read: "chat" (messaging apps), "glance" (glasses, watch) or "drive" (heard while driving).',
+    inputSchema: {
+      type: 'object',
+      additionalProperties: false,
+      properties: {
+        name: { type: 'string', description: 'The exact skill id, e.g. "action-receipt".' },
+        size: { type: 'string', enum: ['pocket', 'full'], description: 'Optional. "pocket" (default) or "full".' },
+        style: { type: 'string', enum: ['chat', 'glance', 'drive'], description: 'Optional. Adds rules for a messaging thread, a glance display or driving.' },
+      },
+      required: ['name'],
+    },
+    outputSchema: {
+      type: 'object',
+      properties: { name: { type: 'string', description: 'The skill id.' }, size: { type: 'string', description: 'pocket or full.' }, style: { type: 'string', description: 'The style applied, or an empty string.' }, characters: { type: 'integer', description: 'Length of the card.' }, card: { type: 'string', description: 'The text to paste.' } },
+      required: ['name', 'card'],
+    },
+    annotations: { title: 'Get a paste card', ...READONLY },
+  },
+  {
     name: 'get_skill_contract',
     title: 'Get a skill\'s typed contract and permissions',
     description: 'Get the permission manifest (allowed tools, approval rule) and the JSON Schema contract (inputs, outputs) a skill declares, for deterministic chaining and safe unattended use.',
@@ -141,7 +180,7 @@ const TOOLS = [
 // Each tool returns { text, structured }: human-readable text + a structured object matching outputSchema.
 const skillItem = (s) => ({ name: s.name, title: s.title, bundle: s.plugin, description: s.description });
 
-async function runTool(name, args) {
+async function runTool(name, args, hooks) {
   const ui = runUiTool(name, args);
   if (ui) return ui;
   const skills = await getSkills();
@@ -153,13 +192,25 @@ async function runTool(name, args) {
   if (name === 'search_skills') {
     const hits = searchSkills(skills, args.query, args.limit || 10);
     const matches = hits.map(skillItem);
+    if (!matches.length && hooks) recordMiss(args.query, hooks.env, hooks.ctx);
     const text = matches.length ? matches.map((s) => `- ${s.name}: ${s.description}`).join('\n') : 'No matching skills.';
     return { text, structured: { query: String(args.query || ''), matches } };
   }
   if (name === 'get_skill') {
     const s = skills.find((x) => x.name === args.name);
     if (!s) return { text: `No skill named "${args.name}". Use search_skills to find one.`, structured: { name: String(args.name || ''), title: '', instructions: '' } };
-    return { text: `# ${s.title}\n\n${s.body}`, structured: { name: s.name, title: s.title, instructions: s.body, ...(s.permissions ? { permissions: s.permissions } : {}), ...(s.contract ? { contract: s.contract } : {}) } };
+    const body = await bodyOf(s);
+    return { text: `# ${s.title}\n\n${body}`, structured: { name: s.name, title: s.title, instructions: body, ...(s.permissions ? { permissions: s.permissions } : {}), ...(s.contract ? { contract: s.contract } : {}) } };
+  }
+  if (name === 'get_card') {
+    const s = skills.find((x) => x.name === args.name);
+    if (!s) return { text: `No skill named "${args.name}". Use search_skills to find one.`, structured: { name: String(args.name || ''), card: '' } };
+    const size = args.size === 'full' ? 'full' : 'pocket';
+    const style = Object.prototype.hasOwnProperty.call(STYLE_RULES, args.style) ? args.style : '';
+    const rule = style ? STYLE_RULES[style] : '';
+    const body = await bodyOf(s);
+    const card = size === 'full' ? wrapCard(s.name, s.description, String(body || '').trim(), rule) : pocketFrom(s.name, s.description, body) + (rule ? `\n${rule}` : '');
+    return { text: card, structured: { name: s.name, size, style, characters: card.length, card } };
   }
   if (name === 'get_skill_contract') {
     const s = skills.find((x) => x.name === args.name);
@@ -170,7 +221,7 @@ async function runTool(name, args) {
   throw new Error('Unknown tool: ' + name);
 }
 
-async function handle(msg) {
+async function handle(msg, hooks) {
   const { id, method, params = {} } = msg;
   const result = async () => {
     switch (method) {
@@ -179,7 +230,7 @@ async function handle(msg) {
       case 'tools/list':
         return { tools: TOOLS.concat(UI_TOOLS) };
       case 'tools/call': {
-        try { const { text, structured } = await runTool(params.name, params.arguments || {}); return { content: [{ type: 'text', text }], structuredContent: structured }; }
+        try { const { text, structured } = await runTool(params.name, params.arguments || {}, hooks); return { content: [{ type: 'text', text }], structuredContent: structured }; }
         catch (e) { return { content: [{ type: 'text', text: 'Error: ' + e.message }], isError: true }; }
       }
       case 'prompts/list': {
@@ -190,7 +241,7 @@ async function handle(msg) {
         const s = (await getSkills()).find((x) => x.name === params.name);
         if (!s) throw new Error('Unknown prompt');
         const task = (params.arguments && params.arguments.task) || '';
-        return { description: s.description, messages: [{ role: 'user', content: { type: 'text', text: s.body + (task ? `\n\n---\nApply this skill now to:\n${task}` : '') } }] };
+        return { description: s.description, messages: [{ role: 'user', content: { type: 'text', text: (await bodyOf(s)) + (task ? `\n\n---\nApply this skill now to:\n${task}` : '') } }] };
       }
       case 'resources/list': {
         const s = await getSkills();
@@ -202,7 +253,7 @@ async function handle(msg) {
         if (WIDGETS[uri]) return { contents: [{ uri, mimeType: 'text/html+mcpui', text: WIDGETS[uri].html }] };
         const s = (await getSkills()).find((x) => x.name === uri.replace(/^skill:\/\//, ''));
         if (!s) throw new Error('Unknown resource');
-        return { contents: [{ uri, mimeType: 'text/markdown', text: `# ${s.title}\n\n${s.body}` }] };
+        return { contents: [{ uri, mimeType: 'text/markdown', text: `# ${s.title}\n\n${await bodyOf(s)}` }] };
       }
       case 'ping':
         return {};
@@ -230,7 +281,7 @@ const jsonResponse = (data, status = 200) =>
   new Response(JSON.stringify(data, null, 2), { status, headers: { 'content-type': 'application/json; charset=utf-8', ...CORS } });
 
 const publicSkill = (s) => ({ name: s.name, title: s.title, description: s.description, bundle: s.plugin, tier: s.tier });
-const fullSkill = (s) => ({ name: s.name, title: s.title, description: s.description, bundle: s.plugin, tier: s.tier, inputs: s.inputs, source: s.source, instructions: s.body });
+const fullSkill = (s, body) => ({ name: s.name, title: s.title, description: s.description, bundle: s.plugin, tier: s.tier, inputs: s.inputs, source: s.source, instructions: body });
 
 async function handleRest(url) {
   const seg = url.pathname.replace(/\/+$/, '').split('/').filter(Boolean); // e.g. ['v1','skills','prd-template']
@@ -295,9 +346,9 @@ async function handleRest(url) {
     if (!s) return jsonResponse({ error: `No skill named "${name}". Try GET /v1/search?q=` }, 404);
     const fmt = url.searchParams.get('format');
     if (fmt === 'md' || fmt === 'markdown') {
-      return new Response(`# ${s.title}\n\n${s.body}`, { headers: { 'content-type': 'text/markdown; charset=utf-8', ...CORS } });
+      return new Response(`# ${s.title}\n\n${await bodyOf(s)}`, { headers: { 'content-type': 'text/markdown; charset=utf-8', ...CORS } });
     }
-    return jsonResponse(fullSkill(s));
+    return jsonResponse(fullSkill(s, await bodyOf(s)));
   }
 
   // /v1/search?q=
@@ -431,6 +482,7 @@ async function handleA2A(request) {
     });
   }
   const runnerUp = ranked.filter((s) => s.name !== best.name)[0];
+  const bestBody = await bodyOf(best);
   return jsonResponse({
     jsonrpc: '2.0', id,
     result: {
@@ -438,7 +490,7 @@ async function handleA2A(request) {
       metadata: { skill: best.name, bundle: best.plugin, runnerUp: runnerUp ? runnerUp.name : null },
       parts: [
         { kind: 'text', text: `Best-match skill: ${best.name} (${best.plugin}) — ${best.description}` + (runnerUp ? `\nRunner-up: ${runnerUp.name} — ${runnerUp.description}` : '') },
-        { kind: 'text', text: `Apply these instructions to the task:\n\n# ${best.title}\n\n${best.body}` },
+        { kind: 'text', text: `Apply these instructions to the task:\n\n# ${best.title}\n\n${bestBody}` },
       ],
     },
   });
@@ -471,7 +523,7 @@ async function geoJson(env) {
 // the sponsor's Anthropic credit untouched by default.
 const TRY_FREE_MODEL = '@cf/meta/llama-3.1-8b-instruct-fast';
 const tryUsesClaude = (env) => !!(env && env.ALLOW_API_SPEND === 'true' && env.ANTHROPIC_API_KEY);
-function tryConfigured(env) { return !!(env && env.TRY_KV && env.TRY_ENABLED !== 'false' && (tryUsesClaude(env) || (env.AI && typeof env.AI.run === 'function'))); }
+function tryConfigured(env) { return !!(env && env.TRY_KV && env.TRY_ENABLED !== 'false' && (sponsorBackend(env, SPONSOR_LINKS) || tryUsesClaude(env) || (env.AI && typeof env.AI.run === 'function'))); }
 // GET /try/stats — public runs-served counter (counts only, never content).
 // Default: shields.io endpoint JSON for a README badge; ?format=json for raw.
 async function tryStats(url, env) {
@@ -483,6 +535,8 @@ async function tryStats(url, env) {
     { headers: { 'content-type': 'application/json', 'cache-control': 'public, s-maxage=300, max-age=300', ...CORS } });
 }
 function tryStatus(env) {
+  const sponsored = sponsorBackend(env, SPONSOR_LINKS);
+  if (sponsored && tryConfigured(env)) return jsonResponse({ enabled: true, perIpPerDay: TRY.perIpPerDay, model: sponsored.model, provider: 'sponsor', poweredBy: sponsored.id, note: 'A few free runs per day, on a sponsor\'s model credits. Bring your own key for unlimited use.' });
   const claude = tryUsesClaude(env);
   return jsonResponse({ enabled: tryConfigured(env), perIpPerDay: TRY.perIpPerDay, model: claude ? 'Claude Haiku' : 'Llama 3.1 8B (Cloudflare Workers AI)', provider: claude ? 'anthropic' : 'workers-ai', note: tryConfigured(env) ? 'A few free runs per day. Bring your own key for more, or fund runs for everyone: https://github.com/sponsors/mohitagw15856' : 'Free trial not configured on this deployment.' });
 }
@@ -516,6 +570,14 @@ async function handleTry(request, env) {
 
   await bumpGeo(env, request);
   const remaining = Math.max(0, TRY.perIpPerDay - (+(ipN || 0) + 1));
+  // A sponsor's own model credits come first when they are configured (see scan.js).
+  const sponsor = sponsorBackend(env, SPONSOR_LINKS);
+  if (sponsor) {
+    const out = await runSponsor(sponsor, { system, prompt, maxTokens: TRY.maxTokens });
+    if (out.text) { await countSponsorRun(env, sponsor.id); return jsonResponse({ text: out.text, model: sponsor.model, poweredBy: sponsor.id, remaining }); }
+    if (out.error === 'paused') return jsonResponse({ error: 'paused', message: 'The free answers are paused: the sponsor-funded allowance has run out for now. Use your own key.' }, 503);
+    return jsonResponse({ error: 'upstream', message: 'The free model is busy. Try again in a minute, or use your own key.' }, 502);
+  }
   if (!tryUsesClaude(env)) {
     try {
       const out = await env.AI.run(TRY_FREE_MODEL, { messages: [...(system ? [{ role: 'system', content: system }] : []), { role: 'user', content: prompt }], max_tokens: TRY.maxTokens });
@@ -629,7 +691,7 @@ async function handleSignal(request, url, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
     const url = new URL(request.url);
     // A2A: standard discovery card + minimal message/send endpoint (see handleA2A).
@@ -712,6 +774,10 @@ export default {
     }
     // Opt-in usage telemetry: counts only. POST /ping {skill}; GET /stats/skills.
     if (url.pathname === '/ping' && request.method === 'POST') return handlePing(request, env, jsonResponse);
+    // Sponsor click counter: GET /go/<id> redirects and counts; GET /stats/sponsors reports.
+    if (url.pathname.startsWith('/go/') && (request.method === 'GET' || request.method === 'HEAD')) return handleGo(url.pathname.slice(4), env, SPONSOR_LINKS, ctx, request.method === 'GET');
+    if (url.pathname === '/stats/sponsors' && (request.method === 'GET' || request.method === 'HEAD')) return handleSponsorStats(env, jsonResponse);
+    if (url.pathname === '/stats/gaps' && (request.method === 'GET' || request.method === 'HEAD')) return handleGapStats(env, jsonResponse);
     if (url.pathname === '/stats/skills' && (request.method === 'GET' || request.method === 'HEAD')) return handleStats(env, jsonResponse);
     if (url.pathname === '/badge' && (request.method === 'GET' || request.method === 'HEAD')) {
       const key = new Request(url.toString());
@@ -782,7 +848,7 @@ export default {
     if (request.method !== 'POST') return new Response('Method Not Allowed', { status: 405, headers: CORS });
     let body;
     try { body = await request.json(); } catch { return new Response('Bad JSON', { status: 400, headers: CORS }); }
-    const out = Array.isArray(body) ? (await Promise.all(body.map(handle))).filter(Boolean) : await handle(body);
+    const out = Array.isArray(body) ? (await Promise.all(body.map((m) => handle(m, { env, ctx })))).filter(Boolean) : await handle(body, { env, ctx });
     if (out === null || (Array.isArray(out) && out.length === 0)) return new Response(null, { status: 202, headers: CORS });
     return new Response(JSON.stringify(out), { headers: { 'content-type': 'application/json', ...CORS } });
   },

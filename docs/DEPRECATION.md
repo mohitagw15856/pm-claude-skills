@@ -16,6 +16,10 @@ So skills are **retired, not deleted.** This is the contract.
 
 Deleting a folder is reserved for skills that were never in a release.
 
+## Finding candidates
+
+`node scripts/retire-report.mjs` writes [RETIREMENT-CANDIDATES.md](RETIREMENT-CANDIDATES.md): every skill with no eval case, no measurement, no tester report, no review, no recorded run and no Chinese version, grouped by bundle. It is the list to read before adding another batch. A candidate is first given an eval case, then considered for merging, and only then retired under the rule above, after two releases on the list. The script retires nothing.
+
 ## The frontmatter
 
 ```yaml

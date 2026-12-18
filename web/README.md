@@ -43,5 +43,5 @@ updated `skills.json`. (Or wire it into CI / a pre-commit hook.)
 
 ## Deploy
 
-It's fully static — host the `web/` folder on GitHub Pages, Netlify, Vercel, or any
+It's fully static — host the `web/` folder on GitHub Pages or any
 static host. No environment variables, no server.

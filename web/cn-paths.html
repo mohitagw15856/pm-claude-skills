@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>中文学习路径 · 按角色一步步用技能 | PM Skills</title>
+<meta name="description" content="按角色排好的技能使用顺序：应届生求职、职场日常、电商、直播、内容创作、创业、外贸跨境、出海、自由职业、照顾父母、看病、租房买房、老师、乡村、在华外国人、港澳台。" />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/cn-paths.html" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .cn-wrap { max-width: 860px; margin: 0 auto; padding: 16px 22px 70px; }
+  .lead { font-size: 15.5px; line-height: 1.7; }
+  .hint { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  h3 { font-size: 15.5px; margin: 0 0 4px; }
+  .box { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); padding: 14px 18px; margin: 12px 0; }
+  .box.now { border-color: var(--accent); }
+  .box ul, .box ol { margin: 8px 0 0; padding-left: 22px; line-height: 1.8; font-size: 14.5px; }
+  .tag { display: inline-block; font-size: 12px; border: 1px solid var(--border); border-radius: 999px; padding: 1px 9px; margin-left: 8px; color: var(--muted); }
+  .who { font-size: 13px; color: var(--muted); }
+  .why { color: var(--muted); font-size: 13.5px; margin-left: 8px; }
+  .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; padding: 0; list-style: none; }
+  .jump a { display: inline-block; border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; font-size: 13.5px; text-decoration: none; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="assets/product-notes.jpg" alt="Product Notes" class="brand-logo" />
+    <div class="brand-text"><h1>中文学习路径</h1><p class="tagline">Guided paths: skills in order, by role</p></div></div>
+</header>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+
+<main class="cn-wrap">
+  <p class="lead">技能有一千多个，不知道从哪个开始？按你的身份挑一条路径，从上往下一个一个用。每一步后面写了为什么排在这里。</p>
+  <p class="hint">这些技能大多没有经过从业者审阅，涉及法律、税务、医疗的内容请按技能里写明的官方渠道核对。 <span lang="en">Pick the path that fits you and work down it; each step says why it comes there.</span></p>
+
+  <nav aria-label="路径目录"><ul class="jump" id="jump"></ul></nav>
+  <div id="paths" aria-live="polite"><p class="hint">加载中…</p></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+  var NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  function skillLink(name) {
+    var a = el('a', name);
+    if (NAME.test(name)) a.href = 'skill/' + name + '.html';
+    return a;
+  }
+  fetch('cn-paths.json').then(function (r) { return r.json(); }).then(function (d) {
+    var root = document.getElementById('paths');
+    var jump = document.getElementById('jump');
+    root.textContent = '';
+    (d.paths || []).forEach(function (p) {
+      if (!p || !NAME.test(p.id) || !Array.isArray(p.steps)) return;
+      var li = el('li'); var a = el('a', p.name); a.href = '#' + p.id; li.appendChild(a); jump.appendChild(li);
+      var b = el('section', '', 'box');
+      b.id = p.id;
+      b.appendChild(el('h2', p.name));
+      b.appendChild(el('p', '适合：' + p.who, 'who'));
+      var ol = el('ol');
+      p.steps.forEach(function (s) {
+        var item = el('li');
+        item.appendChild(skillLink(String(s[0])));
+        item.appendChild(el('span', String(s[1] || ''), 'why'));
+        ol.appendChild(item);
+      });
+      b.appendChild(ol);
+      root.appendChild(b);
+    });
+  }).catch(function () { document.getElementById('paths').textContent = '数据暂时加载不出来。'; });
+})();
+</script>
+<script src="i18n.js"></script>
+<script src="a11y.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Skills for Poke: paste cards, starter packs and safety rules | PM Skills</title>
+<meta name="description" content="How to give Poke professional skills: paste cards you copy into a chat, starter packs for the first week, and rules for approvals and payments. Facts are dated and sourced; not run on Poke by the maintainer." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/agent/poke.html" />
+<link rel="stylesheet" href="../styles.css" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I upload a skill file to Poke?","acceptedAnswer":{"@type":"Answer","text":"No upload route was confirmed for it. The route that works with any agent is a paste card: the skill as text you paste into a chat and ask it to remember."}},{"@type":"Question","name":"Will a skill let Poke pay or send without asking?","acceptedAnswer":{"@type":"Answer","text":"No. Every card opens with the rule that the skill never authorises sending, posting, paying, signing, deleting or booking; the agent must ask first, every time."}},{"@type":"Question","name":"Has this been tested on Poke?","acceptedAnswer":{"@type":"Answer","text":"Not by the maintainer. The facts on this page are dated and sourced, and tester reports are listed on the agents page when they arrive."}}]}</script>
+<style>
+  .al-wrap { max-width: 860px; margin: 0 auto; padding: 22px 22px 70px; }
+  .al-wrap h1 { font-size: 30px; margin-bottom: 6px; }
+  .al-wrap h2 { font-size: 20px; margin: 26px 0 8px; }
+  .lead, .muted { color: var(--muted); line-height: 1.6; }
+  .note { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 10px; padding: 10px 14px; background: var(--panel); margin: 14px 0; line-height: 1.6; }
+  .cmd { display: block; font-family: ui-monospace, monospace; font-size: 13px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; margin: 8px 0; overflow-x: auto; white-space: nowrap; }
+  .al-wrap li { line-height: 1.6; margin: 4px 0; }
+  .src { color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="al-wrap">
+  <h1>Skills for Poke</h1>
+  <p class="lead">Poke (Poke): text-thread agent. Acts for you: unknown.</p>
+  <div class="note"><b>Honest status:</b> the maintainer has not run anything here on these agents. Most facts below come from one third-party source and say so; the vendor's own page is the authority. If you try a skill on one, <a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=tested-on-agent.yml">tell us what happened</a>.</div>
+  <h2>How to give it a skill</h2>
+  <code class="cmd" tabindex="0">npx pm-claude-skills agents card &lt;skill&gt; --for poke</code>
+  <p class="lead">Paste the text it prints into a chat and wait for the one-line confirmation. Add <code>--pocket</code> for a card that fits one short message. On a phone, copy one from the <a href="../cards.html">pocket cards</a> page, or use the "Copy as paste card" button on any <a href="../index.html">skill page</a>.</p>
+  <h2>Start with these</h2>
+  <p class="lead"><b>An agent you text.</b> Your agent lives in iMessage, SMS or WhatsApp and has no settings page in view. <code>npx pm-claude-skills agents pack text-agent --pocket</code></p>
+  <p class="lead"><b>Staying safe.</b> Knowing a real request from a fake one, and what to do when something goes wrong. <code>npx pm-claude-skills agents pack staying-safe --pocket</code></p>
+  <ul>
+    <li><a href="../skill/text-agent-setup.html">text-agent-setup</a>: Set up an AI agent that lives in a text thread, such as one you message over iMessage, SMS or WhatsApp, before you connect any account to it: the first message that sets its limits, what it may read, </li>
+    <li><a href="../skill/agent-inbox-rules.html">agent-inbox-rules</a>: Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a holding line, and what it must never agree to.</li>
+    <li><a href="../skill/third-party-consent-check.html">third-party-consent-check</a>: The check before an agent shares someone else's details: an address, phone number, email, date of birth, photo or diary entry belonging to a person who is not you. One card showing whose detail, what </li>
+    <li><a href="../skill/action-receipt.html">action-receipt</a>: Write the receipt an agent owes you after it acts: what was done, where, as whom, what it cost, what it changed, and exactly how to undo it.</li>
+    <li><a href="../skill/agent-impersonation-check.html">agent-impersonation-check</a>: Check whether a message, call or approval request that claims to come from your AI agent, or from a business's agent, is real before you act on it: where it arrived, whether it matches something you a</li>
+    <li><a href="../skill/agent-mistake-recovery.html">agent-mistake-recovery</a>: Recover when your AI agent has done the wrong thing in the world: booked the wrong date, bought the wrong item, sent a message to the wrong person, or cancelled something it should not have.</li>
+    <li><a href="../skill/send-approval-check.html">send-approval-check</a>: The gate before an agent sends anything on your behalf: one card showing recipient, sending account, subject, attachments, and the single sentence that commits you to something, so approving the wordi</li>
+  </ul>
+  <h2>What is known</h2>
+  <ul>
+    <li>Named among startup agents reporting hundreds of thousands of users. <span class="src">(one source, unconfirmed, read 2026-12-07: <a href="https://a16z.com/100-gen-ai-apps-7/" rel="noopener">a16z.com</a>)</span></li>
+  </ul>
+  <h2>Questions</h2>
+  <h3>Can I upload a skill file to Poke?</h3>
+  <p class="lead">No upload route was confirmed for it. The route that works with any agent is a paste card: the skill as text you paste into a chat and ask it to remember.</p>
+  <h3>Will a skill let Poke pay or send without asking?</h3>
+  <p class="lead">No. Every card opens with the rule that the skill never authorises sending, posting, paying, signing, deleting or booking; the agent must ask first, every time.</p>
+  <h3>Has this been tested on Poke?</h3>
+  <p class="lead">Not by the maintainer. The facts on this page are dated and sourced, and tester reports are listed on the agents page when they arrive.</p>
+  <p class="muted">All agents: <a href="../agents.html">agents.html</a></p>
+</main>
+<script src="../nav.js" defer></script>
+</body>
+</html>

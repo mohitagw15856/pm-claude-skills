@@ -7,7 +7,7 @@
 // the size a number somebody has to raise on purpose.
 //
 // Text is measured gzipped, because that is what a visitor actually downloads —
-// GitHub Pages and Vercel both negotiate it. Binaries are measured raw, since
+// GitHub Pages negotiates it. Binaries are measured raw, since
 // they are already compressed.
 //
 //   node scripts/check-web-weight.mjs           # report

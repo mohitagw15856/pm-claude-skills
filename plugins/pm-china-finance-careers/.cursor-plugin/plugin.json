@@ -1,0 +1,22 @@
+{
+  "name": "pm-china-finance-careers",
+  "displayName": "PM Skills: China Finance Careers",
+  "version": "1.0.0",
+  "description": "Finance careers in mainland China: a CPA study planner, a securities and fund qualification planner, bank interview and written-test prep, a finance CV and an audit busy-season plan.",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "china",
+    "finance",
+    "cpa",
+    "banking",
+    "careers"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

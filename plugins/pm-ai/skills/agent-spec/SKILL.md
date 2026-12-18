@@ -10,6 +10,7 @@ model. This skill specifies an agent so its *authority is explicit*: what it can
 yes, and what happens when it's wrong. Scope and guardrails first; cleverness second.
 
 > **Not quite this?** Use `agent-observability-spec` when the agent is in production and needs tracing and alerting.
+> **Not quite this?** Use `agent-scheduled-task-spec` when you only need one recurring task for an agent you already use, not a spec for building an agent.
 
 ## Required Inputs
 

@@ -10,6 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js" integrity="sha384-NNQgBjjuhtXzPmmy4gurS5X7P4uTt1DThyevz4Ua0IVK5+kazYQI1W27JHjbbxQz" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.9/dist/purify.min.js" integrity="sha384-3HPB1XT51W3gGRxAmZ+qbZwRpRlFQL632y8x+adAqCr4Wp3TaWwCLSTAJJKbyWEK" crossorigin="anonymous"></script>
 <script src="providers.js"></script>
+<script src="skills-data.js"></script>
 <script src="workspace.js"></script>
 <style>
   .firm-wrap { max-width: 1060px; margin: 0 auto; padding: 16px 22px 70px; }
@@ -142,7 +143,7 @@ async function init(){
   // Charter defaults to the playground's Skill Memory so the staff already knows you.
   el('charter').value=F.charter||localStorage.getItem('pm_context')||'';
   el('charter').addEventListener('input',()=>{F.charter=el('charter').value;save();});
-  try{ const d=await (await fetch('skills.json')).json(); d.skills.forEach(s=>SKILLS[s.name]=s); }catch(_){}
+  try{ const d=await (await fetch('skills-index.json')).json(); d.skills.forEach(s=>SKILLS[s.name]=s); }catch(_){}
   renderOrg(); renderInbox(); renderLedger();
 }
 function load(){ try{ return JSON.parse(localStorage.getItem(STORE))||{charter:'',hired:null,inbox:[],preds:[],n:0}; }catch(_){ return {charter:'',hired:null,inbox:[],preds:[],n:0}; } }
@@ -218,7 +219,7 @@ async function convene(){
       setStatus(`${m.name} is preparing the ${m.duty.toLowerCase()}…`);
       el('staff-'+m.id).classList.add('working');
       const prev=[...F.inbox].reverse().find(x=>x.from===m.id&&!x.minutes);
-      const sk=SKILLS[dutyOf(m)];
+      const sk=SKILLS[dutyOf(m)]; if(sk) await PMSkillsData.body(sk);
       const system=`You are ${m.name}, ${m.role} at the user's company — a standing staff member, not a chatbot. Your beat: ${m.beat}. Disposition: ${m.bias}
 ${sk?('Apply this skill as your method where the charter gives you material:\n'+sk.instructions.slice(0,6000)+'\n---\n'):''}
 Write your ${m.duty} as a MEMO to your principal (the user), ≤300 words, markdown:
