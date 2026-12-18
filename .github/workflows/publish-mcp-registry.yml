@@ -7,8 +7,8 @@ name: Publish to MCP Registry
 
 on:
   workflow_dispatch:
-  release:
-    types: [published]
+  # Called by release.yml when a release is published, so one run covers every publish step.
+  workflow_call:
 
 permissions:
   contents: read

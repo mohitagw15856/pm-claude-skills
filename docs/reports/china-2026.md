@@ -7,19 +7,19 @@ What this library offers people working in Chinese, and how much of it has been 
 
 | | Count | Source |
 |---|---:|---|
-| Skills written for China, Hong Kong, Macau and Taiwan, or translated in full | 253 | `web/cn-lite.json` |
+| Skills written for China, Hong Kong, Macau and Taiwan, or translated in full | 302 | `web/cn-lite.json` |
 | Bundles for the region | 33 | `plugins/` |
-| Bundles those skills sit in, in all | 61 | `web/cn-lite.json` |
-| Full Chinese translations of general skills | 79 of 1868 | `skills-i18n/zh` |
-| General skills with no Chinese version | 1789 | [translation queue](../zh/translation-queue.md) |
+| Bundles those skills sit in, in all | 70 | `web/cn-lite.json` |
+| Full Chinese translations of general skills | 128 of 1876 | `skills-i18n/zh` |
+| General skills with no Chinese version | 1748 | [translation queue](../zh/translation-queue.md) |
 | Seasonal windows on the calendar | 15 | `web/cn-seasons.json` |
 | Learning paths, each runnable as a chain | 18 | `web/cn-paths.json` |
 
 ## What has been checked
 
-| Check | Chinese-side skills | Of 253 |
+| Check | Chinese-side skills | Of 302 |
 |---|---:|---:|
-| An eval case is kept with the skill | 234 | 92% |
+| An eval case is kept with the skill | 290 | 96% |
 | Measured with and without the skill | 3 | 1% |
 | Tester report on a named agent | 0 | 0% |
 | Reviewed by a practitioner | 0 | 0% |
@@ -32,9 +32,9 @@ What this library offers people working in Chinese, and how much of it has been 
 
 | Method | Right skill first | Right skill in the top three |
 |---|---:|---:|
-| `find` (the command line search) | 81% | 94% |
-| Keyword match | 84% | 96% |
-| Router (the hosted server's method) | 72% | 87% |
+| `find` (the command line search) | 80% | 94% |
+| Keyword match | 83% | 95% |
+| Router (the hosted server's method) | 71% | 84% |
 
 A caution on these figures: the synonym list that lifted `find` and keyword search was written after reading earlier misses, so part of the gain is fitted to this set. A clean measure needs requests the list has never seen, ideally written by someone else.
 

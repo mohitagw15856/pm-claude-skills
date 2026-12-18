@@ -1,7 +1,7 @@
 # 🧭 Disambiguation — you want *this* one, not that one
 
 > **Generated — do not edit.** Run `node scripts/build-disambiguation.mjs`.
-> 1868 live skills across 232 bundles, plus 12 retired names that still resolve.
+> 1876 live skills across 234 bundles, plus 16 retired names that still resolve.
 
 At this size the hard part is not finding *a* skill — it is telling two similar ones apart, and
 knowing whether the thing you are about to write already exists under a different noun.
@@ -89,6 +89,7 @@ choosing between them.
 | Red-Team My Plan / Red-Team Review | `red-team-my-plan` | `red-team-review` | Stress-testing your own plan vs running a structured red-team review of someone else's. |
 | Second Opinion Request / The Second Opinion | `second-opinion-request` | `the-second-opinion` | Name collision only: requesting a second medical opinion vs a thinking tool that argues against your own position. |
 | Security Review / Vendor Security Review | `security-review` | `vendor-security-review` | Reviewing your own design vs assessing a third party and assigning a risk tier. |
+| Site Check / Payment Application Check | `site-check` | `site-payment-application-check` | Name overlap on the words site and check only: diagnosing whether a website is down, vs checking a construction payment application before it is submitted. |
 | The School Appeal / Uk School Admission Appeal | `the-school-appeal` | `uk-school-admission-appeal` | Rehearsing against a simulated appeal panel, vs preparing the written case, evidence table and hearing script for a UK admission appeal. |
 
 ## Retired names that still work
@@ -102,7 +103,11 @@ point at their successor. See [docs/DEPRECATION.md](docs/DEPRECATION.md).
 | `debt-payoff-plan` | `debt-payoff` — Debt Payoff | 2026-08-21 |
 | `demo-script` | `sales-demo-script` — Sales Demo Script | 2026-08-25 |
 | `eulogy-writer` | `eulogy-and-obituary-writer` — Eulogy & Obituary Writer | 2026-08-25 |
+| `experiment-designer` | `ab-test-planner` — A/B Test Planner | 2026-12-18 |
+| `iep-goal-writer` | `iep-goal-support` — IEP Goal Support | 2026-12-18 |
 | `jury-duty-guide` | `jury-duty-navigator` — Jury Duty Navigator | 2026-08-21 |
+| `late-invoice-escalation` | `late-invoice-chaser` — Late-Invoice Chaser | 2026-12-18 |
+| `lesson-plan-builder` | `lesson-plan` — Lesson Plan | 2026-12-18 |
 | `new-manager-first-90-days` | `manager-first-90-days` — Manager First 90 Days | 2026-08-21 |
 | `offsite-planner` | `team-offsite-planner` — Team Offsite Planner | 2026-08-25 |
 | `pr-description-writer` | `pr-description` — PR Description | 2026-08-21 |
@@ -280,6 +285,19 @@ assuming the skill you want is missing.
 - `figma-user-flow-planner` · pm-figma — Plan user flows and screen states for a Figma design before any designing starts.
 - `figma-variant-matrix` · pm-figma — Define component variants and states systematically for Figma.
 
+**`site-*`** (10)
+
+- `site-analysis-report` · pm-architecture — Analyse a site before designing on it — what is physically there, what the law and the neighbours allow, and which constraints will actually shape the building.
+- `site-check` · pm-live — Answer 'is this site down or is it just me' properly — curl status/timing diagnostics, DNS cross-check, and TLS certificate reads, assembled into a where-it's-broken diagnosis.
+- `site-daily-record` · pm-contract-manager — Turn a site team's rough notes, messages and photo captions into a daily record that will stand up later: weather, labour and plant by activity, work done, deliveries, instructions received, delays and their stated cause, visitors and safety events.
+- `site-early-warning-notice` · pm-contract-manager — Draft an early warning or first notification of an event on site that may affect time, cost or quality: what happened, when the team became aware, the likely effect, what is being done and what is needed from the other side.
+- `site-instruction-confirmation` · pm-contract-manager — Write the same-day confirmation of an instruction given orally or by message on site: who said what, when and where, what the team understands it must do, the likely effect on time and cost, and a request to confirm or correct.
+- `site-monthly-record-pack` · pm-contract-manager — Assemble the month's site records into one indexed pack for the contract file: progress against programme, labour and plant histograms, events and notices, instructions and variations, photographs by location, and open issues.
+- `site-notices-register` · pm-contract-manager — Build and maintain the register of notices on a construction contract from the site side: every notice sent and received, the clause it was given under, the date, how it was served, the reply due, and the events that have happened with no notice yet.
+- `site-payment-application-check` · pm-contract-manager — Check an interim payment application before it is submitted, or a certificate or pay-less notice when it comes back: quantities and percentages against the progress records, rates against the contract, variations with their status, materials on site, retention, previous payments and the arithmetic.
+- `site-safety-briefing` · pm-construction — Produce a toolbox talk or pre-task safety briefing from the day's planned construction work.
+- `site-survey-job-scope` · pm-local-services — Turn site visit notes into a written job scope for a domestic service job: what was found, what will be done, what is excluded, access and preparation, materials, time, and the questions still open before pricing.
+
 **`podcast-*`** (8)
 
 - `podcast-edit-notes` · pm-podcasters — Write edit notes for a recorded episode: what to keep, cut and move, with timestamps, the structure after the edit, pickups to record, and the technical clean-up required.
@@ -340,6 +358,15 @@ assuming the skill you want is missing.
 - `client-onboarding-kit` · pm-freelance — Build a smooth client-onboarding process that starts projects on the right foot — clear expectations, the info you need, and a professional first impression that prevents problems later.
 - `client-progress-review` · pm-fitness — Write a progress review for a training client: what was planned, attendance, changes in the agreed measures, what the training log shows, what the client says, and the plan for the next block.
 - `client-red-flags` · pm-freelance — Spot a bad client before you sign — the warning signs of the projects that turn into unpaid, scope-creeping nightmares, and how to screen, price, or decline them.
+
+**`counsel-*`** (6)
+
+- `counsel-contract-intake-triage` · pm-inhouse-counsel — Sort an incoming contract request from the business into a route: sign on the standard form, review by a paralegal against the playbook, review by a lawyer, or send outside.
+- `counsel-legal-workload-report` · pm-inhouse-counsel — Turn a list of matters and requests into a report on the legal team's workload: volume by type and business unit, time to first response and to completion, what is stuck and why, and outside spend against budget.
+- `counsel-obligations-register` · pm-inhouse-counsel — Turn a signed contract into a register of what each party must do after signature: obligation, who owes it, when or on what trigger, the internal owner, the evidence to keep and what follows if it is missed.
+- `counsel-outside-instruction-letter` · pm-inhouse-counsel — Draft the letter that instructs a law firm on a new matter: background, the questions to answer, what is out of scope, the people, the deliverables, the fee arrangement and budget, reporting and billing rules.
+- `counsel-outside-invoice-review` · pm-inhouse-counsel — Review a law firm's invoice against the engagement letter and billing guidelines: rates, staffing, block billing, vague narratives, duplicated work, disbursements and the budget.
+- `counsel-playbook-check` · pm-inhouse-counsel — Compare a draft contract with the company's negotiation playbook, clause by clause: where the draft matches the preferred position, where it sits at a fallback, and where it is outside what the playbook allows.
 
 **`customer-*`** (6)
 
@@ -701,13 +728,6 @@ assuming the skill you want is missing.
 - `service-complaint-recovery` · pm-local-services — Handle a customer complaint for a local service business: understand what went wrong from both sides, decide the remedy, and write the reply and the follow-up, with a note for the business on what to change.
 - `service-enquiry-reply` · pm-local-services — Reply to a new customer enquiry for a local service business: acknowledge the job, ask only the questions needed to quote, say what happens next and when, and offer a time.
 - `service-round-schedule` · pm-local-services — Plan the week's jobs for a small service team: group by area, fit job lengths and arrival windows into working days, allow travel and buffer, assign people and kit, and produce the day sheets.
-
-**`site-*`** (4)
-
-- `site-analysis-report` · pm-architecture — Analyse a site before designing on it — what is physically there, what the law and the neighbours allow, and which constraints will actually shape the building.
-- `site-check` · pm-live — Answer 'is this site down or is it just me' properly — curl status/timing diagnostics, DNS cross-check, and TLS certificate reads, assembled into a where-it's-broken diagnosis.
-- `site-safety-briefing` · pm-construction — Produce a toolbox talk or pre-task safety briefing from the day's planned construction work.
-- `site-survey-job-scope` · pm-local-services — Turn site visit notes into a written job scope for a domestic service job: what was found, what will be done, what is excluded, access and preparation, materials, time, and the questions still open before pricing.
 
 **`skill-*`** (4)
 

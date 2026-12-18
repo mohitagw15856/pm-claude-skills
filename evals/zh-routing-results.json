@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-18",
  "cases": 418,
  "find": {
-  "top1": 0.809,
-  "top3": 0.943
+  "top1": 0.799,
+  "top3": 0.935
  },
  "keyword": {
-  "top1": 0.842,
-  "top3": 0.957
+  "top1": 0.83,
+  "top3": 0.95
  },
  "router": {
-  "top1": 0.72,
-  "top3": 0.866
+  "top1": 0.708,
+  "top3": 0.842
  },
  "misses": [
   {
@@ -30,7 +30,7 @@
    "prompt": "晋升委员会一般会追问什么，我怕答不上来",
    "expected": "cn-promotion-defence",
    "find": "law-dispute-board-referral-outline",
-   "router": "cn-promotion-defence"
+   "router": "law-dispute-board-referral-outline"
   },
   {
    "prompt": "帮我把这次双十一活动的复盘写出来",
@@ -42,7 +42,7 @@
    "prompt": "给兄弟单位发个函，商请借调两名同事",
    "expected": "cn-official-document",
    "find": "cn-unit-work-summary",
-   "router": "cn-family-care-rota"
+   "router": "law-chinese-document-summary"
   },
   {
    "prompt": "在职准备考研，每天只有晚上三小时，怎么安排",
@@ -72,7 +72,13 @@
    "prompt": "拿到国网和一家互联网公司的 offer 不知道选哪个",
    "expected": "cn-soe-interview",
    "find": "cn-graduate-offer-comparison",
-   "router": "cn-jargon-translator"
+   "router": "cn-soe-interview"
+  },
+  {
+   "prompt": "下周阿里 Java 后端二面，帮我过一遍八股和项目",
+   "expected": "cn-tech-interview-drill",
+   "find": "law-overseas-bid-risk-questions",
+   "router": "cn-tech-interview-drill"
   },
   {
    "prompt": "公司裁员说给 N+1，我干了五年八个月，算算对不对",
@@ -113,7 +119,7 @@
   {
    "prompt": "帮我做一份中英文双语简历，要投外企",
    "expected": "bilingual-cv-zh-en",
-   "find": "law-bilingual-clause-aligner",
+   "find": "law-client-alert-drafter",
    "router": "bilingual-cv-zh-en"
   },
   {
@@ -187,6 +193,12 @@
    "expected": "lease-decoder",
    "find": "cn-rental-contract-decoder",
    "router": "cn-rental-contract-decoder"
+  },
+  {
+   "prompt": "保险条款里的免责部分帮我解释一下",
+   "expected": "insurance-policy-decoder",
+   "find": "law-financing-bankability-questions",
+   "router": "law-soe-approval-paper"
   },
   {
    "prompt": "离职补偿协议签之前要注意什么",
@@ -263,7 +275,7 @@
   {
    "prompt": "通知和通告有什么区别，我该用哪个",
    "expected": "cn-official-document",
-   "find": "cn-year-end-bonus",
+   "find": "law-force-majeure-notice-drafter",
    "router": "cn-year-end-bonus"
   },
   {
@@ -291,6 +303,12 @@
    "router": "livestream-sales-script"
   },
   {
+   "prompt": "奶奶在好几个科室都开了药，想整理成一张表防止吃重",
+   "expected": "cn-family-medication-list",
+   "find": "law-time-narrative-cleaner",
+   "router": "cn-hospital-visit-prep"
+  },
+  {
    "prompt": "公积金和商贷组合怎么比较，月供和总利息怎么对比",
    "expected": "cn-mortgage-question-list",
    "find": "cn-housing-fund-withdrawal",
@@ -299,7 +317,7 @@
   {
    "prompt": "想把照顾老人的时间和花的钱做成一张大家都能看的表",
    "expected": "cn-family-care-rota",
-   "find": "cn-recruitment-season-calendar",
+   "find": "law-multi-jurisdiction-matrix",
    "router": "cn-family-care-rota"
   },
   {
@@ -348,7 +366,13 @@
    "prompt": "做海外业务在数据、税务、认证方面有哪些风险要提前问清楚",
    "expected": "cn-chuhai-compliance-questions",
    "find": "law-overseas-bid-risk-questions",
-   "router": "cn-data-export-assessment"
+   "router": "law-client-explainer-zh"
+  },
+  {
+   "prompt": "投资人让搭海外架构，设立公司前要搞清楚哪些事",
+   "expected": "cn-overseas-entity-question-list",
+   "find": "law-outbound-approval-questions",
+   "router": "cn-overseas-entity-question-list"
   },
   {
    "prompt": "想在德国放一个销售，是从国内派人还是当地招",
@@ -371,8 +395,8 @@
   {
    "prompt": "导师只让我整理资料，怎么让领导看到我的工作",
    "expected": "cn-internship-to-offer-plan",
-   "find": "cn-hospital-visit-prep",
-   "router": "cn-group-interview-drill"
+   "find": "law-time-narrative-cleaner",
+   "router": "law-time-narrative-cleaner"
   },
   {
    "prompt": "家里的苹果想在拼多多上卖，商品介绍怎么写",
@@ -395,7 +419,7 @@
   {
    "prompt": "今天二号机出了问题，交班的时候怎么写清楚",
    "expected": "cn-factory-shift-handover",
-   "find": "cn-chuhai-compliance-questions",
+   "find": "law-listed-disclosure-questions",
    "router": "cn-workshop-safety-briefing"
   },
   {
@@ -407,7 +431,7 @@
   {
    "prompt": "给冲床做一张操作工每天检查用的表",
    "expected": "cn-equipment-maintenance-log",
-   "find": "cn-5s-audit",
+   "find": "law-arbitration-clause-check",
    "router": "cn-5s-audit"
   },
   {

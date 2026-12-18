@@ -1,0 +1,356 @@
+{
+  "_note": "The professions that have a landing page (web/for/<slug>.html) and a single-file pack (web/packs/<slug>.md). Read by scripts/build-profession-pages.mjs and scripts/build-single-file-packs.mjs. Add a bundle to a profession here.",
+  "professions": [
+    {
+      "slug": "construction-managers",
+      "title": "Construction Managers & Contractors",
+      "bundles": [
+        "pm-construction",
+        "pm-contract-manager"
+      ],
+      "pitch": "Bid reviews that catch front-loading, change orders that hold up, punch lists that close jobs, and delay claims with the notice clause cited."
+    },
+    {
+      "slug": "hardware-engineers",
+      "title": "Hardware & Manufacturing Teams",
+      "bundles": [
+        "pm-hardware"
+      ],
+      "pitch": "EVT/DVT/PVT gates with real exit criteria, BOM reviews that flag the single-source traps, and 8D failure analysis that finds the actual root cause."
+    },
+    {
+      "slug": "supply-chain",
+      "title": "Supply Chain & Procurement",
+      "bundles": [
+        "pm-supplychain"
+      ],
+      "pitch": "RFP scoring that survives an audit, supplier scorecards with teeth, and S&OP readouts that end in decisions."
+    },
+    {
+      "slug": "sustainability-teams",
+      "title": "Sustainability & ESG Teams",
+      "bundles": [
+        "pm-climate"
+      ],
+      "pitch": "GHG inventories that never net offsets against the gross line, CSRD-shaped disclosures, and a greenwashing audit that runs before the regulator does."
+    },
+    {
+      "slug": "insurance-professionals",
+      "title": "Insurance Professionals",
+      "bundles": [
+        "pm-insurance"
+      ],
+      "pitch": "Claims triage with coverage triggers checked, underwriting narratives that hold together, and coverage-gap analysis clients can act on."
+    },
+    {
+      "slug": "bankers-lenders",
+      "title": "Credit & Lending Teams",
+      "bundles": [
+        "pm-banking"
+      ],
+      "pitch": "Credit memos with covenant headroom computed, compliance escalations documented properly, and portfolio briefs that name the watch list."
+    },
+    {
+      "slug": "product-managers",
+      "title": "Product Managers",
+      "bundles": [
+        "pm-essentials",
+        "pm-discovery",
+        "pm-planning"
+      ],
+      "pitch": "PRDs your engineers can build from, prioritisation that shows its math, and discovery synthesis that finds the theme."
+    },
+    {
+      "slug": "engineers",
+      "title": "Software Engineers & EMs",
+      "bundles": [
+        "pm-engineering"
+      ],
+      "pitch": "Blameless postmortems that find systems, ADRs that survive re-reads, runbooks your on-call can follow at 3am."
+    },
+    {
+      "slug": "founders",
+      "title": "Founders",
+      "bundles": [
+        "pm-founders",
+        "pm-money"
+      ],
+      "pitch": "Board packs, investor updates that build the next round, unit economics with the assumptions labeled."
+    },
+    {
+      "slug": "customer-success",
+      "title": "Customer Success Teams",
+      "bundles": [
+        "pm-cs"
+      ],
+      "pitch": "Health scorecards, QBR decks, renewal playbooks, and escalation briefs that get exec attention."
+    },
+    {
+      "slug": "marketers",
+      "title": "Marketers & GTM Teams",
+      "bundles": [
+        "pm-gtm",
+        "pm-pmm",
+        "pm-growth"
+      ],
+      "pitch": "Positioning that names the real alternative, launch plans with owners, and messaging with proof points."
+    },
+    {
+      "slug": "sales-teams",
+      "title": "Sales Teams",
+      "bundles": [
+        "pm-sales"
+      ],
+      "pitch": "Battlecards, discovery frameworks, demo scripts that lead with the pain, and win/loss analysis that changes behavior."
+    },
+    {
+      "slug": "designers",
+      "title": "Designers & UX",
+      "bundles": [
+        "pm-design",
+        "pm-figma",
+        "pm-uxwriting"
+      ],
+      "pitch": "Design critiques, accessibility audits, UX copy with a voice, and handoffs that engineers thank you for."
+    },
+    {
+      "slug": "data-analysts",
+      "title": "Data & Analytics Teams",
+      "bundles": [
+        "pm-analytics",
+        "pm-data",
+        "pm-dataeng"
+      ],
+      "pitch": "Analyses that answer so-what, retention and cohort work with honest denominators, and metric definitions that stop the arguments."
+    },
+    {
+      "slug": "hr-people-teams",
+      "title": "HR & People Teams",
+      "bundles": [
+        "pm-hr",
+        "pm-people",
+        "pm-recruiting"
+      ],
+      "pitch": "Performance reviews, career ladders, structured interviews, and the difficult-conversation prep everyone postpones."
+    },
+    {
+      "slug": "legal-teams",
+      "title": "Legal & Contract Teams",
+      "bundles": [
+        "pm-legal",
+        "pm-law-bilingual",
+        "pm-law-construction",
+        "pm-law-arbitration",
+        "pm-law-outbound",
+        "pm-law-practice",
+        "pm-inhouse-counsel",
+        "pm-law-investment",
+        "pm-law-construction-advisory",
+        "pm-law-construction-disputes",
+        "pm-law-chinese-clients"
+      ],
+      "pitch": "Contract reviews, redline summaries, and the opposing-counsel stress test before the other side runs it for real."
+    },
+    {
+      "slug": "finance-teams",
+      "title": "Finance & FP&A",
+      "bundles": [
+        "pm-finance",
+        "pm-accounting",
+        "pm-calculators"
+      ],
+      "pitch": "Budgets, variance analysis, forecasts with stated assumptions, and calculators whose outputs are CI-tested."
+    },
+    {
+      "slug": "consultants",
+      "title": "Consultants & Agencies",
+      "bundles": [
+        "pm-consulting"
+      ],
+      "pitch": "Proposals, engagement letters, workshop designs, and readouts that clients quote back."
+    },
+    {
+      "slug": "support-teams",
+      "title": "Support Teams",
+      "bundles": [
+        "pm-support"
+      ],
+      "pitch": "Macros with empathy, escalation summaries, incident comms, and knowledge-base articles people actually find."
+    },
+    {
+      "slug": "educators",
+      "title": "Educators & Trainers",
+      "bundles": [
+        "pm-education"
+      ],
+      "pitch": "Lesson plans, rubrics, feedback that improves the work, and curriculum design with honest learning objectives."
+    },
+    {
+      "slug": "healthcare-professionals",
+      "title": "Healthcare Operations",
+      "bundles": [
+        "pm-health"
+      ],
+      "pitch": "Clinical-adjacent operations writing: intake summaries, protocols, and communications — analytical support, never medical determinations."
+    },
+    {
+      "slug": "real-estate",
+      "title": "Real Estate Professionals",
+      "bundles": [
+        "pm-realestate"
+      ],
+      "pitch": "Listings that sell the story, market analyses, and transaction checklists that keep deals alive."
+    },
+    {
+      "slug": "ecommerce-operators",
+      "title": "E-commerce Operators",
+      "bundles": [
+        "pm-ecommerce"
+      ],
+      "pitch": "Product pages that convert, category briefs, promo calendars, and marketplace operations."
+    },
+    {
+      "slug": "content-creators",
+      "title": "Writers & Content Creators",
+      "bundles": [
+        "pm-writers",
+        "pm-copy",
+        "pm-creator",
+        "pm-social"
+      ],
+      "pitch": "Drafts with a voice, repurposing pipelines, brand kits, and scripts with hooks that hold."
+    },
+    {
+      "slug": "nonprofit-teams",
+      "title": "Nonprofit Teams",
+      "bundles": [
+        "pm-nonprofit"
+      ],
+      "pitch": "Grant narratives, donor communications, impact reports, and board materials on a volunteer budget."
+    },
+    {
+      "slug": "operations",
+      "title": "Operations Teams",
+      "bundles": [
+        "pm-operations",
+        "pm-compliance"
+      ],
+      "pitch": "SOPs someone can actually follow, vendor management, compliance checklists, and process docs with owners."
+    },
+    {
+      "slug": "researchers",
+      "title": "Researchers",
+      "bundles": [
+        "pm-research"
+      ],
+      "pitch": "Study designs, synthesis with provenance, literature structure, and findings that decision-makers read."
+    },
+    {
+      "slug": "job-seekers",
+      "title": "Job Seekers",
+      "bundles": [
+        "pm-jobsearch",
+        "pm-personal"
+      ],
+      "pitch": "Resumes that survive the six-second scan, cover letters with a spine, interview prep, and offer comparison with real math."
+    },
+    {
+      "slug": "nurses",
+      "title": "Nurses",
+      "bundles": [
+        "pm-nursing"
+      ],
+      "pitch": "A structured shift handover, a care plan with measurable goals, an incident report that sticks to facts, and a plain-language update for a patient's family."
+    },
+    {
+      "slug": "farmers",
+      "title": "Farmers & Smallholders",
+      "bundles": [
+        "pm-agriculture"
+      ],
+      "pitch": "A season crop plan, a subsidy or grant application, farm records that survive an inspection, a buyer contract check, and a crop insurance claim."
+    },
+    {
+      "slug": "retail-shop-floor",
+      "title": "Shop-Floor Retail Teams",
+      "bundles": [
+        "pm-retail-shopfloor"
+      ],
+      "pitch": "Build the rota, plan and reconcile a stock take, write the shrink report, and hand a shift over so nothing is dropped."
+    },
+    {
+      "slug": "sports-coaches",
+      "title": "Sports Coaches",
+      "bundles": [
+        "pm-sports-coaching"
+      ],
+      "pitch": "Plan the season and each session, write to parents, and review the match without blaming players."
+    },
+    {
+      "slug": "procurement-teams",
+      "title": "Procurement Teams",
+      "bundles": [
+        "pm-procurement"
+      ],
+      "pitch": "Write the RFP, score tenders on a weighted matrix, score suppliers each quarter, track renewal notice dates, and write the renew, renegotiate or exit brief."
+    },
+    {
+      "slug": "phd-students",
+      "title": "PhD Students",
+      "bundles": [
+        "pm-phd"
+      ],
+      "pitch": "The supervisor update, the literature review, the thesis outline and chapter plan, the reviewer rebuttal letter, and viva preparation with a mock defence."
+    },
+    {
+      "slug": "students",
+      "title": "Students",
+      "bundles": [
+        "pm-students"
+      ],
+      "pitch": "Study guides with retrieval practice, literature reviews that argue, thesis outlines, coaching on your own statement, and exam plans that survive a bad week."
+    },
+    {
+      "slug": "individual-investors",
+      "title": "Individual Investors",
+      "bundles": [
+        "pm-investor"
+      ],
+      "pitch": "An equity research note, an earnings call summary, a portfolio review and an investing policy statement. General information, not financial advice."
+    },
+    {
+      "slug": "seo-specialists",
+      "title": "SEO Specialists",
+      "bundles": [
+        "pm-seo"
+      ],
+      "pitch": "A technical SEO audit, a keyword cluster map, an SEO content brief, schema markup, and answer engine optimisation."
+    },
+    {
+      "slug": "video-podcast-creators",
+      "title": "Video & Podcast Creators",
+      "bundles": [
+        "pm-video"
+      ],
+      "pitch": "YouTube and short-form scripts, clip sheets, thumbnails, captions, titles, show notes, sponsor reads and a release plan."
+    },
+    {
+      "slug": "ai-agent-users",
+      "title": "People Using AI Agents",
+      "bundles": [
+        "pm-agent-apps",
+        "pm-muse"
+      ],
+      "pitch": "Set up an agent you text, give it a wallet with limits at the bank, hand over a long task, and recover when it books or sends the wrong thing."
+    },
+    {
+      "slug": "everyone",
+      "title": "Everyone Signing Things",
+      "bundles": [
+        "pm-decoders",
+        "pm-lifeadmin"
+      ],
+      "pitch": "Your lease, medical bill, job offer, and terms of service — decoded into plain English with the red flags ranked."
+    }
+  ]
+}

@@ -66,6 +66,8 @@ Listing is **PR-only** — that's the point: a merged PR is the achievement. It'
 
 Maintainers may remove entries that go stale, break, or don't meet these guidelines.
 
+The full rules, including paid tools, referral links, health content and hosted servers, are in [docs/COMMUNITY-LISTING-RULES.md](docs/COMMUNITY-LISTING-RULES.md).
+
 ---
 
 ## 🏅 Earn the badge

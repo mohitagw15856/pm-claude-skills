@@ -1,5 +1,5 @@
 // Generates the repo social-preview image → web/docs-assets/social-preview.png (1920x960, 2:1).
-// Uses a future-proof "240+ skills" headline so it does NOT need regenerating every release.
+// Uses a future-proof "1,800+ skills" headline so it does NOT need regenerating every release.
 // Renders an HTML card and screenshots it with Playwright.
 //
 //   node scripts/build-social-preview.mjs
@@ -28,20 +28,21 @@ const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
   h1 .hl{color:#e89b82}
   p{font-size:31px;color:#aab4c0;line-height:1.42;max-width:1080px}
   .pills{display:flex;gap:14px;margin-top:26px}
-  .pill{font-size:22px;font-weight:700;padding:9px 18px;border-radius:99px;border:1px solid #2a313c;background:#161a21;color:#cfd6df}
+  .pill{white-space:nowrap;font-size:22px;font-weight:700;padding:9px 18px;border-radius:99px;border:1px solid #2a313c;background:#161a21;color:#cfd6df}
   .pill-eval{color:#6ee7b7;background:rgba(16,185,129,.12);border-color:rgba(16,185,129,.4)}
   .foot{display:flex;justify-content:space-between;align-items:center;font-size:25px;color:#95a0b0}
   .cta{color:#e89b82;font-weight:700}
 </style></head><body>
   <div>
     <div class="top"><span class="logo">🧠</span><span class="brand">PM Skills</span></div>
-    <h1><span class="hl">240+</span> AI skills<br>for every profession</h1>
-    <p>PRDs · roadmaps · launches · postmortems — the structure a senior pro uses, for Claude, ChatGPT &amp; Gemini.</p>
+    <h1><span class="hl">1,800+</span> AI skills<br>for every profession</h1>
+    <p>Plain-text instructions that give Claude, ChatGPT, Gemini or a model on your own machine the structure a senior professional uses. Free, MIT.</p>
     <div class="pills">
-      <span class="pill pill-eval">✅ Eval-verified</span>
-      <span class="pill">🔁 Workflow recipes</span>
+      <span class="pill pill-eval">✅ Tested</span>
+      <span class="pill">💻 Local models</span>
+      <span class="pill">🇨🇳 中文</span>
+      <span class="pill">⚖️ Law · 🏗️ Construction</span>
       <span class="pill">🔌 MCP</span>
-      <span class="pill">💬 Community hub</span>
     </div>
   </div>
   <div class="foot"><span>github.com/mohitagw15856/pm-claude-skills</span><span class="cta">▶ run free in your browser</span></div>
@@ -53,4 +54,4 @@ const page = await browser.newPage({ viewport: { width: 1280, height: 640 }, dev
 await page.setContent(html, { waitUntil: 'networkidle' });
 await page.screenshot({ path: join(outDir, 'social-preview.png') });
 await browser.close();
-console.log('Wrote web/docs-assets/social-preview.png (1920x960) — "240+ AI skills" (future-proof, no count to update).');
+console.log('Wrote web/docs-assets/social-preview.png (1920x960) — "1,800+ AI skills" (future-proof, no count to update).');

@@ -114,6 +114,8 @@
       ['verified.html', '✅ Verified by practitioners'],
       ['requests.html', '🙋 Requests board'],
       ['law-firms.html', '⚖️ For law firms in China'],
+      ['law-demo.html', '⚖️ Align two clauses (runs locally)'],
+      ['review.html', '🩺 Review one skill'],
       ['cards.html', '📇 Pocket cards'],
       ['cards-zh.html', '📇 中文技能卡'],
       ['forms.html', '📋 Forms explained'],

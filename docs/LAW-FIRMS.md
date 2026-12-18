@@ -128,11 +128,49 @@ Install one bundle: `npx pm-claude-skills add --bundle pm-law-bilingual`
 | [law-board-risk-memo-zh](../skills/law-board-risk-memo-zh/SKILL.md) | A one-page risk memo in Chinese for directors |
 | [law-regional-counsel-question-pack](../skills/law-regional-counsel-question-pack/SKILL.md) | The same questions for counsel in each region, none answered |
 
+## For the client's own teams
+
+Two packs for the people a firm works with, not for the firm itself. They are not counted in the forty-nine.
+
+### In-house counsel: `pm-inhouse-counsel`
+
+| Skill | What it does |
+|---|---|
+| [counsel-contract-intake-triage](../skills/counsel-contract-intake-triage/SKILL.md) | Sorts an incoming contract request by risk and route before a lawyer reads it |
+| [counsel-playbook-check](../skills/counsel-playbook-check/SKILL.md) | Checks a draft against your own playbook, clause by clause |
+| [counsel-outside-invoice-review](../skills/counsel-outside-invoice-review/SKILL.md) | Reads a law firm invoice against the engagement terms you supply |
+| [counsel-outside-instruction-letter](../skills/counsel-outside-instruction-letter/SKILL.md) | An instruction letter to outside counsel with scope, questions and fee basis |
+| [counsel-obligations-register](../skills/counsel-obligations-register/SKILL.md) | A register of what a signed contract obliges the business to do, and when |
+| [counsel-legal-workload-report](../skills/counsel-legal-workload-report/SKILL.md) | A plain report of the legal team's workload from its own matter list |
+
+### Contract managers on site: `pm-contract-manager`
+
+Most claims are won or lost on records made at the time. These six are for the contractor's or employer's site team, so that the papers a lawyer later asks for exist.
+
+| Skill | What it does |
+|---|---|
+| [site-daily-record](../skills/site-daily-record/SKILL.md) | A daily site record that will stand up as evidence later |
+| [site-notices-register](../skills/site-notices-register/SKILL.md) | A register of notices sent and received against what the contract requires |
+| [site-early-warning-notice](../skills/site-early-warning-notice/SKILL.md) | An early warning notice from the site facts, in the contract's form |
+| [site-instruction-confirmation](../skills/site-instruction-confirmation/SKILL.md) | Written confirmation of a verbal instruction, sent the same day |
+| [site-monthly-record-pack](../skills/site-monthly-record-pack/SKILL.md) | The month's records gathered into one pack with an index |
+| [site-payment-application-check](../skills/site-payment-application-check/SKILL.md) | A payment application checked against the contract before it goes in |
+
+## See them work
+
+- **A sample matter.** [Kestrel Ridge](../examples/matters/kestrel-ridge/README.md) is an invented wind farm dispute with nine short papers. Twenty-one of the forty-nine skills have been run against it on a laptop model so far, and each output is published unedited in [outputs](../examples/matters/kestrel-ridge/outputs/).
+- **What was measured.** What was counted in those outputs, and what has not been measured yet, is in [LEGAL-MEASUREMENT.md](LEGAL-MEASUREMENT.md).
+- **A demo in the browser.** [Paste two clauses](https://mohitagw15856.github.io/pm-claude-skills/law-demo.html), English and Chinese, and get the alignment table from a model running on your own machine. The page sends the text to your own computer and nowhere else.
+- **Word output.** `npx pm-claude-skills docx output.md` turns a skill's output into a Word document with real tables. With `--compare earlier.md` the differences appear as tracked changes.
+- **In Chinese.** All forty-nine are translated in [skills-i18n/zh](../skills-i18n/zh/README.md). The English text remains the reference version.
+
 ## Review one
 
 The [verified list](https://mohitagw15856.github.io/pm-claude-skills/verified.html) is empty: no skill in this library has yet been signed off by someone who does the job. These forty-nine are where that should start.
 
 If you practise in this area, read one skill and tell us what is wrong with it. It takes about twenty minutes.
+
+The quickest way is the [review form](https://mohitagw15856.github.io/pm-claude-skills/review.html): five questions, no account needed, and nothing is sent anywhere until you choose to send it.
 
 - Open an [expert review issue](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=expert-review.yml), or follow the [expert review programme](EXPERT-REVIEW-PROGRAM.md).
 - You are named as the reviewer only if you want to be, with your credential in your own words. Your firm is not named unless you ask.
@@ -147,5 +185,6 @@ A request for a skill that is missing goes on the [requests board](https://mohit
 - **新增：** 跨境投资（尽调清单、重大问题报告、联合体协议审查、购电协议初审）、工程合同咨询（专用条款对照、背靠背检查、保函索赔应对）、工程争议（工期索赔陈述、解约通知核查、索赔金额明细、和解方案）、国企与上市公司客户（上会材料法律风险部分、披露问题清单、董事会风险提示）。
 - **做什么：** 中英文合同条款对照、语言效力条款检查、案件术语表、翻译审校；合同通知义务清单、索赔通知、延误时间线、变更台账；仲裁条款检查、证人访谈提纲、程序时间表；境外律师委托函、多法域对照表、数据出境和制裁筛查的问题清单；立案与利益冲突核查、工时记录、客户简报、投标材料、研究备忘录。
 - **不做什么：** 不把任何规则、期限、费用、门槛当作事实写出，一律标注由经办律师核实并注明出处。涉及中国法的问题一律列为向中国律师提出的问题。
+- **本期新增：** 四十九个技能的简体中文译本（见 [skills-i18n/zh](../skills-i18n/zh/README.md)）；一套虚构的风电项目争议案卷及每个技能的实际输出；浏览器内的中英文条款对照演示；Word 文档导出（含修订痕迹）；不需要 GitHub 账号的二十分钟审阅表；以及面向公司法务和现场合同管理人员的两个新技能包。
 - **保密：** 请勿把客户资料贴进公开的聊天工具。这四十九个技能都足够短，可以在本机的小模型上运行，资料不出电脑；也可以把技能文本复制进贵所批准的助手里使用。
 - **如实说明：** 目前没有任何一个技能经过执业律师审阅。如果您从事相关业务，欢迎[审阅一个技能](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=expert-review.yml)，大约二十分钟；是否署名、是否提及律所，由您决定。

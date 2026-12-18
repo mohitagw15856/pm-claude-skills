@@ -19,6 +19,10 @@
 
 和任何技能一样：把文件夹复制到 `~/.claude/skills/`（Claude Code），或把内容作为指令粘贴到 ChatGPT/Gemini，或在[免费演练场](https://mohitagw15856.github.io/pm-claude-skills/)打开英文版。
 
+## 法律技能（四十九个）
+
+面向在华国际律所的四十九个 `law-*` 技能已全部译出，文件夹名与英文版相同，例如 [law-bilingual-clause-aligner](law-bilingual-clause-aligner/SKILL.md)、[law-contract-notice-tracker](law-contract-notice-tracker/SKILL.md)、[law-delay-chronology](law-delay-chronology/SKILL.md)。完整清单见[律所指南](../../docs/LAW-FIRMS.md)。译文由模型完成并通过排版检查，尚未经法律译员审校；如有出入，以英文版为准。
+
 ## 请求或贡献更多翻译
 
 开一个带 `translation` 标签的 issue，或按这些文件夹的模式提交 PR：`name:` 保持英文、`language: zh`、章节结构与源文件完全一致、正文第一行为规范性说明。

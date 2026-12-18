@@ -1,0 +1,132 @@
+{
+  "structure": {
+    "law-arbitral-institution-comparison": {
+      "with": {
+        "want": 5,
+        "found": 5
+      }
+    },
+    "law-arbitration-clause-check": {
+      "with": {
+        "want": 7,
+        "found": 7
+      }
+    },
+    "law-bilingual-clause-aligner": {
+      "with": {
+        "want": 6,
+        "found": 6
+      }
+    },
+    "law-bond-call-response": {
+      "with": {
+        "want": 8,
+        "found": 7
+      }
+    },
+    "law-claim-notice-drafter": {
+      "with": {
+        "want": 5,
+        "found": 5
+      }
+    },
+    "law-contract-notice-tracker": {
+      "with": {
+        "want": 6,
+        "found": 6
+      }
+    },
+    "law-delay-chronology": {
+      "with": {
+        "want": 6,
+        "found": 6
+      }
+    },
+    "law-dispute-board-referral-outline": {
+      "with": {
+        "want": 7,
+        "found": 7
+      }
+    },
+    "law-eot-claim-narrative": {
+      "with": {
+        "want": 7,
+        "found": 7
+      }
+    },
+    "law-epc-red-flag-review": {
+      "with": {
+        "want": 5,
+        "found": 5
+      }
+    },
+    "law-force-majeure-notice-drafter": {
+      "with": {
+        "want": 6,
+        "found": 6
+      }
+    },
+    "law-interface-risk-matrix": {
+      "with": {
+        "want": 7,
+        "found": 6
+      }
+    },
+    "law-particular-conditions-comparison": {
+      "with": {
+        "want": 7,
+        "found": 7
+      }
+    },
+    "law-payment-certificate-tracker": {
+      "with": {
+        "want": 7,
+        "found": 7
+      }
+    },
+    "law-procedural-timetable-builder": {
+      "with": {
+        "want": 6,
+        "found": 6
+      }
+    },
+    "law-quantum-claim-schedule": {
+      "with": {
+        "want": 7,
+        "found": 7
+      }
+    },
+    "law-settlement-options-paper": {
+      "with": {
+        "want": 8,
+        "found": 8
+      }
+    },
+    "law-subcontract-back-to-back-check": {
+      "with": {
+        "want": 6,
+        "found": 5
+      }
+    },
+    "law-termination-notice-check": {
+      "with": {
+        "want": 8,
+        "found": 6
+      }
+    },
+    "law-variation-log": {
+      "with": {
+        "want": 6,
+        "found": 5
+      }
+    },
+    "law-witness-interview-guide": {
+      "with": {
+        "want": 6,
+        "found": 6
+      }
+    }
+  },
+  "comparisons": {},
+  "model": "gemma3:12b"
+}

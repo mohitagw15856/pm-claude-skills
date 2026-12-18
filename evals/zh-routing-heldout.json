@@ -1,0 +1,405 @@
+{
+ "_comment": "Held-out Chinese routing test, written 2026-12-18. One hundred skills were drawn at random (seed 20261218) from the 226 cn-* and law-* skills. For each, one request was written from the skill's English description with every Chinese character masked, so the writer saw neither the skill's Chinese trigger phrases nor data/zh-aliases.json nor the routing code. The writer was an AI model (Claude), not a person, and had seen three requests from evals/zh-routing.json; that is the limit of how held-out this set is. It must never be used to tune descriptions, aliases or routing: add cases to evals/zh-routing.json for that. Scored by scripts/zh-routing-eval.mjs --heldout.",
+ "cases": [
+  {
+   "prompt": "我们厂想在阿里批发平台上开店卖保温杯，商品页面该怎么写才能让采购商愿意来问价",
+   "expected": "cn-1688-wholesale-listing"
+  },
+  {
+   "prompt": "车间现场太乱了，领导让我搞一套检查打分表，每周查一次整理整顿的情况",
+   "expected": "cn-5s-audit"
+  },
+  {
+   "prompt": "客户投诉我们这批零件尺寸超差，要求一周内给出正式的问题分析和整改报告",
+   "expected": "cn-8d-report"
+  },
+  {
+   "prompt": "我想让手机里的智能助手帮我订周五去杭州的高铁票和酒店，应该怎么跟它交代清楚",
+   "expected": "cn-agent-errand-brief"
+  },
+  {
+   "prompt": "智能助手现在能直接替我付钱了，我有点不放心，想先定好哪些能付、最多付多少",
+   "expected": "cn-agent-payment-limits"
+  },
+  {
+   "prompt": "刚换了新手机，想把里面自带的智能助手配置好，让它了解我的习惯，从哪里开始",
+   "expected": "cn-ai-assistant-setup"
+  },
+  {
+   "prompt": "下周要去参加一家国有银行的秋招面试，听说有无领导小组讨论，能陪我练一下吗",
+   "expected": "cn-bank-interview-drill"
+  },
+  {
+   "prompt": "银行招聘的笔试公告出来了，还有四十天，行测英语综合知识都要考，帮我排个复习计划",
+   "expected": "cn-bank-written-test-plan"
+  },
+  {
+   "prompt": "我们公司今年第一次去高校招应届生，从暑期实习到秋招发录用通知，整个流程怎么安排",
+   "expected": "cn-campus-recruitment"
+  },
+  {
+   "prompt": "给我妈看了三家养老院，价格和条件都不一样，想做个对比看看哪家更合适",
+   "expected": "cn-care-home-comparison"
+  },
+  {
+   "prompt": "公司准备进入东南亚市场，第一批人是从国内派过去还是在当地招，先招什么岗位",
+   "expected": "cn-chuhai-first-hires-plan"
+  },
+  {
+   "prompt": "我们做智能家居的，想把产品卖到欧洲去，第一个国家选哪里、怎么打开市场，帮我理一个方案",
+   "expected": "cn-chuhai-gtm-plan"
+  },
+  {
+   "prompt": "我在准备公务员考试，申论的大作文总是拿不到高分，给我一道题带我练一遍",
+   "expected": "cn-civil-exam-essay"
+  },
+  {
+   "prompt": "村里几户种草莓的想联合起来成立合作社，统一销售，需要写一份怎么运作的方案",
+   "expected": "cn-cooperative-plan"
+  },
+  {
+   "prompt": "我在亚马逊美国站卖小家电，发货到底用海运、空运还是海外仓，哪种划算",
+   "expected": "cn-cross-border-logistics-compare"
+  },
+  {
+   "prompt": "有个德国买家给我们店留了差评，说充电器用了两周就坏了，我该怎么用德语回复",
+   "expected": "cn-cross-border-review-reply"
+  },
+  {
+   "prompt": "网店客服每天被问同样的问题，想整理一套标准回复，包括催付款和处理退货的",
+   "expected": "cn-customer-service-scripts"
+  },
+  {
+   "prompt": "总部在新加坡，要把国内用户的数据传过去做分析，合规上需要走什么程序",
+   "expected": "cn-data-export-assessment"
+  },
+  {
+   "prompt": "今年双十一店铺想冲三百万销售额，货品、优惠和节奏该怎么规划",
+   "expected": "cn-double11-promotion-plan"
+  },
+  {
+   "prompt": "我要在淘宝上架一款儿童保温饭盒，标题和详情页怎么写才能被搜到又有人下单",
+   "expected": "cn-ecommerce-listing"
+  },
+  {
+   "prompt": "我爸中风后在家休养，我和我姐轮流照顾，想把每天谁负责什么安排清楚",
+   "expected": "cn-elder-care-plan"
+  },
+  {
+   "prompt": "奶奶一个人住老房子，上个月在卫生间滑了一跤，想把家里每个房间的隐患都排查一遍",
+   "expected": "cn-elder-home-safety-check"
+  },
+  {
+   "prompt": "我是在上海工作的外籍员工，合同下个月到期要回国，离开之前有哪些手续要办",
+   "expected": "cn-expat-departure-checklist"
+  },
+  {
+   "prompt": "我是外国人，在北京发烧三天了，想去医院看病但不会中文，应该去哪种医院、带什么",
+   "expected": "cn-expat-hospital-visit"
+  },
+  {
+   "prompt": "家里种了三十亩水稻和十亩玉米，一年下来到底赚没赚钱说不清，想记一本简单的账",
+   "expected": "cn-family-farm-ledger"
+  },
+  {
+   "prompt": "自家果园的脐橙熟了，想在网上卖，商品介绍和朋友圈文案帮我写一下",
+   "expected": "cn-farm-produce-listing"
+  },
+  {
+   "prompt": "项目上线一个月了，结果比预期差不少，领导让我组织团队做一次复盘",
+   "expected": "cn-fupan"
+  },
+  {
+   "prompt": "孩子高考估分五百八十左右，物理类，想学计算机，志愿怎么填比较稳",
+   "expected": "cn-gaokao-planner"
+  },
+  {
+   "prompt": "我们做了一个面向公众的大模型聊天应用，上线前需要向监管部门办哪些手续",
+   "expected": "cn-genai-filing"
+  },
+  {
+   "prompt": "我跑外卖一个月流水九千多，但扣掉各种费用好像没剩多少，帮我算算到底挣了多少",
+   "expected": "cn-gig-earnings-review"
+  },
+  {
+   "prompt": "今年毕业没找到合适的工作，考研也没上岸，这一年是二战还是先就业，帮我规划一下",
+   "expected": "cn-graduate-gap-year-plan"
+  },
+  {
+   "prompt": "手上有两个录用通知，一个是深圳大厂月薪两万，一个是老家国企月薪九千，怎么比较",
+   "expected": "cn-graduate-offer-comparison"
+  },
+  {
+   "prompt": "我开了家川菜馆，想在美团上推一个双人套餐引流，定价和菜品怎么搭配",
+   "expected": "cn-group-buying-offer"
+  },
+  {
+   "prompt": "公司想申请高新技术企业认定，不知道研发费用和知识产权够不够条件，材料怎么准备",
+   "expected": "cn-high-tech-enterprise-application"
+  },
+  {
+   "prompt": "准备在成都买第一套房，新房和二手房都在看，从看房到拿证每一步要注意什么",
+   "expected": "cn-home-buying-checklist"
+  },
+  {
+   "prompt": "我出差一周，请了表妹陪我妈去医院复查，想给她写一份注意事项和交接说明",
+   "expected": "cn-hospital-escort-brief"
+  },
+  {
+   "prompt": "最近老是胃疼，想去三甲医院看看，不知道该挂哪个科，要提前准备些什么",
+   "expected": "cn-hospital-visit-prep"
+  },
+  {
+   "prompt": "个人所得税年度汇算又开始了，我去年换过工作还有房贷，怎么核对才能不少退税",
+   "expected": "cn-iit-reconciliation"
+  },
+  {
+   "prompt": "有个巴西客户发邮件问我们LED灯的价格和最小起订量，我该怎么回才能拿下订单",
+   "expected": "cn-inquiry-reply"
+  },
+  {
+   "prompt": "大三了准备考研，想考上海的985金融专硕，从现在到十二月怎么安排复习",
+   "expected": "cn-kaoyan-planner"
+  },
+  {
+   "prompt": "我是初中语文老师，下周要上公开课《背影》，需要一份规范的教案",
+   "expected": "cn-lesson-plan"
+  },
+  {
+   "prompt": "客户开来的信用证条款我看不太懂，怕交单的时候出不符点，帮我审一下",
+   "expected": "cn-letter-of-credit-check"
+  },
+  {
+   "prompt": "明天直播要卖一款面膜，话术里写了美白祛斑七天见效，这样说会不会违规",
+   "expected": "cn-livestream-claims-check"
+  },
+  {
+   "prompt": "周六晚上有一场三小时的带货直播，主播助播场控各自干什么，流程表怎么排",
+   "expected": "cn-livestream-run-sheet"
+  },
+  {
+   "prompt": "直播间每次只有几十个人看，想知道开播前后该怎么引流，付费和免费的都要",
+   "expected": "cn-livestream-traffic-plan"
+  },
+  {
+   "prompt": "我爸住院花了四万多，职工医保能报销多少，自己要掏多少，怎么算",
+   "expected": "cn-medical-insurance-claim"
+  },
+  {
+   "prompt": "我们的微信小程序开发完了准备提交审核，上线需要准备哪些材料和说明文字",
+   "expected": "cn-miniprogram-launch-notes"
+  },
+  {
+   "prompt": "公司的业务系统要做等级保护测评，定级备案和整改要准备什么",
+   "expected": "cn-mlps-checklist"
+  },
+  {
+   "prompt": "年底了公司让每个人写明年的个人目标和发展计划，我不知道怎么定才合理",
+   "expected": "cn-next-year-plan"
+  },
+  {
+   "prompt": "我负责公司公众号的运营，想把下个月每周发什么内容提前排出来",
+   "expected": "cn-official-account-content-calendar"
+  },
+  {
+   "prompt": "昨天局里开了党组会，领导让我整理一份正式的会议纪要",
+   "expected": "cn-official-meeting-minutes"
+  },
+  {
+   "prompt": "给客户做完设计稿两个月了，尾款一直拖着不给，怎么催才不伤和气",
+   "expected": "cn-payment-chase-script"
+  },
+  {
+   "prompt": "我们的应用要新增人脸识别登录，法务说要先做个人信息保护影响评估，怎么做",
+   "expected": "cn-pipl-pia"
+  },
+  {
+   "prompt": "下周要开需求评审会，研发和测试都会来挑毛病，我作为产品经理该怎么准备",
+   "expected": "cn-prd-review"
+  },
+  {
+   "prompt": "下个月要参加晋升答辩，从P6升P7，评委会问什么，材料怎么组织",
+   "expected": "cn-promotion-defence"
+  },
+  {
+   "prompt": "新房下周交付，听说要仔细验房，每个房间该检查什么，发现问题怎么办",
+   "expected": "cn-property-handover-inspection"
+  },
+  {
+   "prompt": "上级巡察指出我们单位财务报销不规范，要求限期整改并提交书面报告",
+   "expected": "cn-rectification-report"
+  },
+  {
+   "prompt": "三家装修公司给了报价，差了五六万，想逐项对比看看哪家有漏项或者虚高",
+   "expected": "cn-renovation-quote-compare"
+  },
+  {
+   "prompt": "我妈被诊断为肺部结节建议手术，想去北京的大医院再找专家看看，需要整理哪些资料",
+   "expected": "cn-second-opinion-brief"
+  },
+  {
+   "prompt": "我开便利店，每天现金、微信、支付宝的收入都混在一起，想做一张每日营业额记录表",
+   "expected": "cn-shop-daily-takings"
+  },
+  {
+   "prompt": "店里在大众点评上收到一条一星差评，说上菜慢服务员态度差，我该怎么回复",
+   "expected": "cn-shop-review-reply"
+  },
+  {
+   "prompt": "奶茶店有六个员工，周末特别忙，下周的班怎么排才不会有人连上七天",
+   "expected": "cn-shop-staff-rota"
+  },
+  {
+   "prompt": "注塑车间新来了一批工人，需要给换模这个工序写一份作业指导书",
+   "expected": "cn-sop-writer"
+  },
+  {
+   "prompt": "我拿到了英国大学的录取通知书，要办学生签证，材料清单和资金证明怎么准备",
+   "expected": "cn-study-visa-prep"
+  },
+  {
+   "prompt": "我们是一家三十人的软件小公司，听说政府有不少扶持补贴，怎么查哪些能申请",
+   "expected": "cn-subsidy-filing"
+  },
+  {
+   "prompt": "供应商答应这周交的电路板又延期了，产线快停了，催货的消息该怎么发",
+   "expected": "cn-supplier-delivery-chaser"
+  },
+  {
+   "prompt": "下周面试字节跳动的后端开发岗位，想找人模拟一下技术面，包括算法和系统设计",
+   "expected": "cn-tech-interview-drill"
+  },
+  {
+   "prompt": "研二了导师让写硕士论文的开题报告，题目是乡村电商对农民收入的影响",
+   "expected": "cn-thesis-proposal"
+  },
+  {
+   "prompt": "客户让我报一个到汉堡港的到岸价，我只知道出厂价，运费保险这些怎么加进去",
+   "expected": "cn-trade-quotation"
+  },
+  {
+   "prompt": "学校催着签三方协议，但我还在等另一家的结果，签了以后毁约会怎么样",
+   "expected": "cn-tripartite-agreement-questions"
+  },
+  {
+   "prompt": "年底了处里要交年度工作总结，素材很多但不知道怎么写得有条理",
+   "expected": "cn-unit-work-summary"
+  },
+  {
+   "prompt": "我做家居收纳类的短视频，前三秒总是留不住人，帮我想一批开头",
+   "expected": "cn-video-hook-bank"
+  },
+  {
+   "prompt": "村里想修一条两公里的机耕道，需要向乡镇申请项目资金，申报材料怎么写",
+   "expected": "cn-village-project-application"
+  },
+  {
+   "prompt": "这周做的事情很杂，周五要交给主管的工作汇报不知道怎么写才有重点",
+   "expected": "cn-weekly-report"
+  },
+  {
+   "prompt": "我们街道办事处搞了一次社区义诊活动，需要写一篇信息简报报送区里",
+   "expected": "cn-work-bulletin"
+  },
+  {
+   "prompt": "明天早班要进行高处焊接作业，班前会上的安全交底讲些什么",
+   "expected": "cn-workshop-safety-briefing"
+  },
+  {
+   "prompt": "我们护肤品牌想找小红书博主合作推广新品，合作需求文档应该写哪些内容",
+   "expected": "cn-xhs-brand-collab-brief"
+  },
+  {
+   "prompt": "公司是做精密轴承的，想申报专精特新中小企业，不知道够不够条件",
+   "expected": "cn-zhuanjingtexin-application"
+  },
+  {
+   "prompt": "合同里的仲裁条款只写了在香港仲裁，没写机构和规则，帮我看看有什么问题",
+   "expected": "law-arbitration-clause-check"
+  },
+  {
+   "prompt": "业主刚向银行提出索兑我们的履约保函，接下来四十八小时我们该做什么",
+   "expected": "law-bond-call-response"
+  },
+  {
+   "prompt": "外国律师发来一份英文法律意见，客户是国内老板看不懂，需要用中文讲明白",
+   "expected": "law-client-explainer-zh"
+  },
+  {
+   "prompt": "这份施工合同里有很多要求发通知的条款，想整理成一张表，写清楚谁在多少天内发",
+   "expected": "law-contract-notice-tracker"
+  },
+  {
+   "prompt": "争议案件需要把国内公司的邮件和文件提供给境外律师，数据出境方面要先弄清哪些问题",
+   "expected": "law-data-transfer-questions"
+  },
+  {
+   "prompt": "客户打算收购智利的一个光伏电站项目，需要准备一份法律尽职调查的资料清单",
+   "expected": "law-dd-request-list"
+  },
+  {
+   "prompt": "项目延误了八个月，手上有一堆往来函件和施工日志，想按时间顺序整理出事件经过",
+   "expected": "law-delay-chronology"
+  },
+  {
+   "prompt": "我们打算把工期争议提交给争议评审委员会，申请文件的框架应该怎么搭",
+   "expected": "law-dispute-board-referral-outline"
+  },
+  {
+   "prompt": "根据已经整理好的时间线，帮我起草工期延长索赔报告里的事实陈述部分",
+   "expected": "law-eot-claim-narrative"
+  },
+  {
+   "prompt": "我方是承包商，拿到一份总承包合同草稿，想先快速看一遍有哪些风险大的条款",
+   "expected": "law-epc-red-flag-review"
+  },
+  {
+   "prompt": "项目所在国发生洪水导致停工，需要按合同给业主发不可抗力通知",
+   "expected": "law-force-majeure-notice-drafter"
+  },
+  {
+   "prompt": "我们要和一家当地公司组成联合体投标，联合体协议里对外责任和内部分工怎么审",
+   "expected": "law-jv-consortium-review"
+  },
+  {
+   "prompt": "这个案子的中英文文件里术语翻译不统一，想建一份本案专用的术语对照表",
+   "expected": "law-matter-glossary"
+  },
+  {
+   "prompt": "同样的几个法律问题问了五个国家的律师，回复格式各不相同，想汇总成一张对比表",
+   "expected": "law-multi-jurisdiction-matrix"
+  },
+  {
+   "prompt": "客户发来了法律服务招标文件，我们要根据他们的要求调整律所的业绩介绍材料",
+   "expected": "law-pitch-tailoring"
+  },
+  {
+   "prompt": "仲裁里要主张的各项金额很多，想做一张索赔金额明细表，每项对应证据",
+   "expected": "law-quantum-claim-schedule"
+  },
+  {
+   "prompt": "客户要在中东投资建厂，需要列出向当地律师咨询的问题清单",
+   "expected": "law-regional-counsel-question-pack"
+  },
+  {
+   "prompt": "这笔设备出口的交易对方可能涉及受制裁地区，应该先核实哪些事实",
+   "expected": "law-sanctions-screening-questions"
+  },
+  {
+   "prompt": "争议已经拖了两年，客户在考虑要不要和解，想要一份各种方案的利弊分析",
+   "expected": "law-settlement-options-paper"
+  },
+  {
+   "prompt": "国有企业客户的境外投资项目要上会审议，法律风险部分的汇报材料需要用中文起草",
+   "expected": "law-soe-approval-paper"
+  },
+  {
+   "prompt": "分包合同和总包合同应该背靠背，帮我核对一下工期和付款条款有没有不一致的地方",
+   "expected": "law-subcontract-back-to-back-check"
+  },
+  {
+   "prompt": "这份英文合同的中文译本是外包翻译的，想检查有没有把意思译错的地方",
+   "expected": "law-translation-review"
+  }
+ ]
+}

@@ -181,10 +181,25 @@ jobs:
         run: |
           node scripts/build-well-known.mjs
           node scripts/check-well-known.mjs web/.well-known/agent-skills.json --verify 50 --root .
+      # Signing depends on Sigstore's public log. When that log is down (as on 11 December
+      # 2026) the site must still deploy, so a failed signing is recorded, not fatal: the
+      # bundle goes out unsigned, web/releases/signing.json says so, and the next deploy
+      # signs it. `gh attestation verify` fails on an unsigned bundle, which is the honest answer.
       - name: Sign the release bundle and the registry (build provenance)
+        id: sign
+        continue-on-error: true
         uses: actions/attest-build-provenance@v4
         with:
           subject-path: 'web/releases/*.tar.gz, web/releases/*.sbom.cdx.json, web/registry/registry.json'
+      - name: Record whether this deploy was signed
+        env:
+          SIGNED: ${{ steps.sign.outcome }}
+        run: |
+          set -euo pipefail
+          node scripts/record-signing.mjs --outcome "$SIGNED" --out web/releases/signing.json
+          if [ "$SIGNED" != "success" ]; then
+            echo "::warning::Signing failed (${SIGNED}). The site is deployed with an unsigned bundle; rerun this workflow when Sigstore is back."
+          fi
 
       # Search-engine ownership checks: Baidu reads a meta tag, IndexNow a key file.
       - name: Add search-engine verification
@@ -238,6 +253,11 @@ jobs:
           node scripts/build-exports.mjs >/dev/null
           node scripts/build-offline-pack.mjs --out web/offline --max-mb 40
           (cd web/offline && sha256sum -c pm-skills-offline.zip.sha256)
+
+      # One markdown file per profession with every skill inside, for firms that block npm
+      # and plugins: /packs/<profession>.md, with hashes in /packs/index.json.
+      - name: Build the single-file packs (published at /packs/)
+        run: node scripts/build-single-file-packs.mjs
 
       - name: Build the worked-examples gallery data (web/worked-examples.json)
         run: node scripts/build-worked-examples.mjs

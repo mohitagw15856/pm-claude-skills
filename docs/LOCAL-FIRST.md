@@ -3,7 +3,7 @@
 
 For people who cannot send their material to a hosted model: a contract, a patient note, a salary sheet. These 60 skills are the ones most likely to work on a small model running on your own machine.
 
-**How they were chosen.** By what can be read off the text: the instructions are short (under 4,500 characters, so most of a small context is left for your material), no helper script is needed, and an eval case exists. 1,209 entries in the library meet the size rule; these 60 are the measured, production-ready and most-run ones first.
+**How they were chosen.** By what can be read off the text: the instructions are short (under 4,500 characters, so most of a small context is left for your material), no helper script is needed, and an eval case exists. 1,218 entries in the library meet the size rule; these 60 are the measured, production-ready and most-run ones first.
 
 **What has been measured.** 0 of the 60 have a with-and-without run on a local model on file. The rest are chosen by size and have not been run on one by the maintainers. A short skill is not a promise: check the output.
 
@@ -23,6 +23,9 @@ Nothing leaves your machine: see [LOCAL-MODELS.md](LOCAL-MODELS.md). To measure 
 | [`win-loss-analysis`](../skills/win-loss-analysis/SKILL.md) | 4,242 characters | not yet |
 | [`short-form-script`](../skills/short-form-script/SKILL.md) | 2,735 characters | not yet |
 | [`exam-study-plan`](../skills/exam-study-plan/SKILL.md) | 4,143 characters | not yet |
+| [`summarize-anything`](../skills/summarize-anything/SKILL.md) | 2,749 characters | not yet |
+| [`mind-map`](../skills/mind-map/SKILL.md) | 2,479 characters | not yet |
+| [`outreach-message`](../skills/outreach-message/SKILL.md) | 2,872 characters | not yet |
 | [`code-explainer`](../skills/code-explainer/SKILL.md) | 1,967 characters | not yet |
 | [`cn-video-shot-list`](../skills/cn-video-shot-list/SKILL.md) | 1,987 characters | not yet |
 | [`cn-video-hook-bank`](../skills/cn-video-hook-bank/SKILL.md) | 2,020 characters | not yet |
@@ -53,7 +56,9 @@ Nothing leaves your machine: see [LOCAL-MODELS.md](LOCAL-MODELS.md). To measure 
 | [`cn-cpa-study-planner`](../skills/cn-cpa-study-planner/SKILL.md) | 2,205 characters | not yet |
 | [`cn-chuhai-localisation-brief`](../skills/cn-chuhai-localisation-brief/SKILL.md) | 2,209 characters | not yet |
 | [`cn-internship-to-offer-plan`](../skills/cn-internship-to-offer-plan/SKILL.md) | 2,210 characters | not yet |
+| [`quiz-generator`](../skills/quiz-generator/SKILL.md) | 2,210 characters | not yet |
 | [`git-troubleshooter`](../skills/git-troubleshooter/SKILL.md) | 2,217 characters | not yet |
+| [`parent-communication`](../skills/parent-communication/SKILL.md) | 2,219 characters | not yet |
 | [`cn-private-domain-community-plan`](../skills/cn-private-domain-community-plan/SKILL.md) | 2,224 characters | not yet |
 | [`cn-cross-border-ad-brief`](../skills/cn-cross-border-ad-brief/SKILL.md) | 2,227 characters | not yet |
 | [`cn-cross-border-logistics-compare`](../skills/cn-cross-border-logistics-compare/SKILL.md) | 2,227 characters | not yet |
@@ -75,10 +80,5 @@ Nothing leaves your machine: see [LOCAL-MODELS.md](LOCAL-MODELS.md). To measure 
 | [`cn-chuhai-gtm-plan`](../skills/cn-chuhai-gtm-plan/SKILL.md) | 2,271 characters | not yet |
 | [`cn-rural-homestay-plan`](../skills/cn-rural-homestay-plan/SKILL.md) | 2,281 characters | not yet |
 | [`cn-chronic-followup-notes`](../skills/cn-chronic-followup-notes/SKILL.md) | 2,284 characters | not yet |
-| [`cn-chuhai-compliance-questions`](../skills/cn-chuhai-compliance-questions/SKILL.md) | 2,286 characters | not yet |
-| [`cn-rental-contract-decoder`](../skills/cn-rental-contract-decoder/SKILL.md) | 2,289 characters | not yet |
-| [`cn-livestream-product-lineup`](../skills/cn-livestream-product-lineup/SKILL.md) | 2,291 characters | not yet |
-| [`cn-livestream-review`](../skills/cn-livestream-review/SKILL.md) | 2,291 characters | not yet |
-| [`cn-shop-member-messages`](../skills/cn-shop-member-messages/SKILL.md) | 2,295 characters | not yet |
 
-Install only these: `npx pm-claude-skills add --skills win-loss-analysis,short-form-script,exam-study-plan,code-explainer,cn-video-shot-list,cn-video-hook-bank,…` (the full list is in [`data/local-pack.json`](../data/local-pack.json)).
+Install only these: `npx pm-claude-skills add --skills win-loss-analysis,short-form-script,exam-study-plan,summarize-anything,mind-map,outreach-message,…` (the full list is in [`data/local-pack.json`](../data/local-pack.json)).

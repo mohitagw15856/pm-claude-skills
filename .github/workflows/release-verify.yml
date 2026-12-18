@@ -9,8 +9,13 @@ name: Release verify
 # release that was published by hand later, and from the Actions tab.
 
 on:
-  release:
-    types: [published]
+  # Called by release.yml when a release is published, so one run covers every publish step.
+  workflow_call:
+    inputs:
+      version:
+        description: 'Version to verify (default: package.json)'
+        required: false
+        type: string
   schedule:
     - cron: '30 9 * * *'
   workflow_dispatch:

@@ -5,12 +5,16 @@ name: Publish to npm
 # that this workflow in this repo is publishing, so no long-lived token is needed
 # and none can expire. NPM_TOKEN stays as a fallback while the switch is made.
 #
-# One-time setup on npmjs.com (the package owner):
-#   pm-claude-skills -> Settings -> Trusted publishing -> GitHub Actions:
+# Both npm packages publish from this one workflow: pm-claude-skills (job "publish") and
+# pm-skills-tools from tools-pkg/ (job "tools"). The two jobs do not depend on each other.
+#
+# One-time setup on npmjs.com (the package owner), once for EACH of the two packages:
+#   <package> -> Settings -> Trusted publishing -> GitHub Actions:
 #     Organization or user: mohitagw15856
 #     Repository:           pm-claude-skills
 #     Workflow filename:    npm-publish.yml
 #     Environment:          (leave empty)
+#   Full steps and how to check it worked: docs/OPERATIONS.md, "npm publishing without a token"
 #   Once a release has published through OIDC, delete the NPM_TOKEN secret.
 # Then: publish a GitHub Release tagged vX.Y.Z (matching package.json version).
 
@@ -85,6 +89,52 @@ jobs:
           fi
           if [ -z "$FALLBACK_TOKEN" ]; then
             echo "::error::Trusted publishing failed and there is no NPM_TOKEN fallback. Configure trusted publishing on npmjs.com (see the header of this workflow)."
+            exit 1
+          fi
+          echo "::warning::Trusted publishing is not configured yet; publishing with NPM_TOKEN instead."
+          NODE_AUTH_TOKEN="$FALLBACK_TOKEN" npm publish --provenance --access public
+
+  tools:
+    name: pm-skills-tools
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          registry-url: 'https://registry.npmjs.org'
+      # web/skills.json is not committed; the tools are generated from it, so build it first.
+      - name: Freshness + self-test
+        run: |
+          node web/build-skills.mjs
+          node scripts/build-tools-exports.mjs
+          node --input-type=module -e "import { pick, toOpenAI } from './tools-pkg/tools.mjs'; if (toOpenAI(pick(['prd_template'])).length !== 1) process.exit(1); console.log('self-test ok');"
+      # Trusted publishing needs npm 11.5.1 or newer.
+      - name: Update npm
+        run: npm install -g npm@^11.6.0 && npm --version
+
+      # OIDC first: with trusted publishing configured on npmjs.com for pm-skills-tools
+      # (workflow filename npm-publish.yml), npm exchanges the GitHub identity token for a
+      # short-lived publish credential and no secret is needed. Until that is set up, fall
+      # back to the NPM_TOKEN secret and say which one was used. See docs/OPERATIONS.md.
+      - name: Publish (trusted publishing, provenance)
+        working-directory: tools-pkg
+        env:
+          FALLBACK_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          set -uo pipefail
+          PKG="$(node -p "require('./package.json').version")"
+          if npm view "pm-skills-tools@${PKG}" version >/dev/null 2>&1; then
+            echo "::notice::pm-skills-tools@${PKG} is already on npm. Nothing to publish."
+            exit 0
+          fi
+          # setup-node writes an .npmrc that expects NODE_AUTH_TOKEN; leave it empty for OIDC.
+          if NODE_AUTH_TOKEN="" npm publish --provenance --access public; then
+            echo "::notice::Published with npm trusted publishing (OIDC)."
+            exit 0
+          fi
+          if [ -z "$FALLBACK_TOKEN" ]; then
+            echo "::error::Trusted publishing failed and there is no NPM_TOKEN fallback. Configure trusted publishing on npmjs.com for pm-skills-tools (see docs/OPERATIONS.md)."
             exit 1
           fi
           echo "::warning::Trusted publishing is not configured yet; publishing with NPM_TOKEN instead."

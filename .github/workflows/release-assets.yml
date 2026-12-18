@@ -7,8 +7,13 @@ name: Release assets
 # One run per release, or by hand for an existing tag.
 
 on:
-  release:
-    types: [published]
+  # Called by release.yml when a release is published, so one run covers every publish step.
+  workflow_call:
+    inputs:
+      tag:
+        description: 'Release tag to attach the bundle to'
+        required: false
+        type: string
   workflow_dispatch:
     inputs:
       tag:

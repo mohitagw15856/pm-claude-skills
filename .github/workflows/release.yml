@@ -1,0 +1,80 @@
+name: Release
+
+# One run for a release. Publishing a GitHub release used to start fourteen separate
+# workflows; this one calls eleven of them as jobs, so a release is one run here plus the
+# two that must stay on their own:
+#   npm-publish.yml      npm trusted publishing is tied to that workflow's file name
+#   publish-python.yml   PyPI trusted publishing does not accept a called workflow
+#
+# Each job below is still its own workflow file and can be run alone from the Actions tab.
+# If one job fails, rerun only that job:  gh run rerun <run id> --failed
+# A job with no secret configured skips its publish step, as it did before.
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.event.release.tag_name }}
+  cancel-in-progress: false
+
+jobs:
+  assets:
+    name: Offline bundle
+    permissions:
+      contents: write
+    uses: ./.github/workflows/release-assets.yml
+
+  verify:
+    name: Release verify
+    uses: ./.github/workflows/release-verify.yml
+
+  mcp-registry:
+    name: MCP Registry
+    permissions:
+      contents: read
+      id-token: write
+    uses: ./.github/workflows/publish-mcp-registry.yml
+
+  gitee:
+    name: Gitee release
+    uses: ./.github/workflows/publish-gitee-release.yml
+    secrets: inherit
+
+  modelscope:
+    name: ModelScope dataset
+    uses: ./.github/workflows/publish-modelscope.yml
+    secrets: inherit
+
+  modelscope-skills:
+    name: ModelScope skills
+    uses: ./.github/workflows/publish-modelscope-skills.yml
+    secrets: inherit
+
+  modelscope-studio:
+    name: ModelScope studio
+    uses: ./.github/workflows/publish-modelscope-studio.yml
+    secrets: inherit
+
+  modelscope-model:
+    name: ModelScope model
+    uses: ./.github/workflows/publish-modelscope-model.yml
+    secrets: inherit
+
+  dataset:
+    name: Hugging Face dataset
+    uses: ./.github/workflows/publish-dataset.yml
+    secrets: inherit
+
+  clawhub:
+    name: ClawHub sync
+    uses: ./.github/workflows/clawhub-sync.yml
+    secrets: inherit
+
+  newsletter:
+    name: Newsletter draft
+    uses: ./.github/workflows/newsletter-on-release.yml
+    secrets: inherit

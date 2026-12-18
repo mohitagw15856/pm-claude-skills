@@ -19,6 +19,18 @@
    "chars": 4143
   },
   {
+   "name": "summarize-anything",
+   "chars": 2749
+  },
+  {
+   "name": "mind-map",
+   "chars": 2479
+  },
+  {
+   "name": "outreach-message",
+   "chars": 2872
+  },
+  {
    "name": "code-explainer",
    "chars": 1967
   },
@@ -139,8 +151,16 @@
    "chars": 2210
   },
   {
+   "name": "quiz-generator",
+   "chars": 2210
+  },
+  {
    "name": "git-troubleshooter",
    "chars": 2217
+  },
+  {
+   "name": "parent-communication",
+   "chars": 2219
   },
   {
    "name": "cn-private-domain-community-plan",
@@ -225,26 +245,6 @@
   {
    "name": "cn-chronic-followup-notes",
    "chars": 2284
-  },
-  {
-   "name": "cn-chuhai-compliance-questions",
-   "chars": 2286
-  },
-  {
-   "name": "cn-rental-contract-decoder",
-   "chars": 2289
-  },
-  {
-   "name": "cn-livestream-product-lineup",
-   "chars": 2291
-  },
-  {
-   "name": "cn-livestream-review",
-   "chars": 2291
-  },
-  {
-   "name": "cn-shop-member-messages",
-   "chars": 2295
   }
  ]
 }

@@ -1,0 +1,126 @@
+{
+ "generated": "2026-12-18",
+ "cases": 100,
+ "find": {
+  "top1": 0.82,
+  "top3": 0.94
+ },
+ "keyword": {
+  "top1": 0.81,
+  "top3": 0.95
+ },
+ "router": {
+  "top1": 0.79,
+  "top3": 0.91
+ },
+ "misses": [
+  {
+   "prompt": "我们厂想在阿里批发平台上开店卖保温杯，商品页面该怎么写才能让采购商愿意来问价",
+   "expected": "cn-1688-wholesale-listing",
+   "find": "crossborder-platform-playbook",
+   "router": "cn-shop-opening-plan"
+  },
+  {
+   "prompt": "客户投诉我们这批零件尺寸超差，要求一周内给出正式的问题分析和整改报告",
+   "expected": "cn-8d-report",
+   "find": "cn-rectification-report",
+   "router": "cn-rectification-report"
+  },
+  {
+   "prompt": "智能助手现在能直接替我付钱了，我有点不放心，想先定好哪些能付、最多付多少",
+   "expected": "cn-agent-payment-limits",
+   "find": "cn-genai-filing",
+   "router": "cn-genai-filing"
+  },
+  {
+   "prompt": "刚换了新手机，想把里面自带的智能助手配置好，让它了解我的习惯，从哪里开始",
+   "expected": "cn-ai-assistant-setup",
+   "find": "cn-genai-filing",
+   "router": "cn-screen-time-agreement"
+  },
+  {
+   "prompt": "下周要去参加一家国有银行的秋招面试，听说有无领导小组讨论，能陪我练一下吗",
+   "expected": "cn-bank-interview-drill",
+   "find": "cn-group-interview-drill",
+   "router": "cn-group-interview-drill"
+  },
+  {
+   "prompt": "我们做智能家居的，想把产品卖到欧洲去，第一个国家选哪里、怎么打开市场，帮我理一个方案",
+   "expected": "cn-chuhai-gtm-plan",
+   "find": "cn-product-compliance-question-list",
+   "router": "law-regional-counsel-question-pack"
+  },
+  {
+   "prompt": "网店客服每天被问同样的问题，想整理一套标准回复，包括催付款和处理退货的",
+   "expected": "cn-customer-service-scripts",
+   "find": "law-regional-counsel-question-pack",
+   "router": "cn-customer-service-scripts"
+  },
+  {
+   "prompt": "总部在新加坡，要把国内用户的数据传过去做分析，合规上需要走什么程序",
+   "expected": "cn-data-export-assessment",
+   "find": "law-data-transfer-questions",
+   "router": "cn-data-export-assessment"
+  },
+  {
+   "prompt": "今年双十一店铺想冲三百万销售额，货品、优惠和节奏该怎么规划",
+   "expected": "cn-double11-promotion-plan",
+   "find": "cn-zhongkao-planner",
+   "router": "cn-kaoyan-planner"
+  },
+  {
+   "prompt": "我爸中风后在家休养，我和我姐轮流照顾，想把每天谁负责什么安排清楚",
+   "expected": "cn-elder-care-plan",
+   "find": "cn-extracurricular-plan",
+   "router": "law-client-explainer-zh"
+  },
+  {
+   "prompt": "自家果园的脐橙熟了，想在网上卖，商品介绍和朋友圈文案帮我写一下",
+   "expected": "cn-farm-produce-listing",
+   "find": "cn-moments-copy",
+   "router": "cn-moments-copy"
+  },
+  {
+   "prompt": "大三了准备考研，想考上海的985金融专硕，从现在到十二月怎么安排复习",
+   "expected": "cn-kaoyan-planner",
+   "find": "cn-finance-qualification-planner",
+   "router": "cn-kaoyan-planner"
+  },
+  {
+   "prompt": "我是初中语文老师，下周要上公开课《背影》，需要一份规范的教案",
+   "expected": "cn-lesson-plan",
+   "find": "cn-open-class",
+   "router": "cn-open-class"
+  },
+  {
+   "prompt": "周六晚上有一场三小时的带货直播，主播助播场控各自干什么，流程表怎么排",
+   "expected": "cn-livestream-run-sheet",
+   "find": "livestream-sales-script",
+   "router": "livestream-sales-script"
+  },
+  {
+   "prompt": "奶茶店有六个员工，周末特别忙，下周的班怎么排才不会有人连上七天",
+   "expected": "cn-shop-staff-rota",
+   "find": "hoa-decoder",
+   "router": "cn-weekly-report"
+  },
+  {
+   "prompt": "这周做的事情很杂，周五要交给主管的工作汇报不知道怎么写才有重点",
+   "expected": "cn-weekly-report",
+   "find": "career-inventory",
+   "router": "xiaohongshu-note"
+  },
+  {
+   "prompt": "客户要在中东投资建厂，需要列出向当地律师咨询的问题清单",
+   "expected": "law-regional-counsel-question-pack",
+   "find": "law-outbound-approval-questions",
+   "router": "law-regional-counsel-question-pack"
+  },
+  {
+   "prompt": "这份英文合同的中文译本是外包翻译的，想检查有没有把意思译错的地方",
+   "expected": "law-translation-review",
+   "find": "law-bilingual-clause-aligner",
+   "router": "law-bilingual-clause-aligner"
+  }
+ ]
+}

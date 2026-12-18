@@ -2594,6 +2594,36 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "counsel-contract-intake-triage": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "counsel-legal-workload-report": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "counsel-obligations-register": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "counsel-outside-instruction-letter": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "counsel-outside-invoice-review": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "counsel-playbook-check": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "counteroffer-decoder": {
    "role": "default",
    "effort": "high",
@@ -7922,6 +7952,36 @@
    "rule": "base"
   },
   "site-check": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "site-daily-record": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "site-early-warning-notice": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "site-instruction-confirmation": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "site-monthly-record-pack": {
+   "role": "fast",
+   "effort": "low",
+   "rule": "short"
+  },
+  "site-notices-register": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "site-payment-application-check": {
    "role": "default",
    "effort": "medium",
    "rule": "base"

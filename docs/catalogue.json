@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 234,
-  "skills": 1847,
+  "bundles": 236,
+  "skills": 1855,
   "items": [
     {
       "bundle": "pm-2027",
@@ -171,10 +171,6 @@
         {
           "name": "design-handoff-brief",
           "description": "Transform feature briefs into structured design briefs that give designers the context they need before opening Figma."
-        },
-        {
-          "name": "experiment-designer",
-          "description": "Design statistically rigorous A/B tests and interpret experiment results."
         },
         {
           "name": "multi-source-signal-synthesiser",
@@ -2701,6 +2697,41 @@
         {
           "name": "statement-of-work",
           "description": "Write a tight Statement of Work (SOW) that prevents scope creep and payment disputes."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-contract-manager",
+      "description": "Six skills for the site side of a construction contract: daily records, a notices register, early warnings, confirmation of instructions, a monthly record pack and payment application checks.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-contract-manager@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-contract-manager"
+      },
+      "skills": [
+        {
+          "name": "site-daily-record",
+          "description": "Turn a site team's rough notes, messages and photo captions into a daily record that will stand up later: weather, labour and plant by activity, work done, deliveries, instructions received, delays and their stated cause, visitors and safety events."
+        },
+        {
+          "name": "site-early-warning-notice",
+          "description": "Draft an early warning or first notification of an event on site that may affect time, cost or quality: what happened, when the team became aware, the likely effect, what is being done and what is needed from the other side."
+        },
+        {
+          "name": "site-instruction-confirmation",
+          "description": "Write the same-day confirmation of an instruction given orally or by message on site: who said what, when and where, what the team understands it must do, the likely effect on time and cost, and a request to confirm or correct."
+        },
+        {
+          "name": "site-monthly-record-pack",
+          "description": "Assemble the month's site records into one indexed pack for the contract file: progress against programme, labour and plant histograms, events and notices, instructions and variations, photographs by location, and open issues."
+        },
+        {
+          "name": "site-notices-register",
+          "description": "Build and maintain the register of notices on a construction contract from the site side: every notice sent and received, the clause it was given under, the date, how it was served, the reply due, and the events that have happened with no notice yet."
+        },
+        {
+          "name": "site-payment-application-check",
+          "description": "Check an interim payment application before it is submitted, or a certificate or pay-less notice when it comes back: quantities and percentages against the progress records, rates against the contract, variations with their status, materials on site, retention, previous payments and the arithmetic."
         }
       ]
     },
@@ -5367,10 +5398,6 @@
           "duet_ready": "designed-for-duet"
         },
         {
-          "name": "late-invoice-escalation",
-          "description": "Collect overdue invoices with a graduated escalation ladder — friendly nudge to firm notice to work-stop to final demand, each with send-ready wording and timing, plus the prevention terms that stop the next one."
-        },
-        {
           "name": "pricing-your-services",
           "description": "Design a freelance/consulting pricing structure — hourly vs day-rate vs project vs retainer chosen per engagement type, anchored packages, and the rules for saying the number out loud without flinching."
         },
@@ -5934,6 +5961,41 @@
         {
           "name": "in-notice-period-fnf-settlement",
           "description": "Work through an Indian employee's exit money: the notice period from the appointment letter and standing orders, notice pay and buy-out, what a full and final settlement must contain (last salary, leave encashment, bonus, gratuity, reimbursements, deductions and recoveries), the usual timelines, a reconciliation checklist and a polite escalation email if the settlement is late."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-inhouse-counsel",
+      "description": "Six skills for an in-house legal team: contract intake triage, playbook checks, outside-counsel invoice review, instruction letters, an obligations register and a workload report.",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-inhouse-counsel@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-inhouse-counsel"
+      },
+      "skills": [
+        {
+          "name": "counsel-contract-intake-triage",
+          "description": "Sort an incoming contract request from the business into a route: sign on the standard form, review by a paralegal against the playbook, review by a lawyer, or send outside."
+        },
+        {
+          "name": "counsel-legal-workload-report",
+          "description": "Turn a list of matters and requests into a report on the legal team's workload: volume by type and business unit, time to first response and to completion, what is stuck and why, and outside spend against budget."
+        },
+        {
+          "name": "counsel-obligations-register",
+          "description": "Turn a signed contract into a register of what each party must do after signature: obligation, who owes it, when or on what trigger, the internal owner, the evidence to keep and what follows if it is missed."
+        },
+        {
+          "name": "counsel-outside-instruction-letter",
+          "description": "Draft the letter that instructs a law firm on a new matter: background, the questions to answer, what is out of scope, the people, the deliverables, the fee arrangement and budget, reporting and billing rules."
+        },
+        {
+          "name": "counsel-outside-invoice-review",
+          "description": "Review a law firm's invoice against the engagement letter and billing guidelines: rates, staffing, block billing, vague narratives, duplicated work, disbursements and the budget."
+        },
+        {
+          "name": "counsel-playbook-check",
+          "description": "Compare a draft contract with the company's negotiation playbook, clause by clause: where the draft matches the preferred position, where it sits at a fallback, and where it is outside what the playbook allows."
         }
       ]
     },
@@ -9389,14 +9451,6 @@
         {
           "name": "behavior-intervention-plan",
           "description": "Build a tiered classroom behavior intervention plan (BIP) for a K-12 student, grounded in the function of the behavior."
-        },
-        {
-          "name": "iep-goal-writer",
-          "description": "Write measurable IEP goals and matching accommodations for a K-12 student with an IEP or 504 plan."
-        },
-        {
-          "name": "lesson-plan-builder",
-          "description": "Build a standards-aligned K-12 lesson plan with clear objectives, a timed activity sequence, checks for understanding, and differentiation."
         },
         {
           "name": "parent-conference-prep",

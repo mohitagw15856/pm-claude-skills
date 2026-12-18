@@ -13,8 +13,8 @@ name: Publish dataset to ModelScope
 # for the user "oauth2". See docs/CHINA.md.
 
 on:
-  release:
-    types: [published]
+  # Called by release.yml when a release is published, so one run covers every publish step.
+  workflow_call:
   workflow_dispatch:
 
 permissions:

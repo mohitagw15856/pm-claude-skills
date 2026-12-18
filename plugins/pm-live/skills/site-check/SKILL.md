@@ -7,6 +7,8 @@ description: "Answer 'is this site down or is it just me' properly — curl stat
 
 "Is it down or is it me?" is a diagnosis, not a yes/no — a site can fail at DNS, at TLS, at HTTP, or only from your network, and each failure names a different fix. This skill runs the layers in order with plain curl, reads the evidence (status codes, cert dates, resolver agreement), and answers with *where* it's broken, which is the answer that was actually needed.
 
+> **Not quite this?** Use `site-payment-application-check` when the site is a construction site and the check is on a payment application.
+
 ## What This Skill Produces
 
 - **The verdict** — up / down-for-everyone-probably / broken-at-layer-X / likely-just-you, with the evidence

@@ -12,8 +12,8 @@ name: Newsletter on release
 #     auto-sends — you review and send it yourself.
 
 on:
-  release:
-    types: [published]
+  # Called by release.yml when a release is published, so one run covers every publish step.
+  workflow_call:
   workflow_dispatch:
     inputs:
       tag:

@@ -69,5 +69,5 @@ Materiality level, look-back period, which contracts get full review.
 - "Start legal due diligence on this project company"
 - "尽职调查要哪些资料"
 
-<!-- pm-claude-skills v90.0.0 | skill: law-dd-request-list | source: skills/law-dd-request-list/SKILL.md | sha256: c1089297f541732aa5c71e07539434b13580d98cce4de31d4e0e2dbc3cac3edc | licence: MIT
+<!-- pm-claude-skills v91.0.0 | skill: law-dd-request-list | source: skills/law-dd-request-list/SKILL.md | sha256: c1089297f541732aa5c71e07539434b13580d98cce4de31d4e0e2dbc3cac3edc | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
