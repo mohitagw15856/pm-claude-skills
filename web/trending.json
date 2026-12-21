@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-15T03:50:14.123Z",
+  "generatedAt": "2026-12-21T16:57:58.295Z",
   "window": "7d",
   "skills": [
     {
       "name": "youtube-script-writer",
+      "count": 3
+    },
+    {
+      "name": "love-letter-helper",
+      "count": 2
+    },
+    {
+      "name": "process-documentation",
+      "count": 2
+    },
+    {
+      "name": "short-form-script",
       "count": 2
     },
     {
@@ -11,27 +23,11 @@
       "count": 2
     },
     {
-      "name": "process-documentation",
+      "name": "explorer-viewer-builder",
       "count": 1
     },
     {
-      "name": "data-broker-removal",
-      "count": 1
-    },
-    {
-      "name": "model-selection-advisor",
-      "count": 1
-    },
-    {
-      "name": "substack-notes-scraper",
-      "count": 1
-    },
-    {
-      "name": "press-release",
-      "count": 1
-    },
-    {
-      "name": "grief-admin",
+      "name": "accessibility-audit",
       "count": 1
     }
   ]
