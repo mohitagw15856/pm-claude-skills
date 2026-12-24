@@ -71,5 +71,5 @@ For local counsel; for lenders; for the technical adviser.
 - "购电协议有哪些风险"
 - "Does the offtake line up with the EPC contract?"
 
-<!-- pm-claude-skills v91.0.0 | skill: law-concession-offtake-review | source: skills/law-concession-offtake-review/SKILL.md | sha256: 76dd1596c2907b285b57b5a50b725f0047cae070523d5d3b93a8533bc11a30f8 | licence: MIT
+<!-- pm-claude-skills v92.0.0 | skill: law-concession-offtake-review | source: skills/law-concession-offtake-review/SKILL.md | sha256: 76dd1596c2907b285b57b5a50b725f0047cae070523d5d3b93a8533bc11a30f8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

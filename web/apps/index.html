@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; connect-src 'none'; img-src 'none'; form-action 'none'; base-uri 'none'" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Skill apps: a skill as a form | PM Skills</title>
+<meta name="description" content="A few skills as small forms: fill in the boxes instead of writing a prompt. No network requests." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/apps/index.html" />
+<style>
+  :root { --bg: #fbfaf7; --panel: #ffffff; --text: #1f2328; --muted: #5b6470; --border: #d8dce1; --accent: #1f6f5c; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14171a; --panel: #1c2024; --text: #e8eaed; --muted: #a3acb6; --border: #343a41; --accent: #5cc2a6; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 22px 22px 70px; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 10px 0 8px; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); font-size: 14px; }
+  label { display: block; font-weight: 600; font-size: 14.5px; margin: 16px 0 4px; }
+  .hint { color: var(--muted); font-size: 13.5px; margin: 0 0 6px; }
+  input, textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 15px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  textarea { min-height: 150px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 10px; }
+  button { font: inherit; font-size: 15px; padding: 10px 16px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  @media (prefers-color-scheme: dark) { button.primary { color: #0d1512; } }
+  button:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; font: 14.5px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; min-height: 60px; }
+  li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<main>
+  <p class="muted"><a href="../index.html">PM Skills</a></p>
+  <h1>Skill apps</h1>
+  <p>A skill as a form. Each box is one thing the skill needs; fill them in and the request is built for you. These pages make no network request: they use the model built into your browser when there is one, and otherwise hand you the finished request to paste into the model you use.</p>
+  <ul>
+    <li><a href="meeting-notes.html">Meeting Notes</a> <span class="muted">(4 boxes)</span></li>
+    <li><a href="stakeholder-update.html">Stakeholder Update</a> <span class="muted">(5 boxes)</span></li>
+    <li><a href="prd-template.html">PRD Template</a> <span class="muted">(6 boxes)</span></li>
+    <li><a href="incident-postmortem.html">Incident Postmortem</a> <span class="muted">(12 boxes)</span></li>
+    <li><a href="lease-decoder.html">Lease Decoder</a> <span class="muted">(4 boxes)</span></li>
+    <li><a href="law-claim-notice-drafter.html">Claim Notice Drafter (索赔通知起草)</a> <span class="muted">(5 boxes)</span></li>
+  </ul>
+  <p class="muted">These are a first few, generated from each skill's own "Required Inputs". Any skill with that section can have one.</p>
+</main>
+</body>
+</html>

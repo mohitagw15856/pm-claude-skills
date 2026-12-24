@@ -1,53 +1,46 @@
-# v91.0.0: Evidence and plumbing
+# v92.0.0: Trust and horizons
 
-**1,876 skills across 236 bundles** (from 1,868 across 234 in v90.0.0).
+**1,876 skills across 236 bundles** (unchanged from v91.0.0).
 
-The last two releases added forty-nine legal skills with no measurement behind them. This release goes back and starts the checking, makes the skills easier to try and to review, and repairs the release machinery that broke twice this quarter. Twelve new skills in two packs; everything else is evidence, tooling and fixes.
+This release adds no skill. It builds forty things around the skills that exist: twenty for lawyers and for people working in China, twenty that look further ahead. The aim was to make the library safer to use on confidential work, easier to check, and ready for the tests it has not yet had.
 
-**Honest status:** still no review by a practising lawyer. The sample matter run covers twenty-one of the forty-nine legal skills on a small laptop model, and the comparison with and without the skill has not been run yet. The single release workflow runs for the first time with this release.
+**Honest status:** much of this is built but not run. Thirteen of the forty items are built and covered by their own tests; six are waiting for a run nobody has started or paid for; three hold data marked unverified; six are documents, four of which only the owner can act on. No practising lawyer has reviewed a skill. The comparison of a skill's output with and without the skill has still not been run. Nothing was run on a hosted or mainland model.
 
-Start here: **[what we got wrong this quarter](docs/corrections/2026-Q4.md)** · [the guide for law firms](docs/LAW-FIRMS.md) · [the measurement](docs/LEGAL-MEASUREMENT.md)
+Start here: **[the ledger of all forty](docs/TRUST-AND-HORIZONS.md)** · [for a firm's risk committee](docs/law/RISK-COMMITTEE-PACK.md) · [the sealed page](https://mohitagw15856.github.io/pm-claude-skills/sealed.html)
 
-## Evidence
+## Confidential work
 
-- **The legal skills, on a sample matter.** Twenty-one of the forty-nine were run against an invented wind farm dispute on a laptop model, and each output is published unedited beside the papers; they contain 96 percent of the sections the skills ask for. The other twenty-eight, and the comparison with and without the skill, have not been run: a full pass takes about four hours on a laptop and is one command. Method and limits are in [LEGAL-MEASUREMENT.md](docs/LEGAL-MEASUREMENT.md).
-- **A sample matter.** [Kestrel Ridge](examples/matters/kestrel-ridge/README.md): nine short papers (contract extracts, correspondence, site diary, payments, a bond, a subcontract, notes in Chinese, a bilingual side letter, investment papers) and one request per skill. `node scripts/run-matter.mjs --model <yours>` runs them on your machine.
-- **A held-out Chinese routing test.** One hundred requests the router was never tuned against: search finds the right skill first time for 82 and in the top three for 94, against 80 and 94 on the tuned set of 418. The published figure held up. Both are now run together: [ZH-ROUTING-HELDOUT.md](docs/ZH-ROUTING-HELDOUT.md).
-- **Tests for the bundles that had none.** 468 new evaluation cases cover all fifty-seven bundles that had shipped without one. Coverage is now 79 percent of skill folders.
-- **A corrections note.** [What we got wrong, October to December](docs/corrections/2026-Q4.md), to be written every quarter.
+- **Privileged mode.** `node scripts/run-matter.mjs --privileged` refuses every network address that is not the machine itself, and `node scripts/privileged-check.mjs` reports hosted-model keys and non-local model addresses in the shell before you start. It guards this project's scripts; it is not a sandbox.
+- **Redaction before send.** `node scripts/redact.mjs` replaces the names you list, emails, amounts and identifiers, and restores them afterwards from a map kept on your machine. It finds patterns, not meaning.
+- **Receipts.** Each new matter output gets a receipt with the hash of the skill text, the model, the papers and the output. `node scripts/check-receipts.mjs` tells you if an output was edited afterwards.
+- **A sealed page.** [sealed.html](https://mohitagw15856.github.io/pm-claude-skills/sealed.html) runs five skills on the browser's built-in model under a policy that blocks every network request. Open the browser's network panel and check it. Tried in one desktop Chrome.
 
 ## For lawyers
 
-- **Try it in the browser.** [Paste two clauses](https://mohitagw15856.github.io/pm-claude-skills/law-demo.html), English and Chinese, and get the alignment table from a model running on your own computer.
-- **Word output.** `npx pm-claude-skills docx output.md` writes a Word document with real tables; `--compare earlier.md` shows the differences as tracked changes.
-- **Review without a GitHub account.** [A twenty-minute form](https://mohitagw15856.github.io/pm-claude-skills/review.html) with five questions. Nothing is sent until you choose to send it.
-- **In Chinese.** All forty-nine legal skills are translated in [skills-i18n/zh](skills-i18n/zh/README.md).
+- **No invented authority.** [A script counts](docs/LEGAL-AUTHORITY.md) every case, statute and rule reference in the published outputs. None of the twenty-one states one as fact. Eighteen are marked for a lawyer to verify, and several of those are probably wrong: the mark is a prompt to check, not a check.
+- **A second sample matter.** [Maravel Port](examples/matters/maravel-port/README.md): a joint venture with a bilingual shareholders' agreement in which the English threshold is USD 25 million and the Chinese is 2.5 亿美元. Papers and fourteen requests; no outputs yet.
+- **Kestrel Ridge in one file.** [The papers and all twenty-one outputs](https://mohitagw15856.github.io/pm-claude-skills/matters/kestrel-ridge.html), made to print.
+- **A white paper in English and Chinese.** [law-whitepaper.html](https://mohitagw15856.github.io/pm-claude-skills/law-whitepaper.html), every figure generated from the data. The Chinese half has not been reviewed by a native-speaking lawyer.
+- **Working files.** [Tracker templates](integrations/law-trackers/README.md) for Feishu, WPS and Excel, [a skill down a spreadsheet column](integrations/sheets/README.md), [a bilingual glossary](docs/law/GLOSSARY.md) of 76 terms (unreviewed), [a guidance crosswalk](docs/law/BAR-GUIDANCE-CROSSWALK.md) (sources unverified), [a review clinic plan](docs/law/REVIEW-CLINIC.md) and [a moot kit](docs/law/MOOT-KIT.md).
 
-## Two new packs
+## Further ahead
 
-- **`pm-inhouse-counsel`**: contract intake triage, playbook check, outside counsel invoice review and instruction letter, obligations register, workload report.
-- **`pm-contract-manager`**: for the site team: daily record, notices register, early warning notice, confirmation of a verbal instruction, monthly record pack, payment application check.
+- **Skills as forms.** [Six skill apps](https://mohitagw15856.github.io/pm-claude-skills/apps/index.html), each generated from the skill's own list of inputs, with no network.
+- **An open injection benchmark.** [360 cases](evals/injection-bench/README.md): twelve documents, six ways of hiding an instruction, five languages. No model has been scored on it yet.
+- **A fixed task list and a time capsule.** One hundred tasks chosen by hash for [day-one model reports](evals/day-one/tasks.json), and a 2026 capsule that freezes them and the text of the skills they use, to be run again each year. No scores yet.
+- **Community scores.** [Send in a score](evals/community-scores/README.md) from your own model; submissions are merged by median and single-source figures are marked. None yet.
+- **For agents.** An approval inbox, authority limits (allow, ask or deny), action recipes that queue a draft and never act, skill recalls, per-skill verification against published hashes, forks that follow upstream, and a discovery card beside the skill list.
 
-## One file per profession
+## For the owner
 
-Each profession page now has a "download as one file" link: every skill for that job in a single text file you can paste into any assistant. Forty packs, built at deploy time by `scripts/build-single-file-packs.mjs`.
+Drafts only; nothing was published or submitted: [an official account series](docs/china-launch/official-account-series.md), [three screencast scripts](docs/china-launch/bilibili-law-scripts.md), [a Gitee, GVP and OSChina checklist](docs/china-launch/gitee-gvp.md), and [a plan written before the result](docs/papers/legal-uplift-prereg.md) for the with and without comparison.
 
-## Retired
+To produce the missing evidence on your own machine: `node scripts/matter-overnight.mjs` prints the plan (about two and a half hours for Kestrel Ridge on the laptop model used so far) and starts only with `--yes`.
 
-Four duplicates now point to the skill that replaces them, and the old names keep working: `late-invoice-escalation`, `iep-goal-writer`, `lesson-plan-builder`, `experiment-designer`.
+## Upgrade
 
-## Plumbing
+```bash
+npx pm-claude-skills@latest add --tool claude
+```
 
-- **One release workflow.** A release used to start fourteen workflow runs. It now starts three: `release.yml` runs the eleven release jobs, and the npm and PyPI publishes stay separate because the registries tie trust to the workflow file.
-- **npm without the laptop.** The tools package now publishes from the same workflow as the library, ready for trusted publishing with no stored token.
-- **Release notes links are checked.** `release-create.mjs` refuses notes with relative links, and `--fix-links` rewrites them to the tag.
-- **A signing outage no longer stops a deploy.** The site publishes unsigned when the signing service is down and records which it was in `releases/signing.json`.
-- **The community table check fails on rows outside the table,** and there are written [listing rules](docs/COMMUNITY-LISTING-RULES.md).
-
-## Not done
-
-- No lawyer has reviewed a legal skill.
-- Twenty-eight legal skills have not been run on the sample matter, and none has been compared with and without the skill.
-- The Word export was verified by reading files back and with a system converter, not in every version of Word.
-- The Chinese translations were written by a model and checked for typography only.
-- Trusted publishing still has to be switched on at npm for both packages.
+Full list: [CHANGELOG](CHANGELOG.md).

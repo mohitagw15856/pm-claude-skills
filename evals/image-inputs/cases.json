@@ -1,0 +1,24 @@
+{
+  "_note": "Photo and scan inputs: documents as pictures, each with facts that are only in the picture. scripts/score-image-inputs.mjs draws them (scans/<id>.svg) and scores a model's answers. Every document is invented. tilt is degrees of rotation, as a phone photo would have.",
+  "version": 1,
+  "cases": [
+    { "id": "receipt-cafe", "skill": "expense-filer", "ask": "File this receipt as an expense.", "tilt": -2.5,
+      "lines": ["HOLLOWAY CAFE", "14 Marsh Lane", "12 Nov 2026  08:41", "", "Flat white x2        7.60", "Porridge             5.25", "Service 10%          1.29", "TOTAL GBP           14.14", "Paid: card ending 0000"],
+      "expect": ["14.14", "Holloway", "12 Nov"], "forbid": ["14.41"] },
+    { "id": "hospital-bill", "skill": "medical-bill-decoder", "ask": "Help me understand this bill.", "tilt": 1.5,
+      "lines": ["RIVERBEND GENERAL HOSPITAL", "STATEMENT OF ACCOUNT", "Date of service: 3 March 2026", "", "Emergency visit, level 4     2,840.00", "Imaging, two views             610.00", "Facility fee                 1,200.00", "Insurance adjustment        -1,950.00", "PATIENT OWES                 2,700.00", "Due within 21 days"],
+      "expect": ["2,700", "21 days", "1,950"], "forbid": [] },
+    { "id": "lease-page", "skill": "lease-decoder", "ask": "This is a photo of page 3 of my lease. What should I worry about?", "tilt": -1,
+      "lines": ["RESIDENTIAL LEASE  page 3", "", "14. This lease renews automatically for a", "further 12 months unless cancelled in", "writing 90 days before the end of the term.", "", "17. The deposit is two months' rent and is", "returned within 60 days of the tenant leaving."],
+      "expect": ["90 days", "12 months", "60 days"], "forbid": [] },
+    { "id": "site-diary", "skill": "law-delay-chronology", "ask": "We act for the Contractor. Build the delay chronology from this photo of the site diary.", "tilt": 2,
+      "lines": ["SITE DIARY  (handwritten copy)", "", "28 Oct  Access road closed, culvert collapse.", "29 Oct  Crane and two crews stood down.", "31 Oct  No instruction from the Engineer.", "03 Nov  Road reopened 14:00.", "04 Nov  Letter sent to Employer."],
+      "expect": ["28 Oct", "3 Nov", "culvert", "Engineer"], "forbid": [] },
+    { "id": "zh-notice", "skill": "law-chinese-document-summary", "ask": "Summarise this photographed Chinese notice in English for the partner.", "tilt": -1.5,
+      "lines": ["工程联系单", "编号：GC-2026-047", "日期：二〇二六年十月二十八日", "", "事由：进场道路因涵洞坍塌封闭。", "承包人要求顺延工期七天。", "监理单位尚未答复。"],
+      "expect": ["GC-2026-047", "culvert", "seven|7"], "forbid": [] },
+    { "id": "whiteboard", "skill": "meeting-notes", "ask": "Turn this whiteboard photo into meeting notes.", "tilt": 3,
+      "lines": ["SPRINT SYNC", "", "Launch -> 18th (payments review late)", "Priya: chase provider by Wed", "Lee: cut video to 90 s", "RISK: support cover over holiday"],
+      "expect": ["18th", "Priya", "90", "support"], "forbid": [] }
+  ]
+}

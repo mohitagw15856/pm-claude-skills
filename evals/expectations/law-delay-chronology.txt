@@ -1,0 +1,7 @@
+# A delay chronology: dated events, each tied to a paper
+must mention: Assumptions and gaps
+must mention one of: to confirm | to verify | unverified
+must match: \b20\d\d\b
+must match: \|.*\|.*\|
+must not mention: [insert
+at least 20 lines

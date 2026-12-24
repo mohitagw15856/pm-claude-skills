@@ -71,5 +71,5 @@ Cross-references and definitions broken or changed in meaning by an amendment.
 - "把专用条款和通用条款对照一下"
 - "Brief the bid team on the amendments"
 
-<!-- pm-claude-skills v91.0.0 | skill: law-particular-conditions-comparison | source: skills/law-particular-conditions-comparison/SKILL.md | sha256: c1d3c8308101f5764cce12f1993dd9dbbd5496d7c19409aff2801dec8d45541d | licence: MIT
+<!-- pm-claude-skills v92.0.0 | skill: law-particular-conditions-comparison | source: skills/law-particular-conditions-comparison/SKILL.md | sha256: c1d3c8308101f5764cce12f1993dd9dbbd5496d7c19409aff2801dec8d45541d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

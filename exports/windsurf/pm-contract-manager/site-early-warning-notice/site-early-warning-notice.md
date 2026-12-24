@@ -78,5 +78,5 @@ Records to attach to the file today: daily records, photos, messages, programme 
 - "Write a first notice of delay"
 - "写一份工期延误预警通知"
 
-<!-- pm-claude-skills v91.0.0 | skill: site-early-warning-notice | source: skills/site-early-warning-notice/SKILL.md | sha256: bf066f6c40ddfb613db08e1830819c058fe428273980f621ab3c05b4c0bd5d57 | licence: MIT
+<!-- pm-claude-skills v92.0.0 | skill: site-early-warning-notice | source: skills/site-early-warning-notice/SKILL.md | sha256: bf066f6c40ddfb613db08e1830819c058fe428273980f621ab3c05b4c0bd5d57 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

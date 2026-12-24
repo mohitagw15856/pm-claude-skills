@@ -1,0 +1,606 @@
+{
+ "_comment": "The fixed day-one task list: one hundred tasks drawn from evals/cases.json by the hash of the skill name. Do not edit: scripts/time-capsule.mjs records this file's hash and fails if it changes.",
+ "version": 1,
+ "tasks": [
+  {
+   "id": "after-the-disaster",
+   "domain": "pm-emergency",
+   "skill": "after-the-disaster",
+   "input": "Our ground floor flooded badly last night after the river burst. We are all safe and staying with family. The water has gone down but everything downstairs is ruined and it smells awful. I do not know what to do first — start cleaning, call insurance, what? I am overwhelmed. UK."
+  },
+  {
+   "id": "agent-era-pricing",
+   "domain": "pm-agentnative",
+   "skill": "agent-era-pricing",
+   "input": "Seat-based project tool, $18/seat/mo, 40k customers averaging 12 seats. Seat counts shrank 9% this year while API calls tripled - customers run agents that create/update tasks. Enterprise asks for 'agent pricing' weekly. Cost per seat ~$1.1/mo, per 1k API calls ~$0.04. Cohorts: 5-seat startup heavy automation, 40-seat mid-market light automation, 200-seat enterprise piloting agents. Design the migration."
+  },
+  {
+   "id": "agent-mistake-recovery",
+   "domain": "pm-agent-apps",
+   "skill": "agent-mistake-recovery",
+   "input": "My agent was supposed to book a hotel in Lisbon for 14 to 17 March and booked 14 to 17 April instead, 540 euros on my credit card, confirmation HX-88213. It also emailed my colleague the wrong dates. This happened 40 minutes ago."
+  },
+  {
+   "id": "agent-spending-mandate",
+   "domain": "pm-agentnative",
+   "skill": "agent-spending-mandate",
+   "input": "I want my AI agent to reorder office supplies for our 6-person team: printer paper, ink, coffee and cleaning products, from our usual two suppliers. Monthly budget about £250. Nothing on subscription."
+  },
+  {
+   "id": "agent-switch-plan",
+   "domain": "pm-agent-apps",
+   "skill": "agent-switch-plan",
+   "input": "I am moving from one agent app to another by the end of the month. The old one sends a Monday summary to two clients, has Gmail and Google Calendar connected with send access, remembers my preferences and holds a card."
+  },
+  {
+   "id": "anz-arrival-setup-checklist",
+   "domain": "pm-anz",
+   "skill": "anz-arrival-setup-checklist",
+   "input": "Arrival checklist. I am a British civil engineer moving to Auckland on 3 February on an accredited employer work visa, 3 years, job starts 10 February. My husband comes on a partner visa and our son is 8. We have an Airbnb for 3 weeks and no permanent address. I hold a UK driving licence. I have heard I need an IRD number before my first pay and something about KiwiSaver. We will need to rent."
+  },
+  {
+   "id": "architecture-diagram",
+   "domain": "pm-visuals",
+   "skill": "architecture-diagram",
+   "input": "Diagram this system: a React web app and a mobile app call an API gateway, which routes to an orders service and a users service, each with its own Postgres database; orders publishes events to a queue consumed by a notifications service that sends email through a third-party provider."
+  },
+  {
+   "id": "ats-detector",
+   "domain": "pm-cv",
+   "skill": "ats-detector",
+   "input": "Which applicant tracking system is this job using and how should I format my CV? https://acme.wd3.myworkdayjobs.com/en-US/careers/job/London/Product-Manager_R123"
+  },
+  {
+   "id": "au-tax-return-records-prep",
+   "domain": "pm-anz",
+   "skill": "au-tax-return-records-prep",
+   "input": "Get my return ready. I am a registered nurse in Brisbane, one employer, income statement shows 96,400 gross. Bank interest 310. I sold some shares in March. Expenses I think are work related: uniforms and shoes 420, laundry, union fees 780, a conference in Sydney 1,150 including flights, my phone (use it for rostering), a stethoscope 260. I studied a postgraduate certificate, fees 4,200. I worked from home about 5 hours a week doing online training, no diary. I have a HELP debt and private health cover."
+  },
+  {
+   "id": "bilibili-video-script",
+   "domain": "pm-zh-content",
+   "skill": "bilibili-video-script",
+   "input": "做一期B站视频，主题是'普通人怎么用AI工具整理读书笔记'，时长8分钟左右，目标观众是大学生和刚工作的年轻人，风格轻松，不要太像广告。请写脚本，包括开头钩子、分段、弹幕互动点和结尾。"
+  },
+  {
+   "id": "blast-radius-drill",
+   "domain": "pm-seatbelt",
+   "skill": "blast-radius-drill",
+   "input": "Run a blast-radius drill before we let an agent work unattended overnight: it has read and write access to our production repository, can open and merge pull requests, holds a cloud key with deploy rights, can post in Slack, and reads customer support tickets."
+  },
+  {
+   "id": "brief-from-pile",
+   "domain": "pm-cowork",
+   "skill": "brief-from-pile",
+   "input": "Turn a pile into a brief: I inherited a folder of 34 documents about a stalled warehouse-automation project: three vendor proposals, meeting notes over 8 months, two budget versions and an abandoned business case. My director wants to know by Friday whether to restart it."
+  },
+  {
+   "id": "calendar-defrag",
+   "domain": "pm-operator",
+   "skill": "calendar-defrag",
+   "input": "Defragment my calendar for next week: 31 meetings, 23 hours in total, including 6 recurring one-to-ones, 4 status meetings for the same project, two double-bookings on Wednesday, and no free block longer than 45 minutes. I need two 3-hour focus blocks. Propose changes for my approval before touching anything."
+  },
+  {
+   "id": "case-chronology-builder",
+   "domain": "pm-social-work",
+   "skill": "case-chronology-builder",
+   "input": "Chronology for review, 2026 only. Notes: 14 Jan police notification, argument at home, child present, no injuries. 3 Feb health visitor, baby weight fine. 20 Feb missed dental. March sometime, mum moved in with new partner (mum told school). 2 Apr school: K late 6 times this term. 18 Apr missed paediatric appointment. 9 May police notification, neighbour reported shouting, partner left before arrival. May to September no social work contact, case closed 30 May. 20 Nov school referral, hungry. 25 Nov home visit. School email says partner left in August but mum told me October."
+  },
+  {
+   "id": "client-onboarding-kit",
+   "domain": "pm-freelance",
+   "skill": "client-onboarding-kit",
+   "input": "Build an onboarding kit for my bookkeeping practice: new clients are small e-commerce businesses, I need access to their accounting software, bank feeds and sales platforms, and projects start badly when they send documents late."
+  },
+  {
+   "id": "client-red-flags",
+   "domain": "pm-freelance",
+   "skill": "client-red-flags",
+   "input": "Spot the red flags: a prospect wants a full website in 2 weeks, says the last two developers 'didn't get it', will not share a budget, wants to pay on completion, and sent 14 messages over the weekend."
+  },
+  {
+   "id": "cn-8d-report",
+   "domain": "pm-china-manufacturing",
+   "skill": "cn-8d-report",
+   "input": "客户（汽车零部件 Tier 1）投诉我们的注塑卡扣有缩痕导致装配松动，这批 2000 件，在客户产线发现 35 件不良。批次 20261008-A，当时更换过一批原料，夜班保压时间被调低过。客户要求 24 小时内回 D3，五天内完整 8D，中英文。帮我写。"
+  },
+  {
+   "id": "cn-chuhai-gtm-plan",
+   "domain": "pm-china-going-global",
+   "skill": "cn-chuhai-gtm-plan",
+   "input": "我们做宠物智能喂食器，在国内天猫类目排名靠前。准备进入美国市场，已经开了亚马逊店铺但还没发货。知道当地有几个本土品牌价格在一百美元上下。团队里有一个人在美国读过书，第一季度营销预算40万人民币。帮我做首发计划。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。"
+  },
+  {
+   "id": "cn-deposit-dispute-letter",
+   "domain": "pm-china-property",
+   "skill": "cn-deposit-dispute-letter",
+   "input": "我在深圳租的房子上月底到期正常退租，押金8000元。房东说墙面有污渍、空调滤网没洗，要扣3000。交房当天我拍了全屋视频，墙面是入住时就有的痕迹，入住时也拍过照片。合同写“租期届满七日内无息退还押金”。微信催了三次没回。帮我写押金退还函。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。"
+  },
+  {
+   "id": "cn-family-care-meeting",
+   "domain": "pm-china-elder-care",
+   "skill": "cn-family-care-meeting",
+   "input": "爸爸上个月摔了一跤髋部骨折，手术后需要人照顾至少三个月。妈妈身体也不好。我们兄妹四个准备这周末视频开会商量。二哥觉得应该送康复医院，大姐想接到自己家，费用怎么出还没谈过，爸爸本人坚持要回自己家。帮我准备这次家庭会议。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。"
+  },
+  {
+   "id": "cn-finance-cv",
+   "domain": "pm-china-finance-careers",
+   "skill": "cn-finance-cv",
+   "input": "我是金融硕士二年级，想投券商研究所的行业研究实习。经历：在一家私募实习三个月，帮研究员整理过新能源车产业链的数据，写过两篇公司点评初稿；本科时参加过一次估值建模比赛拿了校级二等奖；会用Wind和Excel，Python会基础的pandas。原来简历上写的是“协助研究员完成日常工作”。帮我改简历。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。"
+  },
+  {
+   "id": "cn-fupan",
+   "domain": "pm-china-work",
+   "skill": "cn-fupan",
+   "input": "帮我做双十一活动的复盘。目标GMV 500万，实际420万；流量达标但转化率低；有一个主推品缺货两天。"
+  },
+  {
+   "id": "cn-hukou-points",
+   "domain": "pm-china-life",
+   "skill": "cn-hukou-points",
+   "input": "我在上海工作 5 年，985 硕士，社保一直按 1.5 倍基数交，租房住，35 岁，能落户上海吗？走哪条路？"
+  },
+  {
+   "id": "cn-medical-report-reader",
+   "domain": "pm-china-healthcare",
+   "skill": "cn-medical-report-reader",
+   "input": "公司体检报告出来了，我35岁男。异常项有：尿酸 468 μmol/L（参考 208-428），谷丙转氨酶 62 U/L（参考 9-50），甘油三酯 2.4 mmol/L（参考 <1.7），腹部B超写着“脂肪肝（轻度）”。平时加班多，很少运动。帮我看懂这份报告。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。"
+  },
+  {
+   "id": "cn-private-domain-community-plan",
+   "domain": "pm-china-wechat-ops",
+   "skill": "cn-private-domain-community-plan",
+   "input": "我开了一家社区烘焙店，有三个顾客微信群共900多人，都是买东西时扫码进的。现在群里只有我每天发新品和优惠，几乎没人说话，每周都有人退群。店里就我和一个店员，我每天最多能花半小时在群上。想提高复购。帮我做社群运营方案。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。"
+  },
+  {
+   "id": "cn-returnee-job-search",
+   "domain": "pm-china-study-abroad",
+   "skill": "cn-returnee-job-search",
+   "input": "英国一年制硕士毕业，市场营销专业，今年9月回国，没有国内实习经历，想进互联网大厂或快消做品牌方向。秋招已经开始了。请帮我规划求职时间线、简历调整重点和落户、学历认证要办的事。"
+  },
+  {
+   "id": "cn-shop-review-reply",
+   "domain": "pm-china-small-shop",
+   "skill": "cn-shop-review-reply",
+   "input": "我开了一家湘菜馆，大众点评上有人打了一星，说周六晚上等了五十分钟才上菜，催了服务员还被甩脸色，辣椒炒肉太咸。那天确实有个厨师请假，前厅也有新人。帮我写公开回复和私信，再看看店里该改什么。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。如果我给的情况前后有矛盾，请指出来并说明你按哪一种理解来写。"
+  },
+  {
+   "id": "cn-study-abroad-essay",
+   "domain": "pm-china-study-abroad",
+   "skill": "cn-study-abroad-essay",
+   "input": "申请英国硕士，专业是数据科学，本科是统计学，GPA 3.6，有一段在银行风控部门的实习，做过信用评分模型，还参加过数学建模比赛拿了省二等奖。请帮我写个人陈述的结构和初稿。"
+  },
+  {
+   "id": "cn-study-visa-prep",
+   "domain": "pm-china-study-abroad",
+   "skill": "cn-study-visa-prep",
+   "input": "拿到了美国一所大学的硕士录取，I-20已收到，学费加生活费一年约6万美元，父母存款80万人民币，本科专业是计算机。下个月面签F-1，请帮我准备材料清单和常见问题的回答思路。"
+  },
+  {
+   "id": "cn-unit-work-summary",
+   "domain": "pm-china-public-sector",
+   "skill": "cn-unit-work-summary",
+   "input": "我在街道办事处民生服务科，要写 2026 年度工作总结。今年主要做了：新建两个社区食堂（日均用餐 300 人次）、完成 1200 户高龄老人上门探访、办理各类救助申请 430 件、搬迁了便民服务大厅。问题是人手不够，窗口排队时间长。明年要推进一个养老服务站。帮我写总结。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。如果我给的情况前后有矛盾，请指出来并说明你按哪一种理解来写。"
+  },
+  {
+   "id": "cn-video-shot-list",
+   "domain": "pm-china-short-video",
+   "skill": "cn-video-shot-list",
+   "input": "脚本是一条60秒的探店视频：开头在店门口说“这家开了二十年的面馆只卖三样东西”，然后拍后厨煮面、老板说一句话、三样招牌面的特写、我吃面的反应、结尾报地址和人均。只有我一个人，一部手机加一个手持稳定器，竖屏。帮我写分镜。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。"
+  },
+  {
+   "id": "cn-village-project-application",
+   "domain": "pm-china-rural",
+   "skill": "cn-village-project-application",
+   "input": "我是村支书，村里有两百一十户，主要种茶。茶园到加工点的三公里产业路是土路，雨天车进不去，鲜叶运不出来，去年春茶季因此坏了不少。想申请硬化这条路，估计要一百八十万左右，村集体能出十万，村民愿意投工投劳。已经开过村民代表会。县里有个产业道路项目在申报。帮我写申报书。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。"
+  },
+  {
+   "id": "cn-weekly-report",
+   "domain": "pm-china-work",
+   "skill": "cn-weekly-report",
+   "input": "帮我把这些笔记整理成周报：完成支付页改版上线，转化率从3.1%到3.6%；和法务对齐了隐私条款；下周要做A/B测试，但数据埋点还没好，可能延期。"
+  },
+  {
+   "id": "cn-xhs-cover-title-test",
+   "domain": "pm-china-xiaohongshu",
+   "skill": "cn-xhs-cover-title-test",
+   "input": "笔记内容是我花3800块把出租屋15平的卧室改造了一遍：换了窗帘、加了落地灯、买了二手书桌、墙面贴了可移除墙纸，附每样东西的价格。有改造前后的照片各四张。读者是在大城市租房的年轻女生。我以前的封面都是直接放一张成品图。帮我做封面和标题。 请直接给出完整初稿；缺少的信息先合理假设并标注“待确认”，不要反问我。凡是涉及金额标准、比例、期限或政策条款的内容，不要当作事实写出，请注明应到哪个官方渠道核对。输出用简体中文，结构清楚，可以直接拿去用。请按各个部分依次输出，表格里填上我已经给出的信息，没有的信息留空，并在最后单独列出还缺哪些材料、下一步该找谁确认。"
+  },
+  {
+   "id": "cohort-curve-model",
+   "domain": "pm-calculators",
+   "skill": "cohort-curve-model",
+   "input": "Our monthly cohorts retain like this on average: month 0 100%, m1 58%, m2 44%, m3 38%, m4 35%, m5 33%. ARPU is $12/month. What LTV does this actually imply, and is retention flattening?"
+  },
+  {
+   "id": "collaboration-contract",
+   "domain": "pm-cowork",
+   "skill": "collaboration-contract",
+   "input": "Write a collaboration contract for a 4-month project between product, legal and a regional sales team to launch in two new countries; the last cross-team project ended with each team blaming the others for a missed date."
+  },
+  {
+   "id": "context-bankruptcy",
+   "domain": "pm-2027",
+   "skill": "context-bankruptcy",
+   "input": "My Claude project memory is 8 months old and it keeps being wrong: it thinks I still run the growth team (moved to platform in April), keeps suggesting my old manager as an approver (she left), insists we deploy Fridays (changed after an incident), but it also knows my writing preferences perfectly and I do not want to lose those. Memory file pasted below. Fix this properly. [memory: ...]"
+  },
+  {
+   "id": "core-loop-and-progression-spec",
+   "domain": "pm-gamedev",
+   "skill": "core-loop-and-progression-spec",
+   "input": "Spec the loops for the night ferry game. Moment: steer the ferry, dock, load passengers and cargo by dragging onto deck slots, chat with a passenger during the crossing. Rewards: fares (coins) and 'regard' with each town. Unlocks I have in mind: bigger deck, a tea stall on board, a lantern upgrade for fog, a second route up a tributary, seasonal events, passenger story chains. Intended length about 12 hours, sessions 20 minutes. I suspect hours 3 to 5 are thin: by then you have seen the 4 towns and bought the deck upgrade, and the tributary does not open until about hour 6."
+  },
+  {
+   "id": "counsel-outside-instruction-letter",
+   "domain": "pm-inhouse-counsel",
+   "skill": "counsel-outside-instruction-letter",
+   "input": "Draft an instruction letter. We are a logistics company. A former distributor in Poland claims EUR 1.2m for wrongful termination of a distribution agreement governed by Polish law. We want advice on the merits, an estimate of exposure, and a response to their letter before action within three weeks. We do not want the firm to handle any employment questions. We prefer a fixed fee for the advice and a capped hourly rate for correspondence. Monthly invoices, no billing for internal meetings."
+  },
+  {
+   "id": "crossborder-platform-playbook",
+   "domain": "pm-chuhai",
+   "skill": "crossborder-platform-playbook",
+   "input": "我们做厨房小家电，出厂价 80 元左右，团队 6 个人，不会做视频，想出海美国，Temu 全托管还是亚马逊 FBA？"
+  },
+  {
+   "id": "daily-cash-book",
+   "domain": "pm-sidehustle",
+   "skill": "daily-cash-book",
+   "input": "I sell second-hand clothes from home and on WhatsApp. I buy bales for 3,000 each, sell items for 50 to 300, and I never know if I am making money. Set up records I can keep on my phone."
+  },
+  {
+   "id": "data-broker-removal",
+   "domain": "pm-digital-safety",
+   "skill": "data-broker-removal",
+   "input": "Get my details off people-search sites: searching my name shows my home address, phone number, age and relatives on at least six sites. I am in the US and was recently harassed by a former client."
+  },
+  {
+   "id": "data-retention-policy",
+   "domain": "pm-compliance",
+   "skill": "data-retention-policy",
+   "input": "Build a retention schedule for a 150-person recruitment agency in the UK: candidate CVs and interview notes, client contracts, payroll records for contractors, website analytics, CCTV at one office, and email. Some candidates have been on file for 9 years."
+  },
+  {
+   "id": "dk-a-kasse-dagpenge-prep",
+   "domain": "pm-nordics",
+   "skill": "dk-a-kasse-dagpenge-prep",
+   "input": "Dagpenge prep. I am a member of an a-kasse since March 2022, full time. I was a logistics coordinator in Aarhus, dismissed due to cutbacks, notice ends 30 November, I have been released from duties since 1 October but paid until the end. They pay 1 month's severance. I worked in Sweden for 8 months in 2023. I have 9 days of holiday left that will be paid out. I am planning a week in Spain over Christmas."
+  },
+  {
+   "id": "doctor-appraisal-reflection",
+   "domain": "pm-doctors",
+   "skill": "doctor-appraisal-reflection",
+   "input": "Reflection for my appraisal please. I did a 3 hour online update on prescribing in kidney disease in October. Main thing I took: I was not routinely checking kidney function before starting or increasing metformin and some anticoagulants in older patients, I relied on the pharmacist to flag it. Afterwards I searched my own patients over 75 on a DOAC: 41 patients, 6 had no creatinine in the last 12 months, 2 were on a dose that needed review once bloods were done. I have changed both. I now check before issuing and have asked for a recall to be added to the practice system. I report against the four domains our appraisal toolkit uses."
+  },
+  {
+   "id": "error-decoder",
+   "domain": "pm-engineering",
+   "skill": "error-decoder",
+   "input": "TypeError: Cannot read properties of undefined (reading 'map') at ProductList (ProductList.jsx:24). It's a React component that renders a list from an API call."
+  },
+  {
+   "id": "family-cookbook-archivist",
+   "domain": "pm-family",
+   "skill": "family-cookbook-archivist",
+   "input": "My mum makes about ten dishes nobody has ever written down — her biryani takes two days and she measures nothing, 'a handful of this, cook till it smells right'. She's 74 and thinks writing them down is morbid. I'm visiting for two weeks. How do I rescue these recipes?"
+  },
+  {
+   "id": "farm-records-book",
+   "domain": "pm-agriculture",
+   "skill": "farm-records-book",
+   "input": "Smallholder, 2 acres of tomatoes and onions, I sell at the weekly market and to one hotel. I keep nothing written down. Set up a simple records book I can fill in by hand each evening."
+  },
+  {
+   "id": "field-engineer-job-pack",
+   "domain": "pm-telecoms",
+   "skill": "field-engineer-job-pack",
+   "input": "Job pack. Business fibre install for a dental practice, order BF-88213, appointment Thursday 11 Dec 8 to 12, customer told by email. Address: first floor, 14 to 16 Market Row, above a bakery, entrance at the rear via Cooper's Yard. Practice manager is Lin, opens at 8.30. Survey notes from October: fibre to be brought from pole DP 44 across the yard to a bracket on the rear wall at first floor height, through the wall by the comms cupboard next to reception. Landlord consent received for drilling. Ladder work, yard has delivery vans until 9. Asbestos register not seen. Install ONT and router, hand over working service 500 Mbps, static IP. Need: 60 m drop cable, wall bracket, ONT, router, 8 mm masonry bit. Close-out needs speed test screenshot and photo of the wall entry sealed."
+  },
+  {
+   "id": "form-filler-operator",
+   "domain": "pm-operator",
+   "skill": "form-filler-operator",
+   "input": "Fill in a rental application form for me using this fact sheet: name Dana Reyes, born 14 April 1991, employer Northwind Ltd since 2019, salary 62,000, current address for 3 years, landlord reference available, one cat, no smoking. Ask before entering anything not on the sheet, and do not submit."
+  },
+  {
+   "id": "formula-detangler",
+   "domain": "pm-cowork",
+   "skill": "formula-detangler",
+   "input": "Untangle this formula: =IF(ISERROR(VLOOKUP(A2,Sheet2!$A:$F,6,FALSE)),IF(B2>100,B2*0.9,B2),IF(VLOOKUP(A2,Sheet2!$A:$F,6,FALSE)=\"Gold\",B2*0.8,IF(B2>100,B2*0.9,B2)))"
+  },
+  {
+   "id": "hipaa-safeguards",
+   "domain": "pm-compliance",
+   "skill": "hipaa-safeguards",
+   "input": "Map safeguards and run a risk analysis for a 12-clinician telehealth startup: video visits through a third-party platform, notes in a cloud EHR, staff use personal laptops, appointment reminders go by text, and there is no business associate agreement with the texting vendor."
+  },
+  {
+   "id": "hk-mpf-explainer",
+   "domain": "pm-hk-tw",
+   "skill": "hk-mpf-explainer",
+   "input": "我月入 25000 港元，打算明年移民離開香港，強積金點樣提早攞？舊公司嘅戶口要點處理？"
+  },
+  {
+   "id": "huawen-business-writing",
+   "domain": "pm-sea",
+   "skill": "huawen-business-writing",
+   "input": "帮我写一封给新加坡老客户的中文邮件，通知从下个月起服务费上涨 5%（每月从 S$800 调到 S$840），语气要客气但直接，最后附一个英文版本。"
+  },
+  {
+   "id": "human-in-the-loop-design",
+   "domain": "pm-agentnative",
+   "skill": "human-in-the-loop-design",
+   "input": "Our support agent can: draft replies, send replies, issue refunds up to $500, escalate tickets, edit customer records, and merge duplicate accounts. Volume: 900 drafts/day, 700 sends/day, 25 refunds/day, 10 merges/day. One team lead reviews everything today and is drowning - she approved 340 items yesterday without reading most. Design the loop."
+  },
+  {
+   "id": "image-delivery-notes",
+   "domain": "pm-photo-film",
+   "skill": "image-delivery-notes",
+   "input": "Delivery note for the bakery. Sending 25 finals from about 600 frames. Two folders: 'web' (2,000 pixels long edge, sRGB JPEG) and 'print' (full size JPEG, good to A2), plus 10 square crops in 'social'. Names like bakery_014_hands-dough_web.jpg, numbers follow the shot list. Link expires in 30 days. One round of changes included, I would like requests within 2 weeks. Licence: website, social, window poster, 3 years, this country, credit on the website. I keep files 1 year. She asked last time 'can I just have all of them'."
+  },
+  {
+   "id": "informational-interview-prep",
+   "domain": "pm-career",
+   "skill": "informational-interview-prep",
+   "input": "Prepare me for a 20-minute informational interview with a UX researcher at a health-tech company. I am a nurse considering a move into UX research; she agreed after a cold LinkedIn message."
+  },
+  {
+   "id": "insurance-claim",
+   "domain": "pm-lifeadmin",
+   "skill": "insurance-claim",
+   "input": "Write a home-insurance claim letter. Policy number HOME-558921. A pipe under the kitchen sink burst on 8 May while I was away, flooding the kitchen and damaging the flooring, lower cabinets, and a dishwasher. Estimated repair/replacement: flooring $2,800, cabinets $1,500, dishwasher $600. I have photos, a plumber's report, and repair quotes. I'm claiming $4,900 and want it processed promptly."
+  },
+  {
+   "id": "interview-me",
+   "domain": "pm-method",
+   "skill": "interview-me",
+   "input": "Make me a dashboard for the leadership team. Interview me first."
+  },
+  {
+   "id": "law-eot-claim-narrative",
+   "domain": "pm-law-construction-disputes",
+   "skill": "law-eot-claim-narrative",
+   "input": "We act for the contractor on a hospital project. Events: late site access to Zone B (possession due 1 March, given 12 April; notice 5 March); unforeseen rock in the basement (found 20 April; notice 22 April; Engineer instructed blasting on 9 May); design change to the operating theatres (instruction 1 July, drawings 15 August; notice 3 July). Our own tower crane broke down for three weeks in May. Clause 8.5 gives time for employer delay and variations; 4.12 for unforeseeable conditions; 20.2 requires notice within 28 days. Baseline completion 30 November; current forecast 15 March. Delay analyst not yet instructed. Give the complete first draft now. Where information is missing, make a reasonable assumption and label it to confirm; do not ask me questions first. Do not state any rule, time limit, fee, threshold or institutional requirement as fact: mark it as a point for the responsible lawyer to verify and name the source to check. Set the output out under clear headings, fill the tables from what I gave, and end with what is still missing and who should confirm it."
+  },
+  {
+   "id": "law-overseas-bid-risk-questions",
+   "domain": "pm-law-construction",
+   "skill": "law-overseas-bid-risk-questions",
+   "input": "A Chinese state-owned contractor is considering an EPC bid for a 120km road upgrade in a country where it has not worked. Tender documents say: contract based on an international standard form with particular conditions not yet issued; payment in local currency, 70 percent, and US dollars, 30 percent; advance payment 10 percent against an on-demand guarantee; performance security 10 percent on demand; employer is the roads ministry, funding 'from the national budget and a development lender to be confirmed'; disputes to the local courts; local content 40 percent of labour. Bid is due in three weeks. Give the complete first draft now. Where information is missing, make a reasonable assumption and label it to confirm; do not ask me questions first. Do not state any rule, time limit, fee, threshold or institutional requirement as fact: mark it as a point for the responsible lawyer to verify and name the source to check. Set the output out under clear headings, fill the tables from what I gave, and end with what is still missing and who should confirm it."
+  },
+  {
+   "id": "law-sanctions-screening-questions",
+   "domain": "pm-law-outbound",
+   "skill": "law-sanctions-screening-questions",
+   "input": "A Chinese client will sell industrial control equipment containing some US-origin components to a distributor in a third country, payment in US dollars through a bank there. The distributor's majority shareholder is a holding company whose owners we do not know. The client has heard the end customer may be a state energy company in a neighbouring country. Delivery is in six weeks. Prepare the screening questions and say when we should stop. Give the complete first draft now. Where information is missing, make a reasonable assumption and label it to confirm; do not ask me questions first. Do not state any rule, time limit, fee, threshold or institutional requirement as fact: mark it as a point for the responsible lawyer to verify and name the source to check. Set the output out under clear headings, fill the tables from what I gave, and end with what is still missing and who should confirm it."
+  },
+  {
+   "id": "livestream-sales-script",
+   "domain": "pm-zh-content",
+   "skill": "livestream-sales-script",
+   "input": "帮我写一场两小时的直播带货脚本，卖8款厨房小家电，主推空气炸锅，原价399，直播价299，有一个副播。"
+  },
+  {
+   "id": "loan-agreement-checklist",
+   "domain": "pm-libraries-museums",
+   "skill": "loan-agreement-checklist",
+   "input": "Loan in for 'Made on the River'. Private lender, 1 object, the half-model, valued by lender at 4,500. Exhibition 14 March to 30 August, lender wants it collected the week of 2 March and returned within 2 weeks of closing. Lender's letter asks: displayed in a locked case, out of direct sunlight, 'not too dry', insured nail to nail by us, credit line 'Private collection', no photography for commercial use, we collect in our own vehicle with two staff. Our gallery: data logger last year showed 38 to 62 percent relative humidity, 16 to 24 degrees; case available is locked with laminated glass; gallery has a north window; invigilated during opening hours, alarm at night. Our insurance covers loans in up to a total I need to check."
+  },
+  {
+   "id": "metric-semantic-layer",
+   "domain": "pm-dataeng",
+   "skill": "metric-semantic-layer",
+   "input": "Define 'monthly recurring revenue' in our semantic layer. Finance excludes trials and one-off fees and counts annual plans at one twelfth; sales includes signed but not yet started contracts; product counts by plan list price before discounts. Three dashboards disagree by up to 9%."
+  },
+  {
+   "id": "microcopy-writer",
+   "domain": "pm-uxwriting",
+   "skill": "microcopy-writer",
+   "input": "Write the microcopy for the final step of a checkout flow on a paid subscription app. There's a primary button that charges the card and starts the plan, plus a small reassurance line under it. The plan is $12/month, billed monthly, cancel anytime. Voice is friendly and trustworthy. Give me the button label, the reassurance line, and the success-toast text, with a couple of options and why."
+  },
+  {
+   "id": "newcomer-welcome-pack",
+   "domain": "pm-faith-community",
+   "skill": "newcomer-welcome-pack",
+   "input": "Welcome pack for our gurdwara's new community outreach, aimed at neighbours and anyone curious, not only Sikhs. Open daily, main gathering Sunday 10 am to 1 pm, people come and go. Langar (free vegetarian meal) served to everyone 12 to 2 pm Sundays, sitting on the floor or at tables by the wall. Visitors: cover your head (scarves at the door), shoes off (racks in the foyer), wash hands. No tobacco or alcohol on site. Step-free entrance at the side, lift to the main hall. Car park fills by 10.30. Children welcome everywhere. Contacts: Harpreet (visitors), Jas (volunteering in the kitchen). Ways in: come for langar; join the Tuesday English conversation group; help in the kitchen Saturdays."
+  },
+  {
+   "id": "nursing-incident-report",
+   "domain": "pm-nursing",
+   "skill": "nursing-incident-report",
+   "input": "Medication error on my shift: patient in bed 12 was given 10 mg oral morphine instead of 5 mg at 14:10, noticed at 14:40 during the controlled drug check, obs stable, doctor informed at 14:45, patient and wife told at 15:00. Help me write the incident report."
+  },
+  {
+   "id": "nursing-shift-handover",
+   "domain": "pm-nursing",
+   "skill": "nursing-shift-handover",
+   "input": "Day shift to night, medical ward, 6 patients. Bed 4: Mrs Okafor, 78, pneumonia day 3, NEWS went from 3 to 5 at 17:00, on 2L oxygen, IV antibiotics due 22:00, family asking about discharge. Bed 7: Mr Lee, post hip replacement day 1, pain 6/10, not yet mobilised. Write my handover."
+  },
+  {
+   "id": "office-move-runbook",
+   "domain": "pm-cowork",
+   "skill": "office-move-runbook",
+   "input": "Write a runbook for moving a 35-person office two floors up in the same building over a weekend: IT equipment, a server cupboard, 6 months of paper files, and a client workshop booked for the Monday morning."
+  },
+  {
+   "id": "open-house-plan",
+   "domain": "pm-realestate",
+   "skill": "open-house-plan",
+   "input": "Plan an open house for my listing this Saturday 12-3pm: a 3-bed/2-bath family home listed at $625k in a desirable school district. I have MLS/Zillow, social media, an email list of buyers and agents, yard signage, and a small boost budget. Goal is to sell this home and pick up buyer leads. Give me the timing, promotion plan, prep/staging checklist, a day-of run sheet, lead capture, and follow-up."
+  },
+  {
+   "id": "pastoral-visit-notes",
+   "domain": "pm-faith-community",
+   "skill": "pastoral-visit-notes",
+   "input": "My visits this week, I coordinate with Jean who runs the befriending team. Mon: Mrs Patel, 88, at home, 40 min. Says she is fed up not lonely. Knee bad. Wants a lift to the lunch club Thursday, I said I would ask Tom. Happy for Jean to know. Tue: Arthur, in the care home, 20 min, sleepy, did not know me at first, daughter there, she asked if someone could visit while she is away 20 to 27 Dec. Wed: Dot, home from hospital Saturday, fall. Carers twice a day. She said do not tell everyone I fell. Fridge nearly empty, I got milk and bread. Said she has not had her tablets sorted since coming home, pharmacy has not delivered. Thu: phoned Ron, fine, wants the Christmas service times."
+  },
+  {
+   "id": "planning-application-statement",
+   "domain": "pm-architecture",
+   "skill": "planning-application-statement",
+   "input": "Write a design and access statement for a rear two-storey extension and loft conversion to a Victorian terraced house in a conservation area. The extension is brick to match, 4 metres deep, the neighbour to the north has a kitchen window near the boundary, and the dormer faces the rear."
+  },
+  {
+   "id": "podcast-guest-prep-brief",
+   "domain": "pm-podcasters",
+   "skill": "podcast-guest-prep-brief",
+   "input": "Prep for Farah, occupational therapist. From her bio: 20 years in community practice, now runs a small independent assessment service, wrote a short guide called 'Small Changes' for a carers' charity. From my notes of our phone call: she says the biggest mistake is waiting for the 'proper' equipment; she has a story about chair raisers and another about a family who removed all the rugs and the father stopped going into the lounge because it no longer looked like his home; she does not want to discuss costs of her private service. 30 minute episode. Listener: tired carer in the car."
+  },
+  {
+   "id": "post-production-handover",
+   "domain": "pm-photo-film",
+   "skill": "post-production-handover",
+   "input": "Handover to my editor for the workshop film. Shot Thursday. Card A: interview with Anna, two angles, clips A001 to A014, best answers in A006 (why she left, from about 2 min in), A009 (the hard winter, she gets emotional at about 4.30), A012 (teaching Kit). Card B: makers at work, B001 to B088, slow motion in B040 to B055 at 100 frames. Card C: showroom and exterior, the sunset exterior is C021. Sound: recorder files synced by clap, lav on channel 1, boom on 2. 25 frames, 4K, log profile. Extractor noise under some of the workshop shots. Brewery logo visible in C003 to C008. Kit's release is not signed yet. Want 3 minutes plus three 20 second vertical cuts with subtitles. Two drives, one with me, one going to the editor. Client liked a calm pace, no fast cuts."
+  },
+  {
+   "id": "prescription-refusal-to-fill",
+   "domain": "pm-pharmacy",
+   "skill": "prescription-refusal-to-fill",
+   "input": "Help me handle this: a prescription for 120 tablets of a high-strength opioid for a patient I have not seen before, from a clinic 80 miles away, paid in cash, and the prescriber's phone number goes to voicemail. The patient is waiting at the counter and says he is in pain."
+  },
+  {
+   "id": "press-kit-epk",
+   "domain": "pm-musician",
+   "skill": "press-kit-epk",
+   "input": "Folk duo, two EPs out, we can pull maybe 70 people in Bristol. Venues outside our city ignore our emails — currently we send a paragraph about our musical journey and a linktree. We have one good live video from a festival slot and decent photos. Fix our EPK and our emails. For fans of: honestly like a sadder First Aid Kit?"
+  },
+  {
+   "id": "programmatic-seo",
+   "domain": "pm-growth",
+   "skill": "programmatic-seo",
+   "input": "Plan programmatic SEO for a site that lists co-working spaces. Data I have per space: city, neighbourhood, price per day, opening hours, amenities, and number of desks, for about 2,400 spaces in 90 cities. I want pages like co-working spaces in [city] and co-working with [amenity] in [city]. I have no keyword volumes yet. I am worried about thin pages."
+  },
+  {
+   "id": "punch-list-builder",
+   "domain": "pm-construction",
+   "skill": "punch-list-builder",
+   "input": "Turn these walkthrough notes into a punch list: 'Unit 4B kitchen: cabinet door rubbing, missing outlet cover by fridge, paint scuff on ceiling near vent. Bathroom: caulk gap at tub, fan noisy, towel bar loose. Bedroom 2 window won't lock. Corridor level 4: two ceiling tiles stained, exit sign not lit.'"
+  },
+  {
+   "id": "readonly-mcp-wrapper",
+   "domain": "pm-oss-launch",
+   "skill": "readonly-mcp-wrapper",
+   "input": "Make a read-only MCP server so Claude Code can search my Obsidian vault at ~/Notes, Markdown only, and never serve the Journal folder."
+  },
+  {
+   "id": "schedule-recipe",
+   "domain": "pm-autopilot",
+   "skill": "schedule-recipe",
+   "input": "I want a competitive briefing generated every Monday at 8am London time. I live in Claude Code and my notes are markdown files in a git repo. Output should land as a file in the repo under briefings/."
+  },
+  {
+   "id": "se-inkomstdeklaration-check",
+   "domain": "pm-nordics",
+   "skill": "se-inkomstdeklaration-check",
+   "input": "Check my deklaration. Pre-filled: lön 512,000, preliminär skatt 148,300, ränteinkomster 1,240, ränteutgifter 31,800 (bolån). My own records: same salary on my December payslip; I sold fund units in May for 86,000 that I bought for 61,000; I commute by car 48 km each way because the train does not fit my shift; I rented out my flat for 3 months for 9,500 a month while working in Oslo, where I was paid by a Norwegian employer for those months. I also have a savings account in Germany."
+  },
+  {
+   "id": "security-review",
+   "domain": "pm-security",
+   "skill": "security-review",
+   "input": "Review this design for security issues: a new 'share report by link' feature creates a URL with a 6-character random ID, no expiry, no login required, and the report includes customer names and revenue figures. Links can be created by any user in the workspace."
+  },
+  {
+   "id": "sensory-audit",
+   "domain": "pm-neurodivergent",
+   "skill": "sensory-audit",
+   "input": "My open-plan office wrecks me by 2pm and I cannot figure out why the work itself is fine. Fluorescent lights, someone always microwaving fish, constant chatter, my monitor, a squeaky chair nearby. I rent a desk so cannot change much structurally. Autistic, sound and light sensitive."
+  },
+  {
+   "id": "significant-event-analysis",
+   "domain": "pm-doctors",
+   "skill": "significant-event-analysis",
+   "input": "SEA write-up please. An urgent blood result (potassium 6.4) came back at 6.40 pm on a Friday for a patient on ramipril and spironolactone. It went to the inbox of the requesting GP who had left at 5. The duty doctor was not alerted because the lab phoned the main line which had switched to the out of hours message at 6.30. Result was seen Monday 8.15 am. Patient was called in, repeat potassium 6.1, sent to same day emergency care, medicines adjusted, no harm. Friday afternoon had two GPs off sick. We have now given the lab the duty mobile number and added a buddy rule for inboxes. Discussing at practice meeting on 17 December."
+  },
+  {
+   "id": "site-daily-record",
+   "domain": "pm-contract-manager",
+   "skill": "site-daily-record",
+   "input": "Write up the daily record for 14 May, Block C. Notes: 'rain from 10 to 1, crane stopped. 12 steel fixers from Hengda stood around till 2. Poured slab L3 zone A in afternoon, 85 m3. Engineer's rep Mr Li came 3pm told us verbally to move the riser opening 300mm east on L4, drawing to follow. Rebar delivery late again, came 4:30 instead of 8. Scaffold inspected, ok.'"
+  },
+  {
+   "id": "spaced-review-schedule-spec",
+   "domain": "pm-learning-product",
+   "skill": "spaced-review-schedule-spec",
+   "input": "Spec a review scheduler for a vocabulary app. Exercises: pick the translation from four options, type the translation, and listen and type. Learners do about one session a day of three to five minutes, but a third of them disappear for a week or more and come back. We log correct or not, time taken and exercise type. Engineering wants something they can build this quarter and tune later."
+  },
+  {
+   "id": "stakeholder-update",
+   "domain": "pm-essentials",
+   "skill": "stakeholder-update",
+   "input": "Weekly update for sales, support, and exec stakeholders on the checkout revamp. Status: 10% rollout live, conversion +4%, one payments edge case under investigation, full launch gated on a Legal PCI review due Tuesday."
+  },
+  {
+   "id": "summarize-anything",
+   "domain": "pm-comms",
+   "skill": "summarize-anything",
+   "input": "Summarise this thread so I can act on it: 23 emails over 2 weeks between sales, legal and a customer about contract redlines; legal accepted the liability cap, the customer still wants 60-day payment terms, sales promised an answer by Friday, and nobody owns the data-processing addendum."
+  },
+  {
+   "id": "tax-residency-primer",
+   "domain": "pm-newcomer",
+   "skill": "tax-residency-primer",
+   "input": "I moved from the UK to Portugal in September for remote work, but I still have a UK employer paying me into a UK account and I own a flat in London I now rent out. Am I paying tax in both countries? I am worried I am doing something wrong. Orient me on what I need to sort out."
+  },
+  {
+   "id": "telecom-major-incident-report",
+   "domain": "pm-telecoms",
+   "skill": "telecom-major-incident-report",
+   "input": "Incident report. Mobile data and voice lost across the Eastfield area on 3 December. 06:12 a planned software patch on the packet core node EF-PGW2 completed; 06:14 sessions began dropping; first alarm 06:15 but classed minor; first customer calls 06:25; social media noise by 06:40; incident declared 07:05; cause narrowed to a licence file not carried over by the patch at 07:50; rollback started 07:55; data restored 08:30; voice restored 08:42; closed 11:00. About 214,000 mobile customers, 2G fallback worked for voice in some cells. We think emergency calls roamed to other networks but have not confirmed. Status page updated 07:20, SMS apology sent 12:00. The patch had been tested in the lab on a different licence model."
+  },
+  {
+   "id": "the-year-of-firsts",
+   "domain": "pm-grief",
+   "skill": "the-year-of-firsts",
+   "input": "My husband died in February. Our wedding anniversary is in 3 weeks, then his birthday in August, then Christmas with his family, who expect me to host as usual. We have two teenagers. I dread all of it."
+  },
+  {
+   "id": "trade-quote-builder",
+   "domain": "pm-trades",
+   "skill": "trade-quote-builder",
+   "input": "Electrician, sole trader. Job: full rewire of a 3-bed semi, customer wants a price. I reckon 6-7 days labor, I charge 280/day but always end up discounting, materials maybe 1400 at the wholesaler. Old house so who knows whats behind the walls. Last big job I lost money on extras I never charged for."
+  },
+  {
+   "id": "trial-monitoring-visit-report",
+   "domain": "pm-biotech-lab",
+   "skill": "trial-monitoring-visit-report",
+   "input": "Report from my notes. Study PL-2, site 04, routine monitoring visit 2 December, met the research nurse and briefly the investigator. 14 enrolled, I reviewed 5 (004-009 to 004-013). Consent: 004-011 signed version 2 of the consent form on 3 November but version 3 was approved for the site on 20 October. 004-012 consent date is the same day as the first study blood draw, time of consent not recorded. Source: 004-009 visit 3 weight in the case report form is 81.4, source says 84.1. Pharmacy: temperature log has no entries 15 to 17 November (weekend plus Monday). Delegation log: new nurse started 10 November doing study visits, not yet on the log, training certificate seen. Previous action: file the lab accreditation certificate, done. Sponsor categories: critical, major, minor. Site agreed to re-consent 004-011 at next visit on 9 December."
+  },
+  {
+   "id": "tw-income-tax-filing-prep",
+   "domain": "pm-greater-china",
+   "skill": "tw-income-tax-filing-prep",
+   "input": "我和太太都是上班族，去年我另外接了幾個設計案子，有拿到扣繳憑單。我們有一個三歲小孩，另外扶養我住在台中的父親，他七十二歲。去年太太生產住院有一筆醫藥費，我們租屋，每月房租兩萬二，有保人壽險，也有捐款給基金會。往年都是直接用標準扣除額。請幫我整理今年的報稅資料。 請直接給我完整初稿；資料不足的地方先作合理假設並標明「待確認」，不要反問我。凡涉及金額標準、稅率、免稅額、期限或法例條文，不要當作事實寫出，請註明應向哪個政府部門核實。用繁體中文和當地用語，表格內填上我已提供的資料，最後另外列出仍然欠缺的文件，以及下一步要找哪個部門確認。"
+  },
+  {
+   "id": "uk-council-tax-query-letter",
+   "domain": "pm-uk",
+   "skill": "uk-council-tax-query-letter",
+   "input": "Council tax letter. My partner moved out on 3 August and I have lived alone since, but the bill is still for two adults. I think I should get the single occupier discount from that date. Account ending 4471. I have her new tenancy agreement showing her address from 3 August and my bank statements. I have also had a reminder notice for an instalment I missed in October because money was tight; I can pay 60 a month extra to catch up. Council is in England."
+  },
+  {
+   "id": "uk-tenancy-deposit-dispute-prep",
+   "domain": "pm-uk",
+   "skill": "uk-tenancy-deposit-dispute-prep",
+   "input": "Deposit dispute. I rented a one-bed flat in Leeds for 2 years 3 months, deposit 1,150, protected with one of the schemes. Landlord wants to deduct: professional clean 220, carpet replacement in the bedroom 480 ('stained'), repainting the hall 150 ('scuffs'), a missing key 25. Check-in inventory says carpets 'fair, some marks', hall walls 'freshly painted', property 'professionally cleaned'. Check-out report has photos of a wine stain by the bed and scuffs at suitcase height. I cleaned it myself for a day and have photos. I did lose a key. The carpet was not new when I moved in."
+  },
+  {
+   "id": "viral-content-framework",
+   "domain": "pm-social",
+   "skill": "viral-content-framework",
+   "input": "Build a shareable-content framework for a personal-finance educator on TikTok and Instagram with 20,000 followers, whose best video (a 'what 1,000 a month becomes in 30 years' explainer) got 400,000 views and whose usual videos get about 3,000."
+  },
+  {
+   "id": "wayleave-request-letter",
+   "domain": "pm-telecoms",
+   "skill": "wayleave-request-letter",
+   "input": "Wayleave letter to the freeholder of Albion Court, a block of 24 flats, via their managing agent. We want to bring full fibre into the building: one 20 mm duct through the existing cable entry in the basement plant room, a wall box about 30 by 40 cm in the plant room, then small white cable up the existing risers to a connection point on each of 4 floors. 3 residents have ordered. Work takes 2 days, 8 am to 5 pm, some drilling in the plant room only. We make good any holes and fire-stop the risers. No cost to the freeholder; estates say no payment is offered for multi-dwelling installs and the document is our standard MDU wayleave. First letter sent 20 October, no reply. Contact is our wayleave officer Imran."
+  },
+  {
+   "id": "wellness-plan",
+   "domain": "pm-veterinary",
+   "skill": "wellness-plan",
+   "input": "Build a wellness plan for an 8-week-old Golden Retriever puppy, first-time owners, suburban home with a garden, plans to go hiking and to use daycare from 5 months. They ask about vaccines, neutering timing, diet and insurance."
+  }
+ ]
+}

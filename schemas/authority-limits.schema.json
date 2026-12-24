@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mohitagw15856.github.io/pm-claude-skills/schemas/authority-limits.schema.json",
+  "title": "Authority limits",
+  "description": "What an agent may spend, send, sign, share or delete on a person's behalf. Checked by scripts/authority-check.mjs, which answers allow, ask or deny. An action of a kind not listed here is always ask.",
+  "type": "object",
+  "required": ["version", "principal", "expires", "limits"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "principal": { "type": "string", "minLength": 1, "description": "Whose authority this is, and for which account." },
+    "expires": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "After this date every answer is ask." },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "spend": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "default": { "enum": ["allow", "ask", "deny"] },
+            "per_action": { "type": "number", "minimum": 0 },
+            "per_day": { "type": "number", "minimum": 0 },
+            "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+            "above": { "enum": ["ask", "deny"], "description": "The answer when an amount is over a limit." },
+            "new_payee": { "enum": ["ask", "deny"] }
+          }
+        },
+        "send": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "default": { "enum": ["allow", "ask", "deny"] },
+            "internal_domains": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9.-]+\\.[a-z]{2,}$" } },
+            "external": { "enum": ["allow", "ask", "deny"], "description": "The answer when any recipient is outside internal_domains." },
+            "attachments": { "enum": ["allow", "ask", "deny"] }
+          }
+        },
+        "sign": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "default": { "enum": ["ask", "deny"], "description": "A signature is never pre-approved." } }
+        },
+        "share": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "default": { "enum": ["allow", "ask", "deny"] },
+            "public": { "enum": ["ask", "deny"], "description": "Publishing is never pre-approved." }
+          }
+        },
+        "delete": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": { "default": { "enum": ["allow", "ask", "deny"] } }
+        }
+      }
+    }
+  }
+}

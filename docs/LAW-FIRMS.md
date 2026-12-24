@@ -162,6 +162,10 @@ Most claims are won or lost on records made at the time. These six are for the c
 - **What was measured.** What was counted in those outputs, and what has not been measured yet, is in [LEGAL-MEASUREMENT.md](LEGAL-MEASUREMENT.md).
 - **A demo in the browser.** [Paste two clauses](https://mohitagw15856.github.io/pm-claude-skills/law-demo.html), English and Chinese, and get the alignment table from a model running on your own machine. The page sends the text to your own computer and nowhere else.
 - **Word output.** `npx pm-claude-skills docx output.md` turns a skill's output into a Word document with real tables. With `--compare earlier.md` the differences appear as tracked changes.
+- **Everything in one file.** [The Kestrel Ridge papers and outputs](https://mohitagw15856.github.io/pm-claude-skills/matters/kestrel-ridge.html), made to print. A second invented matter, [Maravel Port](../examples/matters/maravel-port/README.md), is a joint venture with a bilingual shareholders' agreement whose versions disagree; it has papers and requests but no outputs yet.
+- **No invented authority.** A script counts every case, statute and rule reference in the published outputs and whether the papers supplied it: [LEGAL-AUTHORITY.md](LEGAL-AUTHORITY.md).
+- **For the risk committee.** [Ten questions and where to check each answer](law/RISK-COMMITTEE-PACK.md), a [white paper in English and Chinese](https://mohitagw15856.github.io/pm-claude-skills/law-whitepaper.html), and a [sealed page](https://mohitagw15856.github.io/pm-claude-skills/sealed.html) that runs five skills on the browser's own model with all network requests blocked.
+- **Working files.** [Tracker templates for Feishu, WPS and Excel](../integrations/law-trackers/README.md), [a skill down a spreadsheet column](../integrations/sheets/README.md), [a bilingual glossary](law/GLOSSARY.md) (not yet reviewed by a legal translator), [a review clinic for law schools](law/REVIEW-CLINIC.md) and [a moot kit](law/MOOT-KIT.md).
 - **In Chinese.** All forty-nine are translated in [skills-i18n/zh](../skills-i18n/zh/README.md). The English text remains the reference version.
 
 ## Review one

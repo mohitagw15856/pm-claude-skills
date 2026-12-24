@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "principal": "A. Person, for their own work account",
+  "expires": "2027-06-30",
+  "limits": {
+    "spend": { "default": "allow", "per_action": 50, "per_day": 200, "currency": "USD", "above": "ask", "new_payee": "ask" },
+    "send": { "default": "allow", "internal_domains": ["firm.example"], "external": "ask", "attachments": "ask" },
+    "sign": { "default": "deny" },
+    "share": { "default": "ask", "public": "deny" },
+    "delete": { "default": "ask" }
+  }
+}

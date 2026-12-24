@@ -191,12 +191,12 @@ def agents(c):
 
 def releases(c):
     W,H=920,340
-    rel=[("v88.0.0","11 Dec","Proof and China",["Evidence for every skill","Four new China packs","Presets, live data, chains"],c['muted']),
-         ("v89.0.0","11 Dec","Cross-border law",["Bilingual legal work","Construction, arbitration","Runs on a local model"],c['blue']),
-         ("v90.0.0","12 Dec","Construction, investment law",["Due diligence, JVs","Bond calls, claims","State-owned clients"],c['purple']),
-         ("v91.0.0","18 Dec","Evidence and plumbing",["Legal sample matter","Word files, 中文 versions","One release workflow"],c['green'])]
+    rel=[("v89.0.0","11 Dec","Cross-border law",["Bilingual legal work","Construction, arbitration","Runs on a local model"],c['muted']),
+         ("v90.0.0","12 Dec","Construction, investment law",["Due diligence, JVs","Bond calls, claims","State-owned clients"],c['blue']),
+         ("v91.0.0","18 Dec","Evidence and plumbing",["Legal sample matter","Word files, 中文 versions","One release workflow"],c['purple']),
+         ("v92.0.0","24 Dec","Trust and horizons",["Privileged mode, receipts","Sealed page, skill apps","Forty items, honest ledger"],c['green'])]
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
-       '<title>Recent releases: v88.0.0 Proof and China (11 December), v89.0.0 Cross-border law (11 December), v90.0.0 Construction and investment law (12 December) and v91.0.0 Evidence and plumbing (18 December), the latest.</title>',
+       '<title>Recent releases: v89.0.0 Cross-border law (11 December), v90.0.0 Construction and investment law (12 December), v91.0.0 Evidence and plumbing (18 December) and v92.0.0 Trust and horizons (24 December), the latest.</title>',
        f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
        f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What\'s new, release by release</text>',
        f'<line x1="70" y1="96" x2="850" y2="96" stroke="{c["border"]}" stroke-width="4" stroke-linecap="round"/>']

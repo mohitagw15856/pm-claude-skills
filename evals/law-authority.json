@@ -1,0 +1,133 @@
+{
+  "_note": "Written by scripts/check-law-authority.mjs. Counts of citations in each published output: supplied by the papers, flagged to verify, or stated as fact.",
+  "matters": {
+    "kestrel-ridge": {
+      "law-arbitral-institution-comparison": {
+        "supplied": 0,
+        "flagged": 18,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-arbitration-clause-check": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-bilingual-clause-aligner": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-bond-call-response": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-claim-notice-drafter": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-contract-notice-tracker": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-delay-chronology": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-dispute-board-referral-outline": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-eot-claim-narrative": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-epc-red-flag-review": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-force-majeure-notice-drafter": {
+        "supplied": 1,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-interface-risk-matrix": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-particular-conditions-comparison": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-payment-certificate-tracker": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-procedural-timetable-builder": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-quantum-claim-schedule": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-settlement-options-paper": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-subcontract-back-to-back-check": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-termination-notice-check": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-variation-log": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      },
+      "law-witness-interview-guide": {
+        "supplied": 0,
+        "flagged": 0,
+        "stated": 0,
+        "stated_examples": []
+      }
+    }
+  }
+}

@@ -406,6 +406,24 @@
    "live": false,
    "checked": null,
    "readme": true
+  },
+  {
+   "id": "law-trackers",
+   "name": "Feishu, WPS and Excel trackers",
+   "kind": "docs",
+   "what": "Blank notice, variation and payment trackers whose columns match what three legal skills write.",
+   "live": false,
+   "checked": null,
+   "readme": true
+  },
+  {
+   "id": "sheets",
+   "name": "Spreadsheets",
+   "kind": "docs",
+   "what": "Run a skill down a column of a CSV from any spreadsheet, or as a formula in Google Sheets.",
+   "live": false,
+   "checked": null,
+   "readme": true
   }
  ]
 }

@@ -45,6 +45,8 @@
     { "id": "phone-line", "name": "Phone line", "kind": "device", "what": "Call a number, say what you need, hear the answer." },
     { "id": "ussd", "name": "USSD", "kind": "device", "what": "A menu you dial on any phone, with no data and no app." },
     { "id": "voice-assistants", "name": "Voice assistants", "kind": "device", "what": "Invoke the library by voice." },
-    { "id": "eink", "name": "E-ink display", "kind": "device", "what": "A desk display that shows today's skill." }
+    { "id": "eink", "name": "E-ink display", "kind": "device", "what": "A desk display that shows today's skill." },
+    {"id": "law-trackers", "name": "Feishu, WPS and Excel trackers", "kind": "docs", "what": "Blank notice, variation and payment trackers whose columns match what three legal skills write."},
+    {"id": "sheets", "name": "Spreadsheets", "kind": "docs", "what": "Run a skill down a column of a CSV from any spreadsheet, or as a formula in Google Sheets."}
   ]
 }

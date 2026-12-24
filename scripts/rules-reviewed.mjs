@@ -10,6 +10,8 @@
 //   node scripts/rules-reviewed.mjs --review cn-severance-calculator --by mohitagw15856 [--note "…"]
 //   node scripts/rules-reviewed.mjs --check                # fail if a rule-based skill has no stamp
 //   node scripts/rules-reviewed.mjs --report               # list amber and red stamps
+//   node scripts/rules-reviewed.mjs --due [--within 60]   # review-by dates: every stamp that passes
+//                                                          # 12 months within that many days (default 60)
 //
 // Seeded dates say when the skill was last written or edited, which is when its
 // rules were last looked at; a --review stamp replaces that with a real check.
@@ -60,8 +62,30 @@ function lastChange(name) {
   } catch { return today(); }
 }
 
+// A stamp's review-by date is twelve months after it was made: the day it turns amber.
+export function reviewBy(date) {
+  const d = new Date(`${date}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + 365);
+  return d.toISOString().slice(0, 10);
+}
+
+export function due(skills, within, now = new Date()) {
+  const limit = new Date(now.getTime() + within * 86400000).toISOString().slice(0, 10);
+  return Object.entries(skills)
+    .map(([n, v]) => ({ n, by: v.by, reviewed: v.reviewed, review_by: reviewBy(v.reviewed) }))
+    .filter((x) => x.review_by <= limit)
+    .sort((a, b) => a.review_by.localeCompare(b.review_by) || a.n.localeCompare(b.n));
+}
+
 const data = load();
-if (has('seed')) {
+if (has('due')) {
+  const within = Number(arg('within', 60));
+  if (!(within >= 0)) { console.error('--within needs a number of days.'); process.exit(2); }
+  const list = due(data.skills, within);
+  const t = today();
+  for (const x of list) console.log(`${x.review_by < t ? 'overdue' : 'due    '}  ${x.review_by}  ${x.n}  (last checked ${x.reviewed} by ${x.by})`);
+  console.log(`${list.length} of ${Object.keys(data.skills).length} stamps reach their review-by date within ${within} days.`);
+} else if (has('seed')) {
   let added = 0;
   for (const name of ruleBased()) if (!data.skills[name]) { data.skills[name] = { reviewed: lastChange(name), by: 'seed' }; added++; }
   save(data);

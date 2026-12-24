@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" role="img" aria-label="hospital-bill: an invented document drawn as a photographed page">
+  <rect width="720" height="430" fill="#d9d6cf"/>
+  <g transform="rotate(1.5 360 215)">
+    <rect x="22" y="22" width="676" height="386" fill="#fbfaf5" stroke="#bdb8ac"/>
+    <g font-family="'Courier New', 'Songti SC', 'Noto Serif CJK SC', monospace" font-size="21" fill="#26282b">
+    <text x="48" y="78" xml:space="preserve">RIVERBEND GENERAL HOSPITAL</text>
+    <text x="48" y="112" xml:space="preserve">STATEMENT OF ACCOUNT</text>
+    <text x="48" y="146" xml:space="preserve">Date of service: 3 March 2026</text>
+    <text x="48" y="180" xml:space="preserve"></text>
+    <text x="48" y="214" xml:space="preserve">Emergency visit, level 4     2,840.00</text>
+    <text x="48" y="248" xml:space="preserve">Imaging, two views             610.00</text>
+    <text x="48" y="282" xml:space="preserve">Facility fee                 1,200.00</text>
+    <text x="48" y="316" xml:space="preserve">Insurance adjustment        -1,950.00</text>
+    <text x="48" y="350" xml:space="preserve">PATIENT OWES                 2,700.00</text>
+    <text x="48" y="384" xml:space="preserve">Due within 21 days</text>
+    </g>
+  </g>
+</svg>

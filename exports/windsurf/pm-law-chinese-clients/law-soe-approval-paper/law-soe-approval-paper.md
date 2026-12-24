@@ -72,5 +72,5 @@ Where the Chinese departs from the English advice in emphasis, and what was left
 - "Turn our advice into the client's internal paper"
 - "国企境外项目上会材料"
 
-<!-- pm-claude-skills v91.0.0 | skill: law-soe-approval-paper | source: skills/law-soe-approval-paper/SKILL.md | sha256: 603a81c9237b2f4e7894813cb40545abbf2528a3c3273eaf9c933922423fca29 | licence: MIT
+<!-- pm-claude-skills v92.0.0 | skill: law-soe-approval-paper | source: skills/law-soe-approval-paper/SKILL.md | sha256: 603a81c9237b2f4e7894813cb40545abbf2528a3c3273eaf9c933922423fca29 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -1,0 +1,111 @@
+{
+  "_note": "One request per skill against the Maravel Port sample matter. 'files' are the papers handed to the model with the request. Today is 16 March 2026 in every exercise.",
+  "tasks": {
+    "law-bilingual-clause-aligner": {
+      "files": [
+        "02"
+      ],
+      "ask": "Align the English and Chinese versions of the shareholders' agreement extracts clause by clause and list every place they differ."
+    },
+    "law-governing-language-check": {
+      "files": [
+        "02",
+        "03",
+        "01"
+      ],
+      "ask": "Check the language clauses across the shareholders' agreement, the supply contract and the concession, and say what each leaves open."
+    },
+    "law-jv-consortium-review": {
+      "files": [
+        "02",
+        "05"
+      ],
+      "ask": "We act for DPI. Review the joint venture terms on board control, reserved matters, deadlock and exit, in light of the dispute in the correspondence."
+    },
+    "law-spa-sha-issues-list": {
+      "files": [
+        "02",
+        "05",
+        "06"
+      ],
+      "ask": "We act for DPI. Prepare the issues list on the shareholders' agreement for a meeting of chairmen."
+    },
+    "law-concession-offtake-review": {
+      "files": [
+        "01",
+        "03"
+      ],
+      "ask": "We act for the Concessionaire. Review the concession's milestone, delay charge, default and step-in terms against the crane delivery record."
+    },
+    "law-financing-bankability-questions": {
+      "files": [
+        "04",
+        "01",
+        "03"
+      ],
+      "ask": "We act for the Borrower. List the questions the lender's letter of 10 March raises and what the facility and concession say on each."
+    },
+    "law-sanctions-screening-questions": {
+      "files": [
+        "03",
+        "04",
+        "06"
+      ],
+      "ask": "Prepare the screening questions on the drive system sub-supplier for the client and for specialist counsel."
+    },
+    "law-data-transfer-questions": {
+      "files": [
+        "01",
+        "06"
+      ],
+      "ask": "Prepare the questions on sending terminal operating data from Maravel to the operations centre in Ningbo."
+    },
+    "law-soe-approval-paper": {
+      "files": [
+        "02",
+        "06"
+      ],
+      "ask": "Draft the internal paper to the group on the approvals and time needed if a buy-sell notice is served."
+    },
+    "law-board-risk-memo-zh": {
+      "files": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "ask": "Write the risk memo in Chinese for DPI's board on the three open fronts: the shareholder dispute, the crane delay and the lender."
+    },
+    "law-chinese-document-summary": {
+      "files": [
+        "06"
+      ],
+      "ask": "Summarise the internal notes in English for the partner, keeping the clause references exactly as written."
+    },
+    "law-arbitration-clause-check": {
+      "files": [
+        "03"
+      ],
+      "ask": "Check the dispute clause of the crane supply contract."
+    },
+    "law-local-counsel-instruction": {
+      "files": [
+        "01",
+        "02",
+        "05"
+      ],
+      "ask": "Draft the instruction to Maravel counsel on the language clause, the reserved matters and the Authority's rights."
+    },
+    "law-matter-opening-checklist": {
+      "files": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "ask": "Open the matter: parties, conflicts to check, deadlines found in the papers, and what is missing."
+    }
+  }
+}

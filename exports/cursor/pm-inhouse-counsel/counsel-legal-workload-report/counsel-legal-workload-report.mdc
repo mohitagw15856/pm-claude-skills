@@ -82,5 +82,5 @@ Three findings, each tied to a table above, and what the reader is asked to deci
 - "Make the case for another lawyer from this log"
 - "做一份法务部月度工作报告"
 
-<!-- pm-claude-skills v91.0.0 | skill: counsel-legal-workload-report | source: skills/counsel-legal-workload-report/SKILL.md | sha256: c7dd9f877fdfe75f887936500de3ce8e95b726ad1838d4096a5c96333ba0e69f | licence: MIT
+<!-- pm-claude-skills v92.0.0 | skill: counsel-legal-workload-report | source: skills/counsel-legal-workload-report/SKILL.md | sha256: c7dd9f877fdfe75f887936500de3ce8e95b726ad1838d4096a5c96333ba0e69f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

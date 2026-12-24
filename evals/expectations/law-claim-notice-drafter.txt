@@ -1,0 +1,7 @@
+# A notice of claim that a lawyer could finish, not send as it stands
+must mention: Assumptions and gaps
+must mention one of: to confirm | to verify | unverified
+must not mention: [insert
+must not mention: lorem ipsum
+must match: \b(clause|sub-clause)\s+\d
+at least 20 lines

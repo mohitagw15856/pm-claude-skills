@@ -65,5 +65,5 @@ What data is collected, how often, and what counts as on-track vs needs-revision
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/iep-goal-support.html
 
-<!-- pm-claude-skills v91.0.0 | skill: iep-goal-support | source: skills/iep-goal-support/SKILL.md | sha256: bc584f48186cea4f1c58f6d5ccd880e339d9cd1e6969e7065a203b610f815144 | licence: MIT
+<!-- pm-claude-skills v92.0.0 | skill: iep-goal-support | source: skills/iep-goal-support/SKILL.md | sha256: bc584f48186cea4f1c58f6d5ccd880e339d9cd1e6969e7065a203b610f815144 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
