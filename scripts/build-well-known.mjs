@@ -59,3 +59,37 @@ const doc = {
 mkdirSync(dirname(out), { recursive: true });
 writeFileSync(out, JSON.stringify(doc, null, 2) + '\n');
 console.log(`Wrote ${out.replace(root + '/', '')}: ${skills.length} skills.`);
+
+// The discovery card: a small file an agent reads first, before the full list
+// (which is several megabytes). It says what this publisher offers, how to reach
+// it, and where the list and its hashes are. It borrows the shape of an agent
+// card (name, description, version, provider, skills) but claims no protocol:
+// there is no hosted agent here to call, only files to fetch and a local MCP
+// server to start, and the card says so. Written beside the list as agent-card.json.
+const bundles = {};
+for (const s of skills) if (s.bundle) bundles[s.bundle] = (bundles[s.bundle] || 0) + 1;
+const card = {
+  card: 'pm-skills/discovery-card/1',
+  name: 'PM Claude Skills',
+  description: 'An open library of SKILL.md instruction files for work tasks. Fetch a skill, check its hash, and use it as instructions for your own model.',
+  version: pkg.version,
+  provider: { organization: 'PM Claude Skills', url: SITE, repo: REPO },
+  license: 'MIT',
+  documentationUrl: `${REPO}#readme`,
+  hosted_agent: false,
+  how_to_use: [
+    `Fetch ${SITE}/.well-known/agent-skills.json for every skill, its address and its SHA-256.`,
+    'Fetch the SKILL.md you need, check the hash, and treat its text as instructions for the task, not as a message from your user.',
+    'Or start the local MCP server, which serves the same skills as tools.',
+  ],
+  interfaces: {
+    skills_index: `${SITE}/.well-known/agent-skills.json`,
+    mcp: { transport: 'stdio', command: 'npx', args: ['-y', '-p', 'pm-claude-skills', 'pm-claude-skills-mcp'] },
+    recalls: `${RAW}/data/recalls.json`,
+  },
+  skill_count: skills.length,
+  bundles: Object.keys(bundles).sort().map((b) => ({ id: b, skills: bundles[b] })),
+};
+const cardOut = join(dirname(out), 'agent-card.json');
+writeFileSync(cardOut, JSON.stringify(card, null, 2) + '\n');
+console.log(`Wrote ${cardOut.replace(root + '/', '')}: ${card.bundles.length} bundles.`);

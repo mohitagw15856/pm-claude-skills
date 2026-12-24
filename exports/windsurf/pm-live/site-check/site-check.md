@@ -73,5 +73,5 @@ Rerun: `[the curl(s)]`
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/site-check.html
 
-<!-- pm-claude-skills v91.0.0 | skill: site-check | source: skills/site-check/SKILL.md | sha256: be50cbd2df9041b0ca24a724d85aee0ec4d0250ade150adb927761cf5c57238b | licence: MIT
+<!-- pm-claude-skills v92.0.0 | skill: site-check | source: skills/site-check/SKILL.md | sha256: be50cbd2df9041b0ca24a724d85aee0ec4d0250ade150adb927761cf5c57238b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

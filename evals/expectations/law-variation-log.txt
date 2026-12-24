@@ -1,0 +1,7 @@
+# A variation log: one row per variation, each with where it came from
+must mention: Assumptions and gaps
+must mention: Source
+must mention one of: agreed | certified | disputed | no response
+must match: \|.*\|.*\|
+must not mention: [insert
+at least 12 lines

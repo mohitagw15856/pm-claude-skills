@@ -80,5 +80,5 @@ To the beneficiary, reserving rights; to the bank, as the facility permits.
 - "They are threatening to call the advance payment bond"
 - "保函被索赔了"
 
-<!-- pm-claude-skills v91.0.0 | skill: law-bond-call-response | source: skills/law-bond-call-response/SKILL.md | sha256: c5bcd277c166410a80b57c48395bc432a6d2df722febedbf8100f65ae2eb88cf | licence: MIT
+<!-- pm-claude-skills v92.0.0 | skill: law-bond-call-response | source: skills/law-bond-call-response/SKILL.md | sha256: c5bcd277c166410a80b57c48395bc432a6d2df722febedbf8100f65ae2eb88cf | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

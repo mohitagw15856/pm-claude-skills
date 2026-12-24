@@ -1,0 +1,4 @@
+{
+  "_note": "Recall notices for skills that were found to be wrong in a way that matters to people who already installed them. Empty means no skill has been recalled, not that none ever will be. Add a notice in the same change that corrects the skill; scripts/recalls.mjs validates this file and checks an installed copy against it. Fields: id (R-<year>-<number>), skill, issued_on, severity (stop: do not use the old copy; update: replace it; read-note: usable, with the caveat given), what_was_wrong, what_to_do, fixed_sha256 (SHA-256 of the corrected SKILL.md, or null if the skill was withdrawn), affected_sha256 (hashes of the versions known to be wrong; empty means every version before the fix).",
+  "recalls": []
+}

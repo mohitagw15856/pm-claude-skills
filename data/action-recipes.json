@@ -1,0 +1,15 @@
+{
+  "_note": "Action recipes: what may happen to a skill's output after a person has read it. A recipe never runs by itself. scripts/action-recipes.mjs puts the draft in the approval inbox (scripts/approval-inbox.mjs) and reports what the owner's authority limits say about the action (scripts/authority-check.mjs). The steps are instructions for whoever acts after approval, a person or their agent.",
+  "version": 1,
+  "kinds": ["send", "share", "file", "schedule", "spend", "sign", "delete"],
+  "recipes": [
+    { "id": "send-stakeholder-update", "skill": "stakeholder-update", "kind": "send", "action": "send the update by email to the named stakeholders", "needs": ["recipients"], "steps": ["Check the figures against their source", "Send from your own account", "Record the date sent"] },
+    { "id": "send-meeting-notes", "skill": "meeting-notes", "kind": "send", "action": "send the notes to the people who attended", "needs": ["recipients"], "steps": ["Confirm every action has an owner who agreed to it", "Send to attendees only"] },
+    { "id": "schedule-follow-ups", "skill": "meeting-notes", "kind": "schedule", "action": "create calendar holds for the follow-up dates in the notes", "needs": ["calendar"], "steps": ["Create each hold as tentative", "Invite only the action owner"] },
+    { "id": "file-incident-postmortem", "skill": "incident-postmortem", "kind": "file", "action": "save the postmortem to the team's incident folder", "needs": ["folder"], "steps": ["Remove customer names before saving", "Link it from the incident ticket"] },
+    { "id": "share-prd", "skill": "prd-template", "kind": "share", "action": "share the requirements document with the delivery team", "needs": ["audience"], "steps": ["Share as comment-only", "Name a date for comments to close"] },
+    { "id": "send-claim-notice", "skill": "law-claim-notice-drafter", "kind": "send", "action": "serve the notice of claim on the other party", "needs": ["recipients", "responsible_lawyer"], "steps": ["The responsible lawyer checks every period and clause reference against the signed contract", "Serve in the form and at the address the contract requires", "Keep proof of sending"] },
+    { "id": "file-variation-log", "skill": "law-variation-log", "kind": "file", "action": "save the variation log to the matter file", "needs": ["folder", "responsible_lawyer"], "steps": ["Mark the log as a draft prepared with a model", "Save to the matter's document system, not a personal drive"] },
+    { "id": "send-renewal-reminder", "skill": "renewal-playbook", "kind": "send", "action": "send the renewal reminder to the account contact", "needs": ["recipients"], "steps": ["Check the renewal date against the contract", "Send from the account owner's address"] }
+  ]
+}

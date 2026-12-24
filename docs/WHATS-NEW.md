@@ -2,6 +2,16 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Trust and horizons (v92.0.0)
+
+No new skills. Forty things around the skills that exist, and [a ledger](TRUST-AND-HORIZONS.md) that says how far each got.
+
+- **For confidential work:** privileged mode (`node scripts/run-matter.mjs --privileged`) refuses every network address but the machine itself; `scripts/redact.mjs` hides names, amounts and identifiers before anything is sent; every new matter output gets a receipt. [The risk committee pack](law/RISK-COMMITTEE-PACK.md) lists ten questions and where to check each answer.
+- **A sealed page:** [five skills on the browser's own model](https://mohitagw15856.github.io/pm-claude-skills/sealed.html) with every network request blocked by the page's own policy.
+- **For lawyers:** [a check that no output states an authority as fact](LEGAL-AUTHORITY.md), [a second sample matter](../examples/matters/maravel-port/README.md), [the first matter in one printable file](https://mohitagw15856.github.io/pm-claude-skills/matters/kestrel-ridge.html), [a white paper in English and Chinese](https://mohitagw15856.github.io/pm-claude-skills/law-whitepaper.html), [tracker templates](../integrations/law-trackers/README.md), [a glossary](law/GLOSSARY.md), [a review clinic plan](law/REVIEW-CLINIC.md) and [a moot kit](law/MOOT-KIT.md).
+- **Further ahead:** [skills as forms](https://mohitagw15856.github.io/pm-claude-skills/apps/index.html), [an open injection benchmark](../evals/injection-bench/README.md) of 360 cases, a fixed hundred-task list and a yearly time capsule, [community scores](../evals/community-scores/README.md), and for agents an approval inbox, authority limits, action recipes and skill recalls.
+- **Not done:** much is built but not run, and some data is unverified. No lawyer has reviewed a skill, and the with and without comparison has still not been run.
+
 ## Evidence and plumbing (v91.0.0)
 
 The legal skills get evidence behind them, and the release machinery gets repaired.

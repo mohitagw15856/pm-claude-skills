@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="362" viewBox="0 0 720 362" role="img" aria-label="lease-page: an invented document drawn as a photographed page">
+  <rect width="720" height="362" fill="#d9d6cf"/>
+  <g transform="rotate(-1 360 181)">
+    <rect x="22" y="22" width="676" height="318" fill="#fbfaf5" stroke="#bdb8ac"/>
+    <g font-family="'Courier New', 'Songti SC', 'Noto Serif CJK SC', monospace" font-size="21" fill="#26282b">
+    <text x="48" y="78" xml:space="preserve">RESIDENTIAL LEASE  page 3</text>
+    <text x="48" y="112" xml:space="preserve"></text>
+    <text x="48" y="146" xml:space="preserve">14. This lease renews automatically for a</text>
+    <text x="48" y="180" xml:space="preserve">further 12 months unless cancelled in</text>
+    <text x="48" y="214" xml:space="preserve">writing 90 days before the end of the term.</text>
+    <text x="48" y="248" xml:space="preserve"></text>
+    <text x="48" y="282" xml:space="preserve">17. The deposit is two months' rent and is</text>
+    <text x="48" y="316" xml:space="preserve">returned within 60 days of the tenant leaving.</text>
+    </g>
+  </g>
+</svg>

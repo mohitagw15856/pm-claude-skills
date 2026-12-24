@@ -9,6 +9,36 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [92.0.0] - Trust and horizons - 2026-12-24
+
+### Added
+- **Privileged matter mode.** `--privileged` on `scripts/run-matter.mjs` and `scripts/sheet-skill.mjs` refuses every network address that is not the machine itself (`scripts/lib/net-guard.mjs`); `scripts/privileged-check.mjs` reports hosted-model keys and non-local model addresses in the shell before a run. It guards this project's scripts and is not a sandbox.
+- **Redaction before send** (`scripts/redact.mjs`): listed names, emails, amounts and identifiers are replaced by placeholders and restored afterwards from a local map.
+- **Output receipts.** Each matter output now gets a receipt recording the hash of the skill text, the model, the papers and the output; `scripts/check-receipts.mjs` detects an output edited afterwards. Outputs published before this release have none.
+- **A "no invented authority" check** (`scripts/check-law-authority.mjs`, `docs/LEGAL-AUTHORITY.md`): every case, statute, article and rule reference in the published legal outputs is classed as supplied by the papers, marked for verification, or stated as fact. Today: no reference stated as fact in the twenty-one published outputs; eighteen marked for verification, several of which are probably wrong.
+- **A second sample matter** (`examples/matters/maravel-port/`): a joint venture, a concession, a lender and a bilingual shareholders' agreement whose two versions disagree. Six papers, fourteen requests, no outputs yet. `scripts/matter-overnight.mjs` plans the whole outstanding run and stops unless told to start.
+- **Kestrel Ridge in one printable file** (`web/matters/kestrel-ridge.html`, `scripts/build-matter-pack.mjs`) and **a bilingual white paper** (`web/law-whitepaper.html`) whose every figure is generated from the data.
+- **A sealed page** (`web/sealed.html`): five skills on the browser's built-in model under a Content Security Policy that blocks all network requests, with on-device dictation and a meeting notes mode where the browser supports them.
+- **Skill apps** (`web/apps/`, `scripts/build-skill-app.mjs`): six skills as forms generated from each skill's own list of inputs, with the same seal.
+- **For law firms:** a risk committee pack, a guidance crosswalk, a review clinic plan for law schools, a moot kit and a Word and WPS guide under `docs/law/`; a bilingual glossary of 76 terms (`data/legal-glossary.json`, CC BY 4.0, not yet reviewed by a legal translator); tracker templates for Feishu, WPS and Excel (`integrations/law-trackers/`); arbitration rules as dated data with a validator that refuses an unsourced time limit (`data/arbitration-rules.json`, every entry unverified).
+- **A skill down a spreadsheet column** (`scripts/sheet-skill.mjs`, CSV in and out) and an untested `=SKILL()` function for Google Sheets (`integrations/sheets/`).
+- **An open injection benchmark** (`evals/injection-bench/`): 360 cases from twelve documents, six hiding techniques and five languages, in the existing case format. `scripts/check-injection.mjs` gains `--cases <file>`. No model has been scored on it.
+- **A fixed hundred-task list** for day-one model reports (`evals/day-one/tasks.json`, `scripts/day-one-report.mjs`) and **a yearly time capsule** (`evals/time-capsule/2026.json`, `scripts/time-capsule.mjs`) that freezes the list and the text of the skills it uses. No scores yet.
+- **Community scores** (`scripts/community-scores.mjs`): validates and merges score files sent in by people who ran a skill on their own model. No submissions yet.
+- **For agents:** an approval inbox (`scripts/approval-inbox.mjs`), authority limits with a schema and a checker (`scripts/authority-check.mjs`), action recipes that queue a draft for approval and never act (`scripts/action-recipes.mjs`), skill recalls (`scripts/recalls.mjs`, empty list), per-skill verification against the published hashes (`scripts/verify-skill.mjs`), forks that merge upstream changes (`scripts/skill-fork.mjs`), plain-language expectations for outputs (`scripts/expectations.mjs`), photo and scan input cases (`evals/image-inputs/`), and a discovery card written beside the skill list at deploy (`/.well-known/agent-card.json`).
+- **China launch drafts** for the owner: an official account series, three screencast scripts and a Gitee, GVP and OSChina checklist under `docs/china-launch/`. Nothing was published or submitted.
+- **A pre-registered plan** for measuring whether a legal skill improves a model's answer (`docs/papers/legal-uplift-prereg.md`). No data.
+- **A ledger of all forty items** and how far each got: `docs/TRUST-AND-HORIZONS.md`.
+
+### Changed
+- `scripts/run-matter.mjs` can run any OpenAI-compatible model (`--openai-base`, `--key-env`) and keeps each model's outputs in a folder of its own.
+- `scripts/rules-reviewed.mjs` gains `--due`, listing review stamps that reach twelve months within a given number of days.
+
+### Not done
+- No skill was added and none was reviewed by a practising lawyer.
+- The comparison of a legal skill's output with and without the skill has still not been run. Twenty-eight of the forty-nine legal skills still have no published output.
+- Nothing in this release was run on a hosted or mainland model.
+
 ## [91.0.0] - Evidence and plumbing - 2026-12-18
 
 ### Added

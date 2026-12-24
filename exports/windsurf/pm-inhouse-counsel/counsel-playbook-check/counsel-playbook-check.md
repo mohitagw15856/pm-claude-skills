@@ -72,5 +72,5 @@ In order of importance: what to ask for, the fallback to offer if refused, and t
 - "Prepare a markup plan from the playbook"
 - "对照我们的合同审核标准看一下这份合同"
 
-<!-- pm-claude-skills v91.0.0 | skill: counsel-playbook-check | source: skills/counsel-playbook-check/SKILL.md | sha256: 6f37394255c682427b82ba690756535404025b8f03d09a73d16f345d0661e2c0 | licence: MIT
+<!-- pm-claude-skills v92.0.0 | skill: counsel-playbook-check | source: skills/counsel-playbook-check/SKILL.md | sha256: 6f37394255c682427b82ba690756535404025b8f03d09a73d16f345d0661e2c0 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

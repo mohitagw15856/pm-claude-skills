@@ -76,5 +76,5 @@ Mirror outline, with jurisdiction objections to consider.
 - "Outline our case for the dispute adjudication board"
 - "争议委员会的申请怎么准备"
 
-<!-- pm-claude-skills v91.0.0 | skill: law-dispute-board-referral-outline | source: skills/law-dispute-board-referral-outline/SKILL.md | sha256: ae256347a22e4ce25982fabe76de98c6b85c72a71127fa47aa6b71f1ac892d77 | licence: MIT
+<!-- pm-claude-skills v92.0.0 | skill: law-dispute-board-referral-outline | source: skills/law-dispute-board-referral-outline/SKILL.md | sha256: ae256347a22e4ce25982fabe76de98c6b85c72a71127fa47aa6b71f1ac892d77 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

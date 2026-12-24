@@ -1,0 +1,97 @@
+{
+  "_note": "Written by scripts/verify-cn-sources.mjs. Whether each official site answered a request on the date below, from where the script was run. It does not verify the body, its hotline or what it handles.",
+  "checked_on": "2026-12-24",
+  "results": {
+    "tax": {
+      "site": "chinatax.gov.cn",
+      "url": "https://www.chinatax.gov.cn/",
+      "status": 200,
+      "final_host": "www.chinatax.gov.cn",
+      "same_site": true
+    },
+    "hrss": {
+      "site": "mohrss.gov.cn",
+      "url": "https://www.mohrss.gov.cn/",
+      "status": 200,
+      "final_host": "www.mohrss.gov.cn",
+      "same_site": true
+    },
+    "nhsa": {
+      "site": "nhsa.gov.cn",
+      "url": "https://www.nhsa.gov.cn/",
+      "status": 200,
+      "final_host": "www.nhsa.gov.cn",
+      "same_site": true
+    },
+    "housing": {
+      "site": "mohurd.gov.cn",
+      "url": null,
+      "status": null,
+      "final_host": null,
+      "same_site": false
+    },
+    "samr": {
+      "site": "samr.gov.cn",
+      "url": "https://www.samr.gov.cn/",
+      "status": 200,
+      "final_host": "www.samr.gov.cn",
+      "same_site": true
+    },
+    "customs": {
+      "site": "customs.gov.cn",
+      "url": "http://www.customs.gov.cn/",
+      "status": 412,
+      "final_host": "www.customs.gov.cn",
+      "same_site": true
+    },
+    "cac": {
+      "site": "cac.gov.cn",
+      "url": "https://www.cac.gov.cn/",
+      "status": 200,
+      "final_host": "www.cac.gov.cn",
+      "same_site": true
+    },
+    "exit-entry": {
+      "site": "nia.gov.cn",
+      "url": "https://www.nia.gov.cn/",
+      "status": 200,
+      "final_host": "www.nia.gov.cn",
+      "same_site": true
+    },
+    "edu": {
+      "site": "moe.gov.cn",
+      "url": "https://www.moe.gov.cn/",
+      "status": 200,
+      "final_host": "www.moe.gov.cn",
+      "same_site": true
+    },
+    "mofcom": {
+      "site": "mofcom.gov.cn",
+      "url": "https://www.mofcom.gov.cn/",
+      "status": 200,
+      "final_host": "www.mofcom.gov.cn",
+      "same_site": true
+    },
+    "hk-ird": {
+      "site": "ird.gov.hk",
+      "url": "https://www.ird.gov.hk/",
+      "status": 200,
+      "final_host": "www.ird.gov.hk",
+      "same_site": true
+    },
+    "hk-labour": {
+      "site": "labour.gov.hk",
+      "url": "https://www.labour.gov.hk/",
+      "status": 200,
+      "final_host": "www.labour.gov.hk",
+      "same_site": true
+    },
+    "hk-mpfa": {
+      "site": "mpfa.org.hk",
+      "url": "https://www.mpfa.org.hk/",
+      "status": 200,
+      "final_host": "www.mpfa.org.hk",
+      "same_site": true
+    }
+  }
+}

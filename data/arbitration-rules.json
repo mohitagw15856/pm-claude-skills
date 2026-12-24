@@ -1,0 +1,83 @@
+{
+  "_note": "Arbitral institutions the legal skills are most often asked about, as dated data. Nothing here is verified: every entry was drafted without access to the institution's own text and must be checked against it before anyone relies on it. A time limit stays null until a person has read the current rules, filled in source_url and checked_on, and set verified to true; scripts/arbitration-rules.mjs refuses a number without those three. The skills themselves state no time limit as fact.",
+  "fields": {
+    "answer_days": "Days for the respondent's first answer or response after receiving the notice or request",
+    "defence_days": "Days for the statement of defence, where the rules set one separately",
+    "emergency_arbitrator": "Whether the rules provide for an emergency arbitrator (true, false or null)",
+    "expedited_threshold": "The amount in dispute below which the expedited procedure applies, with its currency, as worded"
+  },
+  "institutions": [
+    {
+      "id": "cietac",
+      "name": "China International Economic and Trade Arbitration Commission",
+      "name_zh": "中国国际经济贸易仲裁委员会",
+      "site": "cietac.org",
+      "rules_edition": "Arbitration Rules (2024)",
+      "in_force_from": "2024-01-01",
+      "source_url": null,
+      "checked_on": null,
+      "verified": false,
+      "limits": { "answer_days": null, "defence_days": null, "emergency_arbitrator": null, "expedited_threshold": null }
+    },
+    {
+      "id": "bac",
+      "name": "Beijing Arbitration Commission / Beijing International Arbitration Center",
+      "name_zh": "北京仲裁委员会 / 北京国际仲裁中心",
+      "site": "bjac.org.cn",
+      "rules_edition": "Arbitration Rules (2022)",
+      "in_force_from": "2022-02-01",
+      "source_url": null,
+      "checked_on": null,
+      "verified": false,
+      "limits": { "answer_days": null, "defence_days": null, "emergency_arbitrator": null, "expedited_threshold": null }
+    },
+    {
+      "id": "shiac",
+      "name": "Shanghai International Arbitration Center",
+      "name_zh": "上海国际经济贸易仲裁委员会（上海国际仲裁中心）",
+      "site": "shiac.org",
+      "rules_edition": "Arbitration Rules (2024)",
+      "in_force_from": "2024-01-01",
+      "source_url": null,
+      "checked_on": null,
+      "verified": false,
+      "limits": { "answer_days": null, "defence_days": null, "emergency_arbitrator": null, "expedited_threshold": null }
+    },
+    {
+      "id": "scia",
+      "name": "Shenzhen Court of International Arbitration",
+      "name_zh": "深圳国际仲裁院",
+      "site": "scia.com.cn",
+      "rules_edition": "Arbitration Rules (2022)",
+      "in_force_from": "2022-02-01",
+      "source_url": null,
+      "checked_on": null,
+      "verified": false,
+      "limits": { "answer_days": null, "defence_days": null, "emergency_arbitrator": null, "expedited_threshold": null }
+    },
+    {
+      "id": "hkiac",
+      "name": "Hong Kong International Arbitration Centre",
+      "name_zh": "香港国际仲裁中心",
+      "site": "hkiac.org",
+      "rules_edition": "Administered Arbitration Rules (2024)",
+      "in_force_from": "2024-06-01",
+      "source_url": null,
+      "checked_on": null,
+      "verified": false,
+      "limits": { "answer_days": null, "defence_days": null, "emergency_arbitrator": null, "expedited_threshold": null }
+    },
+    {
+      "id": "siac",
+      "name": "Singapore International Arbitration Centre",
+      "name_zh": "新加坡国际仲裁中心",
+      "site": "siac.org.sg",
+      "rules_edition": "SIAC Rules (2025)",
+      "in_force_from": "2025-01-01",
+      "source_url": null,
+      "checked_on": null,
+      "verified": false,
+      "limits": { "answer_days": null, "defence_days": null, "emergency_arbitrator": null, "expedited_threshold": null }
+    }
+  ]
+}

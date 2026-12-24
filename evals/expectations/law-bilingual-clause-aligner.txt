@@ -1,0 +1,6 @@
+# Two language versions set side by side, with each difference quoted
+must mention: Assumptions and gaps
+must match: [\u4e00-\u9fff]
+must match: \|.*\|.*\|
+must not mention: [insert
+at least 12 lines
