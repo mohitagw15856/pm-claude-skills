@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-label="The English version says payment within 30 days and a cap of 10 per cent; the Chinese version says 60 days and 5 per cent. bilingual-diff marks both.">
+<rect width="760" height="300" rx="14" fill="#fbfaf7"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#1f2328">
+<text x="28" y="38" font-size="13" fill="#5b6470">English version</text><text x="400" y="38" font-size="13" fill="#5b6470">中文版</text>
+<rect x="20" y="50" width="350" height="150" rx="10" fill="#ffffff" stroke="#d8dce1"/><rect x="390" y="50" width="350" height="150" rx="10" fill="#ffffff" stroke="#d8dce1"/>
+<text x="36" y="80" font-weight="600">2. Price and payment</text><text x="36" y="106">The Buyer shall pay each invoice</text><text x="36" y="128">within</text><rect x="84" y="112" width="68" height="22" rx="5" fill="#fde2cf"/><text x="90" y="128" font-weight="600" fill="#9a3412">30 days</text><text x="158" y="128">of receipt.</text>
+<text x="36" y="160">Liquidated damages are capped</text><text x="36" y="182">at</text><rect x="54" y="166" width="44" height="22" rx="5" fill="#fde2cf"/><text x="60" y="182" font-weight="600" fill="#9a3412">10%</text><text x="104" y="182">.</text>
+<text x="406" y="80" font-weight="600">第二条 价款与支付</text><text x="406" y="106">买方应在收到发票后</text><rect x="406" y="112" width="60" height="22" rx="5" fill="#fde2cf"/><text x="412" y="128" font-weight="600" fill="#9a3412">60日内</text><text x="472" y="128">付款。</text>
+<text x="406" y="160">违约金上限为</text><rect x="502" y="144" width="38" height="22" rx="5" fill="#fde2cf"/><text x="508" y="160" font-weight="600" fill="#9a3412">5%</text><text x="546" y="160">。</text>
+<rect x="20" y="218" width="720" height="62" rx="10" fill="#14171a"/>
+<text x="36" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#5cc2a6">2: numbers differ. Only in the first: 30. Only in the second: 60.</text>
+<text x="36" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#5cc2a6">3: percents differ. Only in the first: 10. Only in the second: 5.</text>
+</g></svg>

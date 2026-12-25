@@ -83,5 +83,5 @@ A short, purposeful task that reinforces the objective.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/lesson-plan.html
 
-<!-- pm-claude-skills v92.0.0 | skill: lesson-plan | source: skills/lesson-plan/SKILL.md | sha256: 4b24dad7030f987e3e740ba5f55b325a1f22df8e997c71964672b739592b4cc3 | licence: MIT
+<!-- pm-claude-skills v93.0.0 | skill: lesson-plan | source: skills/lesson-plan/SKILL.md | sha256: 4b24dad7030f987e3e740ba5f55b325a1f22df8e997c71964672b739592b4cc3 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

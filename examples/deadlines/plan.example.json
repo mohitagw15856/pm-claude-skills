@@ -1,0 +1,14 @@
+{
+  "_note": "An example plan for `node scripts/law-check.mjs deadlines`. The periods are the ones in the invented Selwa Corridor papers. Put your own contract's periods here: the tool counts days, it does not know your contract and it states no rule.",
+  "events": {
+    "possession of Section 3 due": "2025-09-01",
+    "notice to correct received": "2026-01-05",
+    "subcontractor's event": "2025-09-01"
+  },
+  "periods": [
+    { "name": "Contractor's notice of claim to the Engineer (Sub-Clause 20.1)", "from": "possession of Section 3 due", "days": 28, "unit": "calendar", "warn_days": 7 },
+    { "name": "Recovery programme to the Engineer (Employer's letter of 5 January 2026)", "from": "notice to correct received", "days": 14, "unit": "calendar", "warn_days": 5 },
+    { "name": "Subcontractor's notice to the Contractor (Subcontract clause 11, English version)", "from": "subcontractor's event", "days": 21, "unit": "calendar" },
+    { "name": "Head office approval of any bond arrangement", "from": "head office instruction received", "days": 5, "unit": "working" }
+  ]
+}

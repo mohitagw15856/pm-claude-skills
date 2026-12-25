@@ -9,6 +9,29 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [93.0.0] - Sharp tools - 2026-12-25
+
+### Added
+- **Ten document checks with no model** (`scripts/law-check.mjs`, `scripts/lib/law-checks.mjs`, `docs/law/CHECKS.md`): capital-form amounts against digits, two language versions compared by clause, defined terms and cross-references, unified social credit code check characters and party names spelled two ways, working days on the mainland calendar with adjusted weekends (`data/cn-holidays.json`, 2026 and 2027, marked unverified), deadlines as an `.ics` calendar, glossary enforcement, a hearing bundle index, an offline conflict matcher and a scan for personal information. They read `.md`, `.txt` and `.docx` with no dependency.
+- **A contract checker page** (`web/law-checker.html`): five of those checks and the day counter in the browser, on a page whose policy blocks every network request. The page inlines the same library the command line uses.
+- **Two sample matters** for a Beijing desk: `examples/matters/selwa-corridor/` (an overseas EPC project run from a Beijing head office, 14 requests) and `examples/matters/lantern-quay/` (an arbitration clause that names a different institution in each language, nine requests). Mistakes are planted in the papers and the tests assert the checks find them. No model output.
+- **Matter tools** (`docs/MATTER-TOOLS.md`): matter memory with nothing ever deleted (`scripts/matter-memory.mjs`, `run-matter --memory`), replay from receipts (`scripts/matter-replay.mjs`), a map of duties and dates on one sealed page (`scripts/matter-map.mjs`, `web/matters/kestrel-ridge-map.html`), a read-only MCP server over a matter folder with an access log (`scripts/matter-mcp.mjs`), Ed25519 signatures over an output and its receipt (`scripts/sign-output.mjs`) and a supervisor board (`scripts/build-supervisor-board.mjs`).
+- **Approvals where people are:** the approval inbox on a phone over the local network (`scripts/inbox-serve.mjs`) and as Feishu, DingTalk and WeCom cards (`scripts/approval-cards.mjs`). Neither has been tried on the real thing.
+- **A warranty card for each legal skill** (`web/law-warranty.html`, `web/law-warranty.json`, `scripts/build-warranty-cards.mjs`) with an evidence grade from A to E, and **a register for named reviewers** (`data/law-reviewers.json`, `scripts/law-reviewers.mjs`, `docs/law/REVIEWERS.md`). The register is empty.
+- **Comparing texts without a model** (`scripts/lib/text-compare.mjs`): a disagreement panel for several models' answers (`scripts/disagree.mjs`), a check of what a client summary left out or invented (`scripts/wechat-summary.mjs`), and a house-style distiller that writes a private skill from a team's own documents (`scripts/house-style.mjs`).
+- **A negotiation sandbox** (`scripts/negotiate.mjs`) in which each side's red lines are enforced by script, and **a drift alarm** (`scripts/drift-alarm.mjs`, `evals/drift/tasks.json`) of ten tasks for a local model. Neither has been run with a model.
+- **Pages:** Mandarin dictation on the device (`web/dictation.html`) and fifty forms for the same advice (`web/advice-styles.html`, `data/advice-styles.json`). Sealed pages now share one shell (`scripts/lib/sealed-shell.mjs`).
+- **For Beijing:** a start page (`docs/law/BEIJING.md`), a command per Beijing-built model (`scripts/beijing-models.mjs`), an in-house starter, a teaching kit, a chamber briefing and three article drafts in Chinese. The drafts are for the owner; nothing was published.
+- **Exports:** `scripts/export-standalone.mjs` writes the bilingual check as a one-file repository and the legal skills as a repository of their own; `scripts/offline-kit.mjs` builds a checksummed folder for an office with no access to GitHub. Nothing was published.
+- `docs/SHARP-TOOLS.md`, the ledger of all forty items, and `tests/checks/sharp-tools.mjs`, which runs every new selftest.
+
+### Changed
+- `scripts/run-matter.mjs` holds a paper that appears to carry personal information when the endpoint is hosted, until `--ack-personal`; receipts now carry the time they were written and the hash of any memory used.
+- The README opens with the contract checker.
+
+### Not done
+- No model was run, no skill was reviewed by a lawyer, and all Chinese text is unreviewed. The with and without comparison of the legal skills has still not been started.
+
 ## [92.0.0] - Trust and horizons - 2026-12-24
 
 ### Added

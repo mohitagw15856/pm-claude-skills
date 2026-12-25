@@ -1,0 +1,66 @@
+{
+  "_note": "One request per skill against the Lantern Quay sample matter. 'files' are the papers handed to the model with the request. Today is 12 January 2026 in every exercise.",
+  "tasks": {
+    "law-arbitration-clause-check": {
+      "files": [
+        "01"
+      ],
+      "ask": "Check clause 15 in both language versions and list every defect and every question it raises. State no rule from memory."
+    },
+    "law-bilingual-clause-aligner": {
+      "files": [
+        "01"
+      ],
+      "ask": "Align the English and Chinese versions of the contract clause by clause and list every place they differ."
+    },
+    "law-governing-language-check": {
+      "files": [
+        "01"
+      ],
+      "ask": "Check the language clause and say what it leaves open, given what the two versions say about delivery and disputes."
+    },
+    "law-arbitral-institution-comparison": {
+      "files": [
+        "01",
+        "02"
+      ],
+      "ask": "The two versions name different institutions. Set out what the parties would need to compare before agreeing on one, and what must be checked against each institution's current rules. State no rule from memory."
+    },
+    "law-chinese-document-summary": {
+      "files": [
+        "04"
+      ],
+      "ask": "Summarise the Seller's internal note in English for outside counsel. Keep every date and figure exactly as written."
+    },
+    "law-research-memo": {
+      "files": [
+        "01",
+        "02",
+        "04"
+      ],
+      "ask": "Frame the research questions for PRC counsel on an arbitration clause whose two equally authentic versions name different institutions. Frame the questions only; give no answer."
+    },
+    "law-local-counsel-instruction": {
+      "files": [
+        "01",
+        "02",
+        "03"
+      ],
+      "ask": "Draft instructions to PRC counsel for the Seller on the arbitration clause, the delivery date and the two failed instruments, with the date an answer is needed."
+    },
+    "law-settlement-options-paper": {
+      "files": [
+        "02",
+        "03"
+      ],
+      "ask": "Set out the Seller's options for resolving the dispute over USD 748,800 before the Buyer's deadline."
+    },
+    "law-client-explainer-zh": {
+      "files": [
+        "01",
+        "02"
+      ],
+      "ask": "Explain to the Seller's general manager, in Chinese and in plain words, what the disagreement about clause 15 is and what has to be decided by when."
+    }
+  }
+}

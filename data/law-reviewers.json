@@ -1,0 +1,5 @@
+{
+  "_note": "Named reviewers of the legal skills, and what each said. Empty until a qualified lawyer has read a skill and its published output and agreed to be named. Nobody is listed here without their written consent, and a firm is not named unless the firm agrees. The programme is described in docs/law/REVIEWERS.md; scripts/law-reviewers.mjs checks this file.",
+  "reviewers": [],
+  "reviews": []
+}

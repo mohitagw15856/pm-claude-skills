@@ -70,5 +70,5 @@ Where the inside agreement is inconsistent with what the employer requires.
 - "联合体协议要注意什么"
 - "Bid with a local partner: check the JV agreement"
 
-<!-- pm-claude-skills v92.0.0 | skill: law-jv-consortium-review | source: skills/law-jv-consortium-review/SKILL.md | sha256: 4fa7a93385c26f97ca078981e01ab7035da67d25b47be3fe67e316c3367acfe6 | licence: MIT
+<!-- pm-claude-skills v93.0.0 | skill: law-jv-consortium-review | source: skills/law-jv-consortium-review/SKILL.md | sha256: 4fa7a93385c26f97ca078981e01ab7035da67d25b47be3fe67e316c3367acfe6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

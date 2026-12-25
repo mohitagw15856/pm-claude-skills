@@ -90,5 +90,5 @@ Ask for these if not provided:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/late-invoice-chaser.html
 
-<!-- pm-claude-skills v92.0.0 | skill: late-invoice-chaser | source: skills/late-invoice-chaser/SKILL.md | sha256: e5db8571d69b0ee3860600f1badaa882f2a7d2bbed182bc063ca4d87d1820758 | licence: MIT
+<!-- pm-claude-skills v93.0.0 | skill: late-invoice-chaser | source: skills/late-invoice-chaser/SKILL.md | sha256: e5db8571d69b0ee3860600f1badaa882f2a7d2bbed182bc063ca4d87d1820758 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

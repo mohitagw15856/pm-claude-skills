@@ -22,6 +22,10 @@
 // --openai-base  a hosted endpoint. It costs the caller money and the papers leave the machine;
 //                the sample matters are invented, so that is safe for them and for nothing else.
 //
+// --ack-personal  with --openai-base: send papers that appear to hold personal information
+//                (identity, mobile or bank card numbers, email addresses). Without it they are held.
+// --memory       put the matter's recorded memory (scripts/matter-memory.mjs) before each request;
+//                the receipt then carries the memory's hash as well.
 // Each output gets a receipt in <outputs>/receipts/<skill>.json: hashes of the skill text, the
 // input and the output, plus the model. scripts/check-receipts.mjs verifies them.
 //
@@ -54,6 +58,8 @@ export function buildInput(dir, task) {
 
 export { clean } from './lib/chat.mjs';
 import { clean } from './lib/chat.mjs';
+import { context as memoryContext } from './matter-memory.mjs';
+import { scanPersonal } from './lib/law-checks.mjs';
 
 export function header({ skill, model, date, used, bare, seconds }) {
   return [
@@ -135,15 +141,22 @@ async function main() {
     if (!existsSync(skillFile)) { console.error(`skip ${n}: no such skill`); continue; }
     const { text, used } = buildInput(dir, tasks[n]);
     const system = bare ? '' : readFileSync(skillFile, 'utf8');
+    // --memory: what people have recorded on the matter goes in front of the request.
+    const memory = has('memory') ? memoryContext(dir) : '';
+    // A hosted endpoint is somebody else's computer: say what personal information the papers hold first.
+    if (openaiBase && !has('ack-personal')) {
+      const personal = scanPersonal(text);
+      if (personal.total) { console.error(`held ${n}: the papers appear to hold ${personal.found.map((f) => `${f.count} ${f.type}`).join(', ')}. Nothing was sent. Redact (scripts/redact.mjs) or add --ack-personal once someone has decided they may go to ${hostOf(base)}.`); continue; }
+    }
     const t0 = Date.now();
     try {
-      const out = openaiBase ? await chatOpenAI(base, model, system, text, key) : await chatOllama(base, model, system, text, ctx);
+      const out = openaiBase ? await chatOpenAI(base, model, system, memory + text, key) : await chatOllama(base, model, system, memory + text, ctx);
       if (!out) throw new Error('empty answer');
       const seconds = Math.round((Date.now() - t0) / 1000);
       const body = header({ skill: n, model, date: new Date().toISOString().slice(0, 10), used, bare, seconds }) + '\n' + out + '\n';
       writeFileSync(join(outDir, n + '.md'), body);
       mkdirSync(join(outDir, 'receipts'), { recursive: true });
-      writeFileSync(join(outDir, 'receipts', n + '.json'), JSON.stringify(receipt({ skill: n, skillText: system, model, host: hostOf(base), bare, input: text, output: body, used, version }), null, 2) + '\n');
+      writeFileSync(join(outDir, 'receipts', n + '.json'), JSON.stringify({ ...receipt({ skill: n, skillText: system, model, host: hostOf(base), bare, input: text, output: body, used, version }), written: new Date().toISOString(), memory_sha256: memory ? createHash('sha256').update(memory).digest('hex') : null }, null, 2) + '\n');
       done++;
       console.log(`${done}/${todo.length} ${n} (${seconds}s)`);
     } catch (e) { console.error(`failed ${n}: ${e.message}`); }
