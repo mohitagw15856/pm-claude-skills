@@ -79,5 +79,5 @@ Items with no instruction, no measure or no record behind them, and what would s
 - "Prepare the monthly valuation check"
 - "核对一下这期进度款申请"
 
-<!-- pm-claude-skills v92.0.0 | skill: site-payment-application-check | source: skills/site-payment-application-check/SKILL.md | sha256: 97eb69d39bad2778168e119d5220615a33dcbdf3ea1d066af303974609fe3f21 | licence: MIT
+<!-- pm-claude-skills v93.0.0 | skill: site-payment-application-check | source: skills/site-payment-application-check/SKILL.md | sha256: 97eb69d39bad2778168e119d5220615a33dcbdf3ea1d066af303974609fe3f21 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

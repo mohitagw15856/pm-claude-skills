@@ -1,0 +1,112 @@
+{
+  "_note": "One request per skill against the Selwa Corridor sample matter. 'files' are the papers handed to the model with the request. Today is 12 January 2026 in every exercise.",
+  "tasks": {
+    "law-chinese-document-summary": {
+      "files": [
+        "02"
+      ],
+      "ask": "Summarise the head office instruction in English for the project's English-speaking counsel. Keep every date and figure exactly as written."
+    },
+    "law-claim-notice-drafter": {
+      "files": [
+        "01",
+        "05"
+      ],
+      "ask": "We act for the Contractor. Say what the papers show about the notice already given for the late possession of Section 3, and draft the notice the Contractor should send to the Engineer now."
+    },
+    "law-contract-notice-tracker": {
+      "files": [
+        "01",
+        "03",
+        "04",
+        "05"
+      ],
+      "ask": "List every notice and deadline the Contractor faces as at today, with the clause or instrument it comes from and the date."
+    },
+    "law-delay-chronology": {
+      "files": [
+        "01",
+        "05",
+        "06"
+      ],
+      "ask": "Build the chronology of the Section 3 delay from the papers, with the source of each entry."
+    },
+    "law-eot-claim-narrative": {
+      "files": [
+        "01",
+        "05",
+        "06"
+      ],
+      "ask": "Draft the narrative for the Contractor's extension of time claim for the late possession of Section 3, and list what evidence is missing."
+    },
+    "law-bond-call-response": {
+      "files": [
+        "01",
+        "04",
+        "05",
+        "02"
+      ],
+      "ask": "The Employer has threatened to call the Performance Security. Organise the Contractor's response: the instrument's terms, the dates, the immediate steps and the questions for counsel."
+    },
+    "law-subcontract-back-to-back-check": {
+      "files": [
+        "01",
+        "03"
+      ],
+      "ask": "Check whether the earthworks subcontract is back to back with the main contract on notices, payment and standby, and list the gaps."
+    },
+    "law-bilingual-clause-aligner": {
+      "files": [
+        "03"
+      ],
+      "ask": "Align the English and Chinese versions of the subcontract clause by clause and list every place they differ."
+    },
+    "law-governing-language-check": {
+      "files": [
+        "01",
+        "03"
+      ],
+      "ask": "Check the language clauses in the main contract and the subcontract and say what each leaves open."
+    },
+    "law-soe-approval-paper": {
+      "files": [
+        "02",
+        "04",
+        "05"
+      ],
+      "ask": "Prepare the paper for head office approval of the Contractor's response to the threatened call on the Performance Security."
+    },
+    "law-board-risk-memo-zh": {
+      "files": [
+        "01",
+        "04",
+        "05",
+        "06"
+      ],
+      "ask": "Write the one-page risk memo in Chinese for the group's senior managers on the Selwa Corridor project as it stands today."
+    },
+    "law-local-counsel-instruction": {
+      "files": [
+        "01",
+        "04",
+        "05"
+      ],
+      "ask": "Draft instructions to Tamaris counsel on the questions that the threatened bond call and the late notice of claim raise."
+    },
+    "law-settlement-options-paper": {
+      "files": [
+        "03",
+        "05",
+        "06"
+      ],
+      "ask": "Set out the Contractor's options for dealing with Halden's standby claim before 26 January 2026."
+    },
+    "law-termination-notice-check": {
+      "files": [
+        "01",
+        "05"
+      ],
+      "ask": "Check the Employer's letter of 5 January 2026 against the termination clause as extracted, and list what is unclear."
+    }
+  }
+}

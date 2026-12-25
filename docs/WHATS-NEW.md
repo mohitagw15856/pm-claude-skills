@@ -2,6 +2,18 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Sharp tools (v93.0.0)
+
+No new skills. Forty things, most of them with no model in them, and [a ledger](SHARP-TOOLS.md) that says how far each got.
+
+- **Drop a contract on a page.** [The checker](https://mohitagw15856.github.io/pm-claude-skills/law-checker.html) compares the sum in words with the digits, the English version with the Chinese, defined terms with their uses, and reads credit codes and personal data. No model, and the page cannot make a network request. [All ten checks](law/CHECKS.md) run from a terminal too.
+- **Two matters for a Beijing desk.** [Selwa Corridor](../examples/matters/selwa-corridor/README.md) and [Lantern Quay](../examples/matters/lantern-quay/README.md), with mistakes planted for the checks to find. [Where a legal team in Beijing starts](law/BEIJING.md).
+- **Working on a matter.** [Memory, replay, a map on one page, a read-only door for other agents, signatures, a supervisor board and approvals from a phone](MATTER-TOOLS.md).
+- **What has been shown.** [A warranty card for every legal skill](https://mohitagw15856.github.io/pm-claude-skills/law-warranty.html): 21 have a published output, 28 have structure checks only, none has a named reviewer. [How to be the first](law/REVIEWERS.md).
+- **Also.** [Mandarin dictation on the device](https://mohitagw15856.github.io/pm-claude-skills/dictation.html), [fifty forms for the same advice](https://mohitagw15856.github.io/pm-claude-skills/advice-styles.html), a disagreement panel, a negotiation sandbox, a drift alarm and a house-style distiller.
+
+Not done: no model was run, no lawyer has reviewed anything, and the Chinese is unreviewed.
+
 ## Trust and horizons (v92.0.0)
 
 No new skills. Forty things around the skills that exist, and [a ledger](TRUST-AND-HORIZONS.md) that says how far each got.

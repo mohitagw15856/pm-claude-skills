@@ -73,5 +73,5 @@ Interest, notices that may be required before suspension or termination, set-off
 - "Prepare for a non-payment notice"
 - "业主欠了我们多少进度款"
 
-<!-- pm-claude-skills v92.0.0 | skill: law-payment-certificate-tracker | source: skills/law-payment-certificate-tracker/SKILL.md | sha256: 8429f13ad61fe8d8fe4187c5fb0087e00caf7d52e7e011b1fb96a38525d52ed8 | licence: MIT
+<!-- pm-claude-skills v93.0.0 | skill: law-payment-certificate-tracker | source: skills/law-payment-certificate-tracker/SKILL.md | sha256: 8429f13ad61fe8d8fe4187c5fb0087e00caf7d52e7e011b1fb96a38525d52ed8 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

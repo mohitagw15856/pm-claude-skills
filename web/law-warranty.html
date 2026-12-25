@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; connect-src 'none'; img-src 'none'; media-src 'none'; font-src 'none'; frame-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="no-referrer" />
+<title>Warranty cards: what each legal skill has and has not been tested on | PM Skills</title>
+<meta name="description" content="One card per legal skill: what it claims, what it has been tested on, what it has not, who reviewed it, and an evidence grade from A to E." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/law-warranty.html" />
+<style>
+  :root { --bg: #fbfaf7; --panel: #ffffff; --text: #1f2328; --muted: #5b6470; --border: #d8dce1; --accent: #1f6f5c; --warn: #9a3412; --good: #1f6f5c; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14171a; --panel: #1c2024; --text: #e8eaed; --muted: #a3acb6; --border: #343a41; --accent: #5cc2a6; --warn: #fdba74; --good: #5cc2a6; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  main { max-width: 900px; margin: 0 auto; padding: 22px 22px 70px; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 10px 0 8px; }
+  h2 { font-size: 18px; margin: 30px 0 8px; }
+  h3 { font-size: 15.5px; margin: 18px 0 4px; }
+  p, li { font-size: 15.5px; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); font-size: 14px; }
+  label { display: block; font-weight: 600; font-size: 14.5px; margin: 16px 0 6px; }
+  select, textarea, input[type=text], input[type=date], input[type=number] { width: 100%; box-sizing: border-box; font: inherit; font-size: 15px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  textarea { min-height: 180px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 14px 0; }
+  button { font: inherit; font-size: 15px; padding: 10px 16px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); cursor: pointer; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  @media (prefers-color-scheme: dark) { button.primary { color: #0d1512; } }
+  button:disabled { opacity: .55; cursor: default; }
+  button:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; font: 14.5px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; min-height: 40px; }
+  code { font: 13.5px ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+  .box { border: 1px solid var(--border); border-radius: 12px; background: var(--panel); padding: 4px 18px; margin: 14px 0; }
+  .bad { color: var(--warn); font-weight: 600; }
+  .ok { color: var(--good); font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+  th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+
+  .g { display: inline-block; min-width: 1.5em; text-align: center; font-weight: 700; border-radius: 6px; padding: 0 6px; border: 1px solid var(--border); }
+  .gA, .gB { background: var(--accent); color: #fff; border-color: var(--accent); }
+  @media (prefers-color-scheme: dark) { .gA, .gB { color: #0d1512; } }
+  article h3 { margin-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="muted">PM Skills · warranty cards · generated from the repository, not written by hand</p>
+  <h1>What each legal skill has been tested on, and what it has not</h1>
+  <p>Software for lawyers is usually sold on what it can do. These cards say what has been shown. Each of the 49 legal skills gets a grade for the evidence behind it, and a plain list of what nobody has tested yet.</p>
+  <div style="overflow-x:auto"><table><thead><tr><th scope="col">Grade</th><th scope="col">What it means</th><th scope="col">Legal skills</th></tr></thead><tbody>
+  <tr><td><span class="g gA">A</span></td><td>Reviewed by a named, qualified person</td><td>0</td></tr>
+  <tr><td><span class="g gB">B</span></td><td>Measured with and without the skill</td><td>0</td></tr>
+  <tr><td><span class="g gC">C</span></td><td>Unedited output published on a sample matter</td><td>21</td></tr>
+  <tr><td><span class="g gD">D</span></td><td>Routing and structure checks only</td><td>28</td></tr>
+  <tr><td><span class="g gE">E</span></td><td>Nothing on file</td><td>0</td></tr>
+  </tbody></table></div>
+  <p class="muted">A grade describes the evidence, not the skill. Across the whole library of 1,876 skills: 0 reviewed by a named person, 3 measured with and without, 1,486 covered by routing and structure checks only, 387 with nothing on file. The same data for machines: <a href="law-warranty.json">law-warranty.json</a>.</p>
+  <p>To move a skill up a grade: run the comparison on your own laptop (<code>node scripts/matter-overnight.mjs --yes</code>), or review one as a qualified lawyer and be named for it (<a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/law/REVIEWERS.md">how</a>).</p>
+  <h2>Grade C: Unedited output published on a sample matter (21)</h2>
+<article class="box" id="law-arbitral-institution-comparison"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Arbitral Institution Comparison Sheet (仲裁机构对比表)</h3>
+  <p>Prepare a comparison sheet of arbitral institutions for a deal or dispute.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 5 of the 5 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-arbitral-institution-comparison/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-arbitral-institution-comparison.md">output 1</a></p></article>
+<article class="box" id="law-arbitration-clause-check"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Arbitration Clause Check (仲裁条款检查)</h3>
+  <p>Read an arbitration clause and report what it fixes and what it leaves open.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 7 of the 7 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-arbitration-clause-check/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-arbitration-clause-check.md">output 1</a></p></article>
+<article class="box" id="law-bilingual-clause-aligner"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Bilingual Clause Aligner (中英文条款对照)</h3>
+  <p>Set the English and Chinese versions of a contract side by side, clause by clause, and flag every place where the two say different things.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 6 of the 6 sections the skill promises. A lawyer-readable list of what a good output must contain is on file. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-bilingual-clause-aligner/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-bilingual-clause-aligner.md">output 1</a></p></article>
+<article class="box" id="law-bond-call-response"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Bond and Guarantee Call Response (保函索赔应对)</h3>
+  <p>Organise the response when a performance bond, advance payment guarantee or retention bond is called or a call is threatened.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 7 of the 8 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-bond-call-response/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-bond-call-response.md">output 1</a></p></article>
+<article class="box" id="law-claim-notice-drafter"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Claim Notice Drafter (索赔通知起草)</h3>
+  <p>Draft a first notice of claim under a construction or engineering contract from the site facts.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 5 of the 5 sections the skill promises. A lawyer-readable list of what a good output must contain is on file. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-claim-notice-drafter/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-claim-notice-drafter.md">output 1</a></p></article>
+<article class="box" id="law-contract-notice-tracker"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Contract Notice Tracker (合同通知义务清单)</h3>
+  <p>Pull every notice obligation out of a construction or engineering contract into one table.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 6 of the 6 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-contract-notice-tracker/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-contract-notice-tracker.md">output 1</a></p></article>
+<article class="box" id="law-delay-chronology"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Delay Event Chronology (延误事件时间线)</h3>
+  <p>Build a dated chronology of a delay or disruption on a project from emails, letters, site diaries, minutes and programmes, in English or Chinese.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 6 of the 6 sections the skill promises. A lawyer-readable list of what a good output must contain is on file. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-delay-chronology/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-delay-chronology.md">output 1</a></p></article>
+<article class="box" id="law-dispute-board-referral-outline"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Dispute Board Referral Outline (争议委员会提交大纲)</h3>
+  <p>Outline a referral to a dispute adjudication or avoidance board, or a response to one, from the contract and the facts.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 7 of the 7 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-dispute-board-referral-outline/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-dispute-board-referral-outline.md">output 1</a></p></article>
+<article class="box" id="law-eot-claim-narrative"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Extension of Time Claim Narrative (工期延长索赔陈述)</h3>
+  <p>Draft the narrative of an extension of time claim from a chronology and the contract.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 7 of the 7 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-eot-claim-narrative/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-eot-claim-narrative.md">output 1</a></p></article>
+<article class="box" id="law-epc-red-flag-review"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> EPC Contract Red Flag Review (EPC 合同风险初审)</h3>
+  <p>Give an EPC or design-and-build contract a first-pass risk read for one party.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 5 of the 5 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-epc-red-flag-review/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-epc-red-flag-review.md">output 1</a></p></article>
+<article class="box" id="law-force-majeure-notice-drafter"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Force Majeure and Change in Law Notice Drafter (不可抗力与法律变更通知)</h3>
+  <p>Draft a notice of force majeure, exceptional event or change in law under a project contract from the facts.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 6 of the 6 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-force-majeure-notice-drafter/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-force-majeure-notice-drafter.md">output 1</a></p></article>
+<article class="box" id="law-interface-risk-matrix"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Interface Risk Matrix (多合同界面风险矩阵)</h3>
+  <p>Map the interfaces across a project's contracts (civil works, equipment supply, installation, grid or utility connection, operation and maintenance, fuel or feedstock) and show for each interface who carries the risk when one party's delay or defect affects an</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 6 of the 7 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-interface-risk-matrix/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-interface-risk-matrix.md">output 1</a></p></article>
+<article class="box" id="law-particular-conditions-comparison"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Particular Conditions Comparison (专用条款对照)</h3>
+  <p>Compare a contract's particular conditions against the standard form general conditions you supply, clause by clause.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 7 of the 7 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-particular-conditions-comparison/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-particular-conditions-comparison.md">output 1</a></p></article>
+<article class="box" id="law-payment-certificate-tracker"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Payment Certificate and Retention Tracker (付款证书与保留金台账)</h3>
+  <p>Build a tracker of applications, certificates and payments on a construction contract from the documents.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 7 of the 7 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-payment-certificate-tracker/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-payment-certificate-tracker.md">output 1</a></p></article>
+<article class="box" id="law-procedural-timetable-builder"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Procedural Timetable Builder (程序时间表)</h3>
+  <p>Turn a procedural order, tribunal directions or agreed timetable into a working task plan.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 6 of the 6 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-procedural-timetable-builder/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-procedural-timetable-builder.md">output 1</a></p></article>
+<article class="box" id="law-quantum-claim-schedule"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Quantum Claim Schedule (索赔金额明细表)</h3>
+  <p>Build a schedule of the money claimed in a construction dispute.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 7 of the 7 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-quantum-claim-schedule/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-quantum-claim-schedule.md">output 1</a></p></article>
+<article class="box" id="law-settlement-options-paper"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Settlement Options Paper (和解方案分析)</h3>
+  <p>Write an options paper for a client deciding whether and how to settle a project dispute.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 8 of the 8 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-settlement-options-paper/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-settlement-options-paper.md">output 1</a></p></article>
+<article class="box" id="law-subcontract-back-to-back-check"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Subcontract Back-to-Back Check (分包合同背靠背检查)</h3>
+  <p>Check a subcontract against the main contract for gaps in the back-to-back position.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 5 of the 6 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-subcontract-back-to-back-check/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-subcontract-back-to-back-check.md">output 1</a></p></article>
+<article class="box" id="law-termination-notice-check"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Termination Notice Check (解除合同通知核查)</h3>
+  <p>Check a notice of termination, given or received, against the contract's own procedure.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 6 of the 8 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-termination-notice-check/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-termination-notice-check.md">output 1</a></p></article>
+<article class="box" id="law-variation-log"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Variation and Change Order Log (变更指令台账)</h3>
+  <p>Build a log of variations and change orders on a project from instructions, emails, minutes and quotations.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 5 of the 6 sections the skill promises. A lawyer-readable list of what a good output must contain is on file. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-variation-log/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-variation-log.md">output 1</a></p></article>
+<article class="box" id="law-witness-interview-guide"><h3><span class="g gC" title="Unedited output published on a sample matter">C</span> Bilingual Witness Interview Guide (证人访谈提纲)</h3>
+  <p>Prepare an interview guide for taking a witness's account in Chinese for use in English-language proceedings, or the reverse.</p>
+  <p><strong>Tested on.</strong> An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18). That output has 6 of the 6 sections the skill promises. It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-witness-interview-guide/SKILL.md">The skill</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-witness-interview-guide.md">output 1</a></p></article>
+  <h2>Grade D: Routing and structure checks only (28)</h2>
+<article class="box" id="law-board-risk-memo-zh"><h3><span class="g gD" title="Routing and structure checks only">D</span> Board Risk Memo in Chinese (董事会风险提示备忘录)</h3>
+  <p>Write a one-page risk memo in Chinese for a client's directors or senior managers who are not lawyers.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-board-risk-memo-zh/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-chinese-document-summary"><h3><span class="g gD" title="Routing and structure checks only">D</span> Chinese Document Summary for Non-Readers (中文文件英文摘要)</h3>
+  <p>Summarise a Chinese document in English for a colleague or client who cannot read it.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-chinese-document-summary/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-client-alert-drafter"><h3><span class="g gD" title="Routing and structure checks only">D</span> Bilingual Client Alert Drafter (中英文客户简报)</h3>
+  <p>Draft a client alert on a new law, regulation, case or policy document in English and Chinese from the source text supplied.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-client-alert-drafter/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-client-explainer-zh"><h3><span class="g gD" title="Routing and structure checks only">D</span> Plain Chinese Client Explainer (给中方客户的白话说明)</h3>
+  <p>Turn an English advice note, term sheet or contract summary into a plain Chinese explanation that a Chinese client's business team can act on.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-client-explainer-zh/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-concession-offtake-review"><h3><span class="g gD" title="Routing and structure checks only">D</span> Concession and Offtake Agreement First Read (特许经营与购电协议初审)</h3>
+  <p>Give a concession, power purchase or offtake agreement a first read for an investor or contractor.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-concession-offtake-review/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-data-transfer-questions"><h3><span class="g gD" title="Routing and structure checks only">D</span> Cross-Border Data Transfer Questions (数据出境问题清单)</h3>
+  <p>Prepare the fact-finding questions and the questions for PRC counsel on a transfer of data out of mainland China in a deal, dispute, investigation or group project.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-data-transfer-questions/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-dd-red-flag-report"><h3><span class="g gD" title="Routing and structure checks only">D</span> Due Diligence Red Flag Report (尽调重大问题报告)</h3>
+  <p>Turn due diligence findings into a red-flag report for a client's decision-makers.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-dd-red-flag-report/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-dd-request-list"><h3><span class="g gD" title="Routing and structure checks only">D</span> Due Diligence Request List (尽职调查清单)</h3>
+  <p>Draft a legal due diligence request list for an overseas energy or infrastructure target, tailored to the asset.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-dd-request-list/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-document-review-protocol"><h3><span class="g gD" title="Routing and structure checks only">D</span> Bilingual Document Review Protocol (双语文件审阅规则)</h3>
+  <p>Write a first-pass review protocol for a bilingual document set in a dispute or investigation.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-document-review-protocol/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-enforcement-question-list"><h3><span class="g gD" title="Routing and structure checks only">D</span> Award Enforcement Question List (裁决执行问题清单)</h3>
+  <p>Prepare the questions to put to local counsel about recognising and enforcing an arbitral award or judgment in a given place.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-enforcement-question-list/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-financing-bankability-questions"><h3><span class="g gD" title="Routing and structure checks only">D</span> Financing and Bankability Questions (融资可行性问题清单)</h3>
+  <p>Prepare the questions lenders and export credit providers are likely to ask about a project's contracts, and check the documents supplied against them.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-financing-bankability-questions/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-governing-language-check"><h3><span class="g gD" title="Routing and structure checks only">D</span> Governing Language Check (合同语言效力条款检查)</h3>
+  <p>Find and test the governing-language clause in a bilingual contract.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-governing-language-check/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-jv-consortium-review"><h3><span class="g gD" title="Routing and structure checks only">D</span> Joint Venture and Consortium Agreement Review (联合体与合资协议审查)</h3>
+  <p>Review a joint venture or bidding consortium agreement for a project from one member's side.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-jv-consortium-review/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-listed-disclosure-questions"><h3><span class="g gD" title="Routing and structure checks only">D</span> Listed Company Disclosure Questions (上市公司披露问题清单)</h3>
+  <p>Prepare the fact sheet and the questions for securities counsel when a listed client signs, varies, disputes or loses an overseas contract or investment.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-listed-disclosure-questions/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-local-counsel-instruction"><h3><span class="g gD" title="Routing and structure checks only">D</span> Local Counsel Instruction Letter (境外律师委托函)</h3>
+  <p>Draft an instruction letter to local counsel in another jurisdiction.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-local-counsel-instruction/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-matter-glossary"><h3><span class="g gD" title="Routing and structure checks only">D</span> Matter Glossary (案件术语表)</h3>
+  <p>Build and maintain an English and Chinese term list for one matter.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-matter-glossary/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-matter-opening-checklist"><h3><span class="g gD" title="Routing and structure checks only">D</span> Matter Opening and Conflict Summary (立案与利益冲突核查摘要)</h3>
+  <p>Prepare the papers to open a new matter.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-matter-opening-checklist/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-multi-jurisdiction-matrix"><h3><span class="g gD" title="Routing and structure checks only">D</span> Multi-Jurisdiction Question Matrix (多法域问题对照表)</h3>
+  <p>Set one set of legal questions across several jurisdictions in a single comparable table.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-multi-jurisdiction-matrix/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-outbound-approval-questions"><h3><span class="g gD" title="Routing and structure checks only">D</span> Outbound Investment Approval Questions (境外投资审批问题清单)</h3>
+  <p>Prepare the questions a Chinese company's team and its PRC counsel need to settle on approvals and filings for an outbound investment or overseas project.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-outbound-approval-questions/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-overseas-bid-risk-questions"><h3><span class="g gD" title="Routing and structure checks only">D</span> Overseas Project Bid Risk Questions (海外项目投标风险问题清单)</h3>
+  <p>Prepare the question list a Chinese contractor or investor should work through before bidding for an infrastructure or energy project abroad.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-overseas-bid-risk-questions/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-pitch-tailoring"><h3><span class="g gD" title="Routing and structure checks only">D</span> Pitch and Credentials Tailoring (投标与业绩材料定制)</h3>
+  <p>Tailor a pitch or credentials statement to a request for proposal.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-pitch-tailoring/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-regional-counsel-question-pack"><h3><span class="g gD" title="Routing and structure checks only">D</span> Regional Counsel Question Pack (分区域境外律师问题包)</h3>
+  <p>Assemble the questions to put to local counsel for a project or investment in a given region (the United Kingdom, continental Europe, the Middle East, Southeast Asia or Africa), organised by topic and by what tends to differ between legal traditions, so that a</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-regional-counsel-question-pack/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-research-memo"><h3><span class="g gD" title="Routing and structure checks only">D</span> Legal Research Memo for Trainees (法律研究备忘录)</h3>
+  <p>Structure a research memo from the materials a trainee or paralegal has gathered.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-research-memo/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-sanctions-screening-questions"><h3><span class="g gD" title="Routing and structure checks only">D</span> Sanctions and Export Control Screening Questions (制裁与出口管制筛查问题)</h3>
+  <p>Prepare the screening questions for a transaction, counterparty or shipment that may touch sanctions or export controls.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-sanctions-screening-questions/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-soe-approval-paper"><h3><span class="g gD" title="Routing and structure checks only">D</span> Internal Approval Paper for a State-Owned Client (国企内部决策汇报材料)</h3>
+  <p>Draft, in Chinese, the legal section of the paper a state-owned enterprise's team submits to its decision-making meeting for an overseas investment or project.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-soe-approval-paper/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-spa-sha-issues-list"><h3><span class="g gD" title="Routing and structure checks only">D</span> Share Purchase and Shareholders' Agreement Issues List (股权收购与股东协议问题清单)</h3>
+  <p>Build an issues list from a draft share purchase agreement or shareholders' agreement for one side.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-spa-sha-issues-list/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-time-narrative-cleaner"><h3><span class="g gD" title="Routing and structure checks only">D</span> Time Narrative Cleaner (工时记录整理)</h3>
+  <p>Turn rough time notes into clear billing narratives.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-time-narrative-cleaner/SKILL.md">The skill</a></p></article>
+<article class="box" id="law-translation-review"><h3><span class="g gD" title="Routing and structure checks only">D</span> Legal Translation Review (法律翻译审校)</h3>
+  <p>Review a legal translation between English and Chinese for shifts in meaning, not style.</p>
+  <p><strong>Tested on.</strong> It is covered by the routing check: a request for this work finds this skill. A full Chinese version exists (not reviewed by a legal translator).</p>
+  <p><strong>Not tested on.</strong> No output of this skill on a sample matter has been published. Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly. Not reviewed by a qualified lawyer. Not tested on a real matter; the sample matters are invented. Not tested on a hosted or mainland model, only on a small model on a laptop.</p>
+  <p><strong>Reviewed by.</strong> Nobody yet.</p>
+  <p class="muted"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-translation-review/SKILL.md">The skill</a></p></article>
+</main>
+</body>
+</html>

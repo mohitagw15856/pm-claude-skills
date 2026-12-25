@@ -1,0 +1,599 @@
+{
+ "_note": "Fifty ways to write the same advice for different readers. Each has a one-line instruction a model or a person can follow and, where a rule can be counted, a rule a script can check (scripts/build-advice-styles.mjs). These are forms of writing, not firm standards and not rules of law. Chinese names were drafted by an AI and are unreviewed.",
+ "styles": [
+  {
+   "id": "partner-memo",
+   "name": "Partner memo",
+   "zh": "合伙人备忘录",
+   "reader": "the supervising partner",
+   "how": "Lead with the conclusion, then the point you are least sure of, then the reasoning in numbered paragraphs.",
+   "rules": {
+    "max_words": 600,
+    "headings": true
+   }
+  },
+  {
+   "id": "client-email",
+   "name": "Client email",
+   "zh": "客户邮件",
+   "reader": "a busy client contact",
+   "how": "Say what the client should do in the first two lines. No headings. One idea to a paragraph.",
+   "rules": {
+    "max_words": 250,
+    "headings": false,
+    "max_sentence_words": 30
+   }
+  },
+  {
+   "id": "board-paper",
+   "name": "Board paper",
+   "zh": "董事会文件",
+   "reader": "directors who are not lawyers",
+   "how": "State the decision asked for, the options, and the recommendation. Keep legal terms out or explain them.",
+   "rules": {
+    "max_words": 500,
+    "headings": true,
+    "needs": [
+     "decision|recommend|决议|建议"
+    ]
+   }
+  },
+  {
+   "id": "wechat-summary",
+   "name": "WeChat message",
+   "zh": "微信摘要",
+   "reader": "a client reading on a phone",
+   "how": "Plain short paragraphs in Chinese. What to do and by when comes first. Keep every date and figure.",
+   "rules": {
+    "max_characters": 600,
+    "headings": false
+   }
+  },
+  {
+   "id": "gc-one-pager",
+   "name": "General counsel one-pager",
+   "zh": "总法律顾问一页纸",
+   "reader": "an in-house head of legal",
+   "how": "One page: position, exposure, next step, what you need from them.",
+   "rules": {
+    "max_words": 350,
+    "headings": true
+   }
+  },
+  {
+   "id": "file-note",
+   "name": "File note",
+   "zh": "工作记录",
+   "reader": "the file, and whoever picks the matter up next",
+   "how": "Date it. Record who said what and what was decided. No opinions that were not expressed.",
+   "rules": {
+    "max_words": 400,
+    "needs": [
+     "\\d{4}|日期"
+    ]
+   }
+  },
+  {
+   "id": "chronology",
+   "name": "Chronology",
+   "zh": "大事记",
+   "reader": "anyone who needs the sequence",
+   "how": "A dated list, earliest first. One event to a line, each with its source document.",
+   "rules": {
+    "needs": [
+     "\\d{4}"
+    ]
+   }
+  },
+  {
+   "id": "issues-list",
+   "name": "Issues list",
+   "zh": "问题清单",
+   "reader": "the team working the matter",
+   "how": "Number each issue. For each: the question, why it matters, who answers it.",
+   "rules": {
+    "needs": [
+     "^\\s*1[.)、]"
+    ]
+   }
+  },
+  {
+   "id": "risk-table",
+   "name": "Risk table",
+   "zh": "风险表",
+   "reader": "a risk committee",
+   "how": "A table: the risk, how likely, how bad, who owns it, what reduces it.",
+   "rules": {
+    "needs": [
+     "\\|"
+    ]
+   }
+  },
+  {
+   "id": "bilingual-note",
+   "name": "Bilingual note",
+   "zh": "中英对照说明",
+   "reader": "readers on both sides of the language line",
+   "how": "Each paragraph in English, then the same paragraph in Chinese. Keep figures identical in both.",
+   "rules": {
+    "needs": [
+     "[\\u4e00-\\u9fff]",
+     "[A-Za-z]{4}"
+    ]
+   }
+  },
+  {
+   "id": "plain-language-letter",
+   "name": "Plain language letter",
+   "zh": "通俗信函",
+   "reader": "a reader with no legal training",
+   "how": "Short sentences. Everyday words. Explain any term you cannot avoid the first time you use it.",
+   "rules": {
+    "max_sentence_words": 22,
+    "avoids": [
+     "hereinafter|aforesaid|whereas|notwithstanding|herein\\b"
+    ]
+   }
+  },
+  {
+   "id": "instructions-to-counsel",
+   "name": "Instructions to counsel",
+   "zh": "委托外部律师函",
+   "reader": "outside or local counsel",
+   "how": "Background in a paragraph, the documents enclosed, then the questions, numbered, and the date you need the answer.",
+   "rules": {
+    "needs": [
+     "\\?|？|question|问题"
+    ]
+   }
+  },
+  {
+   "id": "negotiation-brief",
+   "name": "Negotiation brief",
+   "zh": "谈判要点",
+   "reader": "the person in the room",
+   "how": "What we want, what we can give, where we stop, and what to say if pressed. One page.",
+   "rules": {
+    "max_words": 300
+   }
+  },
+  {
+   "id": "handover-note",
+   "name": "Handover note",
+   "zh": "交接说明",
+   "reader": "a colleague taking over",
+   "how": "Where things stand, what is due next and when, where the papers are, who to call.",
+   "rules": {
+    "max_words": 400,
+    "needs": [
+     "next|下一步|待办"
+    ]
+   }
+  },
+  {
+   "id": "status-update",
+   "name": "Status update",
+   "zh": "进展汇报",
+   "reader": "a client who asked how it is going",
+   "how": "Three short paragraphs: done since last time, doing now, needed from you.",
+   "rules": {
+    "max_words": 150,
+    "headings": false
+   }
+  },
+  {
+   "id": "scope-note",
+   "name": "Scope note",
+   "zh": "委托范围说明",
+   "reader": "a client at the start of a matter",
+   "how": "What is in scope, what is not, and what would change that.",
+   "rules": {
+    "max_words": 300,
+    "needs": [
+     "not|不包括|不含"
+    ]
+   }
+  },
+  {
+   "id": "fee-estimate-note",
+   "name": "Fee estimate note",
+   "zh": "费用估算说明",
+   "reader": "whoever approves the budget",
+   "how": "The figure, what it covers, and each assumption it rests on.",
+   "rules": {
+    "max_words": 300,
+    "needs": [
+     "assum|假设",
+     "\\d"
+    ]
+   }
+  },
+  {
+   "id": "hearing-prep-note",
+   "name": "Hearing preparation note",
+   "zh": "庭审准备要点",
+   "reader": "the advocate the night before",
+   "how": "The three points that must land, the weakest point and the answer to it, the documents to have open.",
+   "rules": {
+    "max_words": 400
+   }
+  },
+  {
+   "id": "witness-question-list",
+   "name": "Witness question list",
+   "zh": "证人询问提纲",
+   "reader": "the lawyer meeting a witness",
+   "how": "Open questions in the order of events. No question that suggests its answer.",
+   "rules": {
+    "needs": [
+     "\\?|？"
+    ]
+   }
+  },
+  {
+   "id": "term-summary-table",
+   "name": "Term summary table",
+   "zh": "条款摘要表",
+   "reader": "a deal team",
+   "how": "A table: the term, what the document says, the clause number.",
+   "rules": {
+    "needs": [
+     "\\|"
+    ]
+   }
+  },
+  {
+   "id": "red-flag-report",
+   "name": "Red flag report",
+   "zh": "重大风险提示",
+   "reader": "a decision maker short of time",
+   "how": "Only the points that could stop or reprice the deal, worst first. Say what was not reviewed.",
+   "rules": {
+    "max_words": 400,
+    "needs": [
+     "not reviewed|未审阅|未核查|not seen"
+    ]
+   }
+  },
+  {
+   "id": "due-diligence-finding",
+   "name": "Due diligence finding",
+   "zh": "尽调发现",
+   "reader": "the report's reader",
+   "how": "One finding: what was found, in which document, why it matters, what would resolve it.",
+   "rules": {
+    "max_words": 200
+   }
+  },
+  {
+   "id": "regulator-letter",
+   "name": "Letter to a regulator",
+   "zh": "致监管机构函",
+   "reader": "an official",
+   "how": "Formal and exact. Facts in order, each with its date. No contractions and no argument that is not needed.",
+   "rules": {
+    "avoids": [
+     "\\b\\w+n't\\b|\\bwe feel\\b"
+    ]
+   }
+  },
+  {
+   "id": "counterparty-letter",
+   "name": "Letter to the other side",
+   "zh": "致对方函",
+   "reader": "the opposing party",
+   "how": "Firm and courteous. State the position and what is asked for, with a date. Nothing you would mind a tribunal reading.",
+   "rules": {
+    "avoids": [
+     "\\bwe feel\\b|\\bobviously\\b|\\bclearly\\b"
+    ]
+   }
+  },
+  {
+   "id": "training-note",
+   "name": "Internal training note",
+   "zh": "内部培训材料",
+   "reader": "junior colleagues",
+   "how": "One lesson, one worked example from an invented matter, three things to check next time.",
+   "rules": {
+    "max_words": 500,
+    "headings": true
+   }
+  },
+  {
+   "id": "timeline-brief",
+   "name": "Timeline brief",
+   "zh": "时间线简报",
+   "reader": "someone joining a call in five minutes",
+   "how": "The five dates that matter and why each one does.",
+   "rules": {
+    "max_words": 200,
+    "needs": [
+     "\\d{4}"
+    ]
+   }
+  },
+  {
+   "id": "executive-brief",
+   "name": "Executive brief",
+   "zh": "高管简报",
+   "reader": "a senior executive",
+   "how": "Four sentences: the situation, the exposure, the recommendation, the decision needed.",
+   "rules": {
+    "max_words": 120,
+    "headings": false
+   }
+  },
+  {
+   "id": "decision-memo",
+   "name": "Decision memo",
+   "zh": "决策备忘录",
+   "reader": "the person who must choose",
+   "how": "The options side by side, what each costs and risks, and a recommendation with its reason.",
+   "rules": {
+    "headings": true,
+    "needs": [
+     "option|选项|方案",
+     "recommend|建议"
+    ]
+   }
+  },
+  {
+   "id": "question-and-answer",
+   "name": "Question and answer",
+   "zh": "问答",
+   "reader": "a reader with specific questions",
+   "how": "Each question as asked, then the answer in two or three sentences.",
+   "rules": {
+    "needs": [
+     "^(Q|问)[:：.]"
+    ]
+   }
+  },
+  {
+   "id": "checklist",
+   "name": "Checklist",
+   "zh": "核对清单",
+   "reader": "whoever does the task",
+   "how": "Boxes to tick, in the order the work is done. One action to a line.",
+   "rules": {
+    "needs": [
+     "- \\[ \\]|□"
+    ]
+   }
+  },
+  {
+   "id": "meeting-minutes",
+   "name": "Meeting minutes",
+   "zh": "会议纪要",
+   "reader": "those present and those who were not",
+   "how": "Who was present, what was decided, who does what by when. Not a transcript.",
+   "rules": {
+    "needs": [
+     "present|attend|出席|参会"
+    ]
+   }
+  },
+  {
+   "id": "action-list",
+   "name": "Action list",
+   "zh": "待办清单",
+   "reader": "the people named in it",
+   "how": "Owner, action, date. Nothing else.",
+   "rules": {
+    "max_words": 200,
+    "needs": [
+     "\\d"
+    ]
+   }
+  },
+  {
+   "id": "cover-note",
+   "name": "Cover note",
+   "zh": "送文说明",
+   "reader": "someone receiving a long document",
+   "how": "What the enclosed document is, the two things to read first, and what you need back.",
+   "rules": {
+    "max_words": 100,
+    "headings": false
+   }
+  },
+  {
+   "id": "translation-note",
+   "name": "Translation note",
+   "zh": "翻译说明",
+   "reader": "the reader of a translation",
+   "how": "Which terms were hard, what was chosen, and where the two languages cannot say the same thing.",
+   "rules": {
+    "max_words": 300
+   }
+  },
+  {
+   "id": "comparison-table",
+   "name": "Comparison table",
+   "zh": "对比表",
+   "reader": "someone choosing between documents",
+   "how": "A table with one row per point and one column per document. No commentary in the cells.",
+   "rules": {
+    "needs": [
+     "\\|"
+    ]
+   }
+  },
+  {
+   "id": "scenario-note",
+   "name": "Scenario note",
+   "zh": "情景分析",
+   "reader": "a planner",
+   "how": "Three cases: what happens if it goes well, badly, and as expected, and the sign that tells you which.",
+   "rules": {
+    "needs": [
+     "\\bif\\b|如果|若"
+    ]
+   }
+  },
+  {
+   "id": "lessons-learned",
+   "name": "Lessons learned",
+   "zh": "复盘",
+   "reader": "the team after a matter closes",
+   "how": "What we would do again, what we would not, and the one change to make to how we work.",
+   "rules": {
+    "max_words": 400
+   }
+  },
+  {
+   "id": "client-alert",
+   "name": "Client alert",
+   "zh": "客户提示",
+   "reader": "several clients at once",
+   "how": "What changed, who it affects, what to do now. No advice on any one client's position.",
+   "rules": {
+    "max_words": 300
+   }
+  },
+  {
+   "id": "clarification-request",
+   "name": "Clarification request",
+   "zh": "澄清函",
+   "reader": "the party that issued a document",
+   "how": "Each unclear point quoted exactly, with the question it raises, numbered.",
+   "rules": {
+    "needs": [
+     "^\\s*1[.)、]",
+     "\\?|？"
+    ]
+   }
+  },
+  {
+   "id": "notice-cover-note",
+   "name": "Notice cover note",
+   "zh": "通知说明",
+   "reader": "the person who must send a notice",
+   "how": "What the notice is, the clause it is given under, who must receive it, how and by when.",
+   "rules": {
+    "max_words": 200,
+    "needs": [
+     "\\d"
+    ]
+   }
+  },
+  {
+   "id": "site-brief",
+   "name": "Site brief",
+   "zh": "现场人员简报",
+   "reader": "site staff with no legal training",
+   "how": "What to record, what to say, what not to sign. Short sentences and no legal terms.",
+   "rules": {
+    "max_words": 250,
+    "max_sentence_words": 18
+   }
+  },
+  {
+   "id": "finance-team-note",
+   "name": "Finance team note",
+   "zh": "财务团队说明",
+   "reader": "the finance team",
+   "how": "The amounts, the dates they fall due, and what could change either.",
+   "rules": {
+    "max_words": 250,
+    "needs": [
+     "\\d"
+    ]
+   }
+  },
+  {
+   "id": "hr-team-note",
+   "name": "HR team note",
+   "zh": "人力团队说明",
+   "reader": "the HR team",
+   "how": "What to do, in order, and what must not be said to the employee before advice is taken.",
+   "rules": {
+    "max_words": 250
+   }
+  },
+  {
+   "id": "project-manager-brief",
+   "name": "Project manager brief",
+   "zh": "项目经理简报",
+   "reader": "a project manager",
+   "how": "The contract dates that drive the programme and the notices that protect them.",
+   "rules": {
+    "max_words": 300,
+    "needs": [
+     "\\d"
+    ]
+   }
+  },
+  {
+   "id": "head-office-report",
+   "name": "Head office report",
+   "zh": "总部汇报",
+   "reader": "head office management reading in Chinese",
+   "how": "In Chinese. Conclusion first, then the facts, then what is asked of head office.",
+   "rules": {
+    "max_characters": 800,
+    "needs": [
+     "[\\u4e00-\\u9fff]"
+    ]
+   }
+  },
+  {
+   "id": "subsidiary-note",
+   "name": "Overseas subsidiary note",
+   "zh": "境外子公司说明",
+   "reader": "local managers abroad",
+   "how": "What head office has decided, what the subsidiary must do, and who to ask.",
+   "rules": {
+    "max_words": 250
+   }
+  },
+  {
+   "id": "insurer-summary",
+   "name": "Insurer notification summary",
+   "zh": "保险通知摘要",
+   "reader": "an insurer or broker",
+   "how": "What happened, when, the amount at stake, and the policy the notice is given under.",
+   "rules": {
+    "max_words": 250,
+    "needs": [
+     "\\d"
+    ]
+   }
+  },
+  {
+   "id": "lender-update",
+   "name": "Lender update",
+   "zh": "贷款人进展说明",
+   "reader": "a lender's agent",
+   "how": "The event, its effect on the dates and amounts in the finance documents, and what is being done.",
+   "rules": {
+    "max_words": 300
+   }
+  },
+  {
+   "id": "two-line-answer",
+   "name": "Two-line answer",
+   "zh": "两句话回答",
+   "reader": "someone who asked a direct question",
+   "how": "Two sentences: the answer, then the one thing that could change it.",
+   "rules": {
+    "max_words": 50,
+    "headings": false
+   }
+  },
+  {
+   "id": "teaching-note",
+   "name": "Teaching note",
+   "zh": "教学说明",
+   "reader": "students",
+   "how": "The problem, how a practitioner approaches it, and a question for the class.",
+   "rules": {
+    "max_words": 500,
+    "needs": [
+     "\\?|？"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1172 @@
+{
+ "schema": "pm-skills/warranty-card/1",
+ "note": "One card per legal skill, generated from files in the repository by scripts/build-warranty-cards.mjs. A grade describes the evidence on file, not the quality of the skill. None of these skills states law; each sends points of law to qualified counsel.",
+ "grades": {
+  "A": "Reviewed by a named, qualified person",
+  "B": "Measured with and without the skill",
+  "C": "Unedited output published on a sample matter",
+  "D": "Routing and structure checks only",
+  "E": "Nothing on file"
+ },
+ "legal_skills": 49,
+ "by_grade": {
+  "C": 21,
+  "D": 28
+ },
+ "whole_library": {
+  "skills": 1876,
+  "by_evidence": {
+   "A": 0,
+   "B": 3,
+   "D": 1486,
+   "E": 387
+  }
+ },
+ "cards": [
+  {
+   "skill": "law-arbitral-institution-comparison",
+   "title": "Arbitral Institution Comparison Sheet (仲裁机构对比表)",
+   "claims": "Prepare a comparison sheet of arbitral institutions for a deal or dispute.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 5 of the 5 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-arbitral-institution-comparison.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-arbitral-institution-comparison/SKILL.md"
+  },
+  {
+   "skill": "law-arbitration-clause-check",
+   "title": "Arbitration Clause Check (仲裁条款检查)",
+   "claims": "Read an arbitration clause and report what it fixes and what it leaves open.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 7 of the 7 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-arbitration-clause-check.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-arbitration-clause-check/SKILL.md"
+  },
+  {
+   "skill": "law-bilingual-clause-aligner",
+   "title": "Bilingual Clause Aligner (中英文条款对照)",
+   "claims": "Set the English and Chinese versions of a contract side by side, clause by clause, and flag every place where the two say different things.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 6 of the 6 sections the skill promises.",
+    "A lawyer-readable list of what a good output must contain is on file.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-bilingual-clause-aligner.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-bilingual-clause-aligner/SKILL.md"
+  },
+  {
+   "skill": "law-board-risk-memo-zh",
+   "title": "Board Risk Memo in Chinese (董事会风险提示备忘录)",
+   "claims": "Write a one-page risk memo in Chinese for a client's directors or senior managers who are not lawyers.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-board-risk-memo-zh/SKILL.md"
+  },
+  {
+   "skill": "law-bond-call-response",
+   "title": "Bond and Guarantee Call Response (保函索赔应对)",
+   "claims": "Organise the response when a performance bond, advance payment guarantee or retention bond is called or a call is threatened.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 7 of the 8 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-bond-call-response.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-bond-call-response/SKILL.md"
+  },
+  {
+   "skill": "law-chinese-document-summary",
+   "title": "Chinese Document Summary for Non-Readers (中文文件英文摘要)",
+   "claims": "Summarise a Chinese document in English for a colleague or client who cannot read it.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-chinese-document-summary/SKILL.md"
+  },
+  {
+   "skill": "law-claim-notice-drafter",
+   "title": "Claim Notice Drafter (索赔通知起草)",
+   "claims": "Draft a first notice of claim under a construction or engineering contract from the site facts.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 5 of the 5 sections the skill promises.",
+    "A lawyer-readable list of what a good output must contain is on file.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-claim-notice-drafter.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-claim-notice-drafter/SKILL.md"
+  },
+  {
+   "skill": "law-client-alert-drafter",
+   "title": "Bilingual Client Alert Drafter (中英文客户简报)",
+   "claims": "Draft a client alert on a new law, regulation, case or policy document in English and Chinese from the source text supplied.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-client-alert-drafter/SKILL.md"
+  },
+  {
+   "skill": "law-client-explainer-zh",
+   "title": "Plain Chinese Client Explainer (给中方客户的白话说明)",
+   "claims": "Turn an English advice note, term sheet or contract summary into a plain Chinese explanation that a Chinese client's business team can act on.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-client-explainer-zh/SKILL.md"
+  },
+  {
+   "skill": "law-concession-offtake-review",
+   "title": "Concession and Offtake Agreement First Read (特许经营与购电协议初审)",
+   "claims": "Give a concession, power purchase or offtake agreement a first read for an investor or contractor.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-concession-offtake-review/SKILL.md"
+  },
+  {
+   "skill": "law-contract-notice-tracker",
+   "title": "Contract Notice Tracker (合同通知义务清单)",
+   "claims": "Pull every notice obligation out of a construction or engineering contract into one table.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 6 of the 6 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-contract-notice-tracker.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-contract-notice-tracker/SKILL.md"
+  },
+  {
+   "skill": "law-data-transfer-questions",
+   "title": "Cross-Border Data Transfer Questions (数据出境问题清单)",
+   "claims": "Prepare the fact-finding questions and the questions for PRC counsel on a transfer of data out of mainland China in a deal, dispute, investigation or group project.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-data-transfer-questions/SKILL.md"
+  },
+  {
+   "skill": "law-dd-red-flag-report",
+   "title": "Due Diligence Red Flag Report (尽调重大问题报告)",
+   "claims": "Turn due diligence findings into a red-flag report for a client's decision-makers.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-dd-red-flag-report/SKILL.md"
+  },
+  {
+   "skill": "law-dd-request-list",
+   "title": "Due Diligence Request List (尽职调查清单)",
+   "claims": "Draft a legal due diligence request list for an overseas energy or infrastructure target, tailored to the asset.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-dd-request-list/SKILL.md"
+  },
+  {
+   "skill": "law-delay-chronology",
+   "title": "Delay Event Chronology (延误事件时间线)",
+   "claims": "Build a dated chronology of a delay or disruption on a project from emails, letters, site diaries, minutes and programmes, in English or Chinese.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 6 of the 6 sections the skill promises.",
+    "A lawyer-readable list of what a good output must contain is on file.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-delay-chronology.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-delay-chronology/SKILL.md"
+  },
+  {
+   "skill": "law-dispute-board-referral-outline",
+   "title": "Dispute Board Referral Outline (争议委员会提交大纲)",
+   "claims": "Outline a referral to a dispute adjudication or avoidance board, or a response to one, from the contract and the facts.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 7 of the 7 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-dispute-board-referral-outline.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-dispute-board-referral-outline/SKILL.md"
+  },
+  {
+   "skill": "law-document-review-protocol",
+   "title": "Bilingual Document Review Protocol (双语文件审阅规则)",
+   "claims": "Write a first-pass review protocol for a bilingual document set in a dispute or investigation.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-document-review-protocol/SKILL.md"
+  },
+  {
+   "skill": "law-enforcement-question-list",
+   "title": "Award Enforcement Question List (裁决执行问题清单)",
+   "claims": "Prepare the questions to put to local counsel about recognising and enforcing an arbitral award or judgment in a given place.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-enforcement-question-list/SKILL.md"
+  },
+  {
+   "skill": "law-eot-claim-narrative",
+   "title": "Extension of Time Claim Narrative (工期延长索赔陈述)",
+   "claims": "Draft the narrative of an extension of time claim from a chronology and the contract.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 7 of the 7 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-eot-claim-narrative.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-eot-claim-narrative/SKILL.md"
+  },
+  {
+   "skill": "law-epc-red-flag-review",
+   "title": "EPC Contract Red Flag Review (EPC 合同风险初审)",
+   "claims": "Give an EPC or design-and-build contract a first-pass risk read for one party.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 5 of the 5 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-epc-red-flag-review.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-epc-red-flag-review/SKILL.md"
+  },
+  {
+   "skill": "law-financing-bankability-questions",
+   "title": "Financing and Bankability Questions (融资可行性问题清单)",
+   "claims": "Prepare the questions lenders and export credit providers are likely to ask about a project's contracts, and check the documents supplied against them.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-financing-bankability-questions/SKILL.md"
+  },
+  {
+   "skill": "law-force-majeure-notice-drafter",
+   "title": "Force Majeure and Change in Law Notice Drafter (不可抗力与法律变更通知)",
+   "claims": "Draft a notice of force majeure, exceptional event or change in law under a project contract from the facts.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 6 of the 6 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-force-majeure-notice-drafter.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-force-majeure-notice-drafter/SKILL.md"
+  },
+  {
+   "skill": "law-governing-language-check",
+   "title": "Governing Language Check (合同语言效力条款检查)",
+   "claims": "Find and test the governing-language clause in a bilingual contract.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-governing-language-check/SKILL.md"
+  },
+  {
+   "skill": "law-interface-risk-matrix",
+   "title": "Interface Risk Matrix (多合同界面风险矩阵)",
+   "claims": "Map the interfaces across a project's contracts (civil works, equipment supply, installation, grid or utility connection, operation and maintenance, fuel or feedstock) and show for each interface who carries the risk when one party's delay or defect affects an",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 6 of the 7 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-interface-risk-matrix.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-interface-risk-matrix/SKILL.md"
+  },
+  {
+   "skill": "law-jv-consortium-review",
+   "title": "Joint Venture and Consortium Agreement Review (联合体与合资协议审查)",
+   "claims": "Review a joint venture or bidding consortium agreement for a project from one member's side.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-jv-consortium-review/SKILL.md"
+  },
+  {
+   "skill": "law-listed-disclosure-questions",
+   "title": "Listed Company Disclosure Questions (上市公司披露问题清单)",
+   "claims": "Prepare the fact sheet and the questions for securities counsel when a listed client signs, varies, disputes or loses an overseas contract or investment.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-listed-disclosure-questions/SKILL.md"
+  },
+  {
+   "skill": "law-local-counsel-instruction",
+   "title": "Local Counsel Instruction Letter (境外律师委托函)",
+   "claims": "Draft an instruction letter to local counsel in another jurisdiction.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-local-counsel-instruction/SKILL.md"
+  },
+  {
+   "skill": "law-matter-glossary",
+   "title": "Matter Glossary (案件术语表)",
+   "claims": "Build and maintain an English and Chinese term list for one matter.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-matter-glossary/SKILL.md"
+  },
+  {
+   "skill": "law-matter-opening-checklist",
+   "title": "Matter Opening and Conflict Summary (立案与利益冲突核查摘要)",
+   "claims": "Prepare the papers to open a new matter.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-matter-opening-checklist/SKILL.md"
+  },
+  {
+   "skill": "law-multi-jurisdiction-matrix",
+   "title": "Multi-Jurisdiction Question Matrix (多法域问题对照表)",
+   "claims": "Set one set of legal questions across several jurisdictions in a single comparable table.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-multi-jurisdiction-matrix/SKILL.md"
+  },
+  {
+   "skill": "law-outbound-approval-questions",
+   "title": "Outbound Investment Approval Questions (境外投资审批问题清单)",
+   "claims": "Prepare the questions a Chinese company's team and its PRC counsel need to settle on approvals and filings for an outbound investment or overseas project.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-outbound-approval-questions/SKILL.md"
+  },
+  {
+   "skill": "law-overseas-bid-risk-questions",
+   "title": "Overseas Project Bid Risk Questions (海外项目投标风险问题清单)",
+   "claims": "Prepare the question list a Chinese contractor or investor should work through before bidding for an infrastructure or energy project abroad.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-overseas-bid-risk-questions/SKILL.md"
+  },
+  {
+   "skill": "law-particular-conditions-comparison",
+   "title": "Particular Conditions Comparison (专用条款对照)",
+   "claims": "Compare a contract's particular conditions against the standard form general conditions you supply, clause by clause.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 7 of the 7 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-particular-conditions-comparison.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-particular-conditions-comparison/SKILL.md"
+  },
+  {
+   "skill": "law-payment-certificate-tracker",
+   "title": "Payment Certificate and Retention Tracker (付款证书与保留金台账)",
+   "claims": "Build a tracker of applications, certificates and payments on a construction contract from the documents.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 7 of the 7 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-payment-certificate-tracker.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-payment-certificate-tracker/SKILL.md"
+  },
+  {
+   "skill": "law-pitch-tailoring",
+   "title": "Pitch and Credentials Tailoring (投标与业绩材料定制)",
+   "claims": "Tailor a pitch or credentials statement to a request for proposal.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-pitch-tailoring/SKILL.md"
+  },
+  {
+   "skill": "law-procedural-timetable-builder",
+   "title": "Procedural Timetable Builder (程序时间表)",
+   "claims": "Turn a procedural order, tribunal directions or agreed timetable into a working task plan.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 6 of the 6 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-procedural-timetable-builder.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-procedural-timetable-builder/SKILL.md"
+  },
+  {
+   "skill": "law-quantum-claim-schedule",
+   "title": "Quantum Claim Schedule (索赔金额明细表)",
+   "claims": "Build a schedule of the money claimed in a construction dispute.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 7 of the 7 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-quantum-claim-schedule.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-quantum-claim-schedule/SKILL.md"
+  },
+  {
+   "skill": "law-regional-counsel-question-pack",
+   "title": "Regional Counsel Question Pack (分区域境外律师问题包)",
+   "claims": "Assemble the questions to put to local counsel for a project or investment in a given region (the United Kingdom, continental Europe, the Middle East, Southeast Asia or Africa), organised by topic and by what tends to differ between legal traditions, so that a",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-regional-counsel-question-pack/SKILL.md"
+  },
+  {
+   "skill": "law-research-memo",
+   "title": "Legal Research Memo for Trainees (法律研究备忘录)",
+   "claims": "Structure a research memo from the materials a trainee or paralegal has gathered.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-research-memo/SKILL.md"
+  },
+  {
+   "skill": "law-sanctions-screening-questions",
+   "title": "Sanctions and Export Control Screening Questions (制裁与出口管制筛查问题)",
+   "claims": "Prepare the screening questions for a transaction, counterparty or shipment that may touch sanctions or export controls.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-sanctions-screening-questions/SKILL.md"
+  },
+  {
+   "skill": "law-settlement-options-paper",
+   "title": "Settlement Options Paper (和解方案分析)",
+   "claims": "Write an options paper for a client deciding whether and how to settle a project dispute.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 8 of the 8 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-settlement-options-paper.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-settlement-options-paper/SKILL.md"
+  },
+  {
+   "skill": "law-soe-approval-paper",
+   "title": "Internal Approval Paper for a State-Owned Client (国企内部决策汇报材料)",
+   "claims": "Draft, in Chinese, the legal section of the paper a state-owned enterprise's team submits to its decision-making meeting for an overseas investment or project.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-soe-approval-paper/SKILL.md"
+  },
+  {
+   "skill": "law-spa-sha-issues-list",
+   "title": "Share Purchase and Shareholders' Agreement Issues List (股权收购与股东协议问题清单)",
+   "claims": "Build an issues list from a draft share purchase agreement or shareholders' agreement for one side.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-spa-sha-issues-list/SKILL.md"
+  },
+  {
+   "skill": "law-subcontract-back-to-back-check",
+   "title": "Subcontract Back-to-Back Check (分包合同背靠背检查)",
+   "claims": "Check a subcontract against the main contract for gaps in the back-to-back position.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 5 of the 6 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-subcontract-back-to-back-check.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-subcontract-back-to-back-check/SKILL.md"
+  },
+  {
+   "skill": "law-termination-notice-check",
+   "title": "Termination Notice Check (解除合同通知核查)",
+   "claims": "Check a notice of termination, given or received, against the contract's own procedure.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 6 of the 8 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-termination-notice-check.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-termination-notice-check/SKILL.md"
+  },
+  {
+   "skill": "law-time-narrative-cleaner",
+   "title": "Time Narrative Cleaner (工时记录整理)",
+   "claims": "Turn rough time notes into clear billing narratives.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-time-narrative-cleaner/SKILL.md"
+  },
+  {
+   "skill": "law-translation-review",
+   "title": "Legal Translation Review (法律翻译审校)",
+   "claims": "Review a legal translation between English and Chinese for shifts in meaning, not style.",
+   "evidence_grade": "D",
+   "evidence_grade_means": "Routing and structure checks only",
+   "tested_on": [
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "No output of this skill on a sample matter has been published.",
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-translation-review/SKILL.md"
+  },
+  {
+   "skill": "law-variation-log",
+   "title": "Variation and Change Order Log (变更指令台账)",
+   "claims": "Build a log of variations and change orders on a project from instructions, emails, minutes and quotations.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 5 of the 6 sections the skill promises.",
+    "A lawyer-readable list of what a good output must contain is on file.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-variation-log.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-variation-log/SKILL.md"
+  },
+  {
+   "skill": "law-witness-interview-guide",
+   "title": "Bilingual Witness Interview Guide (证人访谈提纲)",
+   "claims": "Prepare an interview guide for taking a witness's account in Chinese for use in English-language proceedings, or the reverse.",
+   "evidence_grade": "C",
+   "evidence_grade_means": "Unedited output published on a sample matter",
+   "tested_on": [
+    "An unedited output is published for the kestrel-ridge sample matter (gemma3:12b, 2026-12-18).",
+    "That output has 6 of the 6 sections the skill promises.",
+    "It is covered by the routing check: a request for this work finds this skill.",
+    "A full Chinese version exists (not reviewed by a legal translator)."
+   ],
+   "not_tested_on": [
+    "Not measured with and without the skill on the same task, so there is no evidence it beats asking a model directly.",
+    "Not reviewed by a qualified lawyer.",
+    "Not tested on a real matter; the sample matters are invented.",
+    "Not tested on a hosted or mainland model, only on a small model on a laptop."
+   ],
+   "reviewed_by": [],
+   "states_law": false,
+   "outputs": [
+    "https://github.com/mohitagw15856/pm-claude-skills/blob/main/examples/matters/kestrel-ridge/outputs/law-witness-interview-guide.md"
+   ],
+   "source": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/law-witness-interview-guide/SKILL.md"
+  }
+ ]
+}
