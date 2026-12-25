@@ -6,6 +6,12 @@
   // Apply the saved theme as early as possible (shared across all pages).
   try { document.documentElement.dataset.theme = localStorage.getItem('pm_theme') || 'dark'; } catch (e) {}
 
+  // Simo, the mascot, is the tab icon on every page that has this bar and none of its own.
+  if (!document.querySelector('link[rel~="icon"]')) {
+    var ic = document.createElement('link'); ic.rel = 'icon'; ic.type = 'image/svg+xml'; ic.href = 'simo.svg';
+    document.head.appendChild(ic);
+  }
+
   // --- Self-contained nav CSS ---------------------------------------------
   // The grouped-dropdown + CTA styles used to live only in styles.css, but the
   // generated pages (catalog.html, leaderboard.html, community.html) ship their
@@ -143,6 +149,7 @@
       ['growth.html', '📈 Growth'],
     ] },
     { group: '🗺 Explore', items: [
+      ['simo.html', '🌸 Meet Simo 思墨'],
       ['semantic.html', '🧠 Semantic Search'],
       ['listen.html', '🔊 听一听 (Mandarin demos)'],
       ['compare-lang.html', '🔀 Side by side · 双语对照'],

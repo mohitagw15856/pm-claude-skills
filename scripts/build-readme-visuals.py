@@ -191,12 +191,12 @@ def agents(c):
 
 def releases(c):
     W,H=920,340
-    rel=[("v91.0.0","18 Dec","Evidence and plumbing",["Legal sample matter","Word files, 中文 versions","One release workflow"],c['muted']),
-         ("v92.0.0","24 Dec","Trust and horizons",["Privileged mode, receipts","Sealed page, skill apps","Forty items, honest ledger"],c['blue']),
-         ("v93.0.0","25 Dec","Sharp tools",["Ten checks, no model","Beijing desk, two matters","Memory, replay, signatures"],c['purple']),
-         ("v94.0.0","25 Dec","Proof and a face",["Library measured, no model","Routing benchmark, tiers","Meet Simo 司墨, the mascot"],c['green'])]
+    rel=[("v92.0.0","24 Dec","Trust and horizons",["Privileged mode, receipts","Sealed page, skill apps","Forty items, honest ledger"],c['muted']),
+         ("v93.0.0","25 Dec","Sharp tools",["Ten checks, no model","Beijing desk, two matters","Memory, replay, signatures"],c['blue']),
+         ("v94.0.0","25 Dec","Proof and a face",["Library measured, no model","Routing benchmark, tiers","A mascot for the project"],c['purple']),
+         ("v95.0.0","25 Dec","Simo everywhere",["Ask Simo, mistake museum","Stickers, comics, a studio","A shorter README"],c['green'])]
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
-       '<title>Recent releases: v91.0.0 Evidence and plumbing (18 December), v92.0.0 Trust and horizons (24 December), v93.0.0 Sharp tools (25 December) and v94.0.0 Proof and a face (25 December), the latest.</title>',
+       '<title>Recent releases: v92.0.0 Trust and horizons (24 December), v93.0.0 Sharp tools (25 December), v94.0.0 Proof and a face (25 December) and v95.0.0 Simo everywhere (25 December), the latest.</title>',
        f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
        f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What\'s new, release by release</text>',
        f'<line x1="70" y1="96" x2="850" y2="96" stroke="{c["border"]}" stroke-width="4" stroke-linecap="round"/>']

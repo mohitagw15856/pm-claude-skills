@@ -1,5 +1,7 @@
 # Contributing to pm-claude-skills
 
+<table><tr><td width="76"><img src="docs/brand/simo-point.svg" width="64" alt="Simo, the PM Skills mascot, pointing to where to start"></td><td><b>In a hurry?</b> Fix one skill, run <code>npm run check</code>, open a pull request. Not a coder? <a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=simo-pose.yml">Propose a new pose for Simo</a>.</td></tr></table>
+
 > 🗺 **New here?** [docs/REPO-MAP.md](docs/REPO-MAP.md) shows which single folder your contribution touches — skill authors only ever need `skills/` (sparse-clone recipe inside).
 
 Thank you for wanting to contribute. This repo grows through community submissions — every profession added makes it more useful for everyone.

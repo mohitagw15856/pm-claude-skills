@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>思墨的红包：打开领一个技能 · Simo's red envelope | PM Skills</title>
+<meta name="description" content="Open Simo's red envelope for one skill picked for you, with a sentence to say to your AI assistant. 打开红包，领一个技能。" />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/hongbao.html" />
+<meta property="og:title" content="思墨的红包：打开领一个技能 · Simo's red envelope" />
+<meta property="og:description" content="Open Simo's red envelope for one skill picked for you, with a sentence to say to your AI assistant. 打开红包，领一个技能。" />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-hongbao.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+
+  .env { width: 150px; height: 200px; border-radius: 16px; border: 3px solid #f2d27a; background: #c8452f; color: #f2d27a; font-size: 72px; font-weight: 800; cursor: pointer; font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif; }
+  .env:focus-visible { outline: 4px solid #f2d27a; outline-offset: 4px; }
+  @media (prefers-reduced-motion: no-preference) { .env:hover { transform: rotate(-3deg) scale(1.03); transition: transform .2s; } }
+  #gift { max-width: 560px; margin: 0 auto 18px; text-align: center; } #gift h2 { margin: 4px 0; }</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <div class="hero"><div class="stage"><img src="simo/envelope.svg" width="130" height="130" alt="Simo holding out a red envelope" /></div><div>
+  <h1 lang="zh-CN">思墨给你发红包 · Simo has a red envelope for you</h1>
+  <p class="lead" lang="zh-CN">红包里没有钱，有一个技能。打开看看是哪一个。<span lang="en"> No money inside: one skill, picked for you.</span></p></div></div>
+  <p style="text-align:center;margin:26px 0"><button id="open" type="button" class="env" aria-label="Open the red envelope · 打开红包"><span aria-hidden="true">福</span></button></p>
+  <div id="gift" class="card" role="status" aria-live="polite" hidden></div>
+  <p class="small" style="text-align:center">The pick is made in your browser from a list of 16. Nothing is recorded. <a href="bainian.html" lang="zh-CN">拜年语生成器</a> · <a href="simo.html">Meet Simo</a></p>
+</main>
+<script src="nav.js"></script>
+<script>
+var GIFTS = [["lease-decoder","Read a lease before you sign it","签租约之前，先读懂它","Decode this lease and tell me what to push back on."],["prd-template","Write the product spec","写一份产品需求文档","Write a PRD for a referral feature."],["meeting-notes","Turn a messy meeting into notes","把会议整理成纪要","Turn these notes into decisions and actions."],["executive-summary","Say it in one page","一页纸讲清楚","Summarise this report for the board."],["okr-builder","Set goals you can measure","定出能衡量的目标","Draft OKRs for next quarter from these priorities."],["risk-register","List what could go wrong","把风险列出来","Build a risk register for this launch."],["nda-analyser","Read an NDA with care","仔细看一份保密协议","Analyse this NDA and flag what is unusual."],["contract-review","A first read of a contract","合同初读","Review this contract and summarise the key terms."],["sop-writer","Write down how it is done","把做法写成流程","Write an SOP for customer refunds."],["incident-postmortem","Learn from what broke","从故障中复盘","Write a postmortem for last night's outage."],["user-story-writer","Break work into stories","把工作拆成用户故事","Write user stories for password reset."],["pricing-strategy","Decide what to charge","定价怎么定","Design three pricing tiers for this product."],["onboarding-plan","Plan someone's first ninety days","新人前九十天的安排","Create a 30/60/90-day plan for a new designer."],["stakeholder-update","Tell people where things stand","向相关方通报进展","Write this week's stakeholder update."],["law-bilingual-clause-aligner","Line up two language versions","中英文条款对照","Align these English and Chinese clauses and show where they differ."],["law-delay-chronology","Build a delay chronology","整理工期延误时间线","Build a chronology of delay events from these letters."]];
+var el = function (tag, text) { var e = document.createElement(tag); if (text) e.textContent = text; return e; };
+document.getElementById('open').addEventListener('click', function () {
+  var g = GIFTS[Math.floor(Math.random() * GIFTS.length)], box = document.getElementById('gift');
+  box.textContent = '';
+  var zh = el('h2', g[2]); zh.lang = 'zh-CN'; box.appendChild(zh);
+  box.appendChild(el('p', g[1]));
+  var say = el('p'); say.appendChild(el('strong', 'Say: ')); say.appendChild(el('span', '"' + g[3] + '"')); box.appendChild(say);
+  var a = el('a', 'Open the skill · 打开技能'); a.className = 'btn primary'; a.href = 'https://github.com/mohitagw15856/pm-claude-skills/blob/main/skills/' + encodeURIComponent(g[0]) + '/SKILL.md'; box.appendChild(a);
+  box.hidden = false;
+});
+</script>
+</body>
+</html>

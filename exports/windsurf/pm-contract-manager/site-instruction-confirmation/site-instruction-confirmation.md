@@ -76,5 +76,5 @@ One row: description, instructed by, date, form, confirmation reference, status.
 - "Record an instruction given by message"
 - "把监理口头指令书面确认一下"
 
-<!-- pm-claude-skills v94.0.0 | skill: site-instruction-confirmation | source: skills/site-instruction-confirmation/SKILL.md | sha256: 0797ff7f33ed10cb6ddaf523079278bc67984600ba630e61fbad45702d1b2e56 | licence: MIT
+<!-- pm-claude-skills v95.0.0 | skill: site-instruction-confirmation | source: skills/site-instruction-confirmation/SKILL.md | sha256: 0797ff7f33ed10cb6ddaf523079278bc67984600ba630e61fbad45702d1b2e56 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

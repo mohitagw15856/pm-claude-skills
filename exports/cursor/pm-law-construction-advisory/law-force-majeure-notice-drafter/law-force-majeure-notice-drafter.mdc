@@ -77,5 +77,5 @@ Follow-up notices, updates, and the notice when the event ends.
 - "The port is closed, we cannot deliver: notify"
 - "法律变更通知怎么写"
 
-<!-- pm-claude-skills v94.0.0 | skill: law-force-majeure-notice-drafter | source: skills/law-force-majeure-notice-drafter/SKILL.md | sha256: 414a1e180d7915f5ff5a2e6da3e786d4df8946d7b467dc4cf9990cd83964830f | licence: MIT
+<!-- pm-claude-skills v95.0.0 | skill: law-force-majeure-notice-drafter | source: skills/law-force-majeure-notice-drafter/SKILL.md | sha256: 414a1e180d7915f5ff5a2e6da3e786d4df8946d7b467dc4cf9990cd83964830f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

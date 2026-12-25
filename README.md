@@ -13,27 +13,43 @@
 </p>
 <p align="center"><sub>Main sponsors: 1 of 3 places taken, 2 open · <a href="#-sponsor-this-project">Sponsor this project</a>: who you reach, what you can book and the terms</sub></p>
 
-> <img src="docs/brand/simo-wave.svg" width="72" align="right" alt="Simo, the PM Skills mascot, waving hello">
->
-> ### 🔎 Meet Simo 司墨. She finds four mistakes in a bilingual contract in one second, with no AI in it
-> <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-checker.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-checker-light.svg"><img src="docs/readme-assets/simo-checker.svg" width="100%" alt="Simo, the PM Skills mascot, a small cartoon lawyer in a black robe, reads a bilingual contract through a magnifying glass. Four mistakes appear one after another: the sum in words does not match the digits, the two languages give different periods, a credit code has a wrong check character, and one party is spelled two ways."></picture>
->
-> **[Drop a contract on this page](https://mohitagw15856.github.io/pm-claude-skills/law-checker.html).** It checks the sum in words (大写) against the digits, the English version against the Chinese, defined terms and cross-references, credit codes, and the personal data a paper holds. There is no model in it, so it cannot make anything up, and the page is not allowed to make a network request, so the contract cannot leave your browser. Open the network tab and watch nothing happen.
->
-> Ten such checks from a terminal, working days on the mainland calendar included: **[the ten checks](docs/law/CHECKS.md)** · for a legal team in Beijing: **[北京的法律团队从这里开始](docs/law/BEIJING.md)** · what each legal skill has and has not been tested on: **[warranty cards](https://mohitagw15856.github.io/pm-claude-skills/law-warranty.html)**
+### 🔎 Meet Simo 思墨. She finds four mistakes in a bilingual contract in one second, with no AI in it
 
-> ### ⚖️ New for cross-border legal teams: forty-nine skills · 涉外法律团队新增四十九个技能
-> For lawyers advising on **international construction projects and outbound investment**, in English and Chinese. They state no law, and they run on a local model, so client material stays on your machine.
->
-> | If you work on | Start with |
-> |---|---|
-> | Construction advisory | [Particular conditions comparison](skills/law-particular-conditions-comparison/SKILL.md) · [Notice tracker](skills/law-contract-notice-tracker/SKILL.md) · [Back-to-back subcontract check](skills/law-subcontract-back-to-back-check/SKILL.md) · [Bond call response](skills/law-bond-call-response/SKILL.md) |
-> | Construction disputes | [Delay chronology](skills/law-delay-chronology/SKILL.md) · [Extension of time narrative](skills/law-eot-claim-narrative/SKILL.md) · [Termination notice check](skills/law-termination-notice-check/SKILL.md) · [Quantum schedule](skills/law-quantum-claim-schedule/SKILL.md) |
-> | Outbound investment | [Due diligence request list](skills/law-dd-request-list/SKILL.md) · [Red-flag report](skills/law-dd-red-flag-report/SKILL.md) · [Joint venture and consortium review](skills/law-jv-consortium-review/SKILL.md) · [Concession and offtake first read](skills/law-concession-offtake-review/SKILL.md) |
-> | State-owned and listed clients · 国企与上市公司 | [Internal approval paper 上会材料](skills/law-soe-approval-paper/SKILL.md) · [Board risk memo 董事会风险提示](skills/law-board-risk-memo-zh/SKILL.md) · [Disclosure questions](skills/law-listed-disclosure-questions/SKILL.md) |
-> | Two languages · 中英文 | [Bilingual clause aligner 条款对照](skills/law-bilingual-clause-aligner/SKILL.md) · [Plain Chinese client explainer](skills/law-client-explainer-zh/SKILL.md) · [Local counsel instruction](skills/law-local-counsel-instruction/SKILL.md) |
->
-> **[The guide for law firms](docs/LAW-FIRMS.md)** · [the page](https://mohitagw15856.github.io/pm-claude-skills/law-firms.html) · [A sample matter with real outputs](examples/matters/kestrel-ridge/README.md) · [what was measured](docs/LEGAL-MEASUREMENT.md) · [for the risk committee](docs/law/RISK-COMMITTEE-PACK.md) · [ten checks with no model](docs/law/CHECKS.md) · [中文译本](skills-i18n/zh/README.md) · None has been reviewed by a practising lawyer yet: [be the first](https://mohitagw15856.github.io/pm-claude-skills/review.html).
+<a href="https://mohitagw15856.github.io/pm-claude-skills/law-checker.html"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-checker.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-checker-light.svg"><img src="docs/readme-assets/simo-checker.svg" width="100%" alt="Simo, the PM Skills mascot, a small cartoon lawyer in a black robe, reads a bilingual contract through a magnifying glass. Four mistakes appear one after another: the sum in words does not match the digits, the two languages give different periods, a credit code has a wrong check character, and one party is spelled two ways."></picture></a>
+
+<p align="center"><b><a href="https://mohitagw15856.github.io/pm-claude-skills/law-checker.html">Ask Simo to check your contract</a></b> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-museum.html">the mistake museum</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo.html">meet Simo</a> · <a href="docs/BRAND.md">stickers, comics and her rules</a></p>
+
+<details><summary>What she checks, and the ten checks from a terminal</summary>
+
+**[Drop a contract on this page](https://mohitagw15856.github.io/pm-claude-skills/law-checker.html).** It checks the sum in words (大写) against the digits, the English version against the Chinese, defined terms and cross-references, credit codes, and the personal data a paper holds. There is no model in it, so it cannot make anything up, and the page is not allowed to make a network request, so the contract cannot leave your browser. Open the network tab and watch nothing happen.
+
+Ten such checks from a terminal, working days on the mainland calendar included: **[the ten checks](docs/law/CHECKS.md)** · for a legal team in Beijing: **[北京的法律团队从这里开始](docs/law/BEIJING.md)** · what each legal skill has and has not been tested on: **[warranty cards](https://mohitagw15856.github.io/pm-claude-skills/law-warranty.html)**
+
+</details>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-law.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-law-light.svg"><img src="docs/readme-assets/simo-says-law.svg" width="100%" alt="Simo says: For legal teams, in English and 中文. Forty-nine skills. They state no law and can run on your own machine."></picture></p>
+
+<details><summary>Where to start, by the work you do · 按业务找技能</summary>
+
+For lawyers advising on **international construction projects and outbound investment**, in English and Chinese. They state no law, and they run on a local model, so client material stays on your machine.
+
+| If you work on | Start with |
+|---|---|
+| Construction advisory | [Particular conditions comparison](skills/law-particular-conditions-comparison/SKILL.md) · [Notice tracker](skills/law-contract-notice-tracker/SKILL.md) · [Back-to-back subcontract check](skills/law-subcontract-back-to-back-check/SKILL.md) · [Bond call response](skills/law-bond-call-response/SKILL.md) |
+| Construction disputes | [Delay chronology](skills/law-delay-chronology/SKILL.md) · [Extension of time narrative](skills/law-eot-claim-narrative/SKILL.md) · [Termination notice check](skills/law-termination-notice-check/SKILL.md) · [Quantum schedule](skills/law-quantum-claim-schedule/SKILL.md) |
+| Outbound investment | [Due diligence request list](skills/law-dd-request-list/SKILL.md) · [Red-flag report](skills/law-dd-red-flag-report/SKILL.md) · [Joint venture and consortium review](skills/law-jv-consortium-review/SKILL.md) · [Concession and offtake first read](skills/law-concession-offtake-review/SKILL.md) |
+| State-owned and listed clients · 国企与上市公司 | [Internal approval paper 上会材料](skills/law-soe-approval-paper/SKILL.md) · [Board risk memo 董事会风险提示](skills/law-board-risk-memo-zh/SKILL.md) · [Disclosure questions](skills/law-listed-disclosure-questions/SKILL.md) |
+| Two languages · 中英文 | [Bilingual clause aligner 条款对照](skills/law-bilingual-clause-aligner/SKILL.md) · [Plain Chinese client explainer](skills/law-client-explainer-zh/SKILL.md) · [Local counsel instruction](skills/law-local-counsel-instruction/SKILL.md) |
+
+**[The guide for law firms](docs/LAW-FIRMS.md)** · [the page](https://mohitagw15856.github.io/pm-claude-skills/law-firms.html) · [A sample matter with real outputs](examples/matters/kestrel-ridge/README.md) · [what was measured](docs/LEGAL-MEASUREMENT.md) · [for the risk committee](docs/law/RISK-COMMITTEE-PACK.md) · [ten checks with no model](docs/law/CHECKS.md) · [中文译本](skills-i18n/zh/README.md) · None has been reviewed by a practising lawyer yet: [be the first](https://mohitagw15856.github.io/pm-claude-skills/review.html).
+
+</details>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-what.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-what-light.svg"><img src="docs/readme-assets/simo-says-what.svg" width="100%" alt="Simo says: A skill is one page of notes. Your AI reads it, then works like someone who has done the job before."></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-explains.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-explains-light.svg"><img src="docs/readme-assets/simo-explains.svg" width="100%" alt="Simo explains how a skill works in three steps. One: you ask, for example check this lease before I sign. Two: your AI opens one skill, a page of notes on how to do that job. Three: a careful answer comes back, with ranked risks, what to ask for and what it costs."></picture></p>
+
+<details><summary>The same thing in one paragraph</summary>
 
 > **Your landlord kept your deposit. You got laid off on a Tuesday. Your boss wants the PRD by Friday.**
 > Generic AI is a very confident intern. **PM Skills** is the senior colleague's notes: 1876 of them, one markdown file each. *(PM stands for Professional. Yes, we get asked.)*
@@ -42,7 +58,11 @@
 **PM Skills is a free, open-source library of 1876 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file that teaches an AI assistant to do one professional task to a senior standard: write a PRD, decode a lease, run a postmortem, or set limits before an AI agent pays for anything. A skill carries the framework, an output template, quality checks and anti-patterns. MIT-licensed. Works with Claude, ChatGPT, Gemini, Cursor and Codex, and as paste cards for agent apps such as Meta Muse, ChatGPT Dots and Tasks in Gemini.
 <!-- End AEO Capsule -->
 
+</details>
+
 ## ⚡ Install in 30 seconds
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-install.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-install-light.svg"><img src="docs/readme-assets/simo-says-install.svg" width="100%" alt="Simo says: One line installs it. It only copies text files. Delete them and it is gone."></picture></p>
 
 ```bash
 npx pm-claude-skills add                                            # any tool: Cursor, Codex, Windsurf, Cline, Zed…
@@ -53,9 +73,15 @@ npx skills add mohitagw15856/pm-claude-skills                        # the skill
 
 [![skills.sh installs](https://skills.sh/b/mohitagw15856/pm-claude-skills)](https://skills.sh/mohitagw15856/pm-claude-skills)
 
+<details><summary>What installing does, and instructions for each tool</summary>
+
 Then just say what you need: *"Decode this job ad and tell me where I am weak."* Nothing here can break your setup: a skill is a markdown file your AI reads; installing copies text files, uninstalling deletes them. [Read one first](skills/lease-decoder/SKILL.md). Per-tool instructions: [docs/installation.md](docs/installation.md) · ChatGPT and Gemini: copy from [`exports/`](https://github.com/mohitagw15856/pm-claude-skills/tree/exports) · MCP: `claude mcp add pm-skills -- npx -y -p pm-claude-skills pm-claude-skills-mcp` · **No install at all:** point any MCP client at the hosted broker `https://pm-skills-mcp.pm-claude-skills.workers.dev/mcp` ([how it works](docs/BROKER.md)) · **Starting a team?** clone a [starter template](docs/STARTERS.md) for your role · **No network?** every release ships an [offline bundle](docs/OFFLINE-BUNDLE.md) you can serve on a laptop
 
+</details>
+
 ## ▶ Try it right now
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-try.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-try-light.svg"><img src="docs/readme-assets/simo-says-try.svg" width="100%" alt="Simo says: Paste this and watch three skills load. One request in plain words, three finished documents back."></picture></p>
 
 Install, then paste this into your assistant:
 
@@ -65,9 +91,13 @@ Turn them into a one-page PRD, a risk register with owners, and a
 stakeholder update I can send to leadership today.
 ```
 
+<details><summary>What happens when you send that</summary>
+
 Your assistant loads [user-interview-synthesis](skills/user-interview-synthesis/SKILL.md), [prd-template](skills/prd-template/SKILL.md) and [stakeholder-update](skills/stakeholder-update/SKILL.md) and returns the three documents, not advice about writing them. Not a PM? The same library covers engineers, job seekers, students, founders and 中文用户, below.
 
-> **One request to your AI, one finished deliverable back: the PRD, the stakeholder update and the decision call, at a senior product manager's standard.**
+**One request to your AI, one finished deliverable back: the PRD, the stakeholder update and the decision call, at a senior product manager's standard.**
+
+</details>
 
 <p align="center">
   <a href="https://mohitagw15856.github.io/pm-claude-skills/">
@@ -116,6 +146,10 @@ Your assistant loads [user-interview-synthesis](skills/user-interview-synthesis/
 
 ## 🔄 Keep it updated
 
+Run the install command again. That is the whole update.
+
+<details><summary>Every way to update, and where to get help</summary>
+
 Skills improve every week. Whichever way you installed, updating is one step.
 
 | You installed with | Update with |
@@ -128,9 +162,17 @@ Skills improve every week. Whichever way you installed, updating is one step.
 
 Stuck? The **[FAQ](docs/faq/README.md)** answers the common questions in English, [简体中文](docs/faq/zh-CN.md), [繁體中文](docs/faq/zh-TW.md), [日本語](docs/faq/ja.md), [한국어](docs/faq/ko.md), [Español](docs/faq/es.md) and [Português](docs/faq/pt-BR.md).
 
+</details>
+
 ## 🤖 AI agents: Claude Duet, Meta Muse, Gemini, ChatGPT Dots and more
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-agents.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-agents-light.svg"><img src="docs/readme-assets/simo-says-agents.svg" width="100%" alt="Simo says: I work with the agent you already use. Claude, ChatGPT, Gemini, Cursor, Codex and the ones you text."></picture></p>
+
+<details><summary>Why an agent that acts for you needs different habits</summary>
+
 An agent that acts for you needs habits a chat assistant does not: a yes before every charge, a receipt after every action, limits on what it may share. The library is set up for the agent apps people are using now, and every skill reaches them one of three ways.
+
+</details>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/agents-routes.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/agents-routes-light.svg"><img src="docs/readme-assets/agents-routes.svg" width="100%" alt="Three routes for a skill into an AI agent: a paste card for any agent with a chat box such as Meta Muse, ChatGPT Dots, Tasks in Gemini and agents you text; a skills folder for coding agents and Claude; and a read-only connector. Every card says the skill never authorises sending, paying or booking." /></picture></p>
 
@@ -193,6 +235,8 @@ Muse sends mail, fills forms, runs scheduled tasks and checks out. The [pm-muse]
 
 ## 🥊 The demo
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-demo.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-demo-light.svg"><img src="docs/readme-assets/simo-says-demo.svg" width="100%" alt="Simo says: Same question, two answers. Left: a generic AI. Right: the same AI after reading one skill."></picture></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/before-after.svg">
@@ -214,7 +258,11 @@ Muse sends mail, fills forms, runs scheduled tasks and checks out. The [pm-muse]
   </tr>
 </table>
 
+<details><summary>More to see: the showcase, clips and skills by topic</summary>
+
 More to see: the **[Showcase gallery](docs/SHOWCASE.md)** has the Playground, the tech tree, Galaxy 3D and Skill City. Short **[skill clips](https://mohitagw15856.github.io/pm-claude-skills/clips.html)** show what ten skills produce, and **[skills by topic](https://mohitagw15856.github.io/pm-claude-skills/topic/)** groups them by the job you have.
+
+</details>
 
 ## 🧭 How it works
 
@@ -228,13 +276,7 @@ A skill is one plain-markdown SKILL.md file: a description that tells your assis
 
 ## 🧑‍🤝‍🧑 Pick your path
 
-<table><tr><td width="72">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-wave.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-wave-light.svg">
-  <img src="docs/readme-assets/simo-wave.svg" width="64" alt="Simo, the PM Skills mascot, waving hello" />
-</picture>
-</td><td><b>Hi, I'm Simo.</b> Pick the card that sounds most like you. Each one opens three starter skills with a prompt you can copy.</td></tr></table>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-path.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-path-light.svg"><img src="docs/readme-assets/simo-says-path.svg" width="100%" alt="Simo says: Hi, I am Simo. Which one sounds like you? Each card opens three starter skills with a prompt you can copy."></picture></p>
 
 <p align="center">
   <a href="docs/start/product-manager.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/path-product-manager.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/path-product-manager-light.svg"><img src="docs/readme-assets/path-product-manager.svg" width="32%" alt="Product manager: PRDs, updates, meeting notes. 3 starter skills." /></picture></a>
@@ -249,7 +291,7 @@ A skill is one plain-markdown SKILL.md file: a description that tells your assis
 
 ## 🗺 What you can do
 
-The product-management core first, then the bundles everyone borrows. Each one is a real bundle in [`plugins/`](plugins/).
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-can.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-can-light.svg"><img src="docs/readme-assets/simo-says-can.svg" width="100%" alt="Simo says: Tell me the job, not the tool. Open the table to see what each bundle gives you and what you bring."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/bundles.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/bundles-light.svg"><img src="docs/readme-assets/bundles.svg" width="100%" alt="Pick the job you have this week: thirteen bundles, from turning research into decisions and writing the PRD to reading before you sign and landing the next job, each with its number of skills." /></picture></p>
 
@@ -279,18 +321,27 @@ Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-c
 
 ## 🇨🇳 中文用户
 
-**用中文提问即可。** 三十一个面向中文用户的技能包：周报述职（[pm-china-work](plugins/pm-china-work/)）、考公考研（[pm-china-exams](plugins/pm-china-exams/)）、劳动合同与补偿（[pm-china-life](plugins/pm-china-life/)）、外贸、制造业、合规、出海等，79 个技能有简体中文版、27 个有繁体中文版。
-国内安装：`npx --registry=https://registry.npmmirror.com pm-claude-skills add`，镜像与离线包见 [docs/CHINA.md](docs/CHINA.md)。
-新增：电商运营（[pm-china-ecommerce](plugins/pm-china-ecommerce/)）、创业与政策申报（[pm-china-startup](plugins/pm-china-startup/)）、留学与海归（[pm-china-study-abroad](plugins/pm-china-study-abroad/)）；[微信小程序技能查找器](integrations/wechat-miniprogram/README.md)、[uTools](integrations/utools/README.md) 与 [Quicker](integrations/quicker/README.md) 插件；结果一键写回[飞书文档、语雀、钉钉文档](integrations/writeback-cn/README.md)；Qwen Code、iFlow、Kimi 可直接安装：`npx pm-claude-skills add --agent qwen`。
-会办事的 AI 助理（豆包小豆、元宝小元、千问、Kimi）：[pm-china-agents](plugins/pm-china-agents/) 五个技能，先立规矩再授权、验证码不给、限额设在支付应用里；[中文技能卡](https://mohitagw15856.github.io/pm-claude-skills/cards-zh.html)扫码即用，说明见 [docs/zh/agent-apps.md](docs/zh/agent-apps.md)。
-本次新增：车间一线（[pm-china-factory-floor](plugins/pm-china-factory-floor/)）、小店老板（[pm-china-small-shop](plugins/pm-china-small-shop/)）、机关与事业单位（[pm-china-public-sector](plugins/pm-china-public-sector/)）、家长（[pm-china-family-learning](plugins/pm-china-family-learning/)）；[长辈语音版](https://mohitagw15856.github.io/pm-claude-skills/cn-voice.html)、[技能长图](https://mohitagw15856.github.io/pm-claude-skills/cn-long-image.html)、[企业微信侧边栏](docs/zh/wecom-sidebar.md)；国产模型只填密钥即可（`PM_SKILLS_COMPAT_PRESET=deepseek`）。中文找技能的准确率和没查过的部分，见[中国版年度报告](docs/reports/china-2026.md)。
-涉外法律团队：中英文条款对照、通知义务清单、仲裁条款检查、境外律师委托函、尽调清单、保函索赔应对、国企上会材料等四十九个技能，可在本机模型上运行，见[给在华国际律所的说明](docs/LAW-FIRMS.md#中文说明)。
-试着说："帮我写周报" · "公司要裁我，能拿多少补偿？" · "下个月公务员面试，帮我模拟一轮。"
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-zh.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-zh-light.svg"><img src="docs/readme-assets/simo-says-zh.svg" width="100%" alt="Simo says: 中文用户从这里开始。 三个入门技能，每个都附一句可以直接复制的提问。"></picture></p>
+
+试着说："帮我写周报" · "公司要裁我，能拿多少补偿？" · "下个月公务员面试，帮我模拟一轮。"  
 完整中文说明（技能包全表、常见问题、国内工具与本地模型、海报与分享卡）：**[简体中文 README](README.zh-CN.md)** · 港台用户：[繁體中文 README](README.zh-TW.md)
+
+<details><summary>全部中文技能包、国内安装与会办事的 AI 助理</summary>
+
+**用中文提问即可。** 三十一个面向中文用户的技能包：周报述职（[pm-china-work](plugins/pm-china-work/)）、考公考研（[pm-china-exams](plugins/pm-china-exams/)）、劳动合同与补偿（[pm-china-life](plugins/pm-china-life/)）、外贸、制造业、合规、出海等，79 个技能有简体中文版、27 个有繁体中文版。  
+国内安装：`npx --registry=https://registry.npmmirror.com pm-claude-skills add`，镜像与离线包见 [docs/CHINA.md](docs/CHINA.md)。  
+新增：电商运营（[pm-china-ecommerce](plugins/pm-china-ecommerce/)）、创业与政策申报（[pm-china-startup](plugins/pm-china-startup/)）、留学与海归（[pm-china-study-abroad](plugins/pm-china-study-abroad/)）；[微信小程序技能查找器](integrations/wechat-miniprogram/README.md)、[uTools](integrations/utools/README.md) 与 [Quicker](integrations/quicker/README.md) 插件；结果一键写回[飞书文档、语雀、钉钉文档](integrations/writeback-cn/README.md)；Qwen Code、iFlow、Kimi 可直接安装：`npx pm-claude-skills add --agent qwen`。  
+会办事的 AI 助理（豆包小豆、元宝小元、千问、Kimi）：[pm-china-agents](plugins/pm-china-agents/) 五个技能，先立规矩再授权、验证码不给、限额设在支付应用里；[中文技能卡](https://mohitagw15856.github.io/pm-claude-skills/cards-zh.html)扫码即用，说明见 [docs/zh/agent-apps.md](docs/zh/agent-apps.md)。  
+本次新增：车间一线（[pm-china-factory-floor](plugins/pm-china-factory-floor/)）、小店老板（[pm-china-small-shop](plugins/pm-china-small-shop/)）、机关与事业单位（[pm-china-public-sector](plugins/pm-china-public-sector/)）、家长（[pm-china-family-learning](plugins/pm-china-family-learning/)）；[长辈语音版](https://mohitagw15856.github.io/pm-claude-skills/cn-voice.html)、[技能长图](https://mohitagw15856.github.io/pm-claude-skills/cn-long-image.html)、[企业微信侧边栏](docs/zh/wecom-sidebar.md)；国产模型只填密钥即可（`PM_SKILLS_COMPAT_PRESET=deepseek`）。中文找技能的准确率和没查过的部分，见[中国版年度报告](docs/reports/china-2026.md)。  
+涉外法律团队：中英文条款对照、通知义务清单、仲裁条款检查、境外律师委托函、尽调清单、保函索赔应对、国企上会材料等四十九个技能，可在本机模型上运行，见[给在华国际律所的说明](docs/LAW-FIRMS.md#中文说明)。
+
+</details>
 
 ## 🆕 What's new
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/releases.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/releases-light.svg"><img src="docs/readme-assets/releases.svg" width="100%" alt="What's new, release by release: v91.0.0 Evidence and plumbing, v92.0.0 Trust and horizons, v93.0.0 Sharp tools and v94.0.0 Proof and a face, the latest." /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-new.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-new-light.svg"><img src="docs/readme-assets/simo-says-new.svg" width="100%" alt="Simo says: New this release. The full list is one click away. I keep the old ones too."></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/releases.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/releases-light.svg"><img src="docs/readme-assets/releases.svg" width="100%" alt="What's new, release by release: v92.0.0 Trust and horizons, v93.0.0 Sharp tools, v94.0.0 Proof and a face and v95.0.0 Simo everywhere, the latest." /></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/v88-adds.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/v88-adds-light.svg"><img src="docs/readme-assets/v88-adds.svg" width="100%" alt="What v88 adds, in three groups: for China, learned from new AI companies, and for the long run. The list is in the table below."></picture></p>
 
@@ -298,7 +349,8 @@ Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-c
 
 | Release | What it adds | Try saying |
 |---|---|---|
-| **[v94.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/latest)** Proof and a face | What a script can count about every skill, with the unflattering parts left in: the descriptions are bigger than a context window, an English routing benchmark with a new ranker, a trust tier for every skill, and instruction coverage on the published outputs. Paired with-and-without tests and a novelty measure, built and waiting for a run. Tools for long runs: checkpoints, an evidence pack per decision, a review budget and a signed commitment record. And a mascot, [Simo 司墨](docs/BRAND.md). No new skill. [The ledger](docs/PROOF-AND-A-FACE.md) | `node scripts/routing-eval.mjs shortlist "we need a spec for the referral feature"` · `node scripts/library-facts.mjs` |
+| **[v95.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/latest)** Simo everywhere | The mascot put to work. The contract checker is now [Ask Simo](https://mohitagw15856.github.io/pm-claude-skills/law-checker.html) and her face follows the result. [A mistake museum](https://mohitagw15856.github.io/pm-claude-skills/simo-museum.html), [a studio](https://mohitagw15856.github.io/pm-claude-skills/simo-studio.html), a red envelope page, a desk card, briefing slides and a page for missing addresses. Sixteen stickers, comics, twelve rule cards, a badge and a paper figure. She sums up in the terminal. A shorter README. No new skill. [The ledger](docs/SIMO-EVERYWHERE.md) | `node scripts/simo.mjs say tick "Done."` · `node scripts/law-check.mjs all contract.docx` |
+| **[v94.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v94.0.0)** Proof and a face | What a script can count about every skill, with the unflattering parts left in: the descriptions are bigger than a context window, an English routing benchmark with a new ranker, a trust tier for every skill, and instruction coverage on the published outputs. Paired with-and-without tests and a novelty measure, built and waiting for a run. Tools for long runs: checkpoints, an evidence pack per decision, a review budget and a signed commitment record. And a mascot, [Simo 思墨](docs/BRAND.md). No new skill. [The ledger](docs/PROOF-AND-A-FACE.md) | `node scripts/routing-eval.mjs shortlist "we need a spec for the referral feature"` · `node scripts/library-facts.mjs` |
 | **[v93.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v93.0.0)** Sharp tools | Ten document checks that need no model and cannot invent anything (capital-form amounts, bilingual version differences, defined terms, credit codes, working days on the mainland calendar, deadline calendars, glossary, hearing bundles, conflicts, personal data), the same checks as [a page you drop a contract on](https://mohitagw15856.github.io/pm-claude-skills/law-checker.html), two sample matters for a Beijing desk with mistakes planted for the checks to find, matter memory, replay, a one-page map, a read-only door for other agents, signed outputs, a supervisor board, approvals from a phone, a warranty card for every legal skill, and [a ledger that says how far each of the forty got](docs/SHARP-TOOLS.md). No new skill | `node scripts/law-check.mjs bilingual en.docx zh.docx` · drop a contract on the checker page |
 | **[v92.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v92.0.0)** Trust and horizons | Forty items around the skills that exist, and no new skill: a privileged mode that refuses every network address but your own machine, redaction before send, a receipt for every output, a check that no output states a case or statute as fact, a sealed page that runs skills on the browser's own model with the network shut, skills as forms, a second sample matter, an open injection benchmark, and [a ledger that says how far each of the forty got](docs/TRUST-AND-HORIZONS.md) | `node scripts/run-matter.mjs --plan --privileged` · open the sealed page and paste a document |
 | **[v91.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v91.0.0)** Evidence and plumbing | A sample matter for the legal skills, with the unedited output of twenty-one of them from a laptop model; a browser demo, Word output with tracked changes, a review form that needs no account and Chinese translations; packs for in-house counsel and site contract managers; one file per profession; a quarterly corrections note; one release workflow in place of fourteen | "Turn this output into a Word document and show what changed since the last draft." |
@@ -314,7 +366,11 @@ Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-c
 | **[v83.2.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v83.2.0)** Duet support | 21 Duet-ready skills for Claude Duet and other proactive agents: standing orders, approval policies, a kill switch, small-business watchers (cash, payroll, signatures, CRM, store), team charters, an injection drill, a fake-apps sandbox, starter packs and an Add to Claude ZIP for every skill | *"Write standing orders for my Duet"* · *"Watch my Stripe and Xero every morning"* |
 | **[v83.0.0](https://github.com/mohitagw15856/pm-claude-skills/releases/tag/v83.0.0)** For everyone, everywhere | Easy Read, Teach me, voice and mixed-language questions, local rules for your place, a skill for every form, newcomer, informal-economy, disability and after-a-disaster skills, the library offline on a Raspberry Pi, a USSD menu for any phone, right-click any file, skill apps, partner checks and an expert-graded jobs exam | *"Explain this P60 to me"* · *"मेरा landlord deposit नहीं दे रहा"* |
 
-**New in v94.0:** proof and a face; no new skills. Measured, not claimed: what a script can count about every skill, with the unflattering parts left in. The descriptions alone are bigger than a 200,000-token window, so [the library needs a router](docs/ROUTING.md), and today's routers put the right skill in the first five for between 12% and 57% of natural English requests. Nine in ten skills are [instructions only and cannot run anything by themselves](docs/LIBRARY-FACTS.md). The tools for the number that matters most, with the skill against without, are built and waiting for a run: [the whole ledger](docs/PROOF-AND-A-FACE.md). And the project now has a face: [meet Simo 司墨](docs/BRAND.md), a small lawyer in a black robe who reads everything twice.
+**New in v95.0:** Simo everywhere; no new skills. The checker is now [Ask Simo](https://mohitagw15856.github.io/pm-claude-skills/law-checker.html), there is [a mistake museum](https://mohitagw15856.github.io/pm-claude-skills/simo-museum.html), [a studio](https://mohitagw15856.github.io/pm-claude-skills/simo-studio.html) to make your own picture, stickers, comics and rule cards, and this README is shorter. [The ledger](docs/SIMO-EVERYWHERE.md).
+
+<details><summary>Earlier releases, in words</summary>
+
+**New in v94.0:** proof and a face; no new skills. Measured, not claimed: what a script can count about every skill, with the unflattering parts left in. The descriptions alone are bigger than a 200,000-token window, so [the library needs a router](docs/ROUTING.md), and today's routers put the right skill in the first five for between 12% and 57% of natural English requests. Nine in ten skills are [instructions only and cannot run anything by themselves](docs/LIBRARY-FACTS.md). The tools for the number that matters most, with the skill against without, are built and waiting for a run: [the whole ledger](docs/PROOF-AND-A-FACE.md). And the project now has a face: [meet Simo 思墨](docs/BRAND.md), a small lawyer in a black robe who reads everything twice.
 
 **New in v93.0:** sharp tools, most of them with no model in them, and no new skills. [Ten document checks](docs/law/CHECKS.md) a lawyer can verify by eye, in a terminal or on [a page you drop a contract on](https://mohitagw15856.github.io/pm-claude-skills/law-checker.html); two invented matters for a Beijing desk, [Selwa Corridor](examples/matters/selwa-corridor/README.md) and [Lantern Quay](examples/matters/lantern-quay/README.md), with mistakes planted for the checks to find; a [start page for a legal team in Beijing](docs/law/BEIJING.md) and one [for a company's legal department](docs/law/IN-HOUSE-START.md); [tools for working on a matter](docs/MATTER-TOOLS.md) (memory, replay, [a map on one page](https://mohitagw15856.github.io/pm-claude-skills/matters/kestrel-ridge-map.html), a read-only door for other agents, signatures, a supervisor board, approvals from a phone); [a warranty card for every legal skill](https://mohitagw15856.github.io/pm-claude-skills/law-warranty.html) and a [register for named reviewers](docs/law/REVIEWERS.md), which is empty; [Mandarin dictation on the device](https://mohitagw15856.github.io/pm-claude-skills/dictation.html) and [fifty forms for the same advice](https://mohitagw15856.github.io/pm-claude-skills/advice-styles.html). What is built, what is untried and what is only a draft: [the ledger](docs/SHARP-TOOLS.md).
 
@@ -338,6 +394,8 @@ Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-c
 
 **New in v84:** local rules for [the Gulf](plugins/pm-mena/), [Brazil and Mexico](plugins/pm-latam/), [Germany](plugins/pm-dach/) and [Nigeria, Kenya and South Africa](plugins/pm-africa/) (with a [USSD menu](integrations/ussd/README.md#the-africa-menu) for any phone); bundles for [nursing](plugins/pm-nursing/), [farming](plugins/pm-agriculture/), [shop-floor retail](plugins/pm-retail-shopfloor/), [sports coaching](plugins/pm-sports-coaching/), [procurement](plugins/pm-procurement/) and [PhD work](plugins/pm-phd/); Arabic, German and French translations in the [side-by-side reader](https://mohitagw15856.github.io/pm-claude-skills/compare-lang.html), right-to-left where the language is; [one model registry](docs/MODELS.md) with [per-skill model and effort guidance](docs/MODEL-GUIDANCE.md) (`run <skill> --auto-model`); and [missions](docs/MISSIONS.md), which chain typed pipelines into one resumable run.
 
+</details>
+
 **Reaching everyone (v83):** read any skill in [Easy Read](https://mohitagw15856.github.io/pm-claude-skills/index.html?easy=1), have it [teach you](https://mohitagw15856.github.io/pm-claude-skills/index.html?teach=1) instead of doing it, [ask by voice](https://mohitagw15856.github.io/pm-claude-skills/how.html) in your own language (Hinglish and Taglish included), look up [any form](https://mohitagw15856.github.io/pm-claude-skills/forms.html), open a skill [as an app](https://mohitagw15856.github.io/pm-claude-skills/use.html), or use it with no internet: [on a Raspberry Pi](box/README.md), over [USSD on a basic phone](integrations/ussd/README.md), or [from the right-click menu](integrations/right-click/README.md) with a free local model.
 
 </details>
@@ -346,7 +404,7 @@ Everything older: **[CHANGELOG.md](CHANGELOG.md)** · the write-ups: [docs/WHATS
 
 ## ✅ Trust and quality
 
-An honest summary of what is checked, measured and still unreviewed, computed from the repo on every change:
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-trust.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-trust-light.svg"><img src="docs/readme-assets/simo-says-trust.svg" width="100%" alt="Simo says: I count. I do not guess. Every number here comes from a script you can run yourself."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/trust.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/trust-light.svg"><img src="docs/readme-assets/trust.svg" width="100%" alt="Trust and quality in numbers: skills that pass SkillCheck on every change, skills with eval cases, measured skills and their average score, hostile documents in the injection suite, translations, and how many high-stakes skills have an expert review." /></picture></p>
 
@@ -370,30 +428,53 @@ An honest summary of what is checked, measured and still unreviewed, computed fr
 
 ## ❓ Questions people ask
 
-### What is an Agent Skill?
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-faq.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-faq-light.svg"><img src="docs/readme-assets/simo-says-faq.svg" width="100%" alt="Simo says: People ask me these. Short answers. Open one."></picture></p>
+
+<details><summary><b>What is an Agent Skill?</b></summary>
+
 An Agent Skill is a folder with a `SKILL.md` file: a short description that tells an AI assistant when to load it, then the method, output template and quality checks for one task. The assistant reads it only when your request matches, so a thousand skills cost nothing until one is needed.
 
-### How do I add skills to Claude, ChatGPT or Gemini?
+</details>
+
+<details><summary><b>How do I add skills to Claude, ChatGPT or Gemini?</b></summary>
+
 Run `npx pm-claude-skills add` and pick your tool; it copies the files into that tool's skills folder. In Claude Code, open `/plugin` and search pm-skills. For ChatGPT and Gemini, copy a ready-made export from [`exports/`](exports/) into a custom GPT or Gem. Per-tool steps: [docs/installation.md](docs/installation.md).
 
-### How do I use a skill with Meta Muse, Tasks in Gemini, ChatGPT Dots or an agent I text?
+</details>
+
+<details><summary><b>How do I use a skill with Meta Muse, Tasks in Gemini, ChatGPT Dots or an agent I text?</b></summary>
+
 Most agent apps have no skill upload. Print a paste card with `npx pm-claude-skills agents card <skill> --for <agent>`, paste it into a chat and the agent keeps it. Add `--pocket` for a card under 1,500 characters. Every skill page also has a "Copy as paste card" button. Guide: [docs/AGENT-APPS.md](docs/AGENT-APPS.md).
 
-### Is PM Skills free?
+</details>
+
+<details><summary><b>Is PM Skills free?</b></summary>
+
 Yes. The library is MIT-licensed and free to use, change and share. There is no account, and the skills run in the AI tool you already have.
 
-### Is it only for product managers?
+</details>
+
+<details><summary><b>Is it only for product managers?</b></summary>
+
 No. PM stands for Professional. Product management is the core, and the same library covers engineers, job seekers, students, founders, nurses, teachers and more, in 236 bundles, with packs for China, Japan, Korea, India, the Gulf, Latin America, Germany and Africa.
 
-### How is a skill different from a prompt?
+</details>
+
+<details><summary><b>How is a skill different from a prompt?</b></summary>
+
 A prompt is one request. A skill is the reusable method behind a kind of request: what to ask you for, the structure to produce, the checks to run and the mistakes to avoid. You say what you need in plain words and the assistant loads the right skill itself.
 
-### Does it send my data anywhere?
+</details>
+
+<details><summary><b>Does it send my data anywhere?</b></summary>
+
 No. Skills are text files on your machine, and the CLI and the local MCP server send nothing. Telemetry is off unless you turn it on. See the privacy note under [Trust and quality](#-trust-and-quality).
+
+</details>
 
 ## 🔭 Where this is going
 
-A library that only grows gets worse. From v88 the direction is fewer claims and more evidence:
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-next.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-next-light.svg"><img src="docs/readme-assets/simo-says-next.svg" width="100%" alt="Simo says: Where this is going. Fewer claims, more measurements, and tools that need no model."></picture></p>
 
 | | What it is | Where |
 |---|---|---|
@@ -459,13 +540,15 @@ What it would include, and what it is not: [docs/team-setup.md](docs/team-setup.
 
 ## 🤝 Contributing
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-help.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-help-light.svg"><img src="docs/readme-assets/simo-says-help.svg" width="100%" alt="Simo says: Want to help? Fix a skill, add one, or draw me a new pose."></picture></p>
+
 <p align="center">
   <a href="CONTRIBUTING.md">
     <img src="web/docs-assets/footer.svg" width="100%" alt="The library grows a skill at a time: plant one of your own. One markdown file, one PR." />
   </a>
 </p>
 
-Add a skill by PR ([the standard](SKILL-AUTHORING-STANDARD.md), [CONTRIBUTING](CONTRIBUTING.md)), [request one](https://github.com/mohitagw15856/pm-claude-skills/issues/new?labels=skill-request&title=Skill:%20) and watch it appear on the tech tree, or claim a [good first translation](https://github.com/mohitagw15856/pm-claude-skills/labels/good%20first%20translation). 中文贡献者：[Gitee Issue](https://gitee.com/mohitagw/pm-claude-skills/issues) 也可以。
+Add a skill by PR ([the standard](SKILL-AUTHORING-STANDARD.md), [CONTRIBUTING](CONTRIBUTING.md)), [request one](https://github.com/mohitagw15856/pm-claude-skills/issues/new?labels=skill-request&title=Skill:%20) and watch it appear on the tech tree, or claim a [good first translation](https://github.com/mohitagw15856/pm-claude-skills/labels/good%20first%20translation). 中文贡献者：[Gitee Issue](https://gitee.com/mohitagw/pm-claude-skills/issues) 也可以。 Not a coder? [Propose a new pose for Simo](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=simo-pose.yml).
 
 ### Contributors
 

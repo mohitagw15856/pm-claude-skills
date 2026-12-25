@@ -1,5 +1,7 @@
 # Ten document checks that need no model
 
+<table><tr><td width="76"><img src="../brand/simo-point.svg" width="64" alt="Simo, the PM Skills mascot, pointing to where to start"></td><td><b>In a hurry?</b> Five of these run in your browser: <a href="https://mohitagw15856.github.io/pm-claude-skills/law-checker.html">Ask Simo</a>. To see each mistake with an example, visit <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-museum.html">the mistake museum</a>.</td></tr></table>
+
 Most of what goes wrong in a bilingual contract is not subtle. A figure was changed in one language and not the other. A sum in words does not match the sum in digits. A clause refers to another clause that was renumbered. A party's name is spelled two ways. A deadline was counted across a holiday that became a working Saturday.
 
 A model can find these, sometimes. A script finds them every time, in under a second, and cannot make anything up. These ten are scripts.

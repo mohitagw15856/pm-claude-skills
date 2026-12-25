@@ -1,5 +1,7 @@
 # Installation Guide
 
+<table><tr><td width="76"><img src="brand/simo-point.svg" width="64" alt="Simo, the PM Skills mascot, pointing to where to start"></td><td><b>In a hurry?</b> One line does it: <code>npx pm-claude-skills add</code>. The rest of this page is for one tool at a time.</td></tr></table>
+
 Complete guide to installing and using PM Claude Skills.
 
 ## The fast path: guided setup

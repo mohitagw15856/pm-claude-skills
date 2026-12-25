@@ -15,6 +15,7 @@
 //   --link           symlink instead of copy (native agents; falls back to copy)
 //   --lts            only long-term-support skills, refused unless each SKILL.md matches its pin (docs/LTS.md)
 //   --dry-run        print what would happen without writing
+import { simoSays } from './simo-ascii.mjs';
 import { readdirSync, existsSync, mkdirSync, rmSync, cpSync, symlinkSync, copyFileSync, statSync, readFileSync, writeFileSync, accessSync, constants as fsConstants } from 'node:fs';
 import { join, dirname, basename, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -943,6 +944,8 @@ function changelog(opts) {
 }
 
 const HELP = `pm-claude-skills — install professional Agent Skills into any AI coding tool.
+
+${simoSays('wave', 'Hi, I am Simo. Say what you need done, and I will find the skill.')}
 
 👋 New here? Two fast ways to start:
   • No install — try any skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/

@@ -1,4 +1,4 @@
-// Simo (司墨, "keeper of the ink"), the PM Skills mascot: a small lawyer in the black robe
+// Simo (思墨, "thought and ink"), the PM Skills mascot: a small lawyer in the black robe
 // and red scarf worn in court in China, with round glasses and a plum blossom in
 // her hair. She is an original character. This is the only place Simo is drawn;
 // every image of her in the repository is generated from here (see docs/BRAND.md).
@@ -23,7 +23,11 @@ export const POSES = {
   wave: 'waving hello', point: 'pointing to the right', idea: 'with a bright idea', read: 'reading closely with a magnifying glass',
   tick: 'holding up a tick', think: 'thinking it over', sleep: 'asleep', cheer: 'cheering',
   seal: 'pressing a red seal', law: 'holding the scales of justice', brush: 'holding a calligraphy brush',
+  worry: 'looking worried, with a drop of sweat', tea: 'holding a cup of tea',
+  lantern: 'holding a red lantern', mooncake: 'holding a mooncake', zongzi: 'holding a rice dumpling wrapped in leaves', envelope: 'holding out a red envelope',
 };
+// The poses for festivals; the rest are for every day.
+export const FESTIVE = ['lantern', 'mooncake', 'zongzi', 'envelope'];
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 export function simoParts(pose = 'wave', theme = 'light', { animate = true } = {}) {
@@ -86,6 +90,32 @@ export function simoParts(pose = 'wave', theme = 'light', { animate = true } = {
     eyes = eyesHappy;
     arms = `${armL}<g class="simo-brush"><path d="M62.500 55L73 30" stroke="${B.wood}" stroke-width="3.400" stroke-linecap="round"/><path d="M72 32.500l1-2.500" stroke="${B.seal}" stroke-width="3.600" stroke-linecap="round"/><path d="M64.300 53l-3.500-1.500q-3 5.500-2.300 11q4.500-3.400 5.800-9.500Z" fill="${ink}" stroke="${prop}" stroke-width="1.100" stroke-linejoin="round"/></g>${arm('M52 58q6 0 9-4', 61.500, 54)}`;
     css = `@keyframes simo-brush{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg)}}.simo-brush{animation:simo-brush 2.4s ease-in-out infinite;transform-origin:62px 54px}`;
+  }
+  if (pose === 'worry') {
+    mouth = `<path d="M36.500 43.500q1.700-2 3.500 0t3.500 0" fill="none" stroke="${ink}" stroke-width="1.800" stroke-linecap="round"/>`;
+    arms = `${armL}${arm('M52 59q5-3 2-9', 54, 49)}`;
+    extra = `<path d="M28.500 28.500l6-1.800M51.500 28.500l-6-1.800" stroke="${ink}" stroke-width="1.700" stroke-linecap="round"/><g class="simo-drop"><path d="M63 24q3 4.500 0 6.500q-3-2 0-6.500Z" fill="${B.sky}" stroke="${prop}" stroke-width="1.200" stroke-linejoin="round"/></g>`;
+    css = `@keyframes simo-drop{0%{opacity:0;transform:translateY(-3px)}30%,70%{opacity:1}100%{opacity:0;transform:translateY(5px)}}.simo-drop{animation:simo-drop 1.8s ease-in infinite}`;
+  } else if (pose === 'tea') {
+    eyes = eyesHappy;
+    arms = `${armL}${arm('M52 58q6 0 9-4', 61, 54)}<path d="M61.500 47h10v5q0 4-5 4t-5-4Z" fill="${B.cream}" stroke="${prop}" stroke-width="1.700" stroke-linejoin="round"/><path d="M71.500 48.500q3.500 0 3.500 2.500t-3.500 2.500" fill="none" stroke="${prop}" stroke-width="1.500"/><path d="M62.500 49.500h8" stroke="${B.sage}" stroke-width="2"/><g class="simo-steam" fill="none" stroke="${prop}" stroke-width="1.400" stroke-linecap="round" opacity=".7"><path d="M64.500 44q-1.500-2 0-4t0-4"/><path d="M68.500 44q-1.500-2 0-4t0-4"/></g>`;
+    css = `@keyframes simo-steam{0%{opacity:0;transform:translateY(2px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-3px)}}.simo-steam{animation:simo-steam 2.4s ease-in-out infinite}`;
+  } else if (pose === 'lantern') {
+    eyes = eyesHappy;
+    arms = `${armL}${arm('M52 57q10-3 14-12', 66, 44.500)}<g class="simo-swing"><path d="M68 44v-22" stroke="${B.wood}" stroke-width="2" stroke-linecap="round"/><path d="M68 22h6v5" fill="none" stroke="${B.wood}" stroke-width="1.600" stroke-linecap="round"/><rect x="71" y="26.500" width="6" height="2" rx=".8" fill="${B.sun}" stroke="${prop}" stroke-width="1"/><ellipse cx="74" cy="34.500" rx="5.500" ry="6.200" fill="${B.seal}" stroke="${prop}" stroke-width="1.600"/><path d="M74 28.500v12M71 29.500q-2 5 0 10M77 29.500q2 5 0 10" fill="none" stroke="${B.sun}" stroke-width=".9"/><rect x="71" y="40.500" width="6" height="2" rx=".8" fill="${B.sun}" stroke="${prop}" stroke-width="1"/><path d="M74 42.500v5" stroke="${B.seal}" stroke-width="1.600" stroke-linecap="round"/></g>`;
+    css = `@keyframes simo-swing{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}.simo-swing{animation:simo-swing 2.6s ease-in-out infinite;transform-origin:68px 44px}`;
+  } else if (pose === 'mooncake') {
+    eyes = eyesHappy; mouth = grin;
+    arms = `${armL}${arm('M52 57q8-2 10-8', 62, 49.500)}<g class="simo-pop"><circle cx="68" cy="40" r="8" fill="${B.wood}" stroke="${prop}" stroke-width="1.800"/><circle cx="68" cy="40" r="5" fill="none" stroke="${prop}" stroke-width="1" opacity=".6"/><path d="M65.500 40h5M68 37.500v5" stroke="${prop}" stroke-width="1.200" stroke-linecap="round" opacity=".7"/></g><circle cx="12" cy="13" r="6" fill="${B.sun}" opacity=".9"/>`;
+    css = `@keyframes simo-pop{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}.simo-pop{animation:simo-pop 1.8s ease-in-out infinite;transform-origin:68px 40px}`;
+  } else if (pose === 'zongzi') {
+    eyes = eyesHappy;
+    arms = `${armL}${arm('M52 57q8-2 10-8', 62, 49.500)}<g class="simo-pop"><path d="M68 30l8.500 14h-17Z" fill="${B.sage}" stroke="${prop}" stroke-width="1.800" stroke-linejoin="round"/><path d="M62.500 40h11M65 36h6" stroke="${B.seal}" stroke-width="1.300" stroke-linecap="round"/></g>`;
+    css = `@keyframes simo-pop{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}.simo-pop{animation:simo-pop 1.8s ease-in-out infinite;transform-origin:68px 40px}`;
+  } else if (pose === 'envelope') {
+    eyes = eyesHappy; mouth = grin;
+    arms = `${armL}<g class="simo-poke">${arm('M52 58h9', 62, 58)}<rect x="62.500" y="47" width="12" height="16" rx="1.800" fill="${B.seal}" stroke="${prop}" stroke-width="1.700"/><path d="M62.500 51.500q6 3.500 12 0" fill="none" stroke="${B.sun}" stroke-width="1.200"/><circle cx="68.500" cy="56.500" r="2.300" fill="${B.sun}" stroke="${prop}" stroke-width=".9"/></g>`;
+    css = `@keyframes simo-poke{0%,100%{transform:translateX(0)}50%{transform:translateX(2.5px)}}.simo-poke{animation:simo-poke 1.4s ease-in-out infinite}`;
   }
   const blossom = `<g transform="translate(55.500 18.500)">${[0, 72, 144, 216, 288].map((a) => `<circle cx="0" cy="-2.700" r="2.500" fill="${B.blossom}" stroke="${ink}" stroke-width=".8" transform="rotate(${a})"/>`).join('')}<circle r="1.500" fill="${B.sun}" stroke="${ink}" stroke-width=".7"/></g>`;
   const body = `<ellipse cx="40" cy="77.500" rx="18" ry="2.100" fill="${dark ? '#000' : ink}" opacity="${dark ? '.35' : '.1'}"/><g class="simo-me">

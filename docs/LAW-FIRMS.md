@@ -1,5 +1,7 @@
 # For international law firms in China
 
+<table><tr><td width="76"><img src="brand/simo-point.svg" width="64" alt="Simo, the PM Skills mascot, pointing to where to start"></td><td><b>In a hurry?</b> <a href="https://mohitagw15856.github.io/pm-claude-skills/law-checker.html">Ask Simo to check a contract</a>: five checks, no model, nothing uploaded. Then come back here for the skills.</td></tr></table>
+
 Forty-nine skills for the work a cross-border legal team does every day in two languages: reading an English and a Chinese version of the same contract against each other, tracking notice obligations on a project, building a chronology from emails and site diaries, instructing local counsel in five countries and getting comparable answers back.
 
 Each skill is one plain text file of instructions. It runs in the assistant your firm has already approved, or on a model on your own machine. It is free and MIT licensed.

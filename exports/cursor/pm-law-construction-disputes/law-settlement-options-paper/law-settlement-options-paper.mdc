@@ -80,5 +80,5 @@ For the lawyer to settle; the paper is marked as prepared for the purpose of leg
 - "Brief management before the without-prejudice meeting"
 - "和解还是继续仲裁"
 
-<!-- pm-claude-skills v94.0.0 | skill: law-settlement-options-paper | source: skills/law-settlement-options-paper/SKILL.md | sha256: c890f795bd72f5583d4e363c752e6d01deaa91def4d8e89bae6121c14f7f3ebb | licence: MIT
+<!-- pm-claude-skills v95.0.0 | skill: law-settlement-options-paper | source: skills/law-settlement-options-paper/SKILL.md | sha256: c890f795bd72f5583d4e363c752e6d01deaa91def4d8e89bae6121c14f7f3ebb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

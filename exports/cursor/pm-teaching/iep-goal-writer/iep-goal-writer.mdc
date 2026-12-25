@@ -62,5 +62,5 @@ How and how often the goal is measured, so a progress report can be written from
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/iep-goal-writer.html
 
-<!-- pm-claude-skills v94.0.0 | skill: iep-goal-writer | source: skills/iep-goal-writer/SKILL.md | sha256: 0b0c7352d8fa827e5a8fc1af95462d353e6f7cc7f177364db48db9c2ea3d3497 | licence: MIT
+<!-- pm-claude-skills v95.0.0 | skill: iep-goal-writer | source: skills/iep-goal-writer/SKILL.md | sha256: 0b0c7352d8fa827e5a8fc1af95462d353e6f7cc7f177364db48db9c2ea3d3497 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

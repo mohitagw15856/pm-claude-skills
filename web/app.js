@@ -234,7 +234,7 @@ async function init() {
     SKILLS = ALL_SKILLS.filter((x) => !x.deprecated);
     // Bodies now load per bundle when a skill opens (ensureBody), not all 2.6 MB up front.
   } catch (e) {
-    el('gallery').innerHTML = '<p class="empty-msg">Could not load skills.json. Run <code>node web/build-skills.mjs</code> and serve this folder over HTTP.</p>';
+    el('gallery').innerHTML = '<p class="empty-msg"><img src="simo/think.svg" width="88" height="88" alt="" /><br />Could not load skills.json. Run <code>node web/build-skills.mjs</code> and serve this folder over HTTP.</p>';
     return;
   }
 
@@ -319,7 +319,7 @@ function renderCmdk() {
   cmdkResults = [...toolHits.slice(0, 4), ...skillHits];
   cmdkSel = 0;
   const list = el('cmdkList');
-  if (!cmdkResults.length) { list.innerHTML = '<div class="cmdk-empty">No matches.</div>'; return; }
+  if (!cmdkResults.length) { list.innerHTML = '<div class="cmdk-empty"><img src="simo/think.svg" width="48" height="48" alt="" /> No matches.</div>'; return; }
   list.innerHTML = cmdkResults.map((r, i) =>
     `<div class="cmdk-item${i === 0 ? ' sel' : ''}" data-i="${i}"><span class="ci-kind">${r.kind}</span> <span>${escapeHtml(r.label)}</span><span class="ci-sub">${escapeHtml(r.sub)}</span></div>`
   ).join('');
@@ -971,7 +971,7 @@ function renderGallery(featuredNames, roleLabel) {
   el('count').textContent = `${matches.length} skill${matches.length === 1 ? '' : 's'}`;
 
   if (!matches.length) {
-    gallery.innerHTML = '<p class="empty-msg">No skills match your search.</p>';
+    gallery.innerHTML = '<p class="empty-msg"><img src="simo/sleep.svg" width="88" height="88" alt="" /><br />Simo looked twice. No skills match your search.</p>';
     return;
   }
 

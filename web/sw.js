@@ -9,7 +9,7 @@ const BUILD = '__PM_BUILD__';
 const V = 'pm-skills-' + (BUILD.startsWith('__') ? 'dev' : BUILD);
 const CORE = [
   './', './index.html', './styles.css', './nav.js', './i18n.js', './app.js', './providers.js',
-  './find.html', './listen.html', './offline.html', './capture.html',
+  './find.html', './listen.html', './offline.html', './capture.html', './simo.svg', './simo/sleep.svg', './simo/think.svg',
   './handbook.html', './academy.html', './campaign.html',
   './reckoning.html', './daily.html', './spaced-review.js', './export-doc.js',
   './workspace.js', './skills-index.json', './skills-data.js', './manifest.json',

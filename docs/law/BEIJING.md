@@ -1,5 +1,7 @@
 # For a legal team in Beijing 北京的法律团队从这里开始
 
+<table><tr><td width="76"><img src="../brand/simo-point.svg" width="64" alt="吉祥物思墨指向开始的地方"></td><td><b>先试一试：</b>把一份合同拖进<a href="https://mohitagw15856.github.io/pm-claude-skills/law-checker.html">思墨的检查页面</a>，五项检查在本机完成，不用模型，不上传。<br><b>Start here:</b> drop a contract on <a href="https://mohitagw15856.github.io/pm-claude-skills/law-checker.html">Ask Simo</a>.</td></tr></table>
+
 This page is for a lawyer in Beijing, in a firm or in a company's legal department, who has ten minutes. It lists what works today without sending a document anywhere, what works on the models built in Beijing, and what has not been tried.
 
 本页面向北京的律师和企业法务：哪些功能今天就能用且文件不出本机，哪些可以在北京本地的大模型上运行，哪些尚未验证。中文部分由 AI 起草，未经人工审校。

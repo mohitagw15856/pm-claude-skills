@@ -37,7 +37,8 @@ const BASE_CSS = `
 `;
 
 // script may be '' for a page with nothing to run: then no script is allowed at all.
-export function sealedPage({ lang = 'en', title, description, canonical, css = '', body, script = '' }) {
+// head is extra markup for the head, such as the link preview tags; it must not load anything.
+export function sealedPage({ lang = 'en', title, description, canonical, css = '', body, script = '', head = '' }) {
   const hash = script ? createHash('sha256').update(script).digest('base64') : '';
   const csp = `default-src 'none'; script-src ${script ? `'sha256-${hash}'` : "'none'"}; style-src 'unsafe-inline'; connect-src 'none'; img-src 'none'; media-src 'none'; font-src 'none'; frame-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'`;
   return `<!DOCTYPE html>
@@ -49,7 +50,7 @@ export function sealedPage({ lang = 'en', title, description, canonical, css = '
 <meta name="referrer" content="no-referrer" />
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}" />
-${canonical ? `<link rel="canonical" href="${esc(canonical)}" />\n` : ''}<style>${BASE_CSS}${css}</style>
+${canonical ? `<link rel="canonical" href="${esc(canonical)}" />\n` : ''}${head ? head + '\n' : ''}<style>${BASE_CSS}${css}</style>
 </head>
 <body>
 <main>
