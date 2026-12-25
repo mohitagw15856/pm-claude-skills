@@ -10,6 +10,7 @@
 // The skill and bundle counts are read live (deprecated aliases excluded), so nothing goes stale.
 //   node scripts/build-readme-onboarding.mjs           write everything
 //   node scripts/build-readme-onboarding.mjs --check   exit 1 if any output is out of date
+import { nibSvg } from './lib/nib.mjs';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -176,55 +177,8 @@ function quest(n) {
 `;
 }
 
-// ── 4. Nib the mascot: a small, friendly page with a folded corner ───────────
-// Original design: a rounded page, two dot eyes, a smile, a folded corner, stubby arms.
-function nib(theme, pose) {
-  const c = THEMES[theme];
-  const S = 80;
-  const stroke = theme === 'dark' ? '#0b0d10' : '#1f2328';
-  const limb = theme === 'dark' ? '#c9d1d9' : '#1f2328';
-  const body = `<path d="M22 14h28l12 12v38a6 6 0 0 1-6 6H22a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6Z" fill="${c.page}" stroke="${stroke}" stroke-width="2.4" stroke-linejoin="round"/>
-    <path d="M50 14v8a4 4 0 0 0 4 4h8" fill="${c.chip}" stroke="${stroke}" stroke-width="2.4" stroke-linejoin="round"/>
-    <path d="M24 56h18M24 61h12" stroke="${c.line}" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="31" cy="38" r="2.8" fill="${stroke}" class="eye"/><circle cx="45" cy="38" r="2.8" fill="${stroke}" class="eye"/>
-    <circle cx="27" cy="45" r="2.6" fill="${c.accent}" opacity=".45"/><circle cx="49" cy="45" r="2.6" fill="${c.accent}" opacity=".45"/>
-    <path d="M33 45q5 4 10 0" fill="none" stroke="${stroke}" stroke-width="2.2" stroke-linecap="round"/>`;
-  const armL = `<path d="M17 50q-6 2-8 8" fill="none" stroke="${limb}" stroke-width="2.6" stroke-linecap="round"/>`;
-  let extra = '', css = '', label = '';
-  if (pose === 'wave') {
-    label = 'Nib, a small page character, waving hello';
-    extra = `${armL}<g class="arm"><path d="M61 46q8-4 9-14" fill="none" stroke="${limb}" stroke-width="2.6" stroke-linecap="round"/><circle cx="70" cy="31" r="3" fill="${c.page}" stroke="${limb}" stroke-width="2"/></g>`;
-    css = `@keyframes wave{0%,100%{transform:rotate(0)}20%{transform:rotate(-18deg)}40%{transform:rotate(8deg)}60%{transform:rotate(-14deg)}80%{transform:rotate(0)}}
-    .arm{animation:wave 2.4s ease-in-out infinite;transform-origin:61px 46px}`;
-  } else if (pose === 'point') {
-    label = 'Nib, a small page character, pointing to the right';
-    extra = `${armL}<g class="arm"><path d="M61 46h12" fill="none" stroke="${limb}" stroke-width="2.6" stroke-linecap="round"/><path d="M70 42l5 4-5 4" fill="none" stroke="${c.accent}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>`;
-    css = `@keyframes poke{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
-    .arm{animation:poke 1.4s ease-in-out infinite}`;
-  } else {
-    label = 'Nib, a small page character, with a bright idea';
-    extra = `${armL}<path d="M61 50q6 2 8 8" fill="none" stroke="${limb}" stroke-width="2.6" stroke-linecap="round"/>
-    <g class="bulb"><circle cx="68" cy="13" r="6.5" fill="#ffd25e" stroke="${stroke}" stroke-width="2"/><path d="M65 21h6" stroke="${stroke}" stroke-width="2" stroke-linecap="round"/>
-    <path d="M58 12h-3M78 12h3M61 6l-2-2M75 6l2-2" stroke="#e0a800" stroke-width="2" stroke-linecap="round"/></g>`;
-    css = `@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
-    .bulb{animation:glow 1.8s ease-in-out infinite}`;
-  }
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${S}" height="${S}" viewBox="0 0 ${S} ${S}" role="img" aria-label="${esc(label)}">
-  <style>
-    @keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
-    .me{animation:hop 2.4s ease-in-out infinite}
-    @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
-    .eye{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}
-    ${css}
-    @media (prefers-reduced-motion: reduce){.me,.eye,.arm,.bulb{animation:none!important;opacity:1!important}}
-  </style>
-  <g class="me">
-    ${body}
-    ${extra}
-  </g>
-</svg>
-`;
-}
+// ── 4. Nib the mascot: drawn in one place, scripts/lib/nib.mjs (see docs/BRAND.md) ──
+const nib = (theme, pose) => nibSvg(pose, theme);
 
 // ── 5. Quiz: a chain of markdown pages with image-link answer buttons ───────
 // Every path answers four questions; sixteen answer paths fold into six results.

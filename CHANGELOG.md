@@ -9,6 +9,16 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+### Added
+- **Nib, the mascot, as the face of the project** (`scripts/lib/nib.mjs`, `scripts/build-mascot.mjs`, `docs/BRAND.md`): eight poses for light and dark pages, a mark, a site icon (`web/nib.svg`), a social image (`web/docs-assets/social-nib.png`) and an animated README picture of Nib finding four mistakes in a contract. The three small Nib images that already existed now come from the same source.
+- **Library facts with no model** (`scripts/library-facts.mjs`, `docs/LIBRARY-FACTS.md`, `data/library-facts.json`): what the descriptions cost, the shape of each skill, a trust tier from what each folder holds, a scan with this repository's own patterns, images inside skill folders and descriptions worded to sell. A ceiling on description size in `data/description-budget.json`.
+- **An English routing benchmark** (`scripts/routing-eval.mjs`, `evals/routing/en.json`, `docs/ROUTING.md`) and a BM25 ranker (`scripts/lib/bm25.mjs`). The keyword ranker in use puts the expected skill first for 3.3% of sixty requests; BM25 over names, descriptions and bodies reaches 21.7%, and 56.7% in the first five.
+- **Instruction coverage** (`scripts/instruction-coverage.mjs`, `evals/instruction-coverage.json`): of 330 instructions in 21 published outputs, 133 followed, 5 not, 3 not reached, 189 need a reader.
+- **Paired tests and a novelty measure, built and not run** (`scripts/paired-bench.mjs`, `evals/paired/tasks.json`, `scripts/novelty.mjs`). Both refuse any address that is not this machine.
+- **Tools for long runs** (`scripts/long-run.mjs`): checkpoints from a skill's own phases, an evidence pack for each decision in an output, a review budget sized to risk and reversibility, and a signed commitment record that refuses to sign over its authority.
+- `scripts/build-compat.mjs` and `data/skill-compat.json`: declared predecessors and choose-one pairs in one file.
+- `docs/PROOF-AND-A-FACE.md` (the ledger), a draft report under `docs/paper/`, and `docs/START-WITH-TWELVE.md` for the owner to fill in. One test covers the batch: `tests/checks/proof-and-a-face.mjs`.
+
 ## [93.0.0] - Sharp tools - 2026-12-25
 
 ### Added

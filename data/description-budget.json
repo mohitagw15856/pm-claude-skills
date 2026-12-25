@@ -1,0 +1,5 @@
+{
+ "_comment": "The ceiling scripts/library-facts.mjs --check holds descriptions to. Lower it as descriptions are shortened; do not raise it without saying why.",
+ "max_total_tokens": 243000,
+ "max_chars_per_skill": 1024
+}

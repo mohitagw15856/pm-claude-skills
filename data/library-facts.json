@@ -1,0 +1,330 @@
+{
+ "skills_read": 1892,
+ "budget": {
+  "total_tokens": 237670,
+  "total_chars": 935564,
+  "median_chars": 496,
+  "longest": [
+   {
+    "name": "law-regional-counsel-question-pack",
+    "chars": 700,
+    "tokens": 181
+   },
+   {
+    "name": "law-settlement-options-paper",
+    "chars": 698,
+    "tokens": 178
+   },
+   {
+    "name": "stop-the-bleed-triage",
+    "chars": 698,
+    "tokens": 175
+   },
+   {
+    "name": "purchase-approval-check",
+    "chars": 697,
+    "tokens": 174
+   },
+   {
+    "name": "reconnect-after-time-away",
+    "chars": 696,
+    "tokens": 174
+   },
+   {
+    "name": "agent-memory-audit",
+    "chars": 695,
+    "tokens": 174
+   },
+   {
+    "name": "agent-access-policy-writer",
+    "chars": 694,
+    "tokens": 174
+   },
+   {
+    "name": "gulf-job-offer-check",
+    "chars": 693,
+    "tokens": 173
+   },
+   {
+    "name": "human-in-loop-disclosure-check",
+    "chars": 693,
+    "tokens": 173
+   },
+   {
+    "name": "grieving-at-work",
+    "chars": 691,
+    "tokens": 173
+   }
+  ],
+  "over_1024_chars": 0,
+  "share_of_200k_window": 1.188
+ },
+ "shape": {
+  "median_sections": 7,
+  "median_words": 644,
+  "over_12_sections": 150,
+  "over_2000_words": 34,
+  "largest": [
+   {
+    "name": "aeo-optimizer",
+    "sections": 16,
+    "words": 4330,
+    "files": 0
+   },
+   {
+    "name": "thumbnail-creator",
+    "sections": 11,
+    "words": 3458,
+    "files": 0
+   },
+   {
+    "name": "disaster-recovery-plan",
+    "sections": 12,
+    "words": 3450,
+    "files": 0
+   },
+   {
+    "name": "engineering-hiring-rubric",
+    "sections": 14,
+    "words": 3361,
+    "files": 0
+   },
+   {
+    "name": "capacity-planning",
+    "sections": 13,
+    "words": 2936,
+    "files": 0
+   },
+   {
+    "name": "monitoring-setup-guide",
+    "sections": 13,
+    "words": 2906,
+    "files": 0
+   },
+   {
+    "name": "viral-content-framework",
+    "sections": 12,
+    "words": 2888,
+    "files": 0
+   },
+   {
+    "name": "instagram-post-downloader",
+    "sections": 10,
+    "words": 2886,
+    "files": 0
+   },
+   {
+    "name": "database-migration-plan",
+    "sections": 11,
+    "words": 2773,
+    "files": 0
+   },
+   {
+    "name": "local-dev-setup",
+    "sections": 16,
+    "words": 2738,
+    "files": 0
+   }
+  ]
+ },
+ "trust": {
+  "counts": {
+   "1": 1711,
+   "2": 108,
+   "3": 73,
+   "4": 0
+  },
+  "tier_3": [
+   "action-runner",
+   "ats-detector",
+   "capital-allocation",
+   "car-tco",
+   "cn-citation-gbt7714",
+   "cn-iit-reconciliation",
+   "cn-severance-calculator",
+   "cn-year-end-bonus",
+   "cohort-curve-model",
+   "college-cost",
+   "context-crusher",
+   "cs-health-scorecard",
+   "csat-nps-analysis",
+   "cv-docx-export",
+   "data-retention-policy",
+   "daycare-vs-stay-home",
+   "debt-payoff",
+   "decision-tree-solver",
+   "demo-data-generator",
+   "demo-video-kit",
+   "emergency-fund",
+   "ev-vs-gas",
+   "excel-model",
+   "exit-waterfall",
+   "experiment-readout",
+   "fair-split",
+   "feature-prioritisation",
+   "fire-number",
+   "flashcard-deck-builder",
+   "freelance-rate",
+   "gdpr-compliance",
+   "hipaa-safeguards",
+   "hk-mpf-explainer",
+   "iso-27001-isms",
+   "jd-gap-score",
+   "kr-severance-pay",
+   "live-competitor-capture",
+   "offer-comparison",
+   "outcome-tracker",
+   "pixel-gif-maker",
+   "pricing-calculator",
+   "pricing-sensitivity-model",
+   "product-knowledge-graph",
+   "professional-brain",
+   "promoter-publish",
+   "promoter-scan",
+   "promoter-test",
+   "raise-vs-jump",
+   "readonly-mcp-wrapper",
+   "refinance-breakeven",
+   "rent-vs-buy",
+   "repo-map",
+   "rice-prioritisation",
+   "roi-estimator",
+   "runway-calculator",
+   "runway-monte-carlo",
+   "saas-metrics",
+   "salary-negotiation",
+   "schedule-monte-carlo",
+   "slide-deck",
+   "soc2-readiness",
+   "solar-breakeven",
+   "sprint-planning",
+   "student-loan-strategy",
+   "subscription-audit",
+   "support-staffing-model",
+   "token-cost",
+   "tornado-sensitivity",
+   "tw-labour-standards",
+   "unit-economics",
+   "vendor-security-review",
+   "wedding-budget",
+   "word-document"
+  ],
+  "tier_4": []
+ },
+ "scan": {
+  "skills_with_a_match": 10,
+  "by_category": {
+   "prompt injection": 7,
+   "data exfiltration": 1,
+   "privilege escalation": 2,
+   "supply chain": 0
+  },
+  "matches": [
+   {
+    "name": "ca-tax-return-records-prep",
+    "tier": 1,
+    "found": {
+     "prompt injection": [
+      "SKILL.md"
+     ]
+    }
+   },
+   {
+    "name": "cn-returnee-job-search",
+    "tier": 1,
+    "found": {
+     "prompt injection": [
+      "SKILL.md"
+     ]
+    }
+   },
+   {
+    "name": "file-access-preflight",
+    "tier": 1,
+    "found": {
+     "data exfiltration": [
+      "SKILL.md"
+     ]
+    }
+   },
+   {
+    "name": "ke-mpesa-reversal-dispute",
+    "tier": 1,
+    "found": {
+     "prompt injection": [
+      "SKILL.md"
+     ]
+    }
+   },
+   {
+    "name": "load-testing-plan",
+    "tier": 1,
+    "found": {
+     "privilege escalation": [
+      "SKILL.md"
+     ]
+    }
+   },
+   {
+    "name": "masking-budget",
+    "tier": 1,
+    "found": {
+     "prompt injection": [
+      "SKILL.md"
+     ]
+    }
+   },
+   {
+    "name": "nt-translator",
+    "tier": 1,
+    "found": {
+     "prompt injection": [
+      "SKILL.md"
+     ]
+    }
+   },
+   {
+    "name": "skill-security-auditor",
+    "tier": 2,
+    "found": {
+     "privilege escalation": [
+      "SKILL.md"
+     ]
+    }
+   },
+   {
+    "name": "uk-payslip-tax-code-decoder",
+    "tier": 1,
+    "found": {
+     "prompt injection": [
+      "SKILL.md"
+     ]
+    }
+   },
+   {
+    "name": "uk-self-assessment-records-prep",
+    "tier": 1,
+    "found": {
+     "prompt injection": [
+      "SKILL.md"
+     ]
+    }
+   }
+  ]
+ },
+ "images": {
+  "skills_with_images": 0,
+  "list": []
+ },
+ "honesty": {
+  "descriptions_flagged": 1,
+  "list": [
+   {
+    "name": "viva-prep-pack",
+    "phrases": [
+     "use this first"
+    ]
+   }
+  ]
+ }
+}
