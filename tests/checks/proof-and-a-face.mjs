@@ -45,7 +45,7 @@ const json = (...p) => JSON.parse(read(...p));
   expect('the routing figures quoted in the ledger and the README are the measured ones', ledger.includes(pct(r.keyword.top1)) && ledger.includes(pct(r.top1)) && ledger.includes(pct(r.top5)) && read('README.md').includes(Math.round(r.top5 * 100) + '%'));
   const cov = json('evals', 'instruction-coverage.json');
   expect('the coverage figures quoted in the ledger are the measured ones', ledger.includes(`${cov.instructions} instructions`) && ledger.includes(`${cov.followed} followed`) && ledger.includes(`other ${cov.needs_a_reader} need a reader`));
-  expect('the social image and the site icon exist', existsSync(join(root, 'web', 'docs-assets', 'social-mei.png')) && existsSync(join(root, 'web', 'mei.svg')));
+  expect('the social image and the site icon exist', existsSync(join(root, 'web', 'docs-assets', 'social-simo.png')) && existsSync(join(root, 'web', 'simo.svg')));
   expect('the page for the owner is still empty: nobody filled it in for them', /\| 1 \| \| \|/.test(read('docs', 'START-WITH-TWELVE.md')));
 }
 if (failed.length || wrong.length) {

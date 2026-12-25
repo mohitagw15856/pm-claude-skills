@@ -6,7 +6,7 @@ The most recent additions, in full. The short version is in the [README](../READ
 
 No new skills. The library measured with no model, and a mascot. [The ledger](PROOF-AND-A-FACE.md) says how far each item got.
 
-- **Meet Mei 小梅.** [A small lawyer in a black robe and red scarf](BRAND.md) who reads everything twice. She is on the README, the start pages and the social image.
+- **Meet Simo 司墨.** [A small lawyer in a black robe and red scarf](BRAND.md) who reads everything twice. She is on the README, the start pages and the social image.
 - **The library does not fit in a context window.** [Its descriptions alone](LIBRARY-FACTS.md) come to about 237,670 tokens. Nine in ten skills are instructions only and cannot run anything by themselves.
 - **English routing, measured.** [On sixty requests](ROUTING.md) the ranker in use puts the right skill first 3.3% of the time; a new one reaches 21.7%, and 56.7% in the first five. Poor numbers, published.
 - **Did the output follow the skill?** Of 330 instructions in 21 published outputs a script can check 141; 133 were followed.

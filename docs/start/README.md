@@ -29,9 +29,9 @@ You never need the whole library. Pick a path above, install one bundle, and the
 
 <table><tr><td width="72">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../readme-assets/mei-point.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../readme-assets/mei-point-light.svg">
-  <img src="../readme-assets/mei-point.svg" width="64" alt="Mei, the PM Skills mascot, pointing at the chart" />
+  <source media="(prefers-color-scheme: dark)" srcset="../readme-assets/simo-point.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../readme-assets/simo-point-light.svg">
+  <img src="../readme-assets/simo-point.svg" width="64" alt="Simo, the PM Skills mascot, pointing at the chart" />
 </picture>
 </td><td><b>Not a job title person?</b> Start from what you want to do. Every small box is one bundle; click it to open.</td></tr></table>
 
@@ -90,11 +90,11 @@ Four quick questions, two answers each, no sign-up. You land on one bundle and t
 
 <table><tr><td width="72">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../readme-assets/mei-idea.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../readme-assets/mei-idea-light.svg">
-  <img src="../readme-assets/mei-idea.svg" width="64" alt="Mei, the PM Skills mascot, with a bright idea" />
+  <source media="(prefers-color-scheme: dark)" srcset="../readme-assets/simo-idea.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../readme-assets/simo-idea-light.svg">
+  <img src="../readme-assets/simo-idea.svg" width="64" alt="Simo, the PM Skills mascot, with a bright idea" />
 </picture>
-</td><td><b>Tip from Mei:</b> level 1 takes two minutes. Stop wherever you like; most people never need level 5.</td></tr></table>
+</td><td><b>Tip from Simo:</b> level 1 takes two minutes. Stop wherever you like; most people never need level 5.</td></tr></table>
 
 <details>
 <summary><img src="../readme-assets/quest-1.svg" width="36" align="absmiddle" alt="Level 1 badge" /> &nbsp;<b>Level 1 · Beginner: your first skill</b></summary>

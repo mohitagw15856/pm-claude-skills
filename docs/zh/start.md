@@ -19,9 +19,9 @@
 
 <table><tr><td width="72">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../readme-assets/mei-point.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../readme-assets/mei-point-light.svg">
-  <img src="../readme-assets/mei-point.svg" width="64" alt="吉祥物小梅 指向下方的流程图" />
+  <source media="(prefers-color-scheme: dark)" srcset="../readme-assets/simo-point.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../readme-assets/simo-point-light.svg">
+  <img src="../readme-assets/simo-point.svg" width="64" alt="吉祥物司墨 指向下方的流程图" />
 </picture>
 </td><td><b>不知道自己算哪一类？</b> 从你今天想做的事出发，每个小方框就是一个技能包，点开即可。</td></tr></table>
 
@@ -127,11 +127,11 @@ flowchart TD
 
 <table><tr><td width="72">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../readme-assets/mei-idea.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../readme-assets/mei-idea-light.svg">
-  <img src="../readme-assets/mei-idea.svg" width="64" alt="吉祥物小梅 想到了一个好主意" />
+  <source media="(prefers-color-scheme: dark)" srcset="../readme-assets/simo-idea.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../readme-assets/simo-idea-light.svg">
+  <img src="../readme-assets/simo-idea.svg" width="64" alt="吉祥物司墨 想到了一个好主意" />
 </picture>
-</td><td><b>Mei 的小提示：</b> 第 1 关只要两分钟。随时可以停下，大多数人用不到第 5 关。</td></tr></table>
+</td><td><b>Simo 的小提示：</b> 第 1 关只要两分钟。随时可以停下，大多数人用不到第 5 关。</td></tr></table>
 
 <details>
 <summary><img src="../readme-assets/quest-1.svg" width="36" align="absmiddle" alt="第 1 关徽章" /> &nbsp;<b>第 1 关 · 新手：用上第一个技能</b></summary>
