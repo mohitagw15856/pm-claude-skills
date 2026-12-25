@@ -34,6 +34,7 @@ const seal = (x, y, size, rot = -6) => `<g transform="rotate(${rot} ${x + size /
 
 // ── 1. Simo explains a README section ───────────────────────────────────────
 export const SAYS = {
+  meet: ['wave', 'I am Simo. I read everything twice.', 'Click a picture to see my page, my comics, my stickers and my rules.'],
   what: ['idea', 'A skill is one page of notes.', 'Your AI reads it, then works like someone who has done the job before.'],
   install: ['point', 'One line installs it.', 'It only copies text files. Delete them and it is gone.'],
   try: ['wave', 'Paste this and watch three skills load.', 'One request in plain words, three finished documents back.'],

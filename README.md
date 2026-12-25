@@ -60,6 +60,20 @@ For lawyers advising on **international construction projects and outbound inves
 
 </details>
 
+## 🌸 Meet Simo 思墨
+
+<p align="center"><a href="https://mohitagw15856.github.io/pm-claude-skills/simo.html"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-meet.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-meet-light.svg"><img src="docs/readme-assets/simo-says-meet.svg" width="100%" alt="Simo says: I am Simo. I read everything twice. Click a picture to see my page, my comics, my stickers and my rules."></picture></a></p>
+
+<p align="center"><a href="https://mohitagw15856.github.io/pm-claude-skills/simo.html"><img src="docs/brand/comics/sum-in-words.svg" width="100%" alt="A four-panel comic, The sum in words. Simo reads that the digits say 172,800,000 yuan, sees that the words say a different sum, finds they are 800,000 apart, and it is found before anyone signed."></a></p>
+
+<table><tr>
+<td width="33%" align="center"><a href="docs/BRAND.md#what-is-made-with-her"><img src="docs/brand/simo-stickers.svg" width="100%" alt="Sixteen Simo stickers with Chinese captions"></a><br><sub><b>Stickers</b></sub></td>
+<td width="33%" align="center"><a href="https://mohitagw15856.github.io/pm-claude-skills/simo.html"><img src="docs/brand/rules/rule-01.svg" width="100%" alt="Simo's rule number 1: write the sum twice, then compare the two"></a><br><a href="https://mohitagw15856.github.io/pm-claude-skills/simo-studio.html"><img src="docs/brand/rules/rule-05.svg" width="100%" alt="Simo's rule number 5: two languages, one meaning, check both"></a><br><sub><b>Her rules</b></sub></td>
+<td width="33%" align="center"><a href="https://mohitagw15856.github.io/pm-claude-skills/simo-studio.html"><img src="docs/brand/simo-poses.svg" width="100%" alt="Simo in seventeen poses"></a><br><sub><b>Make your own</b></sub></td>
+</tr></table>
+
+<p align="center"><a href="https://mohitagw15856.github.io/pm-claude-skills/simo.html"><b>Her page</b></a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/law-checker.html">Ask Simo</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-museum.html">Mistake museum</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-studio.html">Studio</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/hongbao.html">红包</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-desk-card.html">Desk card</a> · <a href="docs/BRAND.md">Brand guide</a></p>
+
 ## ⚡ Install in 30 seconds
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-install.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-install-light.svg"><img src="docs/readme-assets/simo-says-install.svg" width="100%" alt="Simo says: One line installs it. It only copies text files. Delete them and it is gone."></picture></p>
