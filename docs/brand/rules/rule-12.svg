@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Helvetica,Arial,sans-serif" role="img" aria-label="Simo's rule number 12: When you are not sure, say so. 不确定，就写不确定。">
+  <rect width="800" height="420" rx="24" fill="#fbf7ef"/>
+  <circle cx="160" cy="220" r="150" fill="#f2d27a" opacity=".45"/>
+  <g transform="translate(30,90) scale(3.2)"><ellipse cx="40" cy="77.5" rx="18" ry="2.1" fill="#2b2f36" opacity=".1"/><g class="simo-me">
+    <path d="M19.5 33q0-22 20.5-22t20.5 22v19q0 8.5-6 9.500h-29q-6-1-6-9.500Z" fill="#262a33" stroke="#2b2f36" stroke-width="1.8" stroke-linejoin="round"/>
+    <ellipse cx="34" cy="75" rx="4.6" ry="2.5" fill="#c8452f" stroke="#2b2f36" stroke-width="1.5"/><ellipse cx="46" cy="75" rx="4.6" ry="2.5" fill="#c8452f" stroke="#2b2f36" stroke-width="1.5"/>
+    <path d="M26.5 73q-2-14 5.5-21.500h16q7.5 7.5 5.5 21.500q-13.5 3-27 0Z" fill="#22252c" stroke="#2b2f36" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M40 58v14.5" stroke="#3c414b" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="rotate(-7 47.5 66.5)"><rect x="44.3" y="63.3" width="6.4" height="6.4" rx="1.4" fill="#c8452f"/><text x="47.5" y="68.3" text-anchor="middle" font-size="4.8" font-weight="700" fill="#fbf7ef" font-family="'Songti SC','STSong','Noto Serif CJK SC','SimSun','PingFang SC','Microsoft YaHei',serif">技</text></g>
+    <path d="M28 57q-6 3-7 9" fill="none" stroke="#2b2f36" stroke-width="7.4" stroke-linecap="round"/><path d="M28 57q-6 3-7 9" fill="none" stroke="#22252c" stroke-width="5" stroke-linecap="round"/><circle cx="21" cy="67" r="2.9" fill="#fde6d2" stroke="#2b2f36" stroke-width="1.6"/><g class="simo-wave"><path d="M52 57q10-2 12-12" fill="none" stroke="#2b2f36" stroke-width="7.4" stroke-linecap="round"/><path d="M52 57q10-2 12-12" fill="none" stroke="#22252c" stroke-width="5" stroke-linecap="round"/><circle cx="64" cy="45" r="2.9" fill="#fde6d2" stroke="#2b2f36" stroke-width="1.6"/></g>
+    <path d="M32.5 51.500q7.5 5 15 0l-1.6 5q-5.9 3.2-11.8 0Z" fill="#c8452f" stroke="#2b2f36" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M38.2 56.500l-2.2 8.2 4-1.9 4 1.9-2.2-8.200Z" fill="#c8452f" stroke="#2b2f36" stroke-width="1.5" stroke-linejoin="round"/>
+    <ellipse cx="40" cy="34" rx="16.5" ry="15.5" fill="#fde6d2" stroke="#2b2f36" stroke-width="2.2"/>
+    <path d="M23.3 32q.7-17.5 16.7-18q16.2.5 16.7 18q-6.2-2.6-10-10.500q-6.7 9.3-23.4 10.500Z" fill="#262a33" stroke="#262a33" stroke-width="1" stroke-linejoin="round"/>
+    <ellipse cx="27.3" cy="41" rx="2.7" ry="1.8" fill="#f0a9ae" opacity=".85"/><ellipse cx="52.7" cy="41" rx="2.7" ry="1.8" fill="#f0a9ae" opacity=".85"/>
+    <g class="simo-eye"><circle cx="33" cy="35.6" r="2.4" fill="#2b2f36"/><circle cx="33.8" cy="34.7" r=".8" fill="#fff"/></g><g class="simo-eye"><circle cx="47" cy="35.6" r="2.4" fill="#2b2f36"/><circle cx="47.8" cy="34.7" r=".8" fill="#fff"/></g>
+    <circle cx="33" cy="35.5" r="5.7" fill="#fff" fill-opacity=".18" stroke="#b48a4e" stroke-width="1.5"/><circle cx="47" cy="35.5" r="5.7" fill="#fff" fill-opacity=".18" stroke="#b48a4e" stroke-width="1.5"/><path d="M38.7 35q1.3-1.3 2.6 0" fill="none" stroke="#b48a4e" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M36.5 41.600q3.5 3.4 7 0" fill="none" stroke="#2b2f36" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M27.5 21q4.5-6.5 12-7" fill="none" stroke="#565d6c" stroke-width="1.5" stroke-linecap="round"/>
+    <g transform="translate(55.5 18.5)"><circle cx="0" cy="-2.7" r="2.5" fill="#f2b3bf" stroke="#2b2f36" stroke-width=".8" transform="rotate(0)"/><circle cx="0" cy="-2.7" r="2.5" fill="#f2b3bf" stroke="#2b2f36" stroke-width=".8" transform="rotate(72)"/><circle cx="0" cy="-2.7" r="2.5" fill="#f2b3bf" stroke="#2b2f36" stroke-width=".8" transform="rotate(144)"/><circle cx="0" cy="-2.7" r="2.5" fill="#f2b3bf" stroke="#2b2f36" stroke-width=".8" transform="rotate(216)"/><circle cx="0" cy="-2.7" r="2.5" fill="#f2b3bf" stroke="#2b2f36" stroke-width=".8" transform="rotate(288)"/><circle r="1.5" fill="#f2d27a" stroke="#2b2f36" stroke-width=".7"/></g>
+    </g></g>
+  <text x="330" y="96" font-size="19" font-weight="700" fill="#c8452f" letter-spacing="1">SIMO'S RULE No. 12 · 思墨的规矩</text>
+  <text x="330" y="160" font-size="35" font-weight="800" fill="#2b2f36">When you are not sure,</text><text x="330" y="206" font-size="35" font-weight="800" fill="#2b2f36">say so.</text>
+  <text x="330" y="262" font-size="25" fill="#2b2f36" opacity=".8">不确定，就写不确定。</text>
+  <g transform="rotate(-6 350 350)"><rect x="330" y="330" width="40" height="40" rx="8" fill="#c8452f"/><text x="350" y="362" text-anchor="middle" font-size="29.6" font-weight="700" fill="#fbf7ef" font-family="'Songti SC','STSong','Noto Serif CJK SC','SimSun','PingFang SC',serif">技</text></g>
+  <text x="386" y="358" font-size="17" fill="#2b2f36" opacity=".55">github.com/mohitagw15856/pm-claude-skills</text>
+</svg>

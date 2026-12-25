@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The mistake museum: ten drafting mistakes a script can catch | PM Skills</title>
+<meta name="description" content="Ten kinds of drafting mistake, each with an invented example, the check that finds it and what that check cannot do. No model and no legal advice." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/simo-museum.html" />
+<meta property="og:title" content="The mistake museum: ten drafting mistakes a script can catch" />
+<meta property="og:description" content="Ten kinds of drafting mistake, each with an invented example, the check that finds it and what that check cannot do. No model and no legal advice." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo-museum.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <div class="hero"><div class="stage"><img src="simo/worry.svg" width="120" height="120" alt="Simo looking worried" /></div><div>
+  <h1>The mistake museum · 错误博物馆</h1>
+  <p class="lead">Ten kinds of drafting mistake that a script can catch, with no model in it. Every example is invented. None of this says what the law is.</p></div></div>
+  <p><a class="btn primary" href="law-checker.html">Ask Simo to check your own paper</a> <a class="btn" href="simo.html">Meet Simo</a></p>
+  <div class="grid">
+  <article class="card"><div style="float:right;line-height:0;background:#fbf7ef;border-radius:50%"><img src="simo/worry.svg" width="56" height="56" alt="" /></div><h2 style="margin:0 0 6px;font-size:17px"><span class="num">1</span>The sum in words and the figure disagree</h2>
+    <p lang="zh-CN" class="small">大写与数字不一致</p>
+    <p><strong>For example.</strong> 人民币壹亿柒仟贰佰万元整（¥172,800,000.00）</p>
+    <p><strong>What the check does.</strong> Reads the sum in capital form and compares it with the digits on the same line.</p>
+    <p><strong>What it cannot do.</strong> A figure on another line is reported as unpaired, not as wrong.</p>
+    <p class="small"><code>node scripts/law-check.mjs amounts contract.docx</code></p></article>
+  <article class="card"><div style="float:right;line-height:0;background:#fbf7ef;border-radius:50%"><img src="simo/read.svg" width="56" height="56" alt="" /></div><h2 style="margin:0 0 6px;font-size:17px"><span class="num">2</span>The two languages give different numbers</h2>
+    <p lang="zh-CN" class="small">中英文数字不一致</p>
+    <p><strong>For example.</strong> Clause 11: &quot;within 21 days&quot; in English, &quot;14 日内&quot; in Chinese.</p>
+    <p><strong>What the check does.</strong> Lines the two versions up clause by clause and compares numbers, dates, percentages and references.</p>
+    <p><strong>What it cannot do.</strong> It compares numbers, not wording. Two clauses with the same numbers and different meanings pass.</p>
+    <p class="small"><code>node scripts/law-check.mjs bilingual en.docx zh.docx</code></p></article>
+  <article class="card"><div style="float:right;line-height:0;background:#fbf7ef;border-radius:50%"><img src="simo/think.svg" width="56" height="56" alt="" /></div><h2 style="margin:0 0 6px;font-size:17px"><span class="num">3</span>A reference that leads nowhere</h2>
+    <p lang="zh-CN" class="small">定义与引用对不上</p>
+    <p><strong>For example.</strong> &quot;Subject to Clause 27.4&quot;, in a contract that ends at Clause 26.</p>
+    <p><strong>What the check does.</strong> Lists defined terms, finds any defined twice or never used, and follows every cross-reference.</p>
+    <p><strong>What it cannot do.</strong> &quot;Possibly undefined&quot; is a guess from capital letters and raises false alarms.</p>
+    <p class="small"><code>node scripts/law-check.mjs terms contract.docx</code></p></article>
+  <article class="card"><div style="float:right;line-height:0;background:#fbf7ef;border-radius:50%"><img src="simo/seal.svg" width="56" height="56" alt="" /></div><h2 style="margin:0 0 6px;font-size:17px"><span class="num">4</span>One party, two spellings</h2>
+    <p lang="zh-CN" class="small">同一方，两种写法</p>
+    <p><strong>For example.</strong> Halden Earthworks on page 1, Haldon Earthworks on page 9.</p>
+    <p><strong>What the check does.</strong> Finds party names written two ways, and checks the last character of a unified social credit code.</p>
+    <p><strong>What it cannot do.</strong> It confirms the check character. It does not confirm the code belongs to that company.</p>
+    <p class="small"><code>node scripts/law-check.mjs entities contract.docx</code></p></article>
+  <article class="card"><div style="float:right;line-height:0;background:#fbf7ef;border-radius:50%"><img src="simo/lantern.svg" width="56" height="56" alt="" /></div><h2 style="margin:0 0 6px;font-size:17px"><span class="num">5</span>Working days that cross a holiday</h2>
+    <p lang="zh-CN" class="small">工作日数错了</p>
+    <p><strong>For example.</strong> &quot;Within ten working days&quot;, counted across Spring Festival.</p>
+    <p><strong>What the check does.</strong> Counts working days on the mainland calendar, adjusted weekends (调休) included.</p>
+    <p><strong>What it cannot do.</strong> The holiday dates have not been compared line by line with the official notices, and a contract may define a day differently.</p>
+    <p class="small"><code>node scripts/law-check.mjs days --from 2027-01-28 --add 10 --unit working</code></p></article>
+  <article class="card"><div style="float:right;line-height:0;background:#fbf7ef;border-radius:50%"><img src="simo/point.svg" width="56" height="56" alt="" /></div><h2 style="margin:0 0 6px;font-size:17px"><span class="num">6</span>Several periods, no calendar</h2>
+    <p lang="zh-CN" class="small">期限没有排成日历</p>
+    <p><strong>For example.</strong> A notice in 28 days, a reply in 42, a claim in 84, all kept in someone's head.</p>
+    <p><strong>What the check does.</strong> Turns the periods you type into a calendar file you can open.</p>
+    <p><strong>What it cannot do.</strong> It counts the periods you enter. It does not know the contract or when time starts.</p>
+    <p class="small"><code>node scripts/law-check.mjs deadlines plan.json --ics deadlines.ics</code></p></article>
+  <article class="card"><div style="float:right;line-height:0;background:#fbf7ef;border-radius:50%"><img src="simo/brush.svg" width="56" height="56" alt="" /></div><h2 style="margin:0 0 6px;font-size:17px"><span class="num">7</span>The translation drops the agreed term</h2>
+    <p lang="zh-CN" class="small">译文没用约定的术语</p>
+    <p><strong>For example.</strong> The glossary says one word for &quot;Employer&quot;; the translation uses another.</p>
+    <p><strong>What the check does.</strong> Checks that each agreed term appears where its source term does.</p>
+    <p><strong>What it cannot do.</strong> It cannot tell whether the term was used in the right place.</p>
+    <p class="small"><code>node scripts/law-check.mjs glossary source.docx translation.docx --glossary terms.csv</code></p></article>
+  <article class="card"><div style="float:right;line-height:0;background:#fbf7ef;border-radius:50%"><img src="simo/law.svg" width="56" height="56" alt="" /></div><h2 style="margin:0 0 6px;font-size:17px"><span class="num">8</span>Exhibit numbers that skip or repeat</h2>
+    <p lang="zh-CN" class="small">证据编号乱了</p>
+    <p><strong>For example.</strong> C-14 appears twice and there is no C-15.</p>
+    <p><strong>What the check does.</strong> Builds a hearing bundle index with exhibit numbers and page ranges.</p>
+    <p><strong>What it cannot do.</strong> Page counts for anything but a PDF are estimates and are marked so.</p>
+    <p class="small"><code>node scripts/law-check.mjs bundle exhibits/ --prefix C --out bundle/</code></p></article>
+  <article class="card"><div style="float:right;line-height:0;background:#fbf7ef;border-radius:50%"><img src="simo/worry.svg" width="56" height="56" alt="" /></div><h2 style="margin:0 0 6px;font-size:17px"><span class="num">9</span>The new party is already on your list</h2>
+    <p lang="zh-CN" class="small">对方其实已在名单里</p>
+    <p><strong>For example.</strong> A new instruction against a company you acted for under a slightly different name.</p>
+    <p><strong>What the check does.</strong> Compares a name with your own list, allowing for spelling and company suffixes.</p>
+    <p><strong>What it cannot do.</strong> A Chinese name and an English name are linked only by an alias on your list. It is a first pass, not a clearance.</p>
+    <p class="small"><code>node scripts/law-check.mjs conflicts &quot;New Party Ltd&quot; --list parties.csv</code></p></article>
+  <article class="card"><div style="float:right;line-height:0;background:#fbf7ef;border-radius:50%"><img src="simo/read.svg" width="56" height="56" alt="" /></div><h2 style="margin:0 0 6px;font-size:17px"><span class="num">10</span>A paper leaves with a mobile number in it</h2>
+    <p lang="zh-CN" class="small">文件带着个人信息发出去</p>
+    <p><strong>For example.</strong> A witness list with identity numbers, attached to an email to the other side.</p>
+    <p><strong>What the check does.</strong> Finds identity, mobile and bank card numbers and email addresses before a paper is sent.</p>
+    <p><strong>What it cannot do.</strong> It does not find names or addresses.</p>
+    <p class="small"><code>node scripts/law-check.mjs outbound paper.docx</code></p></article>
+  </div>
+  <p class="small">The first four and the last run in the browser on <a href="law-checker.html">the checker page</a>. All ten run from a terminal: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/law/CHECKS.md">the ten checks</a>.</p>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

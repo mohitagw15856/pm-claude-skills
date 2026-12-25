@@ -1,0 +1,33 @@
+name: Propose a pose for Simo
+description: Suggest a new pose for Simo, the PM Skills mascot. An accepted pose is drawn and you are credited in the brand guide.
+title: "Simo pose: "
+labels: ["mascot"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Simo is a small cartoon lawyer who reads everything twice. Read [the brand guide](https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/BRAND.md) first: she keeps her black robe, red scarf and plum blossom, she never gives legal advice, and she is not drawn from any real person.
+  - type: input
+    id: pose
+    attributes:
+      label: The pose in a few words
+      placeholder: Simo on a train with a laptop
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Where would it be used?
+      description: A page, a sticker, a moment in the tools. A pose with a use is far more likely to be drawn.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What she is holding or doing
+      description: One prop, one expression. A sketch is welcome but not needed. Please do not attach photographs of people.
+  - type: input
+    id: credit
+    attributes:
+      label: The name to credit
+      description: Leave empty to use your GitHub login.

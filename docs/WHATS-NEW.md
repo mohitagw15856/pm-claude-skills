@@ -2,11 +2,23 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Simo everywhere (v95.0.0)
+
+No new skills. The mascot put to work, and a shorter README. [The ledger](SIMO-EVERYWHERE.md) says how far each of thirty ideas got.
+
+- **Ask Simo.** [The contract checker](https://mohitagw15856.github.io/pm-claude-skills/law-checker.html) has her name and her face, which follows the result.
+- **The mistake museum.** [Ten kinds of drafting mistake](https://mohitagw15856.github.io/pm-claude-skills/simo-museum.html) a script can catch, each with what the check cannot do.
+- **Make your own.** [The studio](https://mohitagw15856.github.io/pm-claude-skills/simo-studio.html) saves a picture of her with your own line; there are sixteen stickers, four comics and twelve rule cards in [the brand guide](BRAND.md).
+- **In the terminal.** She sums up after a check, and `node scripts/simo.mjs report` makes a page from your own year of checks.
+- **A shorter README.** She introduces each section in one line; the detail opens on a click.
+
+Not done: the stickers are not submitted to WeChat, the Chinese posts are not published, and nothing posts a comment by itself.
+
 ## Proof and a face (v94.0.0)
 
 No new skills. The library measured with no model, and a mascot. [The ledger](PROOF-AND-A-FACE.md) says how far each item got.
 
-- **Meet Simo 司墨.** [A small lawyer in a black robe and red scarf](BRAND.md) who reads everything twice. She is on the README, the start pages and the social image.
+- **Meet Simo 思墨.** [A small lawyer in a black robe and red scarf](BRAND.md) who reads everything twice. She is on the README, the start pages and the social image.
 - **The library does not fit in a context window.** [Its descriptions alone](LIBRARY-FACTS.md) come to about 237,670 tokens. Nine in ten skills are instructions only and cannot run anything by themselves.
 - **English routing, measured.** [On sixty requests](ROUTING.md) the ranker in use puts the right skill first 3.3% of the time; a new one reaches 21.7%, and 56.7% in the first five. Poor numbers, published.
 - **Did the output follow the skill?** Of 330 instructions in 21 published outputs a script can check 141; 133 were followed.

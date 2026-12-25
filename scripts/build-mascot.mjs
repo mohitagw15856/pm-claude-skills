@@ -92,7 +92,7 @@ export function social() {
   <text x="564" y="280" font-size="35" fill="${B.ink}" opacity=".82">Skills for AI agents. One Markdown file each.</text>
   <text x="564" y="334" font-size="33" fill="${B.ink}" opacity=".82">给 AI 智能体的技能库 · 一个文件，一项技能</text>
   <rect x="564" y="382" width="600" height="64" rx="32" fill="${B.ink}"/>
-  <text x="864" y="424" text-anchor="middle" font-size="27" font-weight="600" fill="${B.bgLight}">Hi, I'm Simo 司墨. I check before you sign.</text>
+  <text x="864" y="424" text-anchor="middle" font-size="27" font-weight="600" fill="${B.bgLight}">Hi, I'm Simo 思墨. I check before you sign.</text>
   <rect x="564" y="486" width="54" height="54" rx="11" fill="${B.seal}" transform="rotate(-6 591 513)"/>
   <text x="591" y="531" text-anchor="middle" font-size="40" font-weight="700" fill="${B.bgLight}" transform="rotate(-6 591 513)" ${serif}>技</text>
   <text x="642" y="523" font-size="25" fill="${B.ink}" opacity=".6">github.com/mohitagw15856/pm-claude-skills</text>

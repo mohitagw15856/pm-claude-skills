@@ -9,13 +9,29 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [95.0.0] - Simo everywhere - 2026-12-25
+
+### Added
+- **Simo's kit** (`scripts/build-simo-kit.mjs`): a one-line panel for each README section, an animated picture of how a skill works, sixteen stickers with Chinese captions, four comic strips, twelve rule cards, a picture per release, link previews, a "checked by Simo" badge and an A4 sheet that folds into a desk figure.
+- **Simo's pages** (`scripts/build-simo-pages.mjs`): `simo.html`, a mistake museum with one room for each of the ten checks, a studio that makes a picture in the browser, a red envelope page, a printable A5 desk card with a QR code, briefing slides and a page for a missing address.
+- **Six more poses** in `scripts/lib/mascot.mjs`: worried, with tea, and four for festivals (red envelope, lantern, rice dumpling, mooncake).
+- **Simo's command** (`scripts/simo.mjs`): a thank-you card and comment for a merged contribution, a comment for a pull request's state, release art, and a yearly report from a local log. It posts nothing.
+- **Simo in a terminal** (`bin/simo-ascii.mjs`): she greets in the installer's help and sums up after `law-check` on a terminal. `law-check --log` keeps a local count; `--quiet` leaves her out.
+- **Six drafts in Chinese** (`docs/zh/simo-series/`), one drafting mistake each. Not published.
+- **An issue form for proposing a pose**, with a credits table in `docs/BRAND.md`.
+
 ### Changed
-- **The mascot is now called Simo (司墨, "keeper of the ink").** The character is the same; her files moved from `mei-*` to `simo-*` (`docs/brand/`, `web/simo.svg`, `web/docs-assets/social-simo.png`). She was introduced in 94.0.0 under the name Mei.
+- **The contract checker is now "Ask Simo".** Her face follows the result. The address and the seal on the page are unchanged.
+- **The README is shorter.** Simo introduces each section in one line and the long paragraphs sit behind folds. Nothing was deleted; visible words fell from about 2,900 to about 1,700.
+- **Site:** Simo is the tab icon on pages that use the shared bar, and appears in the playground's empty states and on the offline page.
+- **Warranty cards:** Simo's seal goes only on a card reviewed by a named, qualified person. No card has one yet.
+- `sealedPage()` takes extra head markup, for link previews.
+- **The mascot is now called Simo (思墨, "thought and ink").** The character is the same; her files moved from `mei-*` to `simo-*` (`docs/brand/`, `web/simo.svg`, `web/docs-assets/social-simo.png`). She was introduced in 94.0.0 under the name Mei.
 
 ## [94.0.0] - Proof and a face - 2026-12-25
 
 ### Added
-- **Simo (司墨), a mascot for the project** (`scripts/lib/mascot.mjs`, `scripts/build-mascot.mjs`, `docs/BRAND.md`): a small cartoon lawyer in a black robe and red scarf, in eleven poses for light and dark pages, with a mark, a site icon (`web/simo.svg`), a social image (`web/docs-assets/social-simo.png`) and an animated README picture of her finding four mistakes in a contract. She replaces the small page character in the README and start pages.
+- **Simo (思墨), a mascot for the project** (`scripts/lib/mascot.mjs`, `scripts/build-mascot.mjs`, `docs/BRAND.md`): a small cartoon lawyer in a black robe and red scarf, in eleven poses for light and dark pages, with a mark, a site icon (`web/simo.svg`), a social image (`web/docs-assets/social-simo.png`) and an animated README picture of her finding four mistakes in a contract. She replaces the small page character in the README and start pages.
 - **Library facts with no model** (`scripts/library-facts.mjs`, `docs/LIBRARY-FACTS.md`, `data/library-facts.json`): what the descriptions cost, the shape of each skill, a trust tier from what each folder holds, a scan with this repository's own patterns, images inside skill folders and descriptions worded to sell. A ceiling on description size in `data/description-budget.json`.
 - **An English routing benchmark** (`scripts/routing-eval.mjs`, `evals/routing/en.json`, `docs/ROUTING.md`) and a BM25 ranker (`scripts/lib/bm25.mjs`). The keyword ranker in use puts the expected skill first for 3.3% of sixty requests; BM25 over names, descriptions and bodies reaches 21.7%, and 56.7% in the first five.
 - **Instruction coverage** (`scripts/instruction-coverage.mjs`, `evals/instruction-coverage.json`): of 330 instructions in 21 published outputs, 133 followed, 5 not, 3 not reached, 189 need a reader.

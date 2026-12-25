@@ -69,5 +69,5 @@ Ready to send with `law-local-counsel-instruction`.
 - "First project in the Gulf: questions for counsel"
 - "境外律师问题清单（按地区）"
 
-<!-- pm-claude-skills v94.0.0 | skill: law-regional-counsel-question-pack | source: skills/law-regional-counsel-question-pack/SKILL.md | sha256: 25a2da560c521f54dccfb2f557aa77b79390ce8840dbf3c4ec5ae638e2bb3ba9 | licence: MIT
+<!-- pm-claude-skills v95.0.0 | skill: law-regional-counsel-question-pack | source: skills/law-regional-counsel-question-pack/SKILL.md | sha256: 25a2da560c521f54dccfb2f557aa77b79390ce8840dbf3c4ec5ae638e2bb3ba9 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -65,7 +65,7 @@ The honest summary: the measuring tools are built, three real numbers now exist,
 
 ## The mascot
 
-Built. [BRAND.md](BRAND.md) introduces Simo (司墨, "keeper of the ink"): a small cartoon lawyer in the black robe and red scarf worn in court in China, with round glasses and a plum blossom in her hair. Eleven poses, a mark, a site icon and a social image, all generated from one file. She replaces the small page character that sat far down the README. Uploading the social image is a repository setting only the owner can change.
+Built. [BRAND.md](BRAND.md) introduces Simo (思墨, "thought and ink"): a small cartoon lawyer in the black robe and red scarf worn in court in China, with round glasses and a plum blossom in her hair. Eleven poses, a mark, a site icon and a social image, all generated from one file. She replaces the small page character that sat far down the README. Uploading the social image is a repository setting only the owner can change.
 
 ## The two unflattering numbers
 

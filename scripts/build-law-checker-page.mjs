@@ -13,6 +13,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { sealedPage, inlineJson } from './lib/sealed-shell.mjs';
+import { simoSvg } from './lib/mascot.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(root, 'web', 'law-checker.html');
@@ -45,6 +46,8 @@ function wire(inputId, areaId) {
   });
 }
 const say = (t) => { $('status').textContent = t; };
+// Simo's face follows the result: waving at rest, a tick when nothing is found, worried when something is.
+const mood = (m) => { for (const k of ['wave', 'tick', 'worry']) $('simo-' + k).hidden = k !== m; };
 wire('fileA', 'a'); wire('fileB', 'b');
 
 function section(title, lines, count) {
@@ -100,10 +103,11 @@ $('check').addEventListener('click', () => {
   if (p.words_that_suggest_more.length) pl.push(['Words that suggest more: ' + p.words_that_suggest_more.join(', ')]);
   pl.push(['Names and addresses are not detected.']);
   out.appendChild(section('Personal information this paper appears to hold', pl, p.total));
-  say(total ? total + ' point(s) to look at. Nothing was sent anywhere.' : 'Nothing found by these checks. That is not the same as nothing wrong.');
+  say(total ? 'Simo found ' + total + ' point(s) to look at. Nothing was sent anywhere.' : 'Simo found nothing with these checks. That is not the same as nothing wrong.');
+  mood(total ? 'worry' : 'tick');
   out.focus();
 });
-$('clear').addEventListener('click', () => { $('a').value = ''; $('b').value = ''; $('out').textContent = ''; say('Cleared.'); });
+$('clear').addEventListener('click', () => { $('a').value = ''; $('b').value = ''; $('out').textContent = ''; say('Cleared.'); mood('wave'); });
 
 $('count').addEventListener('click', () => {
   try {
@@ -116,8 +120,10 @@ $('count').addEventListener('click', () => {
 export function build() {
   const calendar = JSON.parse(readFileSync(join(root, 'data', 'cn-holidays.json'), 'utf8'));
   const script = libSource() + UI(calendar);
-  const body = `  <p class="muted">PM Skills · document checker · no model, no upload</p>
-  <h1>Drop a contract here. Five checks run on your own machine.</h1>
+  const face = (pose, hidden) => simoSvg(pose, 'light', { size: 96, animate: false }).trim().replace('<svg ', `<svg id="simo-${pose}"${hidden ? ' hidden' : ''} `);
+  const body = `  <p class="muted">PM Skills · Ask Simo · no model, no upload</p>
+  <div class="simo">${face('wave')}${face('tick', true)}${face('worry', true)}
+  <h1>Ask Simo to check it. Drop a contract here, and five checks run on your own machine.</h1></div>
   <p>Capital-form amounts against the digits, the two language versions against each other, defined terms and cross-references, credit codes and party names, and the personal information a paper holds. There is no model in this page, so there is nothing to make up, and the page is not allowed to make a network request, so the document cannot leave the tab.</p>
 
   <label for="a">The document (paste, or drop a .docx, .txt or .md file on the box)</label>
@@ -159,10 +165,11 @@ export function build() {
   <pre>{{CSP}}</pre>
   <p class="muted">The same checks run from a terminal with <code>node scripts/law-check.mjs</code>, which also builds deadline calendars, hearing bundle indexes, glossary reports and conflict checks. You can save this page and open it with no connection at all.</p>`;
   return sealedPage({
-    title: 'Contract checker: five checks on your own machine, no model and no upload | PM Skills',
+    title: 'Ask Simo: a contract checker with five checks on your own machine, no model and no upload | PM Skills',
+    head: '<meta property="og:title" content="Ask Simo to check it" />\n<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-ask-simo.png" />\n<meta name="twitter:card" content="summary_large_image" />',
     description: 'Drop a contract on the page. Capital-form amounts, bilingual version differences, defined terms, cross-references, credit codes and personal information are checked in your browser. No model, and the page cannot make a network request.',
     canonical: 'https://mohitagw15856.github.io/pm-claude-skills/law-checker.html',
-    css: '\n  #out ul { padding-left: 20px; } #out li { margin: 3px 0; overflow-wrap: anywhere; }\n  input[type=file] { font: inherit; font-size: 14px; }\n',
+    css: '\n  .simo { display: flex; gap: 14px; align-items: center; } .simo svg { flex: none; } .simo svg[hidden] { display: none; }\n  #out ul { padding-left: 20px; } #out li { margin: 3px 0; overflow-wrap: anywhere; }\n  input[type=file] { font: inherit; font-size: 14px; }\n',
     body, script,
   });
 }

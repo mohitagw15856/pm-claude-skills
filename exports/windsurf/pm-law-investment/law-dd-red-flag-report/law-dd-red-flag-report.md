@@ -70,5 +70,5 @@ Conditions, specific indemnities, warranties and price mechanics to raise.
 - "尽调发现了哪些重大问题"
 - "Red flags for the board"
 
-<!-- pm-claude-skills v94.0.0 | skill: law-dd-red-flag-report | source: skills/law-dd-red-flag-report/SKILL.md | sha256: 3a4d8a7307561df21ad9728da4ebc482e76d8357b168bc3ebec79f7465bc53cb | licence: MIT
+<!-- pm-claude-skills v95.0.0 | skill: law-dd-red-flag-report | source: skills/law-dd-red-flag-report/SKILL.md | sha256: 3a4d8a7307561df21ad9728da4ebc482e76d8357b168bc3ebec79f7465bc53cb | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

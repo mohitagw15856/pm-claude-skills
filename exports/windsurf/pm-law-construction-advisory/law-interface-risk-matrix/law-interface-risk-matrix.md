@@ -75,5 +75,5 @@ Wrap or coordination agreement, aligned dates, interface agreements, owner conti
 - "Who carries the risk if the supplier is late?"
 - "多标段合同的界面风险"
 
-<!-- pm-claude-skills v94.0.0 | skill: law-interface-risk-matrix | source: skills/law-interface-risk-matrix/SKILL.md | sha256: 019e58b9046922ed6a2789dfde3185389a240bb3d9bbe93f51cef96cd1e0a49a | licence: MIT
+<!-- pm-claude-skills v95.0.0 | skill: law-interface-risk-matrix | source: skills/law-interface-risk-matrix/SKILL.md | sha256: 019e58b9046922ed6a2789dfde3185389a240bb3d9bbe93f51cef96cd1e0a49a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -77,5 +77,5 @@ Short and courteous: the entries queried by number, the term each relates to, an
 - "Draft a query to the firm about these time entries"
 - "审核一下律所的账单"
 
-<!-- pm-claude-skills v94.0.0 | skill: counsel-outside-invoice-review | source: skills/counsel-outside-invoice-review/SKILL.md | sha256: 9cfd2d97162e6a8c44440a184b2cf98fce5dbca4dea4b59204655320de4eb904 | licence: MIT
+<!-- pm-claude-skills v95.0.0 | skill: counsel-outside-invoice-review | source: skills/counsel-outside-invoice-review/SKILL.md | sha256: 9cfd2d97162e6a8c44440a184b2cf98fce5dbca4dea4b59204655320de4eb904 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

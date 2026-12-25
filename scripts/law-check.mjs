@@ -19,6 +19,9 @@
 //   node scripts/law-check.mjs --selftest
 //
 // --json prints the findings as JSON. --strict exits 1 when anything was found.
+// On a terminal Simo, the mascot, sums up in one line; --quiet leaves her out.
+// --log adds one line (the date, the check and the count, never the file) to
+// ~/.pm-skills/simo-log.jsonl, which node scripts/simo.mjs report reads.
 // outbound exits 1 when it finds something, unless --ack says a person has decided.
 import { readFileSync, writeFileSync, readdirSync, statSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname, basename, extname, resolve } from 'node:path';
@@ -226,6 +229,17 @@ if (process.argv[1] && process.argv[1].endsWith('law-check.mjs')) {
     }
     else if (cmd === 'outbound') { need(1, 'a document'); const r = L.scanPersonal(await readPaper(files[0])); findings = 0; show(r, P.outbound(r)); if (r.total && !has('ack')) process.exit(1); }
     else { console.log(readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 22).map((l) => l.replace(/^\/\/ ?/, '')).join('\n')); process.exit(cmd ? 2 : 0); }
+    if (['amounts', 'bilingual', 'terms', 'entities', 'glossary', 'all'].includes(cmd)) {
+      if (has('log')) {
+        const { homedir } = await import('node:os'); const { appendFileSync } = await import('node:fs');
+        const dir = join(homedir(), '.pm-skills'); mkdirSync(dir, { recursive: true });
+        appendFileSync(join(dir, 'simo-log.jsonl'), JSON.stringify({ date: new Date().toISOString().slice(0, 10), check: cmd, findings }) + '\n');
+      }
+      if (process.stdout.isTTY && !has('json') && !has('quiet')) {
+        const { simoSays } = await import('../bin/simo-ascii.mjs');
+        console.log('\n' + simoSays(findings ? 'worry' : 'tick', findings ? `${findings} point(s) to look at.` : 'Nothing found by this check. That is not the same as nothing wrong.'));
+      }
+    }
     if (has('strict') && findings) process.exit(1);
   } catch (e) { console.error(e.message); process.exit(2); }
 }

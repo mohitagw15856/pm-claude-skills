@@ -21,6 +21,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from '
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { sealedPage, esc } from './lib/sealed-shell.mjs';
+import { simoSvg } from './lib/mascot.mjs';
 import { load as loadReviewers, bySkill } from './law-reviewers.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -79,7 +80,7 @@ export function buildJson() {
 }
 
 export function buildHtml(doc) {
-  const row = (c) => `<article class="box" id="${esc(c.skill)}"><h3><span class="g g${c.evidence_grade}" title="${esc(c.evidence_grade_means)}">${c.evidence_grade}</span> ${esc(c.title)}</h3>
+  const row = (c) => `<article class="box" id="${esc(c.skill)}"><h3><span class="g g${c.evidence_grade}" title="${esc(c.evidence_grade_means)}">${c.evidence_grade}</span> ${esc(c.title)}${c.evidence_grade === 'A' ? ' <span class="seal" title="Reviewed by a named person">技</span>' : ''}</h3>
   <p>${esc(c.claims)}</p>
   <p><strong>Tested on.</strong> ${c.tested_on.length ? esc(c.tested_on.join(' ')) : 'Nothing.'}</p>
   <p><strong>Not tested on.</strong> ${esc(c.not_tested_on.join(' '))}</p>
@@ -87,7 +88,9 @@ export function buildHtml(doc) {
   <p class="muted"><a href="${esc(c.source)}">The skill</a>${c.outputs.map((o, i) => ` · <a href="${esc(o)}">output ${i + 1}</a>`).join('')}</p></article>`;
   const order = ['A', 'B', 'C', 'D', 'E'];
   const body = `  <p class="muted">PM Skills · warranty cards · generated from the repository, not written by hand</p>
-  <h1>What each legal skill has been tested on, and what it has not</h1>
+  <div class="simo">${simoSvg('read', 'light', { size: 88, animate: false }).trim()}
+  <h1>What each legal skill has been tested on, and what it has not</h1></div>
+  <p class="muted">Simo's red seal <span class="seal">技</span> goes only on a card that a named, qualified person has reviewed. ${doc.by_grade.A ? `${doc.by_grade.A} of these cards carry it.` : 'No card carries it yet.'}</p>
   <p>Software for lawyers is usually sold on what it can do. These cards say what has been shown. Each of the ${doc.legal_skills} legal skills gets a grade for the evidence behind it, and a plain list of what nobody has tested yet.</p>
   <div style="overflow-x:auto"><table><thead><tr><th scope="col">Grade</th><th scope="col">What it means</th><th scope="col">Legal skills</th></tr></thead><tbody>
 ${order.map((g) => `  <tr><td><span class="g g${g}">${g}</span></td><td>${esc(doc.grades[g])}</td><td>${doc.by_grade[g] || 0}</td></tr>`).join('\n')}
@@ -95,7 +98,7 @@ ${order.map((g) => `  <tr><td><span class="g g${g}">${g}</span></td><td>${esc(do
   <p class="muted">A grade describes the evidence, not the skill. Across the whole library of ${doc.whole_library.skills.toLocaleString('en-GB')} skills: ${doc.whole_library.by_evidence.A} reviewed by a named person, ${doc.whole_library.by_evidence.B} measured with and without, ${doc.whole_library.by_evidence.D.toLocaleString('en-GB')} covered by routing and structure checks only, ${doc.whole_library.by_evidence.E} with nothing on file. The same data for machines: <a href="law-warranty.json">law-warranty.json</a>.</p>
   <p>To move a skill up a grade: run the comparison on your own laptop (<code>node scripts/matter-overnight.mjs --yes</code>), or review one as a qualified lawyer and be named for it (<a href="${REPO}docs/law/REVIEWERS.md">how</a>).</p>
 ${order.filter((g) => doc.by_grade[g]).map((g) => `  <h2>Grade ${g}: ${esc(doc.grades[g])} (${doc.by_grade[g]})</h2>\n${doc.cards.filter((c) => c.evidence_grade === g).map(row).join('\n')}`).join('\n')}`;
-  return sealedPage({ title: 'Warranty cards: what each legal skill has and has not been tested on | PM Skills', description: 'One card per legal skill: what it claims, what it has been tested on, what it has not, who reviewed it, and an evidence grade from A to E.', canonical: 'https://mohitagw15856.github.io/pm-claude-skills/law-warranty.html', css: '\n  .g { display: inline-block; min-width: 1.5em; text-align: center; font-weight: 700; border-radius: 6px; padding: 0 6px; border: 1px solid var(--border); }\n  .gA, .gB { background: var(--accent); color: #fff; border-color: var(--accent); }\n  @media (prefers-color-scheme: dark) { .gA, .gB { color: #0d1512; } }\n  article h3 { margin-top: 12px; }\n', body });
+  return sealedPage({ title: 'Warranty cards: what each legal skill has and has not been tested on | PM Skills', description: 'One card per legal skill: what it claims, what it has been tested on, what it has not, who reviewed it, and an evidence grade from A to E.', canonical: 'https://mohitagw15856.github.io/pm-claude-skills/law-warranty.html', css: '\n  .simo { display: flex; gap: 14px; align-items: center; } .simo svg { flex: none; }\n  .seal { display: inline-block; background: #c8452f; color: #fbf7ef; font-weight: 700; border-radius: 5px; padding: 0 5px; transform: rotate(-6deg); }\n  .g { display: inline-block; min-width: 1.5em; text-align: center; font-weight: 700; border-radius: 6px; padding: 0 6px; border: 1px solid var(--border); }\n  .gA, .gB { background: var(--accent); color: #fff; border-color: var(--accent); }\n  @media (prefers-color-scheme: dark) { .gA, .gB { color: #0d1512; } }\n  article h3 { margin-top: 12px; }\n', body });
 }
 
 if (process.argv[1] && process.argv[1].endsWith('build-warranty-cards.mjs')) {

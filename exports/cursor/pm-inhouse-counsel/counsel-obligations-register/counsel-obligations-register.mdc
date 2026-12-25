@@ -74,5 +74,5 @@ One page for the business owner: the five things most likely to go wrong, in pla
 - "List the notice and renewal dates in this contract"
 - "把这份合同的履约义务整理成清单"
 
-<!-- pm-claude-skills v94.0.0 | skill: counsel-obligations-register | source: skills/counsel-obligations-register/SKILL.md | sha256: cab5a69844815f290664a16cd08c305e35c11dbe6dfacdeead44cea76873d69c | licence: MIT
+<!-- pm-claude-skills v95.0.0 | skill: counsel-obligations-register | source: skills/counsel-obligations-register/SKILL.md | sha256: cab5a69844815f290664a16cd08c305e35c11dbe6dfacdeead44cea76873d69c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
