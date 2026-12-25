@@ -191,12 +191,12 @@ def agents(c):
 
 def releases(c):
     W,H=920,340
-    rel=[("v90.0.0","12 Dec","Construction, investment law",["Due diligence, JVs","Bond calls, claims","State-owned clients"],c['muted']),
-         ("v91.0.0","18 Dec","Evidence and plumbing",["Legal sample matter","Word files, 中文 versions","One release workflow"],c['blue']),
-         ("v92.0.0","24 Dec","Trust and horizons",["Privileged mode, receipts","Sealed page, skill apps","Forty items, honest ledger"],c['purple']),
-         ("v93.0.0","25 Dec","Sharp tools",["Ten checks, no model","Beijing desk, two matters","Memory, replay, signatures"],c['green'])]
+    rel=[("v91.0.0","18 Dec","Evidence and plumbing",["Legal sample matter","Word files, 中文 versions","One release workflow"],c['muted']),
+         ("v92.0.0","24 Dec","Trust and horizons",["Privileged mode, receipts","Sealed page, skill apps","Forty items, honest ledger"],c['blue']),
+         ("v93.0.0","25 Dec","Sharp tools",["Ten checks, no model","Beijing desk, two matters","Memory, replay, signatures"],c['purple']),
+         ("v94.0.0","25 Dec","Proof and a face",["Library measured, no model","Routing benchmark, tiers","Meet Mei 小梅, the mascot"],c['green'])]
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
-       '<title>Recent releases: v90.0.0 Construction and investment law (12 December), v91.0.0 Evidence and plumbing (18 December), v92.0.0 Trust and horizons (24 December) and v93.0.0 Sharp tools (25 December), the latest.</title>',
+       '<title>Recent releases: v91.0.0 Evidence and plumbing (18 December), v92.0.0 Trust and horizons (24 December), v93.0.0 Sharp tools (25 December) and v94.0.0 Proof and a face (25 December), the latest.</title>',
        f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
        f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What\'s new, release by release</text>',
        f'<line x1="70" y1="96" x2="850" y2="96" stroke="{c["border"]}" stroke-width="4" stroke-linecap="round"/>']

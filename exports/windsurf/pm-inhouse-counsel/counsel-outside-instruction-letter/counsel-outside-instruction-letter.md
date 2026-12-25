@@ -72,5 +72,5 @@ Anything the letter leaves open, with who decides.
 - "Set a staged budget for this matter"
 - "给外部律所写一份委托说明"
 
-<!-- pm-claude-skills v93.0.0 | skill: counsel-outside-instruction-letter | source: skills/counsel-outside-instruction-letter/SKILL.md | sha256: b5cb22cddb8d18d5b1002910de82d19aac221f9667eb2f55bf34395e1dc08e1f | licence: MIT
+<!-- pm-claude-skills v94.0.0 | skill: counsel-outside-instruction-letter | source: skills/counsel-outside-instruction-letter/SKILL.md | sha256: b5cb22cddb8d18d5b1002910de82d19aac221f9667eb2f55bf34395e1dc08e1f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
