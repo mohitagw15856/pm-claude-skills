@@ -9,10 +9,13 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+### Changed
+- **The mascot is now called Simo (司墨, "keeper of the ink").** The character is the same; her files moved from `mei-*` to `simo-*` (`docs/brand/`, `web/simo.svg`, `web/docs-assets/social-simo.png`). She was introduced in 94.0.0 under the name Mei.
+
 ## [94.0.0] - Proof and a face - 2026-12-25
 
 ### Added
-- **Mei (小梅), a mascot for the project** (`scripts/lib/mascot.mjs`, `scripts/build-mascot.mjs`, `docs/BRAND.md`): a small cartoon lawyer in a black robe and red scarf, in eleven poses for light and dark pages, with a mark, a site icon (`web/mei.svg`), a social image (`web/docs-assets/social-mei.png`) and an animated README picture of her finding four mistakes in a contract. She replaces the small page character in the README and start pages.
+- **Simo (司墨), a mascot for the project** (`scripts/lib/mascot.mjs`, `scripts/build-mascot.mjs`, `docs/BRAND.md`): a small cartoon lawyer in a black robe and red scarf, in eleven poses for light and dark pages, with a mark, a site icon (`web/simo.svg`), a social image (`web/docs-assets/social-simo.png`) and an animated README picture of her finding four mistakes in a contract. She replaces the small page character in the README and start pages.
 - **Library facts with no model** (`scripts/library-facts.mjs`, `docs/LIBRARY-FACTS.md`, `data/library-facts.json`): what the descriptions cost, the shape of each skill, a trust tier from what each folder holds, a scan with this repository's own patterns, images inside skill folders and descriptions worded to sell. A ceiling on description size in `data/description-budget.json`.
 - **An English routing benchmark** (`scripts/routing-eval.mjs`, `evals/routing/en.json`, `docs/ROUTING.md`) and a BM25 ranker (`scripts/lib/bm25.mjs`). The keyword ranker in use puts the expected skill first for 3.3% of sixty requests; BM25 over names, descriptions and bodies reaches 21.7%, and 56.7% in the first five.
 - **Instruction coverage** (`scripts/instruction-coverage.mjs`, `evals/instruction-coverage.json`): of 330 instructions in 21 published outputs, 133 followed, 5 not, 3 not reached, 189 need a reader.
@@ -457,7 +460,7 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 - **China distribution**: an Alibaba Cloud OSS mirror of the site, ready for keys (`docs/zh/site-mirror.md`), and a listing kit for Coze, Bailian, ERNIE and Kimi with a generated system prompt (`docs/listings/`). The Chinese SkillBench now runs monthly and opens a pull request with its results.
 - **Gates**: `check-readme-live.mjs` fails a README that links a live image the build does not produce, and `check-date-data.mjs` fails when the exam dates or solar-term tables run out.
 - **Skills**: `cn-jargon-translator` (互联网黑话翻译器) in pm-china-work; a new **pm-china-yearend** bundle (述职季) with `cn-shuzhi-deck`, `cn-year-end-bonus` and `cn-next-year-plan` alongside `cn-year-end-review`; `hk-cantonese-copy` (粵語文案) in pm-hk-tw.
-- **A README that does not overwhelm**: a TL;DR box, a "1,255 skills, you need 5" funnel, six Pick your path cards with start pages (`docs/start/`), a "What do you want to do today?" chart, a four-question quiz (`docs/quiz/`), a quest log with badges, and Mei the mascot.
+- **A README that does not overwhelm**: a TL;DR box, a "1,255 skills, you need 5" funnel, six Pick your path cards with start pages (`docs/start/`), a "What do you want to do today?" chart, a four-question quiz (`docs/quiz/`), a quest log with badges, and Simo the mascot.
 - **Live README images**, rebuilt daily on the site (`scripts/build-readme-live.mjs`): skill of the day, live stats, China channel status, 高考 / 考研 / 国考 countdowns, a daily banner for the 二十四节气 and 春节, 中秋, 国庆, 618 and 双11, and the Chinese model leaderboard. Animated terminal and constellation hero. A 拜年 greetings page.
 - **Captures**: before-and-after animations, search demos, a Skill City still and a tech-tree tour. `listen.html` reads Mandarin demos aloud. The skill finder now matches Chinese queries.
 - **For Chinese readers**: a calligraphy title, 打工人的一天, a supported-tools grid, a prompt wall, chat animations, a QR poster, a FAQ, and a full Traditional Chinese **README.zh-TW.md**.

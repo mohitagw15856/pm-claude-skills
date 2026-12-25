@@ -6,9 +6,9 @@ This release adds no skill. It does two things: it measures the library with no 
 
 **Honest status:** nine of twenty items are measured on the whole library, three more are built and tested, three are built and waiting for a model run nobody has started, four are partly built and one is a draft. The number that matters most, whether a skill improves an answer, is still not measured.
 
-Start here: **[the ledger](docs/PROOF-AND-A-FACE.md)** · [library facts](docs/LIBRARY-FACTS.md) · [routing](docs/ROUTING.md) · [meet Mei](docs/BRAND.md)
+Start here: **[the ledger](docs/PROOF-AND-A-FACE.md)** · [library facts](docs/LIBRARY-FACTS.md) · [routing](docs/ROUTING.md) · [meet Simo](docs/BRAND.md)
 
-## Meet Mei 小梅
+## Meet Simo 司墨
 
 The project has a mascot: a small cartoon lawyer in the black robe and red scarf worn in court in China, with round glasses and a plum blossom in her hair. She reads everything twice, which is what the library is for. Eleven poses, a mark, a site icon and a social image, all generated from one file. [The brand guide](docs/BRAND.md) says who she is and how to use her.
 

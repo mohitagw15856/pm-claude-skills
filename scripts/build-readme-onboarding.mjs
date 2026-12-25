@@ -3,14 +3,14 @@
 //   docs/readme-assets/path-<id>{,-zh}{,-light}.svg   "Pick your path" tiles (six)
 //   docs/readme-assets/funnel{,-zh}{,-light}.svg      "<count> skills, you need 5" animated funnel
 //   docs/readme-assets/quest-1..5.svg                 quest log level badges (theme-neutral)
-//   docs/readme-assets/mei-<pose>{,-light}.svg        Mei the mascot: wave, point, idea
+//   docs/readme-assets/simo-<pose>{,-light}.svg        Simo the mascot: wave, point, idea
 //   docs/readme-assets/quiz/<q>-<a|b>.svg             quiz answer buttons (theme-neutral)
 //   docs/quiz/q1..q15.md, docs/quiz/result-<bundle>.md the no-JavaScript "Which professional are you?" quiz
 // Pure CSS keyframes inside each SVG, so GitHub animates them in an <img>. System fonts only.
 // The skill and bundle counts are read live (deprecated aliases excluded), so nothing goes stale.
 //   node scripts/build-readme-onboarding.mjs           write everything
 //   node scripts/build-readme-onboarding.mjs --check   exit 1 if any output is out of date
-import { meiSvg } from './lib/mascot.mjs';
+import { simoSvg } from './lib/mascot.mjs';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -177,8 +177,8 @@ function quest(n) {
 `;
 }
 
-// ── 4. Mei the mascot: drawn in one place, scripts/lib/mascot.mjs (see docs/BRAND.md) ──
-const mascot = (theme, pose) => meiSvg(pose, theme);
+// ── 4. Simo the mascot: drawn in one place, scripts/lib/mascot.mjs (see docs/BRAND.md) ──
+const mascot = (theme, pose) => simoSvg(pose, theme);
 
 // ── 5. Quiz: a chain of markdown pages with image-link answer buttons ───────
 // Every path answers four questions; sixteen answer paths fold into six results.
@@ -310,7 +310,7 @@ for (const theme of ['dark', 'light']) {
     for (const p of PATHS) emit(join(assets, `path-${p.id}${l}${t}.svg`), tile(theme, p, lang));
     emit(join(assets, `funnel${l}${t}.svg`), funnel(theme, lang));
   }
-  for (const pose of ['wave', 'point', 'idea']) emit(join(assets, `mei-${pose}${t}.svg`), mascot(theme, pose));
+  for (const pose of ['wave', 'point', 'idea']) emit(join(assets, `simo-${pose}${t}.svg`), mascot(theme, pose));
 }
 for (let n = 1; n <= 5; n++) emit(join(assets, `quest-${n}.svg`), quest(n));
 for (const [id, q] of Object.entries(QUIZ)) {

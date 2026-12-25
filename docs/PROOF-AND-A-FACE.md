@@ -56,8 +56,8 @@ The honest summary: the measuring tools are built, three real numbers now exist,
 
 | Gap | Status | What exists | What does not |
 |---|---|---|---|
-| A hero | Built | The README opens with Mei and the contract checker | It is still one line among many in a long README |
-| A demo you can watch | Built | `docs/readme-assets/mei-checker.svg`: Mei reads a contract and four findings appear in turn | An animated picture, not a recording of the real page |
+| A hero | Built | The README opens with Simo and the contract checker | It is still one line among many in a long README |
+| A demo you can watch | Built | `docs/readme-assets/simo-checker.svg`: Simo reads a contract and four findings appear in turn | An animated picture, not a recording of the real page |
 | A measured claim | Partly built | Three measured results (routing, tiers, coverage) | None is the claim that matters: with the skill against without |
 | Small standalone repositories | Draft for the owner | `scripts/export-standalone.mjs` from v93 writes two | Nothing published. Names and repositories are the owner's decision |
 | A personal voice | Draft for the owner | [START-WITH-TWELVE.md](START-WITH-TWELVE.md): a page with twelve slots and what to write in each | Empty on purpose. Only the owner knows which twelve they use |
@@ -65,7 +65,7 @@ The honest summary: the measuring tools are built, three real numbers now exist,
 
 ## The mascot
 
-Built. [BRAND.md](BRAND.md) introduces Mei (小梅, "plum blossom"): a small cartoon lawyer in the black robe and red scarf worn in court in China, with round glasses and a plum blossom in her hair. Eleven poses, a mark, a site icon and a social image, all generated from one file. She replaces the small page character that sat far down the README. Uploading the social image is a repository setting only the owner can change.
+Built. [BRAND.md](BRAND.md) introduces Simo (司墨, "keeper of the ink"): a small cartoon lawyer in the black robe and red scarf worn in court in China, with round glasses and a plum blossom in her hair. Eleven poses, a mark, a site icon and a social image, all generated from one file. She replaces the small page character that sat far down the README. Uploading the social image is a repository setting only the owner can change.
 
 ## The two unflattering numbers
 

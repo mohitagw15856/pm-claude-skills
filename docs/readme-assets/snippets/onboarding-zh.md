@@ -3,7 +3,7 @@
   所有图片由 node scripts/build-readme-onboarding.mjs 生成（--check 可检查是否过期）。
   SVG 里的技能数和技能包数是实时读取的；下面标题里的 1,250 粘贴后由 scripts/check-drift.mjs 守护
   （注意：check-drift 目前不扫描 README.zh-CN.md，技能数变化时请手动更新这一处）。
-  吉祥物：小梅（Mei），一位穿律师袍、戴圆眼镜的小律师。三个姿势：mei-wave、mei-point、mei-idea。
+  吉祥物：司墨（Simo），一位穿律师袍、戴圆眼镜的小律师。三个姿势：simo-wave、simo-point、simo-idea。
 -->
 
 <!-- ═══ 1. 一句话上手 ═══ 放在 H1 标题正下方，第一张图片之前。 -->
@@ -31,11 +31,11 @@
 
 <table><tr><td width="72">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/mei-wave.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/mei-wave-light.svg">
-  <img src="docs/readme-assets/mei-wave.svg" width="64" alt="吉祥物小梅 在挥手打招呼" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-wave.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-wave-light.svg">
+  <img src="docs/readme-assets/simo-wave.svg" width="64" alt="吉祥物司墨 在挥手打招呼" />
 </picture>
-</td><td><b>你好，我是 小梅（Mei）。</b> 中文用户直接点第一张卡片：三个入门技能，每个都附一句可以直接复制的提问。其他卡片的页面目前是英文。</td></tr></table>
+</td><td><b>你好，我是 司墨（Simo）。</b> 中文用户直接点第一张卡片：三个入门技能，每个都附一句可以直接复制的提问。其他卡片的页面目前是英文。</td></tr></table>
 
 <p align="center">
   <a href="docs/start/chinese.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/path-chinese-zh.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/path-chinese-zh-light.svg"><img src="docs/readme-assets/path-chinese-zh.svg" width="32%" alt="中文用户：周报、考公、裁员补偿，3 个入门技能" /></picture></a>
@@ -53,9 +53,9 @@
 
 <table><tr><td width="72">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/mei-point.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/mei-point-light.svg">
-  <img src="docs/readme-assets/mei-point.svg" width="64" alt="吉祥物小梅 指向下方的流程图" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-point.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-point-light.svg">
+  <img src="docs/readme-assets/simo-point.svg" width="64" alt="吉祥物司墨 指向下方的流程图" />
 </picture>
 </td><td><b>不知道自己算哪一类？</b> 从你今天想做的事出发，每个小方框就是一个技能包，点开即可。</td></tr></table>
 
@@ -118,11 +118,11 @@ flowchart TD
 
 <table><tr><td width="72">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/mei-idea.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/mei-idea-light.svg">
-  <img src="docs/readme-assets/mei-idea.svg" width="64" alt="吉祥物小梅 想到了一个好主意" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-idea.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-idea-light.svg">
+  <img src="docs/readme-assets/simo-idea.svg" width="64" alt="吉祥物司墨 想到了一个好主意" />
 </picture>
-</td><td><b>Mei 的小提示：</b> 第 1 关只要两分钟。随时可以停下，大多数人用不到第 5 关。</td></tr></table>
+</td><td><b>Simo 的小提示：</b> 第 1 关只要两分钟。随时可以停下，大多数人用不到第 5 关。</td></tr></table>
 
 <details>
 <summary><img src="docs/readme-assets/quest-1.svg" width="36" align="absmiddle" alt="第 1 关徽章" /> &nbsp;<b>第 1 关 · 新手：用上第一个技能</b></summary>
