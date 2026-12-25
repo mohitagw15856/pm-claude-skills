@@ -75,5 +75,5 @@ Statements in the draft announcement against positions taken in the dispute or n
 - "Coordinate the announcement with signing"
 - "上市公司重大合同披露要问什么"
 
-<!-- pm-claude-skills v93.0.0 | skill: law-listed-disclosure-questions | source: skills/law-listed-disclosure-questions/SKILL.md | sha256: b7fe9db0ebb96c8249b9da514b7590a14bdb5b88448a6d1c4fcf318a54820dd3 | licence: MIT
+<!-- pm-claude-skills v94.0.0 | skill: law-listed-disclosure-questions | source: skills/law-listed-disclosure-questions/SKILL.md | sha256: b7fe9db0ebb96c8249b9da514b7590a14bdb5b88448a6d1c4fcf318a54820dd3 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

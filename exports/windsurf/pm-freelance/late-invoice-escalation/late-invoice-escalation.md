@@ -75,5 +75,5 @@ Deposit [%] before work starts · milestone billing over monthly-in-arrears · l
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/late-invoice-escalation.html
 
-<!-- pm-claude-skills v93.0.0 | skill: late-invoice-escalation | source: skills/late-invoice-escalation/SKILL.md | sha256: fe1d370c4f775f57fa2855c86655725ede9cd859a6b487e3c6db472c5d512dac | licence: MIT
+<!-- pm-claude-skills v94.0.0 | skill: late-invoice-escalation | source: skills/late-invoice-escalation/SKILL.md | sha256: fe1d370c4f775f57fa2855c86655725ede9cd859a6b487e3c6db472c5d512dac | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

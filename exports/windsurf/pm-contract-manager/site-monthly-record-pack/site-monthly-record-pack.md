@@ -81,5 +81,5 @@ Days with no daily record, events with no photograph, instructions with no confi
 - "Get the file ready for the claims consultant"
 - "整理本月的现场资料"
 
-<!-- pm-claude-skills v93.0.0 | skill: site-monthly-record-pack | source: skills/site-monthly-record-pack/SKILL.md | sha256: b293c6b215db687da9c81cc4d9da69db395c8649296d3b922cef0216dba0cf6d | licence: MIT
+<!-- pm-claude-skills v94.0.0 | skill: site-monthly-record-pack | source: skills/site-monthly-record-pack/SKILL.md | sha256: b293c6b215db687da9c81cc4d9da69db395c8649296d3b922cef0216dba0cf6d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

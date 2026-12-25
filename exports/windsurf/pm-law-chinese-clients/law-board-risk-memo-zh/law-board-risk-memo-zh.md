@@ -74,5 +74,5 @@ What was simplified or left out, and any phrase where plain Chinese may read str
 - "Briefing note for the senior meeting"
 - "董事会风险提示"
 
-<!-- pm-claude-skills v93.0.0 | skill: law-board-risk-memo-zh | source: skills/law-board-risk-memo-zh/SKILL.md | sha256: e6a0729717f3b59069d9af068efdb1428f6a4b9394e3f82218835368b76b75f6 | licence: MIT
+<!-- pm-claude-skills v94.0.0 | skill: law-board-risk-memo-zh | source: skills/law-board-risk-memo-zh/SKILL.md | sha256: e6a0729717f3b59069d9af068efdb1428f6a4b9394e3f82218835368b76b75f6 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

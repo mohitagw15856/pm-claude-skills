@@ -1,0 +1,1107 @@
+{
+ "schema": "pm-skills/compat/1",
+ "after": {
+  "360-feedback-template": [
+   "performance-review"
+  ],
+  "ab-test-planner": [
+   "sprint-planning"
+  ],
+  "ab-test-readout": [
+   "metric-tree-builder"
+  ],
+  "accessibility-audit": [
+   "design-critique"
+  ],
+  "account-plan": [
+   "sales-battlecard"
+  ],
+  "action-runner": [
+   "meeting-notes"
+  ],
+  "ai-code-review": [
+   "code-review-checklist"
+  ],
+  "ambiguity-resolver": [
+   "strategic-narrative-generator"
+  ],
+  "analyst-relations-brief": [
+   "win-loss-analysis"
+  ],
+  "analytics-event-taxonomy": [
+   "metric-tree-builder"
+  ],
+  "api-docs-writer": [
+   "code-review-checklist"
+  ],
+  "api-versioning-strategy": [
+   "code-review-checklist"
+  ],
+  "architecture-decision-record": [
+   "code-review-checklist"
+  ],
+  "assumption-mapper": [
+   "user-research-synthesis"
+  ],
+  "async-decision-memo": [
+   "sop-writer"
+  ],
+  "autopilot-charter": [
+   "outcome-tracker"
+  ],
+  "board-minutes": [
+   "board-deck-narrative"
+  ],
+  "board-pre-read": [
+   "board-deck-narrative"
+  ],
+  "brand-guidelines": [
+   "design-critique"
+  ],
+  "brief-builder": [
+   "meeting-notes"
+  ],
+  "budget-variance-analysis": [
+   "financial-model-narrative"
+  ],
+  "cap-table-explainer": [
+   "startup-idea-validator"
+  ],
+  "capacity-planning": [
+   "code-review-checklist"
+  ],
+  "capital-allocation": [
+   "board-deck-narrative"
+  ],
+  "car-tco": [
+   "cohort-curve-model"
+  ],
+  "cease-and-desist-letter": [
+   "contract-review"
+  ],
+  "change-management-plan": [
+   "job-description-writer"
+  ],
+  "changelog-generator": [
+   "code-review-checklist"
+  ],
+  "churn-analysis": [
+   "cs-health-scorecard"
+  ],
+  "cicd-playbook": [
+   "code-review-checklist"
+  ],
+  "claude-superpowers": [
+   "code-review-checklist"
+  ],
+  "clause-explainer": [
+   "contract-review"
+  ],
+  "clinical-case-summary": [
+   "literature-review"
+  ],
+  "code-explainer": [
+   "code-review-checklist"
+  ],
+  "cohort-analysis": [
+   "metric-tree-builder"
+  ],
+  "college-cost": [
+   "cohort-curve-model"
+  ],
+  "community-management-playbook": [
+   "social-media-strategy"
+  ],
+  "community-moderation-policy": [
+   "social-media-strategy"
+  ],
+  "competitive-analysis": [
+   "prd-template"
+  ],
+  "competitive-intelligence-monitor": [
+   "strategic-narrative-generator"
+  ],
+  "competitor-signal-tracker": [
+   "strategic-narrative-generator"
+  ],
+  "competitor-teardown": [
+   "go-to-market"
+  ],
+  "compliance-checklist": [
+   "contract-review"
+  ],
+  "content-calendar": [
+   "go-to-market"
+  ],
+  "content-pillar-audit": [
+   "content-repurposer"
+  ],
+  "context-mode": [
+   "code-review-checklist"
+  ],
+  "contract-red-flags": [
+   "contract-review"
+  ],
+  "creator-brand-kit": [
+   "content-repurposer"
+  ],
+  "creator-media-kit": [
+   "content-repurposer"
+  ],
+  "creator-weekly-review": [
+   "content-repurposer"
+  ],
+  "customer-advisory-board": [
+   "win-loss-analysis"
+  ],
+  "cs-escalation-brief": [
+   "cs-health-scorecard"
+  ],
+  "customer-journey-map": [
+   "user-research-synthesis"
+  ],
+  "customer-kickoff-plan": [
+   "cs-health-scorecard"
+  ],
+  "customer-success-plan": [
+   "cs-health-scorecard"
+  ],
+  "dashboard-brief": [
+   "metric-tree-builder"
+  ],
+  "data-analysis-standard": [
+   "metrics-framework"
+  ],
+  "data-pipeline-spec": [
+   "metric-tree-builder"
+  ],
+  "data-quality-audit": [
+   "metric-tree-builder"
+  ],
+  "database-migration-plan": [
+   "code-review-checklist"
+  ],
+  "database-schema-design": [
+   "code-review-checklist"
+  ],
+  "daycare-vs-stay-home": [
+   "cohort-curve-model"
+  ],
+  "debt-payoff": [
+   "cohort-curve-model"
+  ],
+  "debugging-log-analyser": [
+   "code-review-checklist"
+  ],
+  "decision-journal": [
+   "prd-template"
+  ],
+  "decision-memo": [
+   "board-deck-narrative"
+  ],
+  "decision-tree-solver": [
+   "cohort-curve-model"
+  ],
+  "defamation-response": [
+   "contract-review"
+  ],
+  "delta-briefing": [
+   "outcome-tracker"
+  ],
+  "demand-letter": [
+   "contract-review"
+  ],
+  "dependency-audit": [
+   "code-review-checklist"
+  ],
+  "dependency-conflict-resolver": [
+   "code-review-checklist"
+  ],
+  "design-system-audit": [
+   "design-critique"
+  ],
+  "design-system-generate": [
+   "design-critique"
+  ],
+  "developer-onboarding-doc": [
+   "code-review-checklist"
+  ],
+  "disaster-recovery-plan": [
+   "code-review-checklist"
+  ],
+  "discovery-call-prep": [
+   "sales-battlecard"
+  ],
+  "discovery-interview-guide": [
+   "user-research-synthesis"
+  ],
+  "dpa-review": [
+   "contract-review"
+  ],
+  "email-campaign": [
+   "go-to-market"
+  ],
+  "email-triage": [
+   "sop-writer"
+  ],
+  "emergency-fund": [
+   "cohort-curve-model"
+  ],
+  "employee-engagement-survey": [
+   "job-description-writer"
+  ],
+  "engineering-hiring-rubric": [
+   "code-review-checklist"
+  ],
+  "engineering-weekly-report": [
+   "code-review-checklist"
+  ],
+  "epic-progress-report": [
+   "sprint-planning"
+  ],
+  "error-decoder": [
+   "code-review-checklist"
+  ],
+  "ev-vs-gas": [
+   "cohort-curve-model"
+  ],
+  "evidence-lock": [
+   "literature-review"
+  ],
+  "executive-summary": [
+   "meeting-notes"
+  ],
+  "executive-update": [
+   "strategic-narrative-generator"
+  ],
+  "exit-waterfall": [
+   "cohort-curve-model"
+  ],
+  "fair-split": [
+   "cohort-curve-model"
+  ],
+  "feature-flag-guide": [
+   "code-review-checklist"
+  ],
+  "feature-sunset-plan": [
+   "feature-prioritisation"
+  ],
+  "figma-annotation-guide": [
+   "figma-design-review"
+  ],
+  "figma-component-audit": [
+   "figma-design-review"
+  ],
+  "figma-design-brief": [
+   "figma-design-review"
+  ],
+  "figma-design-critique-pm": [
+   "figma-design-review"
+  ],
+  "figma-design-qa": [
+   "figma-design-review"
+  ],
+  "figma-prototype-plan": [
+   "figma-design-review"
+  ],
+  "figma-spacing-system": [
+   "figma-design-review"
+  ],
+  "figma-user-flow-planner": [
+   "figma-design-review"
+  ],
+  "figma-variant-matrix": [
+   "figma-design-review"
+  ],
+  "financial-due-diligence": [
+   "financial-model-narrative"
+  ],
+  "fire-number": [
+   "cohort-curve-model"
+  ],
+  "flow-metrics-interpreter": [
+   "sprint-planning"
+  ],
+  "founder-market-fit": [
+   "startup-idea-validator"
+  ],
+  "freelance-rate": [
+   "cohort-curve-model"
+  ],
+  "frontend-design": [
+   "design-critique"
+  ],
+  "fundraising-faq": [
+   "startup-idea-validator"
+  ],
+  "fundraising-memo": [
+   "financial-model-narrative"
+  ],
+  "git-troubleshooter": [
+   "code-review-checklist"
+  ],
+  "go-to-market-planner": [
+   "sprint-planning"
+  ],
+  "grant-proposal": [
+   "meeting-notes"
+  ],
+  "hiring-rubric": [
+   "performance-review"
+  ],
+  "hoa-violation-response": [
+   "contract-review"
+  ],
+  "hook-writer": [
+   "content-repurposer"
+  ],
+  "iep-goal-support": [
+   "lesson-plan"
+  ],
+  "incident-postmortem": [
+   "code-review-checklist"
+  ],
+  "influencer-brief": [
+   "social-media-strategy"
+  ],
+  "infra-as-code-review": [
+   "code-review-checklist"
+  ],
+  "instagram-insights-verifier": [
+   "content-repurposer"
+  ],
+  "instagram-post-downloader": [
+   "aeo-optimizer"
+  ],
+  "investor-cold-email": [
+   "startup-idea-validator"
+  ],
+  "investor-pitch-deck": [
+   "financial-model-narrative"
+  ],
+  "investor-update": [
+   "board-deck-narrative"
+  ],
+  "job-application": [
+   "board-deck-narrative"
+  ],
+  "job-story-mapper": [
+   "user-research-synthesis"
+  ],
+  "jury-duty-guide": [
+   "contract-review"
+  ],
+  "kpi-tree-builder": [
+   "metric-tree-builder"
+  ],
+  "last-30-days-research": [
+   "meeting-notes"
+  ],
+  "launch-readiness": [
+   "sprint-planning"
+  ],
+  "launch-tiering-framework": [
+   "win-loss-analysis"
+  ],
+  "legal-brief": [
+   "contract-review"
+  ],
+  "lemon-law-check": [
+   "contract-review"
+  ],
+  "load-testing-plan": [
+   "code-review-checklist"
+  ],
+  "local-dev-setup": [
+   "code-review-checklist"
+  ],
+  "manager-first-90-days": [
+   "performance-review"
+  ],
+  "media-pitch": [
+   "go-to-market"
+  ],
+  "meeting-action-extractor": [
+   "prd-template"
+  ],
+  "meeting-notes": [
+   "prd-template"
+  ],
+  "memoir-story-capture": [
+   "aeo-optimizer"
+  ],
+  "metrics-framework": [
+   "metric-tree-builder"
+  ],
+  "microservices-decomposition": [
+   "code-review-checklist"
+  ],
+  "monitoring-setup-guide": [
+   "code-review-checklist"
+  ],
+  "morning-intelligence": [
+   "sop-writer"
+  ],
+  "nda-analyser": [
+   "contract-review"
+  ],
+  "newsletter-writer": [
+   "content-repurposer"
+  ],
+  "notebooklm-connector": [
+   "meeting-notes"
+  ],
+  "notes-humanizer": [
+   "aeo-optimizer"
+  ],
+  "offer-comparison": [
+   "cohort-curve-model"
+  ],
+  "okr-builder": [
+   "feature-prioritisation"
+  ],
+  "oncall-handoff": [
+   "code-review-checklist"
+  ],
+  "oncall-runbook": [
+   "code-review-checklist"
+  ],
+  "onboarding-plan": [
+   "job-description-writer"
+  ],
+  "parent-communication": [
+   "lesson-plan"
+  ],
+  "partnership-proposal": [
+   "sales-battlecard"
+  ],
+  "patient-communication": [
+   "literature-review"
+  ],
+  "performance-budget": [
+   "code-review-checklist"
+  ],
+  "pip-writer": [
+   "performance-review"
+  ],
+  "power-of-attorney-explainer": [
+   "contract-review"
+  ],
+  "pptx-slide-auditor": [
+   "sprint-planning"
+  ],
+  "pr-description-writer": [
+   "code-review-checklist"
+  ],
+  "press-release": [
+   "meeting-notes"
+  ],
+  "price-increase-announcement": [
+   "win-loss-analysis"
+  ],
+  "pricing-calculator": [
+   "cohort-curve-model"
+  ],
+  "pricing-page-copy": [
+   "win-loss-analysis"
+  ],
+  "pricing-sensitivity-model": [
+   "cohort-curve-model"
+  ],
+  "pricing-strategy": [
+   "feature-prioritisation"
+  ],
+  "privacy-policy-drafter": [
+   "contract-review"
+  ],
+  "process-documentation": [
+   "sop-writer"
+  ],
+  "product-health-analysis": [
+   "metrics-framework"
+  ],
+  "product-launch-checklist": [
+   "sprint-planning"
+  ],
+  "product-positioning-doc": [
+   "go-to-market"
+  ],
+  "professional-brain": [
+   "meeting-notes"
+  ],
+  "project-status-report": [
+   "sop-writer"
+  ],
+  "property-tax-appeal": [
+   "contract-review"
+  ],
+  "proposal-writer": [
+   "sales-battlecard"
+  ],
+  "qbr-deck": [
+   "cs-health-scorecard"
+  ],
+  "quiz-generator": [
+   "lesson-plan"
+  ],
+  "raci-matrix": [
+   "sop-writer"
+  ],
+  "raise-vs-jump": [
+   "cohort-curve-model"
+  ],
+  "red-team-review": [
+   "meeting-notes"
+  ],
+  "redundancy-consultation": [
+   "job-description-writer"
+  ],
+  "refinance-breakeven": [
+   "cohort-curve-model"
+  ],
+  "regex-builder": [
+   "code-review-checklist"
+  ],
+  "renewal-playbook": [
+   "cs-health-scorecard"
+  ],
+  "rent-vs-buy": [
+   "cohort-curve-model"
+  ],
+  "research-protocol": [
+   "literature-review"
+  ],
+  "retention-analysis": [
+   "metrics-framework"
+  ],
+  "retro-analysis": [
+   "sprint-planning"
+  ],
+  "rfc-writer": [
+   "code-review-checklist"
+  ],
+  "rice-impact-matrix": [
+   "feature-prioritisation"
+  ],
+  "rice-prioritisation": [
+   "feature-prioritisation"
+  ],
+  "risk-register": [
+   "sop-writer"
+  ],
+  "roadmap-narrative": [
+   "feature-prioritisation"
+  ],
+  "roadmap-presentation": [
+   "feature-prioritisation"
+  ],
+  "roi-estimator": [
+   "cohort-curve-model"
+  ],
+  "rollback-plan": [
+   "code-review-checklist"
+  ],
+  "rubric-builder": [
+   "lesson-plan"
+  ],
+  "runbook-writer": [
+   "code-review-checklist"
+  ],
+  "runway-calculator": [
+   "cohort-curve-model"
+  ],
+  "runway-monte-carlo": [
+   "cohort-curve-model"
+  ],
+  "runway-planner": [
+   "startup-idea-validator"
+  ],
+  "saas-metrics": [
+   "cohort-curve-model"
+  ],
+  "sales-demo-script": [
+   "win-loss-analysis"
+  ],
+  "sales-enablement-kit": [
+   "win-loss-analysis"
+  ],
+  "sales-forecasting-model": [
+   "sales-battlecard"
+  ],
+  "save-worthiness-scorer": [
+   "content-repurposer"
+  ],
+  "schedule-monte-carlo": [
+   "cohort-curve-model"
+  ],
+  "schedule-recipe": [
+   "outcome-tracker"
+  ],
+  "security-threat-model": [
+   "code-review-checklist"
+  ],
+  "seo-content-brief": [
+   "go-to-market"
+  ],
+  "service-catalog-entry": [
+   "code-review-checklist"
+  ],
+  "short-form-script": [
+   "content-repurposer"
+  ],
+  "skill-security-auditor": [
+   "code-review-checklist"
+  ],
+  "slo-error-budget": [
+   "code-review-checklist"
+  ],
+  "small-claims-prep": [
+   "contract-review"
+  ],
+  "social-ad-campaign": [
+   "social-media-strategy"
+  ],
+  "social-media-audit": [
+   "social-media-strategy"
+  ],
+  "social-media-strategy": [
+   "go-to-market"
+  ],
+  "solar-breakeven": [
+   "cohort-curve-model"
+  ],
+  "sprint-brief": [
+   "sprint-planning"
+  ],
+  "sprint-retro-facilitator": [
+   "sprint-planning"
+  ],
+  "sprint-velocity-analysis": [
+   "code-review-checklist"
+  ],
+  "sql-query-explainer": [
+   "metric-tree-builder"
+  ],
+  "stakeholder-influence-mapper": [
+   "strategic-narrative-generator"
+  ],
+  "stakeholder-update": [
+   "prd-template"
+  ],
+  "strategy-memo": [
+   "board-deck-narrative"
+  ],
+  "student-feedback": [
+   "lesson-plan"
+  ],
+  "student-loan-strategy": [
+   "cohort-curve-model"
+  ],
+  "style-fingerprint": [
+   "prd-template"
+  ],
+  "subscription-audit": [
+   "cohort-curve-model"
+  ],
+  "substack-notes-scraper": [
+   "aeo-optimizer"
+  ],
+  "support-staffing-model": [
+   "cohort-curve-model"
+  ],
+  "sycophancy-challenger": [
+   "meeting-notes"
+  ],
+  "synthetic-user-research": [
+   "literature-review"
+  ],
+  "system-design-interview": [
+   "code-review-checklist"
+  ],
+  "tax-planning-checklist": [
+   "financial-model-narrative"
+  ],
+  "teaching-lesson-plan": [
+   "meeting-notes"
+  ],
+  "team-health-check": [
+   "performance-review"
+  ],
+  "team-offsite-planner": [
+   "performance-review"
+  ],
+  "tech-radar": [
+   "code-review-checklist"
+  ],
+  "technical-debt-register": [
+   "code-review-checklist"
+  ],
+  "technical-spec-template": [
+   "sprint-planning"
+  ],
+  "tenant-rights-explainer": [
+   "contract-review"
+  ],
+  "test-strategy-doc": [
+   "code-review-checklist"
+  ],
+  "thumbnail-creator": [
+   "aeo-optimizer"
+  ],
+  "tornado-sensitivity": [
+   "cohort-curve-model"
+  ],
+  "unit-economics": [
+   "cohort-curve-model"
+  ],
+  "user-interview-synthesis": [
+   "user-research-synthesis"
+  ],
+  "user-research-synthesis": [
+   "prd-template"
+  ],
+  "user-story-writer": [
+   "sprint-planning"
+  ],
+  "ux-research-plan": [
+   "design-critique"
+  ],
+  "vendor-contract-checklist": [
+   "sop-writer"
+  ],
+  "vendor-evaluation": [
+   "sop-writer"
+  ],
+  "viral-content-framework": [
+   "social-media-strategy"
+  ],
+  "voice-note-to-document": [
+   "prd-template"
+  ],
+  "voice-of-customer-program": [
+   "win-loss-analysis"
+  ],
+  "which-skill": [
+   "prd-template"
+  ],
+  "winback-playbook": [
+   "cs-health-scorecard"
+  ],
+  "witness-statement-writer": [
+   "contract-review"
+  ],
+  "docx-tracked-changes": [
+   "prd-template"
+  ],
+  "workshop-facilitation-guide": [
+   "sop-writer"
+  ],
+  "writing-great-skills": [
+   "code-review-checklist"
+  ],
+  "youtube-script": [
+   "content-repurposer"
+  ],
+  "youtube-script-writer": [
+   "aeo-optimizer"
+  ]
+ },
+ "choose_one": [
+  [
+   "acquirer-red-team",
+   "red-team-my-plan"
+  ],
+  [
+   "agent-design-review",
+   "agent-output-review"
+  ],
+  [
+   "agent-design-review",
+   "design-doc-review"
+  ],
+  [
+   "agent-fleet-cost-review",
+   "agent-output-review"
+  ],
+  [
+   "agent-incident-postmortem",
+   "incident-postmortem"
+  ],
+  [
+   "agent-kill-switch-plan",
+   "agent-switch-plan"
+  ],
+  [
+   "agent-negotiation-brief",
+   "agent-to-agent-brief"
+  ],
+  [
+   "agent-observability-spec",
+   "agent-spec"
+  ],
+  [
+   "agent-scheduled-task-spec",
+   "agent-spec"
+  ],
+  [
+   "agent-subscription-audit",
+   "subscription-audit"
+  ],
+  [
+   "agent-to-agent-brief",
+   "cn-agent-errand-brief"
+  ],
+  [
+   "agent-to-agent-brief",
+   "parallel-agent-brief"
+  ],
+  [
+   "ai-assisted-performance-review",
+   "performance-review"
+  ],
+  [
+   "ai-code-review",
+   "code-review-guide"
+  ],
+  [
+   "anz-arrival-setup-checklist",
+   "arrival-setup"
+  ],
+  [
+   "app-review-rejection-response",
+   "review-response"
+  ],
+  [
+   "async-decision-memo",
+   "decision-memo"
+  ],
+  [
+   "build-my-memory-file",
+   "memory-file-maintenance"
+  ],
+  [
+   "car-lease-decoder",
+   "lease-decoder"
+  ],
+  [
+   "car-lease-decoder",
+   "used-car-decoder"
+  ],
+  [
+   "care-decision-family-meeting",
+   "decision-meeting-format"
+  ],
+  [
+   "cn-chuhai-first-hires-plan",
+   "first-hire-plan"
+  ],
+  [
+   "cn-cross-border-unit-economics",
+   "unit-economics"
+  ],
+  [
+   "cn-deposit-dispute-letter",
+   "dispute-letter"
+  ],
+  [
+   "cn-graduate-offer-comparison",
+   "offer-comparison"
+  ],
+  [
+   "cn-medical-insurance-claim",
+   "insurance-claim"
+  ],
+  [
+   "cn-official-account-content-calendar",
+   "cn-official-document"
+  ],
+  [
+   "cn-official-account-content-calendar",
+   "content-calendar"
+  ],
+  [
+   "cn-official-document",
+   "cn-official-meeting-minutes"
+  ],
+  [
+   "cn-second-opinion-brief",
+   "the-second-opinion"
+  ],
+  [
+   "cn-sop-writer",
+   "sop-writer"
+  ],
+  [
+   "cn-xhs-note-data-review",
+   "xiaohongshu-note"
+  ],
+  [
+   "cn-year-end-review",
+   "year-in-review"
+  ],
+  [
+   "code-review-checklist",
+   "code-review-guide"
+  ],
+  [
+   "code-review-guide",
+   "infra-as-code-review"
+  ],
+  [
+   "cold-email",
+   "investor-cold-email"
+  ],
+  [
+   "complaint-letter",
+   "uk-nhs-complaint-letter"
+  ],
+  [
+   "context-budget",
+   "context-switch-budget"
+  ],
+  [
+   "contract-red-flags",
+   "law-epc-red-flag-review"
+  ],
+  [
+   "contract-review",
+   "law-epc-red-flag-review"
+  ],
+  [
+   "contract-review",
+   "venue-contract-review"
+  ],
+  [
+   "crop-insurance-claim",
+   "insurance-claim"
+  ],
+  [
+   "design-critique",
+   "figma-design-critique-pm"
+  ],
+  [
+   "design-doc-review",
+   "figma-design-review"
+  ],
+  [
+   "discharge-summary",
+   "physio-discharge-summary"
+  ],
+  [
+   "email-triage",
+   "email-triage-system"
+  ],
+  [
+   "engineering-hiring-rubric",
+   "hiring-rubric"
+  ],
+  [
+   "expert-interview-prep",
+   "interview-prep"
+  ],
+  [
+   "figma-design-brief",
+   "figma-design-qa"
+  ],
+  [
+   "figma-design-critique-pm",
+   "figma-design-qa"
+  ],
+  [
+   "figma-design-qa",
+   "figma-design-review"
+  ],
+  [
+   "fit-for-work-statement",
+   "statement-of-work"
+  ],
+  [
+   "frontend-design",
+   "frontend-design-pointer"
+  ],
+  [
+   "go-to-market",
+   "go-to-market-planner"
+  ],
+  [
+   "informational-interview-prep",
+   "interview-prep"
+  ],
+  [
+   "insurance-claim",
+   "insurance-claim-appeal"
+  ],
+  [
+   "interview-prep",
+   "source-interview-prep"
+  ],
+  [
+   "interview-synthesis",
+   "user-interview-synthesis"
+  ],
+  [
+   "literature-review",
+   "literature-review-builder"
+  ],
+  [
+   "meeting-prep-live",
+   "meeting-prep-pack"
+  ],
+  [
+   "meeting-prep-live",
+   "sop-meeting-prep"
+  ],
+  [
+   "offer-letter",
+   "property-offer-letter"
+  ],
+  [
+   "open-house-plan",
+   "the-open-house"
+  ],
+  [
+   "parent-conference-prep",
+   "parent-teacher-conference-prep"
+  ],
+  [
+   "pm-weekly-review",
+   "weekly-review-ritual"
+  ],
+  [
+   "policy-drafter",
+   "privacy-policy-drafter"
+  ],
+  [
+   "pr-description-live",
+   "pr-description-writer"
+  ],
+  [
+   "readme-benefit-writer",
+   "readme-writer"
+  ],
+  [
+   "red-team-my-plan",
+   "red-team-review"
+  ],
+  [
+   "second-opinion-request",
+   "the-second-opinion"
+  ],
+  [
+   "security-review",
+   "vendor-security-review"
+  ],
+  [
+   "site-check",
+   "site-payment-application-check"
+  ],
+  [
+   "the-school-appeal",
+   "uk-school-admission-appeal"
+  ]
+ ],
+ "counts": {
+  "skills_with_a_declared_predecessor": 268,
+  "choose_one_pairs": 73
+ }
+}

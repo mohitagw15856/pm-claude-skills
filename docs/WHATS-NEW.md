@@ -2,6 +2,19 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Proof and a face (v94.0.0)
+
+No new skills. The library measured with no model, and a mascot. [The ledger](PROOF-AND-A-FACE.md) says how far each item got.
+
+- **Meet Mei 小梅.** [A small lawyer in a black robe and red scarf](BRAND.md) who reads everything twice. She is on the README, the start pages and the social image.
+- **The library does not fit in a context window.** [Its descriptions alone](LIBRARY-FACTS.md) come to about 237,670 tokens. Nine in ten skills are instructions only and cannot run anything by themselves.
+- **English routing, measured.** [On sixty requests](ROUTING.md) the ranker in use puts the right skill first 3.3% of the time; a new one reaches 21.7%, and 56.7% in the first five. Poor numbers, published.
+- **Did the output follow the skill?** Of 330 instructions in 21 published outputs a script can check 141; 133 were followed.
+- **Waiting for a run.** Paired tests with and without the skill, and a measure of what a skill says that a model would not, both for a model on your own machine.
+- **For long runs.** Checkpoints, an evidence pack for each decision, a review budget and a signed commitment record: `node scripts/long-run.mjs`.
+
+Not done: still no number for whether a skill improves an answer.
+
 ## Sharp tools (v93.0.0)
 
 No new skills. Forty things, most of them with no model in them, and [a ledger](SHARP-TOOLS.md) that says how far each got.

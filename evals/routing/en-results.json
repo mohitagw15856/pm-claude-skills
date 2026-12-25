@@ -1,0 +1,493 @@
+{
+ "cases": 60,
+ "top1": 0.217,
+ "top3": 0.5,
+ "top5": 0.567,
+ "misses": [
+  {
+   "prompt": "we're building a referral feature next quarter and eng wants a proper spec before they start",
+   "expected": "prd-template",
+   "got": [
+    "qbr-deck",
+    "feature-definition-spec",
+    "figma-design-brief"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "here's my messy notes from this morning's call, turn them into something I can send round with owners and dates",
+   "expected": "meeting-notes",
+   "got": [
+    "meeting-action-extractor",
+    "candidate-scorecard",
+    "service-round-schedule"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "we have 9 engineers, two on holiday, help me work out what we can commit to in the next two weeks",
+   "expected": "sprint-planning",
+   "got": [
+    "cn-holiday-study-plan",
+    "engineering-weekly-report",
+    "public-holidays"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "leadership wants goals for Q2 with measurable results under each one",
+   "expected": "okr-builder",
+   "got": [
+    "strategic-narrative-generator",
+    "okr-builder",
+    "pip-writer"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "list everything that could go wrong with this migration, how likely, how bad, and who owns each",
+   "expected": "risk-register",
+   "got": [
+    "premortem-assassin",
+    "microservices-decomposition",
+    "deprecation-comms-plan"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "nobody knows who signs off and who just needs telling on this launch, sort that out",
+   "expected": "raci-matrix",
+   "got": [
+    "failure-pattern-library",
+    "social-work-supervision-prep",
+    "product-launch-checklist"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "boil this 30 page report down to one page the CEO will actually read",
+   "expected": "executive-summary",
+   "got": [
+    "audited-boundary-check",
+    "live-page-teardown",
+    "executive-summary"
+   ],
+   "rank": 3
+  },
+  {
+   "prompt": "three rivals just shipped the same thing as us, compare them properly",
+   "expected": "competitive-analysis",
+   "got": [
+    "competitive-scan-lite",
+    "cn-cross-border-logistics-compare",
+    "competitive-analysis"
+   ],
+   "rank": 3
+  },
+  {
+   "prompt": "we're announcing the funding round Tuesday, draft the announcement for journalists",
+   "expected": "press-release",
+   "got": [
+    "the-journalist-call",
+    "announcement-card",
+    "press-release"
+   ],
+   "rank": 3
+  },
+  {
+   "prompt": "I need a scorecard so all five interviewers judge candidates on the same things",
+   "expected": "hiring-rubric",
+   "got": [
+    "engineering-hiring-rubric",
+    "candidate-scorecard",
+    "hiring-rubric"
+   ],
+   "rank": 3
+  },
+  {
+   "prompt": "it's appraisal season and I have to write balanced feedback for a report who had a mixed year",
+   "expected": "performance-review",
+   "got": [
+    "doctor-appraisal-reflection",
+    "episode-retrospective",
+    "360-feedback-template"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "new starter joins Monday, give me a first three months plan for her",
+   "expected": "onboarding-plan",
+   "got": [
+    "hobby-starter-kit",
+    "apprentice-first-week",
+    "credit-from-scratch"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "group users by signup month and show me how many are still around after 3 and 6 months",
+   "expected": "cohort-analysis",
+   "got": [
+    "demo-data-generator",
+    "cohort-analysis",
+    "onboarding-experiment-plan"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "customers keep cancelling in month two and I don't know why, structure the investigation",
+   "expected": "churn-analysis",
+   "got": [
+    "offline-online-gap-investigation",
+    "corrective-action-report",
+    "flight-disruption-passenger-notice"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "how many visitors do I need before I can trust the result of testing two button colours",
+   "expected": "ab-test-planner",
+   "got": [
+    "landing-page-copy",
+    "conversion-rate-optimization",
+    "vibe-app-launch-audit"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "should we charge per seat or per usage, and where do the tiers go",
+   "expected": "pricing-strategy",
+   "got": [
+    "agent-era-pricing",
+    "usage-based-pricing-model",
+    "usage-meter-design"
+   ],
+   "rank": 4
+  },
+  {
+   "prompt": "monthly email to our backers: numbers, wins, problems and what we need from them",
+   "expected": "investor-update",
+   "got": [
+    "all-hands-deck",
+    "investor-update",
+    "financial-checkup"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "applying to a foundation for funding for our literacy programme, help with the application",
+   "expected": "grant-proposal",
+   "got": [
+    "emergency-grant-application",
+    "grant-proposal",
+    "za-uif-claim-guide"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "read this services agreement and flag anything risky before I sign",
+   "expected": "contract-review",
+   "got": [
+    "contract-red-flags",
+    "vendor-contract-checklist",
+    "severance-agreement-decoder"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "this query has four joins and a window function and I can't tell what it does",
+   "expected": "sql-query-explainer",
+   "got": [
+    "sql-optimizer",
+    "sql-query-explainer",
+    "database-schema-design"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "I want to propose moving us to event sourcing and get comments from the other teams first",
+   "expected": "rfc-writer",
+   "got": [
+    "calendar-defrag",
+    "speak-at-the-council",
+    "rfp-scoring-matrix"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "write the step by step for restarting the payments worker so whoever is paged at 3am can follow it",
+   "expected": "runbook-writer",
+   "got": [
+    "agent-kill-switch-plan",
+    "oncall-runbook",
+    "br-ferias-decimo-terceiro-check"
+   ],
+   "rank": 5
+  },
+  {
+   "prompt": "we expect ten times the traffic on Black Friday, plan how we prove the system copes",
+   "expected": "load-testing-plan",
+   "got": [
+    "chess-opening-coach",
+    "promotion-plan",
+    "open-house-plan"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "need to split the users table without taking the site down",
+   "expected": "database-migration-plan",
+   "got": [
+    "site-check",
+    "cell-capacity-planning-note",
+    "action-feature-launch-gate"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "here are 60 commits since the last tag, turn them into notes customers can read",
+   "expected": "changelog-generator",
+   "got": [
+    "changelog-from-commits",
+    "github-repo-vitals",
+    "changelog-for-humans"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "I've finished the branch, write up what changed and why for the reviewers",
+   "expected": "pr-description-writer",
+   "got": [
+    "pr-description-live",
+    "pr-description-writer",
+    "pr-description"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "what should reviewers look for on a pull request that touches auth",
+   "expected": "code-review-checklist",
+   "got": [
+    "pr-description-writer",
+    "dental-insurance-preauth",
+    "pr-description-live"
+   ],
+   "rank": 5
+  },
+  {
+   "prompt": "map what a customer goes through from first hearing of us to renewing, with the low points",
+   "expected": "customer-journey-map",
+   "got": [
+    "user-journey-map",
+    "customer-journey-map",
+    "cs-health-scorecard"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "I'm talking to eight users next week, what do I ask so I don't lead them",
+   "expected": "discovery-interview-guide",
+   "got": [
+    "qbr-deck",
+    "cn-exam-results-talk",
+    "the-ick-decoder"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "I have a ranked list of initiatives, turn it into a story about where we're going this year",
+   "expected": "roadmap-narrative",
+   "got": [
+    "rice-prioritisation",
+    "roadmap-narrative",
+    "capital-allocation"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "short update for the exec channel on where the project stands",
+   "expected": "stakeholder-update",
+   "got": [
+    "executive-update",
+    "project-status-report",
+    "collaboration-contract"
+   ],
+   "rank": 4
+  },
+  {
+   "prompt": "reps keep losing to one competitor, give them a one pager for handling it on calls",
+   "expected": "sales-battlecard",
+   "got": [
+    "sales-enablement-kit",
+    "sales-battlecard",
+    "product-positioning-doc"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "a prospect asked for a formal written offer with scope, price and timeline",
+   "expected": "proposal-writer",
+   "got": [
+    "client-red-flags",
+    "client-discovery",
+    "proposal-writer"
+   ],
+   "rank": 3
+  },
+  {
+   "prompt": "contract is up in 90 days and they've gone quiet, plan how we keep them",
+   "expected": "renewal-playbook",
+   "got": [
+    "manager-first-90-days",
+    "onboarding-plan",
+    "new-manager-first-90-days"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "five emails over two weeks to people who signed up for the trial but never came back",
+   "expected": "email-campaign",
+   "got": [
+    "therapy-ending-summary",
+    "clinical-trial-protocol",
+    "pre-mortem-panel"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "brief a freelance writer on an article that should rank for 'invoice software for builders'",
+   "expected": "seo-content-brief",
+   "got": [
+    "cn-freelance-invoice-request",
+    "invoice-generator",
+    "readme-writer"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "plan what we post each week for the next quarter across the blog and newsletter",
+   "expected": "content-calendar",
+   "got": [
+    "content-repurposer",
+    "content-calendar",
+    "newsletter-writer"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "we have no plan for LinkedIn or Instagram, build one from scratch",
+   "expected": "social-media-strategy",
+   "got": [
+    "viral-content-framework",
+    "social-media-strategy",
+    "ad-copy"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "I want a tech reporter to cover our launch, write the note to send her",
+   "expected": "media-pitch",
+   "got": [
+    "action-feature-launch-gate",
+    "aviation-safety-report-writeup",
+    "escalate-or-hold"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "one hour class on photosynthesis for 13 year olds, with activities and a way to check they got it",
+   "expected": "teaching-lesson-plan",
+   "got": [
+    "cn-year-end-bonus",
+    "cn-class-meeting",
+    "kr-year-end-tax-settlement"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "summarise what's been published on remote work and productivity and where the gaps are",
+   "expected": "literature-review",
+   "got": [
+    "release-form-checklist",
+    "self-publishing-launch-plan",
+    "meeting-room-etiquette"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "explain this diagnosis and the medication schedule to a patient in plain words",
+   "expected": "patient-communication",
+   "got": [
+    "patient-education-explainer",
+    "discharge-summary",
+    "treatment-plan-presentation"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "marketing spent 18% more than planned, explain where and why for finance",
+   "expected": "budget-variance-analysis",
+   "got": [
+    "team-budget-tracker",
+    "stock-snapshot",
+    "financial-statement-explainer"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "three suppliers quoted for the helpdesk tool, compare them on fair criteria",
+   "expected": "vendor-evaluation",
+   "got": [
+    "event-vendor-brief",
+    "vendor-evaluation",
+    "rfp-scoring-matrix"
+   ],
+   "rank": 2
+  },
+  {
+   "prompt": "write down exactly how we process a refund so anyone on the team does it the same way",
+   "expected": "sop-writer",
+   "got": [
+    "return-refund-policy",
+    "raci-matrix",
+    "lemon-law-check"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "list all the shortcuts we took in the codebase and which to pay back first",
+   "expected": "technical-debt-register",
+   "got": [
+    "ai-code-review",
+    "repo-map",
+    "ng-payslip-decoder"
+   ],
+   "rank": null
+  },
+  {
+   "prompt": "how reliable should the API promise to be, and how much failure can we afford before we stop shipping",
+   "expected": "slo-error-budget",
+   "got": [
+    "ai-agent-reliability",
+    "ai-workflow-designer",
+    "ai-code-review"
+   ],
+   "rank": null
+  }
+ ],
+ "descriptions_only": {
+  "top1": 0.133,
+  "top3": 0.3,
+  "top5": 0.35
+ },
+ "keyword": {
+  "top1": 0.033,
+  "top3": 0.1,
+  "top5": 0.117
+ },
+ "cost": {
+  "all_tokens": 235863,
+  "mean_shortlist_tokens": 570,
+  "saving": 0.9976
+ }
+}

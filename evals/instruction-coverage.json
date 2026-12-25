@@ -1,0 +1,229 @@
+{
+ "runs": 21,
+ "instructions": 330,
+ "followed": 133,
+ "not_followed": 5,
+ "not_reached": 3,
+ "needs_a_reader": 189,
+ "by_run": [
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-arbitral-institution-comparison",
+   "instructions": 14,
+   "followed": 5,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-arbitration-clause-check",
+   "instructions": 16,
+   "followed": 5,
+   "not_followed": 1,
+   "not_reached": 1,
+   "needs_a_reader": 9,
+   "not_followed_list": [
+    "section: What the clause provides"
+   ]
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-bilingual-clause-aligner",
+   "instructions": 15,
+   "followed": 6,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-bond-call-response",
+   "instructions": 18,
+   "followed": 9,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-claim-notice-drafter",
+   "instructions": 13,
+   "followed": 4,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-contract-notice-tracker",
+   "instructions": 15,
+   "followed": 6,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-delay-chronology",
+   "instructions": 15,
+   "followed": 6,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-dispute-board-referral-outline",
+   "instructions": 16,
+   "followed": 7,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-eot-claim-narrative",
+   "instructions": 16,
+   "followed": 7,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-epc-red-flag-review",
+   "instructions": 15,
+   "followed": 6,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-force-majeure-notice-drafter",
+   "instructions": 15,
+   "followed": 6,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-interface-risk-matrix",
+   "instructions": 17,
+   "followed": 6,
+   "not_followed": 1,
+   "not_reached": 1,
+   "needs_a_reader": 9,
+   "not_followed_list": [
+    "section: Interfaces"
+   ]
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-particular-conditions-comparison",
+   "instructions": 16,
+   "followed": 7,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-payment-certificate-tracker",
+   "instructions": 17,
+   "followed": 8,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-procedural-timetable-builder",
+   "instructions": 16,
+   "followed": 7,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-quantum-claim-schedule",
+   "instructions": 17,
+   "followed": 8,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-settlement-options-paper",
+   "instructions": 17,
+   "followed": 8,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-subcontract-back-to-back-check",
+   "instructions": 15,
+   "followed": 6,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-termination-notice-check",
+   "instructions": 17,
+   "followed": 6,
+   "not_followed": 2,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": [
+    "section: Position in a line",
+    "section: Draft holding letter"
+   ]
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-variation-log",
+   "instructions": 15,
+   "followed": 4,
+   "not_followed": 1,
+   "not_reached": 1,
+   "needs_a_reader": 9,
+   "not_followed_list": [
+    "section: Variation log"
+   ]
+  },
+  {
+   "matter": "kestrel-ridge",
+   "skill": "law-witness-interview-guide",
+   "instructions": 15,
+   "followed": 6,
+   "not_followed": 0,
+   "not_reached": 0,
+   "needs_a_reader": 9,
+   "not_followed_list": []
+  }
+ ]
+}

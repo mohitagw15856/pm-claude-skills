@@ -74,5 +74,5 @@ Wrong addressee, wrong form, no clause cited, sent after the period: each stated
 - "What do we need to notify this week?"
 - "把往来函件做成台账"
 
-<!-- pm-claude-skills v93.0.0 | skill: site-notices-register | source: skills/site-notices-register/SKILL.md | sha256: 7f98c0d29586fddd77bba38741baa7d7a622018b2f4f32ee2e5bed9ff339a48f | licence: MIT
+<!-- pm-claude-skills v94.0.0 | skill: site-notices-register | source: skills/site-notices-register/SKILL.md | sha256: 7f98c0d29586fddd77bba38741baa7d7a622018b2f4f32ee2e5bed9ff339a48f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

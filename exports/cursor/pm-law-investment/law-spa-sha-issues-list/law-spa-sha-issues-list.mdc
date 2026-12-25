@@ -71,5 +71,5 @@ Short, in Chinese, with the options.
 - "股东协议要注意哪些条款"
 - "Get ready for the negotiation call"
 
-<!-- pm-claude-skills v93.0.0 | skill: law-spa-sha-issues-list | source: skills/law-spa-sha-issues-list/SKILL.md | sha256: deb058575b27677d60eb189954877b7af197d7ab2e6dc465b6a12b6f32977613 | licence: MIT
+<!-- pm-claude-skills v94.0.0 | skill: law-spa-sha-issues-list | source: skills/law-spa-sha-issues-list/SKILL.md | sha256: deb058575b27677d60eb189954877b7af197d7ab2e6dc465b6a12b6f32977613 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

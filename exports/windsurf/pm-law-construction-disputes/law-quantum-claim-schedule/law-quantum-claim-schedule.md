@@ -72,5 +72,5 @@ Cost only, or cost plus profit, as the clause words it for each event.
 - "Get the claim ready for the quantum expert"
 - "索赔金额怎么列"
 
-<!-- pm-claude-skills v93.0.0 | skill: law-quantum-claim-schedule | source: skills/law-quantum-claim-schedule/SKILL.md | sha256: aa1947ee46e4b7eaec8e0c8442dea9d616e007dd4e72c105a4844451d4869712 | licence: MIT
+<!-- pm-claude-skills v94.0.0 | skill: law-quantum-claim-schedule | source: skills/law-quantum-claim-schedule/SKILL.md | sha256: aa1947ee46e4b7eaec8e0c8442dea9d616e007dd4e72c105a4844451d4869712 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
