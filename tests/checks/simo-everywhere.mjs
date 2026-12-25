@@ -39,8 +39,12 @@ const read = (...p) => readFileSync(join(root, ...p), 'utf8');
   const shown = [...readme.matchAll(/simo-says-([a-z]+)\.svg/g)].map((m) => m[1]);
   expect('every Simo panel in the README is one the kit draws', shown.length >= 12 && shown.every((k) => SAYS[k]));
   expect('every image in the README that is in this repository exists', [...readme.matchAll(/(?:src|srcset)="((?:docs|web|assets)\/[^"]+)"/g)].every((m) => existsSync(join(root, m[1]))));
-  const visible = readme.replace(/<details>[\s\S]*?<\/details>/g, '').replace(/<[^>]+>|\]\([^)]*\)/g, '').split(/\s+/).length;
-  expect(`the README keeps under 2,000 words outside its folds (now ${visible})`, visible < 2000);
+  // Folds can sit inside folds, so count only what is outside all of them.
+  let depth = 0, open = '';
+  for (const part of readme.split(/(<details>|<\/details>)/)) { if (part === '<details>') depth++; else if (part === '</details>') depth = Math.max(0, depth - 1); else if (!depth) open += part; }
+  const visible = open.replace(/<[^>]+>|\]\([^)]*\)/g, '').split(/\s+/).filter(Boolean).length;
+  expect(`the README keeps under 800 words outside its folds (now ${visible})`, visible < 800);
+  expect('every fold in the README is closed', (readme.match(/<details>/g) || []).length === (readme.match(/<\/details>/g) || []).length);
   expect('the README still holds the measured routing figure and the answer capsule', /<!-- AEO Answer Capsule -->/.test(readme) && /Measured, not claimed/.test(readme));
 
   // The ledger: thirty rows, and its opening count matches them.

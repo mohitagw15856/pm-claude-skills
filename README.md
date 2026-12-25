@@ -117,6 +117,8 @@ Your assistant loads [user-interview-synthesis](skills/user-interview-synthesis/
   </picture>
 </p>
 
+<details><summary>Quick links: playground, all skills, worked examples, other languages</summary>
+
 <p align="center">
   <a href="https://mohitagw15856.github.io/pm-claude-skills/"><strong>▶ Playground</strong></a> ·
   <a href="#-install-in-30-seconds"><strong>⚡ Install</strong></a> ·
@@ -131,6 +133,8 @@ Your assistant loads [user-interview-synthesis](skills/user-interview-synthesis/
   <a href="README.ko.md"><strong>한국어</strong></a> ·
   <a href="CHANGELOG.md"><strong>🆕 Changelog</strong></a>
 </p>
+
+</details>
 
 <p align="center">
   <a href="https://github.com/mohitagw15856/pm-claude-skills/stargazers"><img src="https://img.shields.io/github/stars/mohitagw15856/pm-claude-skills?style=social" alt="Stars"></a>
@@ -175,6 +179,10 @@ An agent that acts for you needs habits a chat assistant does not: a yes before 
 </details>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/agents-routes.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/agents-routes-light.svg"><img src="docs/readme-assets/agents-routes.svg" width="100%" alt="Three routes for a skill into an AI agent: a paste card for any agent with a chat box such as Meta Muse, ChatGPT Dots, Tasks in Gemini and agents you text; a skills folder for coding agents and Claude; and a read-only connector. Every card says the skill never authorises sending, paying or booking." /></picture></p>
+
+Not yet run on these agents by the maintainer.
+
+<details><summary>Routes, cards, packs and the honest status</summary>
 
 <details><summary>The table: which route for which agent, with the command</summary>
 
@@ -233,6 +241,8 @@ Muse sends mail, fills forms, runs scheduled tasks and checks out. The [pm-muse]
 
 **Honest status:** nothing here has been run on these agents by the maintainer. Product facts are dated and mostly rest on one third-party source. [Tell us what happened when you tried one](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=tested-on-agent.yml).
 
+</details>
+
 ## 🥊 The demo
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-demo.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-demo-light.svg"><img src="docs/readme-assets/simo-says-demo.svg" width="100%" alt="Simo says: Same question, two answers. Left: a generic AI. Right: the same AI after reading one skill."></picture></p>
@@ -287,7 +297,11 @@ A skill is one plain-markdown SKILL.md file: a description that tells your assis
   <a href="docs/start/chinese.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/path-chinese.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/path-chinese-light.svg"><img src="docs/readme-assets/path-chinese.svg" width="32%" alt="中文用户, for Chinese speakers: weekly reports, civil service exams. 3 starter skills." /></picture></a>
 </p>
 
+<details><summary>None of these you?</summary>
+
 <p align="center"><sub>None of these you? <a href="docs/start/README.md">docs/start</a> has all six paths, a map of every bundle by what you want to do, a four-question quiz and a five-level quest log. Mid-something big? <a href="PACKS.md">Skill Packs</a> start from your moment: a new baby, a layoff, a move, a loss.</sub></p>
+
+</details>
 
 ## 🗺 What you can do
 
@@ -317,7 +331,11 @@ A skill is one plain-markdown SKILL.md file: a description that tells your assis
 
 </details>
 
+<details><summary>Install one bundle, and the full catalogue</summary>
+
 Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-claude-skills add --bundle pm-decoders`. All 236 bundles with every skill and install command: **[docs/catalogue.md](docs/catalogue.md)** · every skill in one page: [SKILLS.md](SKILLS.md) · chain them: [WORKFLOWS.md](WORKFLOWS.md)
+
+</details>
 
 ## 🇨🇳 中文用户
 
@@ -343,7 +361,11 @@ Install any bundle: `/plugin install pm-decoders@pm-claude-skills`, or `npx pm-c
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/releases.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/releases-light.svg"><img src="docs/readme-assets/releases.svg" width="100%" alt="What's new, release by release: v92.0.0 Trust and horizons, v93.0.0 Sharp tools, v94.0.0 Proof and a face and v95.0.0 Simo everywhere, the latest." /></picture></p>
 
+<details><summary>What v88 added, as a picture</summary>
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/v88-adds.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/v88-adds-light.svg"><img src="docs/readme-assets/v88-adds.svg" width="100%" alt="What v88 adds, in three groups: for China, learned from new AI companies, and for the long run. The list is in the table below."></picture></p>
+
+</details>
 
 <details><summary>What each release adds, and what to try saying</summary>
 
@@ -424,7 +446,11 @@ Everything older: **[CHANGELOG.md](CHANGELOG.md)** · the write-ups: [docs/WHATS
 
 </details>
 
+<details><summary>Privacy, stated plainly</summary>
+
 **Privacy, stated plainly:** everything installable runs locally. Skills are inert markdown on your machine; the CLI, the exports and the local MCP server send nothing anywhere, and telemetry is off unless you set `PM_SKILLS_TELEMETRY=1` (skill name only, never content). The two things that do leave your machine are your prompts to whichever model provider you chose, and requests to the hosted playground or hosted MCP if you opt to use them. Full statements: [docs/TELEMETRY.md](docs/TELEMETRY.md) · report a vulnerability: [SECURITY.md](SECURITY.md) · licence: [MIT](LICENSE). Verify a release: `npx pm-claude-skills verify --release` (signed SBOM, Sigstore provenance). Verify one skill: its SHA-256 is published in [`/.well-known/agent-skills.json`](https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json), so running `shasum -a 256` on your copy of the file should match; every exported file carries the same hash in a provenance footer. Agent-native skills are red-teamed on every change ([evals/adversarial](evals/adversarial/cases.json)).
+
+</details>
 
 ## ❓ Questions people ask
 
@@ -476,6 +502,8 @@ No. Skills are text files on your machine, and the CLI and the local MCP server 
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-next.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-next-light.svg"><img src="docs/readme-assets/simo-says-next.svg" width="100%" alt="Simo says: Where this is going. Fewer claims, more measurements, and tools that need no model."></picture></p>
 
+<details><summary>The seven directions, with links</summary>
+
 | | What it is | Where |
 |---|---|---|
 | **Proof** | The evidence on file for each skill, and a plain "none" where there is none | [proof](https://mohitagw15856.github.io/pm-claude-skills/proof.html) |
@@ -486,9 +514,13 @@ No. Skills are text files on your machine, and the CLI and the local MCP server 
 | **Regional maintainers** | Two open seats for the Chinese side | [the role](docs/REGIONAL-MAINTAINERS.md) |
 | **Team edition** | A proposal, not a product: what could honestly be paid for | [the proposal](docs/TEAM-EDITION.md) |
 
+</details>
+
 ## 💛 Sponsor this project
 
 Put your product in front of the product managers, engineers, founders and operators who use this library. **Up to three main sponsors appear at the top of this page**, side by side at equal size: one place is taken and two are open. Other placements include a text row under the logos, topic pages, the newsletter and a sponsored skill; the full list and prices are in [SPONSORS.md](SPONSORS.md). Figures a sponsor can check for themselves, by month: [sponsor statistics](https://mohitagw15856.github.io/pm-claude-skills/sponsor-stats.html). Every tool the library plugs into: [works with](https://mohitagw15856.github.io/pm-claude-skills/works-with.html).
+
+<details><summary>Who you reach, what you can book and how to ask</summary>
 
 <!-- sponsor-reach:start (written by scripts/sponsor-report.mjs --update-docs) -->
 Figures as of 30 November 2026:
@@ -522,7 +554,11 @@ Top source of visitors in those 14 days: Google, 4,647 views.
 
 Current sponsor: **[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=readme_sponsor_section)**, since 25 November 2026.
 
+</details>
+
 ## 🙌 Community
+
+<details><summary>Ways to take part: show and tell, voting, the badge, comparisons and the roadmap</summary>
 
 - **Show and Tell:** share what a skill produced, including what it got wrong: [open a Show and Tell](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=show-and-tell.yml). The best entries become [showcases](docs/showcases/).
 - **Vote on what gets built next:** the [tech tree](https://mohitagw15856.github.io/pm-claude-skills/tech-tree/) ranks open [skill requests](https://github.com/mohitagw15856/pm-claude-skills/issues/new?labels=skill-request&title=Skill:%20) by 👍; the top three are in research.
@@ -531,12 +567,20 @@ Current sponsor: **[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=di
 - **Roadmap:** confirmed direction in [ROADMAP.md](ROADMAP.md), the live signals behind it in [docs/roadmap.md](docs/roadmap.md).
 - **Chat:** TODO, a Discord or GitHub Discussions link goes here once the maintainer enables one; until then, issues are the front door.
 
+</details>
+
 ## Team Setup (gauging interest)
+
+Free and MIT-licensed, and it stays that way.
+
+<details><summary>A done-for-you setup for teams: register interest</summary>
 
 This library is free and MIT-licensed, and it stays that way.
 I am exploring a done-for-you setup for product teams: skills tuned to your company context, with templates and tools.
 If that would be useful for your team, [register interest with this short form](https://docs.google.com/forms/d/e/1FAIpQLSclCgn6Qkro5lZEh_hTPgjIB-h_bVC00V0qbPsFKn6zzgoWvw/viewform). No commitment, and no mailing list spam.
 What it would include, and what it is not: [docs/team-setup.md](docs/team-setup.md).
+
+</details>
 
 ## 🤝 Contributing
 
@@ -548,7 +592,11 @@ What it would include, and what it is not: [docs/team-setup.md](docs/team-setup.
   </a>
 </p>
 
+<details><summary>How to add or fix a skill</summary>
+
 Add a skill by PR ([the standard](SKILL-AUTHORING-STANDARD.md), [CONTRIBUTING](CONTRIBUTING.md)), [request one](https://github.com/mohitagw15856/pm-claude-skills/issues/new?labels=skill-request&title=Skill:%20) and watch it appear on the tech tree, or claim a [good first translation](https://github.com/mohitagw15856/pm-claude-skills/labels/good%20first%20translation). 中文贡献者：[Gitee Issue](https://gitee.com/mohitagw/pm-claude-skills/issues) 也可以。 Not a coder? [Propose a new pose for Simo](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=simo-pose.yml).
+
+</details>
 
 ### Contributors
 
@@ -557,6 +605,8 @@ Add a skill by PR ([the standard](SKILL-AUTHORING-STANDARD.md), [CONTRIBUTING](C
     <img src="https://contrib.rocks/image?repo=mohitagw15856/pm-claude-skills&max=120&columns=12" alt="Avatars of the people who have contributed to PM Skills" />
   </a>
 </p>
+
+<details><summary>Everyone credited, the levels of contribution and how credit works</summary>
 
 <p align="center">
   <picture>
@@ -593,6 +643,8 @@ Add a skill by PR ([the standard](SKILL-AUTHORING-STANDARD.md), [CONTRIBUTING](C
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
 <sub>Credits follow the <a href="https://allcontributors.org">all-contributors</a> spec (<a href=".all-contributorsrc">.all-contributorsrc</a>). Contributed and not listed? Open a pull request running <code>node scripts/build-contributors.mjs --add &lt;your-login&gt; &lt;type&gt;</code>, or ask in an issue. Translators: pick a skill from the <a href="docs/zh/translation-board.md">claim board</a>.</sub>
+
+</details>
 
 ### Star history
 

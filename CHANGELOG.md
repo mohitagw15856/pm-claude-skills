@@ -9,6 +9,9 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+### Changed
+- **The README is lighter again.** A second pass folds the remaining long passages (agent routes, sponsor details, community, credits, quick links), so what shows is Simo's one-liners, the pictures and the install command: about 530 words, from about 2,900 before v95.0.0. Nothing was deleted.
+
 ## [95.0.0] - Simo everywhere - 2026-12-25
 
 ### Added

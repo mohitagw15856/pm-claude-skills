@@ -54,7 +54,7 @@ Simo is written 思墨 (Sīmò), "thought and ink".
 
 ## The README
 
-Simo now introduces each section in one line, and the long paragraphs sit behind folds that open on a click. Nothing was deleted. Visible words went from about 2,900 to about 1,700.
+Simo now introduces each section in one line, and everything else sits behind folds that open on a click. Nothing was deleted. Visible words went from about 2,900 to about 530 (a second pass after v95.0.0 folded the rest).
 
 ## What only the owner can do
 
