@@ -4582,6 +4582,14 @@
       "input": "Write a message to the parents of a Year 8 pupil: she has handed in no English homework for three weeks, is cheerful and takes part in class, and her reading-age test went up by a year. I want them on side, not defensive."
     },
     {
+      "skill": "parallel-quiz-forms",
+      "input": "My Grade 6 class has seen Form A and its key. Keep A fixed. I need a four-minute makeup, no calculator. Q1 asks which is greater, 5/8 or 7/12. Give 1 mark for the choice and 1 for showing both fractions over a common denominator. Q2 asks for the missing numerator in 3/7 = __/21. Give 1 mark each for the multiplier and the numerator. My draft B uses 3/8 versus 7/12 and then 3/8 = __/24. Keep denominators 8 and 12 in Q1 and a one-digit missing numerator in Q2. Can a student pick up marks more easily on B or use one question to help with the other? Repair B, give me its student copy and both keys, and show what you rechecked."
+    },
+    {
+      "skill": "parallel-quiz-forms",
+      "input": "Grade 6 science, three minutes, no tools. Form A has already been given. Which pair of runs tests the effect of ramp height on travel distance while keeping the cart and surface the same? The four runs (height in cm, cart, surface) are 1 (10, X, wood), 2 (20, X, wood), 3 (10, Y, felt), 4 (20, Y, felt). Choose one pair from 1–2, 1–3, 2–4, 3–4 and name both controls. The key accepts only 1–2. Award 1 mark for the pair and 1 for naming both controls. I want a second version with four runs and four choices for tomorrow. Can I call the two equally difficult? Check the original key, show a one-cell repair for future use, draft B with a separate key, and tell me what needs my decision before printing."
+    },
+    {
       "skill": "quiz-generator",
       "input": "Generate a 15-question quiz on photosynthesis for 9th-grade biology: a mix of multiple choice, short answer and one data-interpretation question, with an answer key. It should take about 25 minutes."
     },
