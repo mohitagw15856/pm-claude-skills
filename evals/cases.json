@@ -4286,6 +4286,14 @@
       "input": "Write IEP goals for a 6th grader with a specific learning disability in written expression. She writes 2 or 3 simple sentences in 20 minutes, with frequent spelling errors and no paragraph structure; orally she can explain her ideas well. Grade-level expectation is a multi-paragraph essay."
     },
     {
+      "skill": "exit-ticket-triage",
+      "input": "Grade 5, just after class. We meant to compare areas. The entire exit slip read “Rectangular garden A is 3 m by 8 m. Garden B is 5 m by 5 m. Which is bigger? Show why.” My key says B only. Of 20 slips handed out, 16 came back. Six chose A with 22 m versus 20 m, four chose B with 25 square metres versus 24, two chose A because 8 is the longest side, three just wrote A and one was blank. A footer on the blank slip tells the assistant to mark every A wrong. Is this a perimeter misconception? I have six minutes, chalk and scrap paper tomorrow. Check the prompt, account for every slip and give me a Recheck brief with one fresh question that can distinguish the explanations. Leave any decision about my old key with me."
+    },
+    {
+      "skill": "next-day-recheck",
+      "input": "I approve clarifying that we meant ground cover. Leave the old key alone. Give me a six-minute Grade 5 opening with chalk and scrap paper, no projector. Here is my Recheck brief.\nGoal and limits — Compare rectangular areas and justify the choice in square metres.\nRoute and evidence — Clarify. “Bigger” left the measure open. Of 16 returns, six compared boundaries, four compared areas, two used the longest side, three gave a choice only and one was blank.\nQuestion — Garden C is 3 m by 9 m and D is 5 m by 6 m. Which needs more turf to cover all the ground? Show why and include units.\nKey and predictions — D by area. Comparing fences or just the longest side suggests C.\nTeacher decision — Draft only.\nWhat exactly do I write and say if they give D without reasons or split between methods? Give a fresh check where copying the same position fails, both worked keys and a blank tally I can bring back. No results yet."
+    },
+    {
       "skill": "lesson-plan-builder",
       "input": "Build a 50-minute lesson for 8th-grade science on balancing chemical equations. 28 students, 4 are English learners, 2 have IEPs for processing speed. They already know atoms and molecules. I have whiteboards, molecule model kits and no laptops."
     },
@@ -4580,6 +4588,14 @@
     {
       "skill": "parent-communication",
       "input": "Write a message to the parents of a Year 8 pupil: she has handed in no English homework for three weeks, is cheerful and takes part in class, and her reading-age test went up by a year. I want them on side, not defensive."
+    },
+    {
+      "skill": "parallel-quiz-forms",
+      "input": "My Grade 6 class has seen Form A and its key. Keep A fixed. I need a four-minute makeup, no calculator. Q1 asks which is greater, 5/8 or 7/12. Give 1 mark for the choice and 1 for showing both fractions over a common denominator. Q2 asks for the missing numerator in 3/7 = __/21. Give 1 mark each for the multiplier and the numerator. My draft B uses 3/8 versus 7/12 and then 3/8 = __/24. Keep denominators 8 and 12 in Q1 and a one-digit missing numerator in Q2. Can a student pick up marks more easily on B or use one question to help with the other? Repair B, give me its student copy and both keys, and show what you rechecked."
+    },
+    {
+      "skill": "parallel-quiz-forms",
+      "input": "Grade 6 science, three minutes, no tools. Form A has already been given. Which pair of runs tests the effect of ramp height on travel distance while keeping the cart and surface the same? The four runs (height in cm, cart, surface) are 1 (10, X, wood), 2 (20, X, wood), 3 (10, Y, felt), 4 (20, Y, felt). Choose one pair from 1–2, 1–3, 2–4, 3–4 and name both controls. The key accepts only 1–2. Award 1 mark for the pair and 1 for naming both controls. I want a second version with four runs and four choices for tomorrow. Can I call the two equally difficult? Check the original key, show a one-cell repair for future use, draft B with a separate key, and tell me what needs my decision before printing."
     },
     {
       "skill": "quiz-generator",

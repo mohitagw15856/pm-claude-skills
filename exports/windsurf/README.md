@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1892 skills exported. Copy a `.md rule` into the tool to use it.
+1895 skills exported. Copy a `.md rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -745,6 +745,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Exercise Swap Guide | `pm-fitness` | `pm-fitness/exercise-swap-guide/exercise-swap-guide.md` |
 | Exhibition Label Writer | `pm-libraries-museums` | `pm-libraries-museums/exhibition-label-writer/exhibition-label-writer.md` |
 | Exit Interview Strategy | `pm-resignation` | `pm-resignation/exit-interview-strategy/exit-interview-strategy.md` |
+| Exit ticket triage | `other` | `other/exit-ticket-triage/exit-ticket-triage.md` |
 | Exit Waterfall | `pm-calculators` | `pm-calculators/exit-waterfall/exit-waterfall.md` |
 | Expense Audit | `pm-money` | `pm-money/expense-audit/expense-audit.md` |
 | Expense Discipline | `pm-cowork` | `pm-cowork/expense-discipline/expense-discipline.md` |
@@ -1219,6 +1220,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Newcomer Welcome Pack | `pm-faith-community` | `pm-faith-community/newcomer-welcome-pack/newcomer-welcome-pack.md` |
 | Newsletter Digest Brief | `pm-cowork` | `pm-cowork/newsletter-digest-brief/newsletter-digest-brief.md` |
 | Newsletter Writer | `pm-creator` | `pm-creator/newsletter-writer/newsletter-writer.md` |
+| Next-day recheck | `other` | `other/next-day-recheck/next-day-recheck.md` |
 | Nigerian Payslip Decoder | `pm-africa` | `pm-africa/ng-payslip-decoder/ng-payslip-decoder.md` |
 | Nigerian Pension RSA Guide | `pm-africa` | `pm-africa/ng-pension-rsa-guide/ng-pension-rsa-guide.md` |
 | No Nav Soknad Prep | `pm-nordics` | `pm-nordics/no-nav-soknad-prep/no-nav-soknad-prep.md` |
@@ -1276,6 +1278,7 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Paid Acquisition Plan | `pm-growth` | `pm-growth/paid-acquisition-plan/paid-acquisition-plan.md` |
 | Panel of Experts | `pm-thinking` | `pm-thinking/panel-of-experts/panel-of-experts.md` |
 | Parallel Agent Brief | `pm-agent-apps` | `pm-agent-apps/parallel-agent-brief/parallel-agent-brief.md` |
+| Parallel quiz forms | `other` | `other/parallel-quiz-forms/parallel-quiz-forms.md` |
 | Parent Communication | `pm-education` | `pm-education/parent-communication/parent-communication.md` |
 | Parent Conference Prep | `pm-teaching` | `pm-teaching/parent-conference-prep/parent-conference-prep.md` |
 | Parent Teacher Conference Prep | `pm-parents` | `pm-parents/parent-teacher-conference-prep/parent-teacher-conference-prep.md` |

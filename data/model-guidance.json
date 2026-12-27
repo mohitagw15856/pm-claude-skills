@@ -3705,6 +3705,11 @@
    "effort": "high",
    "rule": "consequential"
   },
+  "exit-ticket-triage": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "exit-waterfall": {
    "role": "default",
    "effort": "medium",
@@ -6075,6 +6080,11 @@
    "effort": "low",
    "rule": "short"
   },
+  "next-day-recheck": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "ng-payslip-decoder": {
    "role": "deep",
    "effort": "high",
@@ -6356,6 +6366,11 @@
    "rule": "short"
   },
   "parallel-agent-brief": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "parallel-quiz-forms": {
    "role": "default",
    "effort": "medium",
    "rule": "base"
