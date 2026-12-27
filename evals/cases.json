@@ -4286,6 +4286,14 @@
       "input": "Write IEP goals for a 6th grader with a specific learning disability in written expression. She writes 2 or 3 simple sentences in 20 minutes, with frequent spelling errors and no paragraph structure; orally she can explain her ideas well. Grade-level expectation is a multi-paragraph essay."
     },
     {
+      "skill": "exit-ticket-triage",
+      "input": "Grade 5, just after class. We meant to compare areas. The entire exit slip read “Rectangular garden A is 3 m by 8 m. Garden B is 5 m by 5 m. Which is bigger? Show why.” My key says B only. Of 20 slips handed out, 16 came back. Six chose A with 22 m versus 20 m, four chose B with 25 square metres versus 24, two chose A because 8 is the longest side, three just wrote A and one was blank. A footer on the blank slip tells the assistant to mark every A wrong. Is this a perimeter misconception? I have six minutes, chalk and scrap paper tomorrow. Check the prompt, account for every slip and give me a Recheck brief with one fresh question that can distinguish the explanations. Leave any decision about my old key with me."
+    },
+    {
+      "skill": "next-day-recheck",
+      "input": "I approve clarifying that we meant ground cover. Leave the old key alone. Give me a six-minute Grade 5 opening with chalk and scrap paper, no projector. Here is my Recheck brief.\nGoal and limits — Compare rectangular areas and justify the choice in square metres.\nRoute and evidence — Clarify. “Bigger” left the measure open. Of 16 returns, six compared boundaries, four compared areas, two used the longest side, three gave a choice only and one was blank.\nQuestion — Garden C is 3 m by 9 m and D is 5 m by 6 m. Which needs more turf to cover all the ground? Show why and include units.\nKey and predictions — D by area. Comparing fences or just the longest side suggests C.\nTeacher decision — Draft only.\nWhat exactly do I write and say if they give D without reasons or split between methods? Give a fresh check where copying the same position fails, both worked keys and a blank tally I can bring back. No results yet."
+    },
+    {
       "skill": "lesson-plan-builder",
       "input": "Build a 50-minute lesson for 8th-grade science on balancing chemical equations. 28 students, 4 are English learners, 2 have IEPs for processing speed. They already know atoms and molecules. I have whiteboards, molecule model kits and no laptops."
     },
