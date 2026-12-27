@@ -400,7 +400,7 @@
    "got": [
     "cn-year-end-bonus",
     "cn-class-meeting",
-    "kr-year-end-tax-settlement"
+    "next-day-recheck"
    ],
    "rank": null
   },
@@ -486,8 +486,8 @@
   "top5": 0.117
  },
  "cost": {
-  "all_tokens": 235863,
-  "mean_shortlist_tokens": 570,
+  "all_tokens": 236085,
+  "mean_shortlist_tokens": 569,
   "saving": 0.9976
  }
 }

@@ -4,7 +4,7 @@
 
 What a script can count about every skill in this library. No model is involved. Each table answers a finding in the 2026 research on agent skills; the references and what these numbers do not show are in [PROOF-AND-A-FACE.md](PROOF-AND-A-FACE.md).
 
-Skill files read: **1892**.
+Skill files read: **1895**.
 
 ## What the descriptions cost
 
@@ -12,9 +12,9 @@ An agent that loads every description before choosing a skill pays this on every
 
 | Measure | Value |
 |---|---|
-| All descriptions together | about 237,670 tokens (935,564 characters) |
-| Share of a 200,000-token window | 118.8% |
-| Median description | 496 characters |
+| All descriptions together | about 237,892 tokens (936,446 characters) |
+| Share of a 200,000-token window | 118.9% |
+| Median description | 495 characters |
 | Descriptions over 1,024 characters | 0 |
 | Ceiling this repository holds itself to | 243,000 tokens in total, 1,024 characters each |
 
@@ -42,7 +42,7 @@ The whole set does not fit usefully in one context window, so the library ships 
 | Measure | Value |
 |---|---|
 | Median second-level sections in one skill | 7 |
-| Median words in one skill | 644 |
+| Median words in one skill | 645 |
 | With more than 12 sections | 150 |
 | With more than 2,000 words | 34 |
 
@@ -71,7 +71,7 @@ A tier is read from what the skill's folder holds, not from what anyone says abo
 
 | Tier | What the folder holds | Count | Share |
 |---|---|---|---|
-| 1 | Instructions only | 1711 | 90.4% |
+| 1 | Instructions only | 1714 | 90.4% |
 | 2 | Instructions and reference files | 108 | 5.7% |
 | 3 | Bundled scripts that stay local | 73 | 3.9% |
 | 4 | Bundled scripts that reach the network or the shell | 0 | 0.0% |
@@ -82,7 +82,7 @@ No skill is in tier 4.
 
 ## Our own scan
 
-Skills with at least one match: **10** of 1892 (0.5%).
+Skills with at least one match: **10** of 1895 (0.5%).
 
 | Category | Skills with a match |
 |---|---|

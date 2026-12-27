@@ -1,4 +1,4 @@
-# 🗂️ All 1876 Skills — full catalog
+# 🗂️ All 1879 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -838,15 +838,16 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (1349 skills)
+## 🌍 Industries & Public Sector (1352 skills)
 
-### `other` — 21 skills · 11 eval-scored
+### `other` — 24 skills · 11 eval-scored
 
 | Skill | What it does | Eval |
 |---|---|---|
 | **Boundary-Setting Scripts** (`boundary-setting-scripts`) | Set a boundary with someone — a friend, family member, coworker, or partner — clearly and kindly, with the actual words and a plan for the pushback. | — |
 | **Conflict De-escalation** (`conflict-deescalation`) | Calm a heated conflict — in person or in writing — before it does damage, by lowering the temperature instead of winning the point. | — |
 | **Digital Death Plan** (`digital-death-plan`) | Plan what happens to your digital life when you die — accounts, photos, passwords, money, and social profiles — so someone you trust can actually… | ✅ 4.8/5 |
+| **Exit ticket triage** (`exit-ticket-triage`) | Check what an exit ticket can tell a teacher before planning a reteach. | — |
 | **Future Self Interview** (`future-self-interview`) | Interview your future self about a decision or a stuck moment — a structured perspective-shift that pulls you out of present emotion and into the… | ✅ 5/5 |
 | **Give Hard Feedback Kindly** (`give-hard-feedback-kindly`) | Give someone difficult feedback — a report, a peer, a friend — so it actually lands and helps, without crushing them or dodging the point. | — |
 | **Grief Admin** (`grief-admin`) | Get through the brutal logistics after a death — who to notify, what accounts and services to close, in what order, and what genuinely can't wait… | ✅ 4.8/5 |
@@ -856,6 +857,8 @@
 | **Make Friends as an Adult** (`make-friends-as-an-adult`) | Build a real plan to make friends as an adult — where to meet people you'd actually click with, how to turn acquaintances into friends, and past… | — |
 | **Mechanic Quote Decoder** (`mechanic-quote-decoder`) | Read a garage quote or invoice like someone who can't be padded — which line items connect to your actual symptom, which are while-we're-in-there… | ✅ 5/5 |
 | **Networking for Introverts** (`networking-for-introverts`) | Network in a way that actually works for introverts — depth over breadth, one-on-one over rooms, and energy managed — instead of forcing yourself… | — |
+| **Next-day recheck** (`next-day-recheck`) | Prepare a short classroom response to an exit ticket and close the loop after the next lesson. | — |
+| **Parallel quiz forms** (`parallel-quiz-forms`) | Build and check parallel versions of a classroom quiz. | — |
 | **Rabbit Hole Rescue** (`rabbit-hole-rescue`) | Talk to a family member or friend who's gone down a conspiracy, misinformation, or extremism rabbit hole — without blowing up the relationship or… | ✅ 5/5 |
 | **Read the Room** (`read-the-room`) | Figure out the real social dynamics of a situation — the unspoken mood, who holds influence, what's actually going on beneath the surface — so you… | — |
 | **Reconnect With Someone** (`reconnect-with-someone`) | Reach back out to a friend or person you've lost touch with — past the awkwardness of the gap — with a message that reopens the door warmly. | — |
@@ -3086,4 +3089,4 @@
 
 ---
 
-_1876 skills across 236 bundles · 399 eval-scored (21%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1879 skills across 236 bundles · 399 eval-scored (21%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
