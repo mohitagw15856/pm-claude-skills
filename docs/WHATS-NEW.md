@@ -2,6 +2,17 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Simo's world (v96.0.0)
+
+No new skills. Forty more things made with the mascot; [the ledger](SIMO-WORLD.md) says which are built, which are untested and which wait for people.
+
+- **Simo's pause.** [The card](https://mohitagw15856.github.io/pm-claude-skills/simo-pause.html) an agent shows before it pays, signs, sends or deletes: what, to whom, how much, can it be undone. Also a tool in the MCP server, and [a page](https://mohitagw15856.github.io/pm-claude-skills/simo-oversight.html) for what waits for your yes. [The format](simo/PAUSE.md).
+- **Simo's seal.** A signed record of which checks ran on a file; [check one in the browser](https://mohitagw15856.github.io/pm-claude-skills/simo-seal.html). [The format](simo/SEAL.md).
+- **Everyday papers.** [Invoices, payslips, leases, bills and meeting minutes](https://mohitagw15856.github.io/pm-claude-skills/simo-papers.html): arithmetic and dates, no model.
+- **To play and to read.** [A weekly puzzle](https://mohitagw15856.github.io/pm-claude-skills/simo-puzzle.html), [the Simo Cup](https://mohitagw15856.github.io/pm-claude-skills/simo-cup.html), [a thirty-minute course](https://mohitagw15856.github.io/pm-claude-skills/read-it-twice.html), [a picture book](https://mohitagw15856.github.io/pm-claude-skills/simo-book.html) and [a sixty-second film](https://mohitagw15856.github.io/pm-claude-skills/simo-film.html).
+- **Her colleagues.** [Lu, Gong and An](https://mohitagw15856.github.io/pm-claude-skills/simo-cast.html), and stickers in four more languages.
+- **Not yet run where they are meant to run:** a GitHub Action, a browser extension, a Word add-in and a WeChat mini program.
+
 ## Simo everywhere (v95.0.0)
 
 No new skills. The mascot put to work, and a shorter README. [The ledger](SIMO-EVERYWHERE.md) says how far each of thirty ideas got.

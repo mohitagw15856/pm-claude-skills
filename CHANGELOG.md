@@ -9,6 +9,10 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [96.0.0] - Simo's world - 2026-12-27
+
+No new skills. Python package 0.71.0.
+
 ### Added
 - **Simo's world: forty more things made with the mascot** ([docs/SIMO-WORLD.md](docs/SIMO-WORLD.md)). 33 are built, 4 are built and not yet run where they are meant to run, 3 wait for people.
 - **Simo's pause**: the card an agent shows before it pays, signs, sends, publishes or deletes (what, to whom, how much, can it be undone). A page, `node scripts/simo-world.mjs pause`, the `simo_pause` tool in the MCP server, an oversight page for what waits for a yes, and the format in [docs/simo/PAUSE.md](docs/simo/PAUSE.md).
