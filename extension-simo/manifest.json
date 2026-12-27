@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Ask Simo",
+  "version": "0.1.0",
+  "description": "Checks the sums and dates on the page you are reading. Runs in the browser; sends nothing anywhere.",
+  "action": {
+    "default_title": "Ask Simo",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ]
+}

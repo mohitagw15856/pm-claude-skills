@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sixty seconds with Simo · 一分钟短片 | PM Skills</title>
+<meta name="description" content="A sixty-second animated film in six scenes: a contract goes out, Simo catches the sum, and the seal comes down only after it is corrected." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/simo-film.html" />
+<meta property="og:title" content="Sixty seconds with Simo · 一分钟短片" />
+<meta property="og:description" content="A sixty-second animated film in six scenes: a contract goes out, Simo catches the sum, and the seal comes down only after it is corrected." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+
+  .four { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 10px 0; }
+  .four dt { color: #e0705c; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; align-self: center; }
+  .four dd { margin: 0; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+  .clause { white-space: pre-wrap; font: inherit; font-size: 16px; line-height: 1.6; background: #fbf7ef; color: #2b2f36; border-radius: 12px; padding: 14px 16px; margin: 10px 0; overflow-wrap: anywhere; }
+  .opts { display: grid; gap: 8px; margin: 10px 0; } .opts .btn { text-align: left; }
+  .btn.right { background: #2f6b47; border-color: #2f6b47; color: #fff; } .btn[disabled] { cursor: default; opacity: .9; }
+  .sw label { display: block; font-weight: 600; margin: 12px 0 4px; } .sw fieldset label, .sw li label { display: inline; font-weight: 400; }
+  .sw input[type=text], .sw input[type=number], .sw select, .sw textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); }
+  .sw textarea { min-height: 150px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+  .sw fieldset { border: 1px solid var(--border, #343a41); border-radius: 14px; margin: 14px 0; padding: 10px 16px 14px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  .err { color: #ff9c8a; min-height: 1.4em; } .was { color: var(--muted, #8b95a3); text-decoration: line-through; } .now { font-weight: 600; }
+  .panel img { float: right; background: #fbf7ef; border-radius: 50%; }
+  .tiles { list-style: none; padding: 0; } .tiles li { margin: 8px 0; }
+  .foot { margin-top: 44px; border-top: 1px solid var(--border, #343a41); padding-top: 14px; }
+.film { position: relative; height: 380px; border-radius: 18px; background: #fbf7ef; color: #2b2f36; overflow: hidden; } .film .sc { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 16px; opacity: 0; } .film .sc p { font-size: 24px; font-weight: 700; margin: 10px 0 2px; } .film .sc .zh { font-size: 19px; font-weight: 400; color: #c8452f; } .film .sc .t { position: absolute; top: 12px; left: 16px; font-size: 14px; color: #5b6370; }
+  .film.run .sc:nth-child(1) { animation: sc 60s linear 0s 1 both; } .film.run .sc:nth-child(2) { animation: sc 60s linear 10s 1 both; } .film.run .sc:nth-child(3) { animation: sc 60s linear 20s 1 both; } .film.run .sc:nth-child(4) { animation: sc 60s linear 30s 1 both; } .film.run .sc:nth-child(5) { animation: sc 60s linear 40s 1 both; } .film.run .sc:nth-child(6) { animation: sc 60s linear 50s 1 both; } .film.run .sc:last-child { animation-name: sclast; }
+  @keyframes sc { 0% { opacity: 0; transform: scale(.96); } 1.00% { opacity: 1; transform: scale(1); } 15.67% { opacity: 1; } 16.67%, 100% { opacity: 0; } }
+  @keyframes sclast { 0% { opacity: 0; transform: scale(.96); } 1.00%, 100% { opacity: 1; transform: scale(1); } }
+  @media (prefers-reduced-motion: reduce) { .film { display: none; } #replay { display: none; } }</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <h1>Sixty seconds with Simo</h1><p class="lead" lang="zh-CN">一分钟短片：差点发出去的金额</p>
+  <div class="film run" id="film" role="img" aria-label="An animated film in six scenes. A contract is drafted late at night. It goes out before anyone reads it twice. Simo reads it. The digits first, then the words. They are 800,000 apart. She shows a person. The person decides. Corrected, checked, and only then sealed."><div class="sc"><span class="t">0:00</span><img src="simo/brush.svg" width="200" height="200" alt="" /><p>A contract is drafted late at night.</p><p class="zh" lang="zh-CN">深夜，一份合同写好了。</p></div><div class="sc"><span class="t">0:10</span><img src="simo/sleep.svg" width="200" height="200" alt="" /><p>It goes out before anyone reads it twice.</p><p class="zh" lang="zh-CN">没人读第二遍，它就发出去了。</p></div><div class="sc"><span class="t">0:20</span><img src="simo/read.svg" width="200" height="200" alt="" /><p>Simo reads it. The digits first, then the words.</p><p class="zh" lang="zh-CN">思墨来读。先看数字，再看大写。</p></div><div class="sc"><span class="t">0:30</span><img src="simo/worry.svg" width="200" height="200" alt="" /><p>They are 800,000 apart.</p><p class="zh" lang="zh-CN">差了八十万。</p></div><div class="sc"><span class="t">0:40</span><img src="simo/point.svg" width="200" height="200" alt="" /><p>She shows a person. The person decides.</p><p class="zh" lang="zh-CN">她拿给人看，由人来决定。</p></div><div class="sc"><span class="t">0:50</span><img src="simo/seal.svg" width="200" height="200" alt="" /><p>Corrected, checked, and only then sealed.</p><p class="zh" lang="zh-CN">改好，查过，然后才盖章。</p></div></div>
+  <p><button class="btn primary" type="button" id="replay">Play again</button></p>
+  <h2>The storyboard</h2>
+  <p><img class="pic" src="simo/film-storyboard.svg" width="880" height="520" alt="The six scenes of the film as a storyboard: 0 seconds: A contract is drafted late at night. 10 seconds: It goes out before anyone reads it twice. 20 seconds: Simo reads it. The digits first, then the words. 30 seconds: They are 800,000 apart. 40 seconds: She shows a person. The person decides. 50 seconds: Corrected, checked, and only then sealed." /></p>
+  <p class="small">This is an animation on a web page, made from her existing poses. It is not a video file and has no sound; to post it somewhere that needs a video, record the screen. With reduced motion switched on, only the storyboard is shown.</p>
+  <p class="small foot"><a href="simo-world.html">All of Simo's world</a> · <a href="simo.html">Meet Simo</a> · Simo is a mascot. Nothing here is legal, financial or medical advice.</p>
+</main>
+<script src="nav.js"></script>
+<script>
+// Shared by Simo's pages. Text reaches the page only as text nodes, never as markup.
+const $ = (id) => document.getElementById(id);
+function el(tag, props, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) { if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v; else if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v); }
+  for (const k of kids) if (k !== null && k !== undefined) n.append(k);
+  return n;
+}
+const clear = (n) => { while (n.firstChild) n.removeChild(n.firstChild); return n; };
+function face(pose) { const i = $('simo-face'); if (i) { i.src = 'simo/' + pose + '.svg'; } }
+// Her voice: the browser's own speech, where it has one. Nothing is sent anywhere by this page.
+const canSpeak = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+function speak(text, lang) { if (!canSpeak) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(String(text).slice(0, 600)); u.lang = lang || 'en-GB'; u.rate = 0.95; speechSynthesis.speak(u); }
+function hearButton(getText, lang) { if (!canSpeak) return null; return el('button', { class: 'btn', type: 'button', text: lang === 'zh-CN' ? '听一听' : 'Hear it', onclick: () => speak(getText(), lang) }); }
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } } };
+
+$('replay').addEventListener('click', () => { const f = $('film'); f.classList.remove('run'); void f.offsetWidth; f.classList.add('run'); });
+
+</script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+{
+ "_note": "Captions for the sixteen stickers, in the order of the sticker list. Written by the maintainer's assistant and not yet read by a native speaker; a correction is welcome (docs/BRAND.md).",
+ "stickers": [
+  "hello",
+  "got-it",
+  "again",
+  "sealed",
+  "thinking",
+  "not-right",
+  "great",
+  "night",
+  "idea",
+  "look",
+  "tea",
+  "fair",
+  "draft",
+  "new-year",
+  "lantern",
+  "mid-autumn"
+ ],
+ "reviewed": [],
+ "languages": {
+  "ja": {
+   "language": "Japanese",
+   "name": "シモ",
+   "captions": [
+    "こんにちは",
+    "了解",
+    "もう一度読む",
+    "押印済み",
+    "考え中",
+    "ここが違う",
+    "やった",
+    "おやすみ",
+    "ひらめいた",
+    "ここを見て",
+    "まずお茶",
+    "公平に",
+    "私が書く",
+    "謹賀新年",
+    "元宵節",
+    "中秋節"
+   ]
+  },
+  "ko": {
+   "language": "Korean",
+   "name": "시모",
+   "captions": [
+    "안녕",
+    "확인",
+    "다시 읽기",
+    "날인 완료",
+    "생각 중",
+    "여기 이상해",
+    "좋아요",
+    "잘 자요",
+    "떠올랐다",
+    "여기 봐요",
+    "차 한 잔",
+    "공정하게",
+    "내가 쓸게",
+    "근하신년",
+    "정월 대보름",
+    "추석"
+   ]
+  },
+  "es": {
+   "language": "Spanish",
+   "name": "Simo",
+   "captions": [
+    "Hola",
+    "Recibido",
+    "Otra vez",
+    "Sellado",
+    "Pensando",
+    "Algo falla",
+    "¡Genial!",
+    "Buenas noches",
+    "¡Lo tengo!",
+    "Mira aquí",
+    "Primero, té",
+    "Lo justo",
+    "Yo redacto",
+    "Feliz año",
+    "Faroles",
+    "Medio otoño"
+   ]
+  },
+  "pt": {
+   "language": "Portuguese",
+   "name": "Simo",
+   "captions": [
+    "Olá",
+    "Recebido",
+    "De novo",
+    "Selado",
+    "Pensando",
+    "Algo errado",
+    "Boa!",
+    "Boa noite",
+    "Já sei!",
+    "Olha aqui",
+    "Chá primeiro",
+    "O justo",
+    "Eu redijo",
+    "Feliz ano",
+    "Lanternas",
+    "Meio outono"
+   ]
+  }
+ }
+}

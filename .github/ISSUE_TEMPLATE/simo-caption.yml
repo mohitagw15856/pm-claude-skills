@@ -1,0 +1,34 @@
+name: Simo sticker captions
+description: Correct a sticker caption or add captions in a new language. Native speakers who review a set are credited.
+title: "Sticker captions: "
+labels: ["mascot"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Simo's name in this language
+      description: Usually a spelling of "Simo" in the language's own script.
+  - type: textarea
+    id: captions
+    attributes:
+      label: The captions
+      description: "One on each line, in this order: hello, got it, reading it again, sealed, let me think, something is off, brilliant, good night, I have it, look here, tea first, fair is fair, I will draft it, happy new year, lantern festival, mid-autumn. Keep each to about twelve letters."
+    validations:
+      required: true
+  - type: dropdown
+    id: native
+    attributes:
+      label: Are you a native speaker?
+      options: ["Yes", "No"]
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name to credit (optional)

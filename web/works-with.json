@@ -424,6 +424,24 @@
    "live": false,
    "checked": null,
    "readme": true
+  },
+  {
+   "id": "wechat-miniprogram-simo",
+   "name": "思墨帮你查 (WeChat mini program)",
+   "kind": "china",
+   "what": "The source of a mini program that runs Simo's sums checks on a pasted paper, on the phone. Not yet opened in WeChat DevTools.",
+   "live": false,
+   "checked": null,
+   "readme": true
+  },
+  {
+   "id": "word-simo",
+   "name": "Ask Simo for Word",
+   "kind": "docs",
+   "what": "A Word add-in with one button that checks the sums in the open document. Not yet loaded in Word.",
+   "live": false,
+   "checked": null,
+   "readme": true
   }
  ]
 }

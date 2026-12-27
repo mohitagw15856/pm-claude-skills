@@ -1,0 +1,9 @@
+<view class="page">
+  <view class="title">思墨帮你查 · Ask Simo</view>
+  <picker bindchange="onKind" value="{{kindIndex}}" range="{{kindNames}}"><view class="pick">类型：{{kindNames[kindIndex]}}</view></picker>
+  <textarea class="paper" placeholder="把文字粘贴在这里" maxlength="-1" bindinput="onText" value="{{text}}"></textarea>
+  <button type="primary" bindtap="onCheck">查一查</button>
+  <view class="head" wx:if="{{head}}">{{head}}</view>
+  <view class="finding" wx:for="{{findings}}" wx:key="index">第 {{item.line}} 行：{{item.message}}</view>
+  <view class="note">文字只在手机上处理，不会上传。结果不是法律、财务或医疗意见。</view>
+</view>

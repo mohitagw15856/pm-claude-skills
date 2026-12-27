@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "思墨帮你查",
+    "navigationBarBackgroundColor": "#fbf7ef",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#fbf7ef"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

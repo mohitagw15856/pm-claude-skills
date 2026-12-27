@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="TaskPaneApp">
+  <Id>6f1c2a54-8d3e-4b7a-9c21-5e0f7a3b9d48</Id>
+  <Version>0.1.0.0</Version>
+  <ProviderName>PM Skills</ProviderName>
+  <DefaultLocale>en-GB</DefaultLocale>
+  <DisplayName DefaultValue="Ask Simo" />
+  <Description DefaultValue="Checks the sums in the open document. Runs in the pane; sends nothing anywhere." />
+  <IconUrl DefaultValue="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+  <SupportUrl DefaultValue="https://github.com/mohitagw15856/pm-claude-skills/issues" />
+  <Hosts><Host Name="Document" /></Hosts>
+  <DefaultSettings><SourceLocation DefaultValue="https://mohitagw15856.github.io/pm-claude-skills/word/simo-taskpane.html" /></DefaultSettings>
+  <Permissions>ReadDocument</Permissions>
+</OfficeApp>

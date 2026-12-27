@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simo's time capsule · 时间胶囊 | PM Skills</title>
+<meta name="description" content="One line from Simo about AI agents with each release, kept in order with whether it came true." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/simo-capsule.html" />
+<meta property="og:title" content="Simo's time capsule · 时间胶囊" />
+<meta property="og:description" content="One line from Simo about AI agents with each release, kept in order with whether it came true." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+
+  .four { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 10px 0; }
+  .four dt { color: #e0705c; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; align-self: center; }
+  .four dd { margin: 0; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+  .clause { white-space: pre-wrap; font: inherit; font-size: 16px; line-height: 1.6; background: #fbf7ef; color: #2b2f36; border-radius: 12px; padding: 14px 16px; margin: 10px 0; overflow-wrap: anywhere; }
+  .opts { display: grid; gap: 8px; margin: 10px 0; } .opts .btn { text-align: left; }
+  .btn.right { background: #2f6b47; border-color: #2f6b47; color: #fff; } .btn[disabled] { cursor: default; opacity: .9; }
+  .sw label { display: block; font-weight: 600; margin: 12px 0 4px; } .sw fieldset label, .sw li label { display: inline; font-weight: 400; }
+  .sw input[type=text], .sw input[type=number], .sw select, .sw textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); }
+  .sw textarea { min-height: 150px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+  .sw fieldset { border: 1px solid var(--border, #343a41); border-radius: 14px; margin: 14px 0; padding: 10px 16px 14px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  .err { color: #ff9c8a; min-height: 1.4em; } .was { color: var(--muted, #8b95a3); text-decoration: line-through; } .now { font-weight: 600; }
+  .panel img { float: right; background: #fbf7ef; border-radius: 50%; }
+  .tiles { list-style: none; padding: 0; } .tiles li { margin: 8px 0; }
+  .foot { margin-top: 44px; border-top: 1px solid var(--border, #343a41); padding-top: 14px; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <div class="hero"><div class="stage"><img id="simo-face" src="simo/lantern.svg" width="130" height="130" alt="Simo holding a red lantern" /></div><div>
+  <h1>The time capsule</h1>
+  <p class="lead" lang="zh-CN">时间胶囊</p>
+  <p class="lead">With each release I write one line about where agents are going, and the date I wrote it. Later we look.</p></div></div>
+  <ul class="tiles"><li class="card"><p style="font-size:18px;font-weight:600">"By the end of 2027, most agents that can spend money will stop and show a card like my pause before they do."</p><p class="small">Written 2026-12-27 · look again by 2027-12-31 · <b>Not yet known</b></p></li><li class="card"><p style="font-size:18px;font-weight:600">"By the end of 2028, a signed record of what was checked will be asked for as often as the answer itself."</p><p class="small">Written 2026-12-27 · look again by 2028-12-31 · <b>Not yet known</b></p></li></ul>
+  <p class="small">These are guesses, written by the maintainer's assistant in Simo's voice. A line is marked true or false only with a source anyone can read; until then it stays open, and a wrong guess stays on the page.</p>
+  <p class="small foot"><a href="simo-world.html">All of Simo's world</a> · <a href="simo.html">Meet Simo</a> · Simo is a mascot. Nothing here is legal, financial or medical advice.</p>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

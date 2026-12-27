@@ -1,0 +1,102 @@
+{
+ "_note": "Merged fixes that touched a skill, from the commit history. Refresh with: node scripts/simo-world.mjs fixes --refresh",
+ "as_of": "2026-12-27",
+ "fixes": [
+  {
+   "commit": "961a2b0a0c",
+   "date": "2026-12-03",
+   "what": "correctness sweep of SQL, numeric tables and synthesis inputs, with a check that guards them",
+   "pr": 574
+  },
+  {
+   "commit": "171705d3ab",
+   "date": "2026-12-03",
+   "what": "cohort retention query, ad test duration rule, project context for interview synthesis, community listing",
+   "pr": 572
+  },
+  {
+   "commit": "436684214e",
+   "date": "2026-11-30",
+   "what": "escape XML sheet quotes, add DOCX RTL/pPr support, validate calculator inputs, and redact user paths",
+   "pr": 548
+  },
+  {
+   "commit": "a08932aec2",
+   "date": "2026-11-26",
+   "what": "reject invalid cohort inputs before writing projections",
+   "pr": 524
+  },
+  {
+   "commit": "7941658647",
+   "date": "2026-10-18",
+   "what": "the 45 lowest-scoring skills, and 400 of the skills now measured",
+   "pr": 436
+  },
+  {
+   "commit": "d31ce81818",
+   "date": "2026-10-11",
+   "what": "skills deliver from a brief instead of stopping to ask",
+   "pr": 369
+  },
+  {
+   "commit": "aad7dfbdff",
+   "date": "2026-07-08",
+   "what": "security auditor's detection table described the exfiltration pattern in matching words - reworded + regen",
+   "pr": null
+  },
+  {
+   "commit": "0fb0474a0d",
+   "date": "2026-06-29",
+   "what": "fully-quantified eval case + prefer real numbers",
+   "pr": 91
+  },
+  {
+   "commit": "87f3a787d5",
+   "date": "2026-06-24",
+   "what": "clear all 11 skillcheck description warnings",
+   "pr": null
+  },
+  {
+   "commit": "5fa93971b8",
+   "date": "2026-06-21",
+   "what": "harden the judge (fixes the context-mode failure) + fairer cases + fill skill gaps",
+   "pr": null
+  },
+  {
+   "commit": "ef6da210ef",
+   "date": "2026-06-20",
+   "what": "make go-to-market, okr-builder, roadmap-narrative robust to terse briefs",
+   "pr": null
+  },
+  {
+   "commit": "fb85a1cb55",
+   "date": "2026-06-08",
+   "what": "add Anti-Patterns and fix descriptions for remaining skills (batch 3)",
+   "pr": null
+  },
+  {
+   "commit": "f170eed437",
+   "date": "2026-06-08",
+   "what": "add Anti-Patterns and fix descriptions for remaining skills (batch 2)",
+   "pr": null
+  },
+  {
+   "commit": "a33b4f7003",
+   "date": "2026-06-08",
+   "what": "add Anti-Patterns and fix descriptions for remaining skills (batch 1)",
+   "pr": null
+  },
+  {
+   "commit": "74f3ef79ad",
+   "date": "2026-06-08",
+   "what": "add Anti-Patterns and fixes for partial batch 2 skills",
+   "pr": null
+  },
+  {
+   "commit": "4ff88bdbb1",
+   "date": "2026-06-08",
+   "what": "add Anti-Patterns sections, fix descriptions, quality checks, and required inputs",
+   "pr": null
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Read it twice: a thirty-minute course · 读两遍 | PM Skills</title>
+<meta name="description" content="Five habits for reading a document, five questions and a printable certificate. Not a qualification." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/read-it-twice.html" />
+<meta property="og:title" content="Read it twice: a thirty-minute course · 读两遍" />
+<meta property="og:description" content="Five habits for reading a document, five questions and a printable certificate. Not a qualification." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+
+  .four { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 10px 0; }
+  .four dt { color: #e0705c; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; align-self: center; }
+  .four dd { margin: 0; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+  .clause { white-space: pre-wrap; font: inherit; font-size: 16px; line-height: 1.6; background: #fbf7ef; color: #2b2f36; border-radius: 12px; padding: 14px 16px; margin: 10px 0; overflow-wrap: anywhere; }
+  .opts { display: grid; gap: 8px; margin: 10px 0; } .opts .btn { text-align: left; }
+  .btn.right { background: #2f6b47; border-color: #2f6b47; color: #fff; } .btn[disabled] { cursor: default; opacity: .9; }
+  .sw label { display: block; font-weight: 600; margin: 12px 0 4px; } .sw fieldset label, .sw li label { display: inline; font-weight: 400; }
+  .sw input[type=text], .sw input[type=number], .sw select, .sw textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); }
+  .sw textarea { min-height: 150px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+  .sw fieldset { border: 1px solid var(--border, #343a41); border-radius: 14px; margin: 14px 0; padding: 10px 16px 14px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  .err { color: #ff9c8a; min-height: 1.4em; } .was { color: var(--muted, #8b95a3); text-decoration: line-through; } .now { font-weight: 600; }
+  .panel img { float: right; background: #fbf7ef; border-radius: 50%; }
+  .tiles { list-style: none; padding: 0; } .tiles li { margin: 8px 0; }
+  .foot { margin-top: 44px; border-top: 1px solid var(--border, #343a41); padding-top: 14px; }
+.cert { background: #fbf7ef; color: #2b2f36; border: 6px double #c8452f; border-radius: 12px; padding: 30px; text-align: center; margin: 20px 0; } .cert .big { font-size: 30px; font-weight: 800; margin: 8px 0; } .cert .small { color: #5b6370; } @media print { body * { visibility: hidden; } .cert, .cert * { visibility: visible; } .cert { position: absolute; left: 0; top: 0; right: 0; } }</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <div class="hero"><div class="stage"><img id="simo-face" src="simo/read.svg" width="130" height="130" alt="Simo reading closely with a magnifying glass" /></div><div>
+  <h1>Read it twice</h1>
+  <p class="lead" lang="zh-CN">读两遍：三十分钟的小课</p>
+  <p class="lead">Five habits, about five minutes each. Then five questions. Four right, and you can print a certificate.</p></div></div>
+  <h2>1. Read the numbers as numbers</h2><p>When a sum is written in digits and in words, read each one out loud as a number. If they differ, you have found something. Do not decide which is right; ask.</p><pre class="clause">The Purchase Price is USD 2,450,000 (two million four hundred and fifteen thousand United States dollars), payable on Completion.</pre><p class="small">What is wrong: The digits say 2,450,000 and the words say 2,415,000: 35,000 apart. A word to know: <dfn data-simo-term="defined term">defined term</dfn>.</p>
+  <h2>2. Follow every pointer</h2><p>When a clause says "subject to clause 9.4", go to clause 9.4. If it is not there, or it is about something else, write it down.</p><pre class="clause">7.3 The Buyer may reject the Goods, subject to clause 9.4.
+...
+9. Notices
+9.1 Notices must be in writing.
+9.2 Notices are sent to the addresses in Schedule 1.
+9.3 A notice sent by email is received the next Business Day.</pre><p class="small">What is wrong: Clause 9 stops at 9.3. A reference to 9.4 leads nowhere. A word to know: <dfn data-simo-term="cross-reference">cross-reference</dfn>.</p>
+  <h2>3. Add up the parts</h2><p>Shares, instalments and line items are parts of a whole. Add them. The whole is written somewhere else on the page; compare.</p><pre class="clause">Profits are shared as follows: Party A 45%, Party B 35%, Party C 25%.</pre><p class="small">What is wrong: 45 + 35 + 25 is 105. Someone's share is 5 points too high. A word to know: <dfn data-simo-term="instalment">instalment</dfn>.</p>
+  <h2>4. Read both languages</h2><p>When a document is in two languages, the numbers and dates must match in both. Read one against the other, line by line.</p><pre class="clause">The Buyer shall pay within 10 Business Days of delivery.
+买方应在交货后十五个工作日内付款。</pre><p class="small">What is wrong: 10 in English, 十五 (fifteen) in Chinese. The two texts do not say the same thing. A word to know: <dfn data-simo-term="business day">business day</dfn>.</p>
+  <h2>5. Count the numbering</h2><p>Clause numbers are part of the text. A number used twice, or one that is missing, sends every reference to the wrong place.</p><pre class="clause">4.1 The Tenant shall pay the Rent monthly.
+4.2 The Tenant shall keep the Premises clean.
+4.2 The Tenant shall not sublet.
+4.4 The Tenant shall allow inspection.</pre><p class="small">What is wrong: 4.2 appears twice and 4.3 is missing, so a reference to either could point at the wrong duty. A word to know: <dfn data-simo-term="clause">clause</dfn>.</p>
+  <h2>The five questions</h2>
+  <div id="quiz"></div>
+  <p><button class="btn primary" type="button" id="mark">Mark my answers</button></p>
+  <div id="result" aria-live="polite"></div>
+  <div id="cert-form" hidden><label for="who">Your name, as it should be printed</label><input type="text" id="who" maxlength="60" autocomplete="name" /><p><button class="btn" type="button" id="make">Make the certificate</button> <button class="btn primary" type="button" id="print" hidden>Print</button></p></div>
+  <div class="cert" id="cert" hidden><img src="simo/cheer.svg" width="120" height="120" alt="Simo cheering" /><p class="big" id="cert-name"></p><p>finished <b>Read it twice</b>, a thirty-minute course in reading a document carefully, and answered at least four of five questions correctly.</p><p id="cert-date"></p><p class="small">Marked in a web browser. This is not a qualification, and the course does not teach the law.</p></div>
+  <p class="small">The name you type stays in this browser and is sent nowhere. Nobody has taken the course yet, and no trainee programme has adopted it.</p>
+  <script src="simo-glossary.js"></script>
+  <p class="small foot"><a href="simo-world.html">All of Simo's world</a> · <a href="simo.html">Meet Simo</a> · Simo is a mascot. Nothing here is legal, financial or medical advice.</p>
+</main>
+<script src="nav.js"></script>
+<script>
+// Shared by Simo's pages. Text reaches the page only as text nodes, never as markup.
+const $ = (id) => document.getElementById(id);
+function el(tag, props, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) { if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v; else if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v); }
+  for (const k of kids) if (k !== null && k !== undefined) n.append(k);
+  return n;
+}
+const clear = (n) => { while (n.firstChild) n.removeChild(n.firstChild); return n; };
+function face(pose) { const i = $('simo-face'); if (i) { i.src = 'simo/' + pose + '.svg'; } }
+// Her voice: the browser's own speech, where it has one. Nothing is sent anywhere by this page.
+const canSpeak = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+function speak(text, lang) { if (!canSpeak) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(String(text).slice(0, 600)); u.lang = lang || 'en-GB'; u.rate = 0.95; speechSynthesis.speak(u); }
+function hearButton(getText, lang) { if (!canSpeak) return null; return el('button', { class: 'btn', type: 'button', text: lang === 'zh-CN' ? '听一听' : 'Hear it', onclick: () => speak(getText(), lang) }); }
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } } };
+
+const DATA = {"quiz":[{"clause":"\"Delivery Date\" means 1 June 2027.\n...\nThe Supplier shall deliver the Goods on or before the Completion Date.","options":["The Goods are not described","The clause uses a term that is not the one defined","The date falls in the summer","The Supplier is not named"],"right":"b","why":"\"Delivery Date\" is defined and never used; \"Completion Date\" is used and never defined."},{"clause":"This Agreement commences on 1 September 2027 and expires on 31 August 2027 unless renewed.","options":["Renewal is not explained","The word \"expires\" is used","The end date is before the start date","The year has only twelve months"],"right":"c","why":"It expires the day before it commences. One of the two years is wrong."},{"clause":"Either party may terminate this Agreement by giving thirty (60) days' written notice.","options":["Notice must be written","The words say thirty and the digits say 60","Either party may terminate","Days are not defined"],"right":"b","why":"The same period is written as thirty and as 60."},{"clause":"The Price of 900,000 is payable in three instalments: 300,000 on signing, 300,000 on delivery and 200,000 on acceptance.","options":["There are three instalments","The instalments add up to 800,000, not 900,000","Acceptance comes last","No currency is given"],"right":"b","why":"300,000 + 300,000 + 200,000 is 800,000. The Price says 900,000."},{"clause":"合同总价为人民币伍拾万元整（¥5,000,000.00）。","options":["The price is in RMB","The sum ends with 整","The capital numerals say 500,000 and the digits say 5,000,000","Brackets are used"],"right":"c","why":"伍拾万 is five hundred thousand. The digits say five million: ten times more."}]};
+// "Read it twice": five questions after five lessons. The mark is kept in this browser only.
+const answers = {};
+function quiz() {
+  const box = clear($('quiz'));
+  DATA.quiz.forEach((p, n) => {
+    const fs = el('fieldset', {}, el('legend', { text: (n + 1) + '. What is wrong here?' }), el('pre', { class: 'clause', text: p.clause }));
+    p.options.forEach((o, k) => { const id = 'q' + n + '-' + k; fs.append(el('div', {}, el('input', { type: 'radio', name: 'q' + n, id, value: 'abcd'[k], onchange: (e) => { answers[n] = e.target.value; } }), el('label', { for: id, text: ' ' + o }))); });
+    box.append(fs);
+  });
+}
+$('mark').addEventListener('click', () => {
+  const right = DATA.quiz.filter((p, n) => answers[n] === p.right).length; const out = clear($('result'));
+  const passed = right >= 4; face(passed ? 'cheer' : 'think');
+  out.append(el('p', { text: right + ' of ' + DATA.quiz.length + '. ' + (passed ? 'That is a pass.' : 'Four are needed. Read the lessons again; that is the whole method.') }));
+  DATA.quiz.forEach((p, n) => { if (answers[n] !== p.right) out.append(el('p', { class: 'small', text: 'Question ' + (n + 1) + ': ' + p.why })); });
+  $('cert-form').hidden = !passed;
+});
+$('make').addEventListener('click', () => {
+  const name = $('who').value.trim().slice(0, 60); if (!name) { $('who').focus(); return; }
+  $('cert-name').textContent = name; $('cert-date').textContent = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); $('cert').hidden = false; $('print').hidden = false;
+});
+$('print').addEventListener('click', () => window.print());
+quiz();
+
+</script>
+</body>
+</html>

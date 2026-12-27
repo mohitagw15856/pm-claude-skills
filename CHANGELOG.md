@@ -9,6 +9,22 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [96.0.0] - Simo's world - 2026-12-27
+
+No new skills. Python package 0.71.0.
+
+### Added
+- **Simo's world: forty more things made with the mascot** ([docs/SIMO-WORLD.md](docs/SIMO-WORLD.md)). 33 are built, 4 are built and not yet run where they are meant to run, 3 wait for people.
+- **Simo's pause**: the card an agent shows before it pays, signs, sends, publishes or deletes (what, to whom, how much, can it be undone). A page, `node scripts/simo-world.mjs pause`, the `simo_pause` tool in the MCP server, an oversight page for what waits for a yes, and the format in [docs/simo/PAUSE.md](docs/simo/PAUSE.md).
+- **Simo's seal**: `simo-world.mjs seal` signs a record of which checks ran on a file and whether they found anything; `verify` and a page check it. Format in [docs/simo/SEAL.md](docs/simo/SEAL.md).
+- **Checks for everyday papers**: invoices, payslips, leases, bills and meeting minutes (`simo-world.mjs paper` and `minutes`), with a page and four more museum rooms. Arithmetic and dates only.
+- **Ask Simo**: the `ask_simo` tool in the MCP server and `simo-world.mjs ask`.
+- **Things to play and read**: a weekly spot-the-mistake puzzle, the Simo Cup, a printed set, the "Read it twice" course with a certificate, a quest, a glossary in two languages, a bilingual picture book, a sixty-second film, a three-panel view of what changed between two versions.
+- **A cast**: Lu the product manager, Gong the engineer and An the nurse, drawn in Simo's style, and a portrait made from a written description.
+- **Pictures**: sticker sheets in Japanese, Korean, Spanish and Portuguese, eight before-and-after cards, twelve puzzle cards, a capital numerals poster, seal and pin artwork, a character kit.
+- **Outside the browser, all not yet run where they are meant to run**: a GitHub Action (`action/simo-check`), a browser extension (`extension-simo`), a Word add-in (`integrations/word-simo`) and a WeChat mini program as source (`integrations/wechat-miniprogram-simo`).
+- **Small pages**: her mood from the latest checks, a wall of fixes, a bookshelf, a time capsule, her birthday, a mistake report and a guest book (the last two empty until people take part).
+
 ### Changed
 - **The README is lighter again.** A second pass folds the remaining long passages (agent routes, sponsor details, community, credits, quick links), so what shows is Simo's one-liners, the pictures and the install command: about 530 words, from about 2,900 before v95.0.0. Nothing was deleted.
 - **Meet Simo is in the README**: a section with her panel, a comic, the stickers, two rule cards and the poses, each linking to her page, the studio or the brand guide.

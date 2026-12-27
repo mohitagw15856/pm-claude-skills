@@ -1,0 +1,11 @@
+{
+  "description": "Ask Simo: checks sums on a pasted paper. No network.",
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "simo-checker",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": true
+  }
+}

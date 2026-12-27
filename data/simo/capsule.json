@@ -1,0 +1,19 @@
+{
+ "_note": "One line from Simo about AI agents, written down with its date. An entry is marked true or false only with a source; until then it stays open.",
+ "entries": [
+  {
+   "written": "2026-12-27",
+   "check_by": "2027-12-31",
+   "says": "By the end of 2027, most agents that can spend money will stop and show a card like my pause before they do.",
+   "status": "open",
+   "source": ""
+  },
+  {
+   "written": "2026-12-27",
+   "check_by": "2028-12-31",
+   "says": "By the end of 2028, a signed record of what was checked will be asked for as often as the answer itself.",
+   "status": "open",
+   "source": ""
+  }
+ ]
+}

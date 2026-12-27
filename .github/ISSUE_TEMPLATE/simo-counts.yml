@@ -1,0 +1,23 @@
+name: Share my counts
+description: Share how often each check found something for you this year. Counts only, for Simo's mistake report.
+title: "Counts for the mistake report"
+labels: ["mascot"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Run `node scripts/simo-world.mjs share-counts` and paste what it prints. It holds a year and a number for each check. Please read it before you paste: it should contain no file name, no text from a document and no person.
+  - type: textarea
+    id: counts
+    attributes:
+      label: The counts
+      render: json
+    validations:
+      required: true
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Agreement
+      options:
+        - label: I have read what I pasted and it holds only counts.
+          required: true
