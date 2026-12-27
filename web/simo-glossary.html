@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simo's glossary · 词汇表 | PM Skills</title>
+<meta name="description" content="Plain one-sentence meanings, in English and Chinese, for the words that turn up when reading a document or using a skill." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/simo-glossary.html" />
+<meta property="og:title" content="Simo's glossary · 词汇表" />
+<meta property="og:description" content="Plain one-sentence meanings, in English and Chinese, for the words that turn up when reading a document or using a skill." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+
+  .four { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 10px 0; }
+  .four dt { color: #e0705c; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; align-self: center; }
+  .four dd { margin: 0; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+  .clause { white-space: pre-wrap; font: inherit; font-size: 16px; line-height: 1.6; background: #fbf7ef; color: #2b2f36; border-radius: 12px; padding: 14px 16px; margin: 10px 0; overflow-wrap: anywhere; }
+  .opts { display: grid; gap: 8px; margin: 10px 0; } .opts .btn { text-align: left; }
+  .btn.right { background: #2f6b47; border-color: #2f6b47; color: #fff; } .btn[disabled] { cursor: default; opacity: .9; }
+  .sw label { display: block; font-weight: 600; margin: 12px 0 4px; } .sw fieldset label, .sw li label { display: inline; font-weight: 400; }
+  .sw input[type=text], .sw input[type=number], .sw select, .sw textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); }
+  .sw textarea { min-height: 150px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+  .sw fieldset { border: 1px solid var(--border, #343a41); border-radius: 14px; margin: 14px 0; padding: 10px 16px 14px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  .err { color: #ff9c8a; min-height: 1.4em; } .was { color: var(--muted, #8b95a3); text-decoration: line-through; } .now { font-weight: 600; }
+  .panel img { float: right; background: #fbf7ef; border-radius: 50%; }
+  .tiles { list-style: none; padding: 0; } .tiles li { margin: 8px 0; }
+  .foot { margin-top: 44px; border-top: 1px solid var(--border, #343a41); padding-top: 14px; }
+.gl dt { font-weight: 700; font-size: 18px; margin-top: 16px; } .gl dd { margin: 4px 0 0; }</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <div class="hero"><div class="stage"><img id="simo-face" src="simo/idea.svg" width="130" height="130" alt="Simo with a bright idea" /></div><div>
+  <h1>Simo's glossary</h1>
+  <p class="lead" lang="zh-CN">思墨的词汇表</p>
+  <p class="lead">One plain sentence for each word. A document's own definitions always come first.</p></div></div>
+  <label for="q">Find a word</label><input type="text" id="q" autocomplete="off" /><p class="small" id="count" aria-live="polite"></p>
+  <dl id="terms" class="gl"></dl>
+  <h2>On any page</h2>
+  <p>Mark a word and I explain it when it is hovered or focused: <dfn data-simo-term="defined term">defined term</dfn>, <dfn data-simo-term="cross-reference">cross-reference</dfn>, <dfn data-simo-term="pause">pause</dfn>.</p>
+  <pre class="clause">&lt;dfn data-simo-term=&quot;defined term&quot;&gt;defined term&lt;/dfn&gt;
+&lt;script src=&quot;https://mohitagw15856.github.io/pm-claude-skills/simo-glossary.js&quot;&gt;&lt;/script&gt;</pre>
+  <p class="small">26 words. These are plain meanings for reading, not legal definitions. The Chinese terms have not been read by a native speaker.</p>
+  <script src="simo-glossary.js"></script>
+  <p class="small foot"><a href="simo-world.html">All of Simo's world</a> · <a href="simo.html">Meet Simo</a> · Simo is a mascot. Nothing here is legal, financial or medical advice.</p>
+</main>
+<script src="nav.js"></script>
+<script>
+// Shared by Simo's pages. Text reaches the page only as text nodes, never as markup.
+const $ = (id) => document.getElementById(id);
+function el(tag, props, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) { if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v; else if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v); }
+  for (const k of kids) if (k !== null && k !== undefined) n.append(k);
+  return n;
+}
+const clear = (n) => { while (n.firstChild) n.removeChild(n.firstChild); return n; };
+function face(pose) { const i = $('simo-face'); if (i) { i.src = 'simo/' + pose + '.svg'; } }
+// Her voice: the browser's own speech, where it has one. Nothing is sent anywhere by this page.
+const canSpeak = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+function speak(text, lang) { if (!canSpeak) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(String(text).slice(0, 600)); u.lang = lang || 'en-GB'; u.rate = 0.95; speechSynthesis.speak(u); }
+function hearButton(getText, lang) { if (!canSpeak) return null; return el('button', { class: 'btn', type: 'button', text: lang === 'zh-CN' ? '听一听' : 'Hear it', onclick: () => speak(getText(), lang) }); }
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } } };
+
+const DATA = {"terms":[{"en":"defined term","zh":"定义术语","means":"A word or phrase given one fixed meaning for the whole document, usually written with capital letters."},{"en":"recital","zh":"鉴于条款","means":"The opening lines that say who the parties are and why they are signing."},{"en":"clause","zh":"条款","means":"One numbered part of a document."},{"en":"cross-reference","zh":"交叉引用","means":"A pointer from one clause to another, such as \"subject to clause 9\"."},{"en":"schedule","zh":"附表","means":"A list or table placed after the main text and referred to from it."},{"en":"annex","zh":"附件","means":"A separate document attached to the main one."},{"en":"party","zh":"当事方","means":"A person or company that signs the document and is bound by it."},{"en":"capital-form numerals","zh":"大写数字","means":"The Chinese numerals used for sums of money, such as 壹, 贰 and 叁, which are hard to alter."},{"en":"notice period","zh":"通知期","means":"How long in advance one side must tell the other of something."},{"en":"business day","zh":"工作日","means":"A day that counts as a working day under the document's own definition."},{"en":"instalment","zh":"分期付款","means":"One of several payments that together make up a price."},{"en":"deposit","zh":"押金","means":"Money handed over at the start and returned at the end if the terms are kept."},{"en":"subtotal","zh":"小计","means":"The sum of the lines before tax or other additions."},{"en":"gross pay","zh":"应发工资","means":"Pay before anything is taken off."},{"en":"net pay","zh":"实发工资","means":"Pay after everything is taken off: what reaches the bank."},{"en":"redline","zh":"修订稿","means":"A copy of a document that shows what changed since the last version."},{"en":"version","zh":"版本","means":"One saved state of a document. Two versions can differ by a single word."},{"en":"seal","zh":"印章","means":"A stamp pressed on a document. Simo's red seal goes only on what was really checked."},{"en":"skill","zh":"技能","means":"One page of written instructions that tells an AI assistant how to do one job well."},{"en":"agent","zh":"智能体","means":"An AI assistant that can take steps by itself, such as reading files or sending messages."},{"en":"context window","zh":"上下文窗口","means":"How much text an AI assistant can hold in mind at once."},{"en":"receipt","zh":"回执","means":"A record of what a skill did: what it read, what it wrote and when."},{"en":"pause","zh":"暂停确认","means":"The moment an agent stops and asks a person before it pays, signs, sends or deletes."},{"en":"PRD","zh":"产品需求文档","means":"A product requirements document: what is to be built, for whom and why."},{"en":"acceptance criteria","zh":"验收标准","means":"The conditions a piece of work must meet to count as done."},{"en":"roadmap","zh":"路线图","means":"What a team plans to build, in order."}]};
+function draw(q) {
+  const list = clear($('terms')); const want = q.trim().toLowerCase(); let n = 0;
+  for (const t of DATA.terms) {
+    if (want && !(t.en.toLowerCase().includes(want) || t.zh.includes(want) || t.means.toLowerCase().includes(want))) continue; n++;
+    list.append(el('dt', { id: 'term-' + t.en.replace(/[^a-z]+/gi, '-').toLowerCase() }, document.createTextNode(t.en + ' · '), el('span', { lang: 'zh-CN', text: t.zh })), el('dd', { text: t.means }));
+  }
+  $('count').textContent = n + ' of ' + DATA.terms.length;
+}
+$('q').addEventListener('input', (e) => draw(e.target.value)); draw('');
+
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8" /><title>Ask Simo</title><style>body{font:15px/1.5 -apple-system,"Segoe UI","PingFang SC",sans-serif;margin:14px;color:#2b2f36;background:#fbf7ef}h1{font-size:18px;margin:0 0 8px}h2{font-size:16px;margin:14px 0 6px}button,select,textarea{font:inherit}button{background:#c8452f;color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer}textarea{width:100%;box-sizing:border-box;min-height:90px}.small{color:#5b6370;font-size:13px}body{width:360px}</style></head>
+<body>
+<h1>Ask Simo 思墨</h1>
+<p><label for="kind">What is it?</label> <select id="kind"><option value="contract">contract</option><option value="invoice">invoice</option><option value="payslip">payslip</option><option value="lease">lease</option><option value="bill">bill</option><option value="minutes">minutes</option></select></p>
+<p><button type="button" id="page">Check this page</button></p>
+<p class="small">Uses the text you have selected, or the whole page if nothing is selected.</p>
+<div id="out" aria-live="polite"></div>
+<p class="small">Runs in this browser. Nothing is sent anywhere. A clean result is not advice.</p>
+<script src="checks.js"></script>
+<script src="popup.js"></script>
+</body></html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simo's quest · 新手任务 | PM Skills</title>
+<meta name="description" content="Five small tasks for a first visit, ticked off by you, with a card to save at the end." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/simo-quest.html" />
+<meta property="og:title" content="Simo's quest · 新手任务" />
+<meta property="og:description" content="Five small tasks for a first visit, ticked off by you, with a card to save at the end." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+
+  .four { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 10px 0; }
+  .four dt { color: #e0705c; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; align-self: center; }
+  .four dd { margin: 0; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+  .clause { white-space: pre-wrap; font: inherit; font-size: 16px; line-height: 1.6; background: #fbf7ef; color: #2b2f36; border-radius: 12px; padding: 14px 16px; margin: 10px 0; overflow-wrap: anywhere; }
+  .opts { display: grid; gap: 8px; margin: 10px 0; } .opts .btn { text-align: left; }
+  .btn.right { background: #2f6b47; border-color: #2f6b47; color: #fff; } .btn[disabled] { cursor: default; opacity: .9; }
+  .sw label { display: block; font-weight: 600; margin: 12px 0 4px; } .sw fieldset label, .sw li label { display: inline; font-weight: 400; }
+  .sw input[type=text], .sw input[type=number], .sw select, .sw textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); }
+  .sw textarea { min-height: 150px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+  .sw fieldset { border: 1px solid var(--border, #343a41); border-radius: 14px; margin: 14px 0; padding: 10px 16px 14px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  .err { color: #ff9c8a; min-height: 1.4em; } .was { color: var(--muted, #8b95a3); text-decoration: line-through; } .now { font-weight: 600; }
+  .panel img { float: right; background: #fbf7ef; border-radius: 50%; }
+  .tiles { list-style: none; padding: 0; } .tiles li { margin: 8px 0; }
+  .foot { margin-top: 44px; border-top: 1px solid var(--border, #343a41); padding-top: 14px; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <div class="hero"><div class="stage"><img id="simo-face" src="simo/wave.svg" width="130" height="130" alt="Simo waving hello" /></div><div>
+  <h1>Simo's quest</h1>
+  <p class="lead" lang="zh-CN">新手任务：五件小事</p>
+  <p class="lead">Five small things to try on a first visit. Tick each when you have done it.</p></div></div>
+  <ul id="tasks" class="tiles"></ul><p id="count" class="small" aria-live="polite"></p>
+  <div id="card" hidden><h2>All five</h2><p>Save a card to share.</p><canvas id="canvas" width="1200" height="630" role="img" aria-label="A card that says: I finished Simo's quest" style="width:100%;max-width:600px;border-radius:14px;background:#fbf7ef"></canvas><p><button class="btn primary" type="button" id="save">Save the card</button></p></div>
+  <p class="small">The ticks are yours: this page does not check that a task was done, so the card says "ticked off by me". They are kept in this browser and sent nowhere.</p>
+  <p class="small foot"><a href="simo-world.html">All of Simo's world</a> · <a href="simo.html">Meet Simo</a> · Simo is a mascot. Nothing here is legal, financial or medical advice.</p>
+</main>
+<script src="nav.js"></script>
+<script>
+// Shared by Simo's pages. Text reaches the page only as text nodes, never as markup.
+const $ = (id) => document.getElementById(id);
+function el(tag, props, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) { if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v; else if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v); }
+  for (const k of kids) if (k !== null && k !== undefined) n.append(k);
+  return n;
+}
+const clear = (n) => { while (n.firstChild) n.removeChild(n.firstChild); return n; };
+function face(pose) { const i = $('simo-face'); if (i) { i.src = 'simo/' + pose + '.svg'; } }
+// Her voice: the browser's own speech, where it has one. Nothing is sent anywhere by this page.
+const canSpeak = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+function speak(text, lang) { if (!canSpeak) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(String(text).slice(0, 600)); u.lang = lang || 'en-GB'; u.rate = 0.95; speechSynthesis.speak(u); }
+function hearButton(getText, lang) { if (!canSpeak) return null; return el('button', { class: 'btn', type: 'button', text: lang === 'zh-CN' ? '听一听' : 'Hear it', onclick: () => speak(getText(), lang) }); }
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } } };
+
+const DATA = {"tasks":[["Check a paper","Paste an invoice, a payslip or a contract and see what a script can find.","simo-papers.html","Check a paper"],["Find one skill","Open the playground and search for the job you do most.","index.html","The playground"],["Spot this week's mistake","One invented clause, one planted mistake.","simo-puzzle.html","This week's puzzle"],["Make a sticker","Pick a pose, write a line, save the picture.","simo-studio.html","The studio"],["Show a pause","Fill in the four questions an agent should ask before it acts.","simo-pause.html","Simo's pause"]]};
+const done = store.get('simo-quest', {});
+function draw() {
+  const list = clear($('tasks')); let n = 0;
+  DATA.tasks.forEach((t, i) => {
+    const id = 'task-' + i; if (done[i]) n++;
+    list.append(el('li', { class: 'card' }, el('input', { type: 'checkbox', id, ...(done[i] ? { checked: '' } : {}), onchange: (e) => { done[i] = e.target.checked; store.set('simo-quest', done); draw(); } }), el('label', { for: id, text: ' ' + t[0] }), el('p', { class: 'small' }, document.createTextNode(t[1] + ' '), el('a', { href: t[2], text: t[3] }))));
+  });
+  $('count').textContent = n + ' of ' + DATA.tasks.length + ' ticked by you'; $('card').hidden = n < DATA.tasks.length; face(n === DATA.tasks.length ? 'cheer' : n ? 'point' : 'wave');
+}
+$('save').addEventListener('click', () => {
+  const c = $('canvas'), x = c.getContext('2d'); const img = new Image();
+  img.onload = () => {
+    x.fillStyle = '#fbf7ef'; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 60, 150, 330, 330);
+    x.fillStyle = '#2b2f36'; x.font = '800 54px -apple-system, "Segoe UI", sans-serif'; x.fillText('I finished Simo\'s quest', 430, 250);
+    x.font = '400 34px -apple-system, "Segoe UI", sans-serif'; x.fillText('Five small tasks, ticked off by me.', 430, 310);
+    x.fillStyle = '#c8452f'; x.font = '700 30px -apple-system, "Segoe UI", sans-serif'; x.fillText('PM Skills · 思墨', 430, 380);
+    c.toBlob((b) => { const a = el('a', { href: URL.createObjectURL(b), download: 'simo-quest.png' }); document.body.append(a); a.click(); a.remove(); });
+  };
+  img.src = 'simo/cheer.svg';
+});
+draw();
+
+</script>
+</body>
+</html>

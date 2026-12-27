@@ -1,0 +1,63 @@
+{
+ "_note": "The papers listed under References in docs/PROOF-AND-A-FACE.md, read there as abstracts through the arXiv API. Titles as that document gives them.",
+ "read_as": "abstract",
+ "read_on": "2026-12-25",
+ "papers": [
+  {
+   "title": "SkillsBench",
+   "arxiv": "2602.12670"
+  },
+  {
+   "title": "Agent Skills in the Wild",
+   "arxiv": "2601.10338"
+  },
+  {
+   "title": "Agent Skills for Large Language Models",
+   "arxiv": "2602.12430"
+  },
+  {
+   "title": "SoK: Agentic Skills",
+   "arxiv": "2602.20867"
+  },
+  {
+   "title": "Under the Hood of SKILL.md",
+   "arxiv": "2605.11418"
+  },
+  {
+   "title": "SkillGenBench",
+   "arxiv": "2605.18693"
+  },
+  {
+   "title": "SkillJuror",
+   "arxiv": "2606.11543"
+  },
+  {
+   "title": "Seeing Is Not Screening",
+   "arxiv": "2606.18198"
+  },
+  {
+   "title": "Scientific Agent Skills",
+   "arxiv": "2609.00065"
+  },
+  {
+   "title": "Can Agents Trust Their Skills?",
+   "arxiv": "2609.39065"
+  },
+  {
+   "title": "Coverage-Guided Self-Evolution of Agent Skills",
+   "arxiv": "2611.25429"
+  },
+  {
+   "title": "How Feedback-Free Self-Evolution Reshapes Agent Skills",
+   "arxiv": "2611.25534"
+  },
+  {
+   "title": "From Conversations to Commitments",
+   "arxiv": "2611.33373"
+  },
+  {
+   "title": "Virtual Agent Economies",
+   "arxiv": "2509.10147"
+  }
+ ]
+}

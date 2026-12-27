@@ -1,0 +1,185 @@
+{
+ "_note": "Every clause is invented for the puzzle. Each has one planted drafting mistake. No puzzle states the law.",
+ "puzzles": [
+  {
+   "id": "p01",
+   "title": "The sum in words",
+   "zh": "大写金额",
+   "clause": "The Purchase Price is USD 2,450,000 (two million four hundred and fifteen thousand United States dollars), payable on Completion.",
+   "options": [
+    "The currency is named twice",
+    "The digits and the words give different sums",
+    "No bank account is given",
+    "Completion has no date"
+   ],
+   "right": "b",
+   "why": "The digits say 2,450,000 and the words say 2,415,000: 35,000 apart.",
+   "lesson": "Write the sum twice, then compare the two."
+  },
+  {
+   "id": "p02",
+   "title": "The term that was never defined",
+   "zh": "未定义的术语",
+   "clause": "\"Delivery Date\" means 1 June 2027.\n...\nThe Supplier shall deliver the Goods on or before the Completion Date.",
+   "options": [
+    "The Goods are not described",
+    "The clause uses a term that is not the one defined",
+    "The date falls in the summer",
+    "The Supplier is not named"
+   ],
+   "right": "b",
+   "why": "\"Delivery Date\" is defined and never used; \"Completion Date\" is used and never defined.",
+   "lesson": "Define it, then use it. Use it, then define it."
+  },
+  {
+   "id": "p03",
+   "title": "The clause that is not there",
+   "zh": "不存在的条款",
+   "clause": "7.3 The Buyer may reject the Goods, subject to clause 9.4.\n...\n9. Notices\n9.1 Notices must be in writing.\n9.2 Notices are sent to the addresses in Schedule 1.\n9.3 A notice sent by email is received the next Business Day.",
+   "options": [
+    "Clause 7.3 points to a clause 9.4 that does not exist",
+    "Clause 9 is about notices",
+    "Schedule 1 is not shown",
+    "Email is allowed"
+   ],
+   "right": "a",
+   "why": "Clause 9 stops at 9.3. A reference to 9.4 leads nowhere.",
+   "lesson": "Follow every cross-reference to its end."
+  },
+  {
+   "id": "p04",
+   "title": "The lease that ends before it starts",
+   "zh": "先结束后开始",
+   "clause": "This Agreement commences on 1 September 2027 and expires on 31 August 2027 unless renewed.",
+   "options": [
+    "Renewal is not explained",
+    "The word \"expires\" is used",
+    "The end date is before the start date",
+    "The year has only twelve months"
+   ],
+   "right": "c",
+   "why": "It expires the day before it commences. One of the two years is wrong.",
+   "lesson": "Put the dates in order and read them as a calendar."
+  },
+  {
+   "id": "p05",
+   "title": "One party, two spellings",
+   "zh": "一方两名",
+   "clause": "This Agreement is made between Northfield Trading Limited (\"the Seller\") and Harrow Mills Limited (\"the Buyer\").\n...\nNorthfeld Trading Limited shall insure the Goods until delivery.",
+   "options": [
+    "The Buyer has no duties here",
+    "The Seller's name is spelt two ways",
+    "Insurance is mentioned once",
+    "The Goods are capitalised"
+   ],
+   "right": "b",
+   "why": "Northfield and Northfeld. A reader cannot tell whether that is one company or two.",
+   "lesson": "One name for each party, on every page."
+  },
+  {
+   "id": "p06",
+   "title": "More than the whole",
+   "zh": "超过百分之百",
+   "clause": "Profits are shared as follows: Party A 45%, Party B 35%, Party C 25%.",
+   "options": [
+    "Three parties share",
+    "Party A has the most",
+    "The shares add up to 105%",
+    "Losses are not mentioned"
+   ],
+   "right": "c",
+   "why": "45 + 35 + 25 is 105. Someone's share is 5 points too high.",
+   "lesson": "Shares of a whole must add up to the whole."
+  },
+  {
+   "id": "p07",
+   "title": "Thirty, or sixty",
+   "zh": "三十还是六十",
+   "clause": "Either party may terminate this Agreement by giving thirty (60) days' written notice.",
+   "options": [
+    "Notice must be written",
+    "The words say thirty and the digits say 60",
+    "Either party may terminate",
+    "Days are not defined"
+   ],
+   "right": "b",
+   "why": "The same period is written as thirty and as 60.",
+   "lesson": "Write the number twice, then compare the two."
+  },
+  {
+   "id": "p08",
+   "title": "Two currencies",
+   "zh": "两种货币",
+   "clause": "The Fee is RMB 300,000 per quarter.\n...\nThe annual Fee of USD 1,200,000 is reviewed each January.",
+   "options": [
+    "Four quarters make a year",
+    "The Fee is reviewed in January",
+    "The quarterly Fee is in RMB and the annual Fee is in USD",
+    "The Fee has a capital letter"
+   ],
+   "right": "c",
+   "why": "The arithmetic is right, 300,000 four times, but the currency changes from RMB to USD.",
+   "lesson": "A sum of money is a number and a currency. Check both."
+  },
+  {
+   "id": "p09",
+   "title": "A number used twice",
+   "zh": "重复的编号",
+   "clause": "4.1 The Tenant shall pay the Rent monthly.\n4.2 The Tenant shall keep the Premises clean.\n4.2 The Tenant shall not sublet.\n4.4 The Tenant shall allow inspection.",
+   "options": [
+    "There are two clauses 4.2 and no clause 4.3",
+    "Rent is monthly",
+    "Inspection is allowed",
+    "Subletting is banned"
+   ],
+   "right": "a",
+   "why": "4.2 appears twice and 4.3 is missing, so a reference to either could point at the wrong duty.",
+   "lesson": "Count the numbers as well as the words."
+  },
+  {
+   "id": "p10",
+   "title": "Three payments that fall short",
+   "zh": "三期付款",
+   "clause": "The Price of 900,000 is payable in three instalments: 300,000 on signing, 300,000 on delivery and 200,000 on acceptance.",
+   "options": [
+    "There are three instalments",
+    "The instalments add up to 800,000, not 900,000",
+    "Acceptance comes last",
+    "No currency is given"
+   ],
+   "right": "b",
+   "why": "300,000 + 300,000 + 200,000 is 800,000. The Price says 900,000.",
+   "lesson": "Add up the parts and compare them with the total."
+  },
+  {
+   "id": "p11",
+   "title": "Two languages, two answers",
+   "zh": "两种语言两个答案",
+   "clause": "The Buyer shall pay within 10 Business Days of delivery.\n买方应在交货后十五个工作日内付款。",
+   "options": [
+    "The clause is in two languages",
+    "The English says 10 Business Days and the Chinese says fifteen",
+    "Payment follows delivery",
+    "Business Days has capital letters"
+   ],
+   "right": "b",
+   "why": "10 in English, 十五 (fifteen) in Chinese. The two texts do not say the same thing.",
+   "lesson": "Two languages, one meaning. Check both."
+  },
+  {
+   "id": "p12",
+   "title": "Capital numerals",
+   "zh": "大写数字",
+   "clause": "合同总价为人民币伍拾万元整（¥5,000,000.00）。",
+   "options": [
+    "The price is in RMB",
+    "The sum ends with 整",
+    "The capital numerals say 500,000 and the digits say 5,000,000",
+    "Brackets are used"
+   ],
+   "right": "c",
+   "why": "伍拾万 is five hundred thousand. The digits say five million: ten times more.",
+   "lesson": "金额写两遍，再对一遍。Write the sum twice, then compare the two."
+  }
+ ]
+}

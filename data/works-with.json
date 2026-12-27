@@ -47,6 +47,8 @@
     { "id": "voice-assistants", "name": "Voice assistants", "kind": "device", "what": "Invoke the library by voice." },
     { "id": "eink", "name": "E-ink display", "kind": "device", "what": "A desk display that shows today's skill." },
     {"id": "law-trackers", "name": "Feishu, WPS and Excel trackers", "kind": "docs", "what": "Blank notice, variation and payment trackers whose columns match what three legal skills write."},
-    {"id": "sheets", "name": "Spreadsheets", "kind": "docs", "what": "Run a skill down a column of a CSV from any spreadsheet, or as a formula in Google Sheets."}
+    {"id": "sheets", "name": "Spreadsheets", "kind": "docs", "what": "Run a skill down a column of a CSV from any spreadsheet, or as a formula in Google Sheets."},
+    {"id": "wechat-miniprogram-simo", "name": "思墨帮你查 (WeChat mini program)", "kind": "china", "what": "The source of a mini program that runs Simo's sums checks on a pasted paper, on the phone. Not yet opened in WeChat DevTools."},
+    {"id": "word-simo", "name": "Ask Simo for Word", "kind": "docs", "what": "A Word add-in with one button that checks the sums in the open document. Not yet loaded in Word."}
   ]
 }

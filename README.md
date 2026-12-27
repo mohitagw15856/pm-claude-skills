@@ -72,7 +72,7 @@ For lawyers advising on **international construction projects and outbound inves
 <td width="33%" align="center"><a href="https://mohitagw15856.github.io/pm-claude-skills/simo-studio.html"><img src="docs/brand/simo-poses.svg" width="100%" alt="Simo in seventeen poses"></a><br><sub><b>Make your own</b></sub></td>
 </tr></table>
 
-<p align="center"><a href="https://mohitagw15856.github.io/pm-claude-skills/simo.html"><b>Her page</b></a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/law-checker.html">Ask Simo</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-museum.html">Mistake museum</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-studio.html">Studio</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/hongbao.html">红包</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-desk-card.html">Desk card</a> · <a href="docs/BRAND.md">Brand guide</a></p>
+<p align="center"><a href="https://mohitagw15856.github.io/pm-claude-skills/simo.html"><b>Her page</b></a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-world.html"><b>Her world</b></a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/law-checker.html">Ask Simo</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-museum.html">Mistake museum</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-studio.html">Studio</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/hongbao.html">红包</a> · <a href="https://mohitagw15856.github.io/pm-claude-skills/simo-desk-card.html">Desk card</a> · <a href="docs/BRAND.md">Brand guide</a></p>
 
 ## ⚡ Install in 30 seconds
 

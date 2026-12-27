@@ -72,6 +72,26 @@ For Spring Festival there is also [a red envelope page](https://mohitagw15856.gi
 | Posts in Chinese | [zh/simo-series](zh/simo-series/README.md) | Six short posts, written and not yet published |
 | In a terminal | `node scripts/simo.mjs say tick "Done."` | She also sums up after `law-check` on a terminal |
 
+## Her colleagues
+
+Simo is the mascot. Most of the library is not law, so she has three colleagues, one for each large family of skills. They appear beside her, never in place of her.
+
+<p align="center"><img src="brand/simo-cast.svg" width="100%" alt="Simo and her three colleagues: Lu the product manager, Gong the engineer and An the nurse"></p>
+
+| Name | Role | Details that stay |
+|---|---|---|
+| Lu 路 ("the road") | the product manager | bobbed brown hair, sage green jumper, a yellow sticky note |
+| Gong 工 ("the craft") | the engineer | short dark hair, square glasses, headphones, blue hoodie, a laptop |
+| An 安 ("calm and safe") | the nurse | hair in a bun, pale teal scrubs, a stethoscope, a heart |
+
+They are drawn in `scripts/lib/cast.mjs` from a short list of choices: hair, glasses, the colour of a top, something to hold. The same choices make a portrait for a reviewer or contributor from a description they write: `node scripts/simo-world.mjs portrait --hair bob --glasses round --out me.svg`. A portrait is never traced from a photograph, and no figure is a drawing of a real person. An holds a heart and not a cross, because the red cross is a protected emblem.
+
+## Her world
+
+The second batch of things made with her is listed in [SIMO-WORLD.md](SIMO-WORLD.md), with what is built and what waits for people. Two of them set formats others can use: [the pause](simo/PAUSE.md) an agent shows before it acts, and [the seal](simo/SEAL.md), a signed record of which checks ran. Her birthday is 25 December.
+
+Captions for the stickers exist in Japanese, Korean, Spanish and Portuguese (`data/simo/captions.json`). None has been read by a native speaker yet; when one has, their name is listed here.
+
 ## Put the badge on your own paper
 
 ![Checked by Simo: a script check, not legal advice](../web/badge/checked-by-simo.svg) ![思墨查过：脚本检查，非法律意见](../web/badge/checked-by-simo-zh.svg)
@@ -118,8 +138,9 @@ Simo is part of this repository and is under the same MIT licence. You may use h
 
 ## What is not done
 
-- Setting the social image and a profile picture are settings only the owner can change: Settings, General, Social preview, upload `web/docs-assets/social-simo.png`; and `docs/brand/simo-avatar.png` for a profile.
+- The social image was set on 27 December 2026 (`web/docs-assets/social-simo.png`). A profile picture is the owner's own setting: `docs/brand/simo-avatar.png`, under Settings, Public profile.
 - The sticker pack has not been submitted to WeChat, and the Chinese posts have not been published. Both need the owner's accounts.
 - Thank-you cards and pull request comments are printed by `node scripts/simo.mjs` for a person to post. Nothing posts them automatically.
 - Simo has not been shown to anyone outside the project, and nobody from China's legal profession has commented on how the robe is drawn. If a detail is wrong, an issue would be welcome.
-- There is no 3D or video Simo.
+- There is no video of Simo: the film is an animation on a page. The keyring file for a 3D printer has not been printed.
+- What is unfinished in the second batch is listed in [SIMO-WORLD.md](SIMO-WORLD.md): nothing there has been tried on a phone, and the extension, the Word add-in, the mini program and the action have not been run where they are meant to run.

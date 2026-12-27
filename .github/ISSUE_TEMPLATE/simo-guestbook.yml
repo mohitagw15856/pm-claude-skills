@@ -1,0 +1,35 @@
+name: Sign Simo's guest book
+description: One line and a city from a team that uses the checks. Shown on the guest book page; removed whenever you ask.
+title: "Guest book: "
+labels: ["mascot"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please sign only for a team you belong to. No logo is needed, and no company name unless you want one.
+  - type: input
+    id: line
+    attributes:
+      label: Your line
+      description: One sentence on what you use the checks for.
+      placeholder: We run the sums check on every draft before it leaves the room.
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: City
+    validations:
+      required: true
+  - type: input
+    id: team
+    attributes:
+      label: Team or company name (optional)
+      description: Leave empty to sign with a city only.
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Agreement
+      options:
+        - label: I belong to this team and it is happy for this line to be shown publicly.
+          required: true

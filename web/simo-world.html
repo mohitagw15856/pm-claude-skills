@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simo's world · 思墨的世界 | PM Skills</title>
+<meta name="description" content="Everything made with Simo, the PM Skills mascot: tools that check, things to play, things to print and things to read." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/simo-world.html" />
+<meta property="og:title" content="Simo's world · 思墨的世界" />
+<meta property="og:description" content="Everything made with Simo, the PM Skills mascot: tools that check, things to play, things to print and things to read." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+
+  .four { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 10px 0; }
+  .four dt { color: #e0705c; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; align-self: center; }
+  .four dd { margin: 0; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+  .clause { white-space: pre-wrap; font: inherit; font-size: 16px; line-height: 1.6; background: #fbf7ef; color: #2b2f36; border-radius: 12px; padding: 14px 16px; margin: 10px 0; overflow-wrap: anywhere; }
+  .opts { display: grid; gap: 8px; margin: 10px 0; } .opts .btn { text-align: left; }
+  .btn.right { background: #2f6b47; border-color: #2f6b47; color: #fff; } .btn[disabled] { cursor: default; opacity: .9; }
+  .sw label { display: block; font-weight: 600; margin: 12px 0 4px; } .sw fieldset label, .sw li label { display: inline; font-weight: 400; }
+  .sw input[type=text], .sw input[type=number], .sw select, .sw textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); }
+  .sw textarea { min-height: 150px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+  .sw fieldset { border: 1px solid var(--border, #343a41); border-radius: 14px; margin: 14px 0; padding: 10px 16px 14px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  .err { color: #ff9c8a; min-height: 1.4em; } .was { color: var(--muted, #8b95a3); text-decoration: line-through; } .now { font-weight: 600; }
+  .panel img { float: right; background: #fbf7ef; border-radius: 50%; }
+  .tiles { list-style: none; padding: 0; } .tiles li { margin: 8px 0; }
+  .foot { margin-top: 44px; border-top: 1px solid var(--border, #343a41); padding-top: 14px; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <div class="hero"><div class="stage"><img id="simo-face" src="simo/wave.svg" width="130" height="130" alt="Simo waving hello" /></div><div>
+  <h1>Simo's world</h1>
+  <p class="lead" lang="zh-CN">思墨的世界</p>
+  <p class="lead">Everything made with me since I arrived, on one page.</p></div></div>
+  <div class="grid"><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-pause.html">Simo's pause</a></h2><p>The card an agent shows before it pays, signs, sends or deletes.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-oversight.html">What waits for your yes</a></h2><p>A log of pauses sorted into waiting, approved and refused.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-seal.html">Check a seal</a></h2><p>A signed record of which checks ran on a file.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-papers.html">Everyday papers</a></h2><p>Invoices, payslips, leases, bills and meeting minutes.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-diff.html">What changed</a></h2><p>Two versions, and the three changes to read first.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-puzzle.html">Spot the mistake</a></h2><p>One invented clause a week.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-cup.html">The Simo Cup</a></h2><p>Twelve mistakes against the clock.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-puzzle-sheet.html">The printed set</a></h2><p>All twelve puzzles on paper.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="read-it-twice.html">Read it twice</a></h2><p>A thirty-minute course with a certificate.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-quest.html">The quest</a></h2><p>Five small tasks for a first visit.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-glossary.html">The glossary</a></h2><p>One plain sentence for each word, in two languages.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-cast.html">Her colleagues</a></h2><p>Lu, Gong and An, and a portrait from a description.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-book.html">The picture book</a></h2><p>Simo and the missing eight hundred thousand.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-film.html">Sixty seconds</a></h2><p>A short animated film.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-gallery.html">Gallery and kit</a></h2><p>Cards, the numerals poster, more languages, the seal.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-ar.html">On your desk</a></h2><p>Simo over your camera, with five checks.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-mood.html">Her mood</a></h2><p>Whether the latest checks passed.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-fixes.html">The wall of fixes</a></h2><p>What was wrong and got put right.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-report.html">The mistake report</a></h2><p>From counts people choose to share.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-bookshelf.html">The bookshelf</a></h2><p>The papers the measurements cite.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-capsule.html">The time capsule</a></h2><p>One guess about agents with each release.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-year.html">Her birthday</a></h2><p>25 December, and the year in releases.</p></article><article class="card"><h2 style="font-size:17px;margin:0 0 6px"><a href="simo-guestbook.html">The guest book</a></h2><p>One line and a city.</p></article></div>
+  <h2>Outside the browser</h2>
+  <ul><li><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/extension-simo/README.md">A browser extension</a> that checks the page you are on</li><li><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/integrations/word-simo/README.md">A Word add-in</a> with one button</li><li><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/integrations/wechat-miniprogram-simo/README.md">A WeChat mini program</a>, as source</li><li><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/action/simo-check/README.md">A GitHub Action</a> that checks the papers in a repository</li><li><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/SIMO-WORLD.md">The full list</a>, with what is built, what is untested and what waits for a person</li></ul>
+  <p class="small foot"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/SIMO-WORLD.md">What is and is not done</a> · <a href="simo-world.html">All of Simo's world</a> · <a href="simo.html">Meet Simo</a> · Simo is a mascot. Nothing here is legal, financial or medical advice.</p>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

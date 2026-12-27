@@ -1,0 +1,46 @@
+# Simo checks the papers in a repository: contracts, invoices, payslips, leases, bills
+# and meeting minutes kept as .md or .txt files. No model, no key, no network.
+name: 'Simo checks your papers'
+description: 'Checks the sums, dates and names in the contracts and everyday papers of a repository. No model and no key.'
+author: mohitagw15856
+
+branding:
+  icon: check-circle
+  color: red
+
+inputs:
+  path:
+    description: 'A folder (searched for .md and .txt files) or a list of files, one on each line.'
+    required: false
+    default: '.'
+  strict:
+    description: 'Fail the job when anything is found. Off by default: a finding is something to read, not always a mistake.'
+    required: false
+    default: 'false'
+  comment:
+    description: 'On a pull request, post the summary as a comment. Needs "pull-requests: write" in the workflow permissions.'
+    required: false
+    default: 'false'
+  github_token:
+    description: 'Token used only when comment is true.'
+    required: false
+    default: ${{ github.token }}
+
+outputs:
+  findings:
+    description: 'How many things Simo found to look at.'
+    value: ${{ steps.simo.outputs.findings }}
+
+runs:
+  using: composite
+  steps:
+    - id: simo
+      shell: bash
+      env:
+        SIMO_PATH: ${{ inputs.path }}
+        SIMO_STRICT: ${{ inputs.strict }}
+        SIMO_COMMENT: ${{ inputs.comment }}
+        GH_TOKEN: ${{ inputs.github_token }}
+        SIMO_PR: ${{ github.event.pull_request.number }}
+        SIMO_REPO: ${{ github.repository }}
+      run: node "${{ github.action_path }}/check.mjs"

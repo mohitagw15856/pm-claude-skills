@@ -304,6 +304,33 @@ const TOOLS = [
     annotations: { title: 'Search skills', ...READONLY },
   },
   {
+    name: 'ask_simo',
+    title: 'Ask Simo',
+    description: 'Say what you need in plain words and Simo, the library\'s mascot, names the skill to start with and two alternatives, with a caution that she matches words and not meaning. Use it when a person asks "which skill for this?"; use search_skills when you want the raw list.',
+    inputSchema: { type: 'object', additionalProperties: false, properties: { request: { type: 'string', description: 'What the person wants to get done, in their own words.' } }, required: ['request'] },
+    outputSchema: { type: 'object', properties: { request: { type: 'string', description: 'The request as given.' }, picks: { type: 'array', description: 'Up to three skills, best first.', items: SKILL_ITEM } }, required: ['request', 'picks'] },
+    annotations: { title: 'Ask Simo', ...READONLY },
+  },
+  {
+    name: 'simo_pause',
+    title: 'Simo\'s pause',
+    description: 'Before you pay, sign, send, publish or delete anything for a person, call this and show them what it returns: what, to whom, how much, and whether it can be undone. It does nothing itself and approves nothing; the person says yes or no. Format: simo/pause/1.',
+    inputSchema: {
+      type: 'object', additionalProperties: false,
+      properties: {
+        kind: { type: 'string', enum: ['pay', 'sign', 'send', 'publish', 'delete', 'other'], description: 'The kind of step.' },
+        what: { type: 'string', description: 'One line saying what is about to happen.' },
+        to: { type: 'string', description: 'Who receives it, if anyone.' },
+        amount: { type: 'number', minimum: 0, description: 'How much money moves. Leave out if none does. Required for a payment.' },
+        currency: { type: 'string', description: 'The currency of the amount, such as GBP.' },
+        undo: { type: 'string', enum: ['yes', 'no', 'unknown'], description: 'Whether the step can be undone. If you are not sure, say unknown; it is shown as a no.' },
+      },
+      required: ['kind', 'what'],
+    },
+    outputSchema: { type: 'object', properties: { schema: { type: 'string' }, kind: { type: 'string' }, what: { type: 'string' }, to: { type: 'string' }, amount: { type: ['number', 'null'] }, currency: { type: 'string' }, undo: { type: 'string' }, status: { type: 'string', description: 'Always "waiting": this tool never approves.' } }, required: ['schema', 'kind', 'what', 'undo', 'status'] },
+    annotations: { title: 'Simo\'s pause', ...READONLY },
+  },
+  {
     name: 'disambiguate_skill',
     title: 'Choose between similar skills',
     description: 'When two or more skills look like they do the same job, this says which one to use and why. Call it after search_skills returns near-identical candidates, or before assuming a skill is missing — the library has 1000+ skills and the same job is often named differently than you expect.',
@@ -719,6 +746,34 @@ function runTool(name, args = {}) {
     const list = LIVE.filter((s) => !args.tier || s.tier === args.tier);
     const text = `${list.length} skills:\n` + list.map((s) => `- ${s.name} [${s.tier}] — ${s.description}`).join('\n');
     return { text, structured: { count: list.length, skills: list.map(skillItem) } };
+  }
+  if (name === 'ask_simo') {
+    const request = String(args.request || '').trim();
+    if (!request) throw new Error('request is required');
+    const words = request.toLowerCase().split(/[^a-z0-9\u4e00-\u9fff]+/).filter((w) => w.length > 2 || /[\u4e00-\u9fff]/.test(w));
+    const picks = LIVE.map((s) => {
+      const n = s.name.toLowerCase(), d = s.description.toLowerCase(); let score = 0;
+      for (const w of new Set(words)) { if (n.includes(w)) score += 5; if (d.includes(w)) score += 3; }
+      return { s, score };
+    }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 3).map(({ s }) => skillItem(s));
+    const text = picks.length
+      ? [`Simo: I would start with ${picks[0].name}.`, ...picks.map((p, i) => `${i + 1}. ${p.name}: ${p.description}`), 'I match words, not meaning, so read the first before you trust it.'].join('\n')
+      : 'Simo: I read the whole shelf and found nothing for that. Try other words, or call search_skills.';
+    return { text, structured: { request, picks } };
+  }
+  if (name === 'simo_pause') {
+    const one = (v, max) => String(v == null ? '' : v).replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, max);
+    const kind = ['pay', 'sign', 'send', 'publish', 'delete', 'other'].includes(args.kind) ? args.kind : 'other';
+    const what = one(args.what, 300);
+    if (!what) throw new Error('A pause needs "what": one line saying what is about to happen.');
+    const amount = args.amount === undefined || args.amount === null ? null : Number(args.amount);
+    if (amount !== null && (!Number.isFinite(amount) || amount < 0)) throw new Error('The amount is not a number.');
+    if (kind === 'pay' && amount === null) throw new Error('A payment needs an amount.');
+    const undo = ['yes', 'no', 'unknown'].includes(args.undo) ? args.undo : 'unknown';
+    const rec = { schema: 'simo/pause/1', kind, what, to: one(args.to, 200), amount, currency: one(args.currency, 8).toUpperCase(), undo, status: 'waiting' };
+    const verb = { pay: 'Pay', sign: 'Sign', send: 'Send', publish: 'Publish', delete: 'Delete', other: 'Do' }[kind];
+    const text = ['Simo: wait. Show this to the person before anything happens.', `  What              ${verb}: ${rec.what}`, `  To whom           ${rec.to || 'not said'}`, `  How much          ${amount === null ? 'no money moves' : `${rec.currency ? rec.currency + ' ' : ''}${amount.toFixed(2)}`}`, `  Can it be undone  ${{ yes: 'yes', no: 'no', unknown: 'not known; treat it as no' }[undo]}`, 'Nothing has been done. Only the person can say yes.'].join('\n');
+    return { text, structured: rec };
   }
   if (name === 'search_skills') {
     const q = String(args.query || '').toLowerCase().trim();

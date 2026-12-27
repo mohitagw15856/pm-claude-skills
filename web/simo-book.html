@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simo and the missing eight hundred thousand · 思墨和不见了的八十万 | PM Skills</title>
+<meta name="description" content="A short picture book in English and Chinese about a sum written two ways. Print it, or read it on the page." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/simo-book.html" />
+<meta property="og:title" content="Simo and the missing eight hundred thousand · 思墨和不见了的八十万" />
+<meta property="og:description" content="A short picture book in English and Chinese about a sum written two ways. Print it, or read it on the page." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+
+  .four { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 10px 0; }
+  .four dt { color: #e0705c; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; align-self: center; }
+  .four dd { margin: 0; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+  .clause { white-space: pre-wrap; font: inherit; font-size: 16px; line-height: 1.6; background: #fbf7ef; color: #2b2f36; border-radius: 12px; padding: 14px 16px; margin: 10px 0; overflow-wrap: anywhere; }
+  .opts { display: grid; gap: 8px; margin: 10px 0; } .opts .btn { text-align: left; }
+  .btn.right { background: #2f6b47; border-color: #2f6b47; color: #fff; } .btn[disabled] { cursor: default; opacity: .9; }
+  .sw label { display: block; font-weight: 600; margin: 12px 0 4px; } .sw fieldset label, .sw li label { display: inline; font-weight: 400; }
+  .sw input[type=text], .sw input[type=number], .sw select, .sw textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); }
+  .sw textarea { min-height: 150px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+  .sw fieldset { border: 1px solid var(--border, #343a41); border-radius: 14px; margin: 14px 0; padding: 10px 16px 14px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  .err { color: #ff9c8a; min-height: 1.4em; } .was { color: var(--muted, #8b95a3); text-decoration: line-through; } .now { font-weight: 600; }
+  .panel img { float: right; background: #fbf7ef; border-radius: 50%; }
+  .tiles { list-style: none; padding: 0; } .tiles li { margin: 8px 0; }
+  .foot { margin-top: 44px; border-top: 1px solid var(--border, #343a41); padding-top: 14px; }
+.leaf { margin: 14px 0; } @media print { .noprint, .toolbar-nav, .hero, .foot, .small { display: none !important; } .leaf { break-after: page; margin: 0; } @page { size: A4 landscape; margin: 10mm; } }</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <div class="hero"><div class="stage"><img id="simo-face" src="simo/read.svg" width="130" height="130" alt="Simo reading closely with a magnifying glass" /></div><div>
+  <h1>Simo and the missing eight hundred thousand</h1>
+  <p class="lead" lang="zh-CN">思墨和不见了的八十万</p>
+  <p class="lead">A picture book in eight pages, in English and Chinese. Print it on A4, landscape, and fold.</p></div></div>
+  <p class="noprint"><button class="btn primary" type="button" onclick="window.print()">Print the book</button></p>
+  <p class="leaf"><img class="pic" src="simo/book-01.svg" width="1000" height="640" alt="Page 1. Simo waving hello. This is Simo. She reads everything twice. 这是思墨。她每样东西都读两遍。" /></p>
+  <p class="leaf"><img class="pic" src="simo/book-02.svg" width="1000" height="640" alt="Page 2. Simo reading closely with a magnifying glass. One morning a contract arrived. It was long, and everyone was in a hurry. 一天早上，来了一份合同。合同很长，大家都很着急。" /></p>
+  <p class="leaf"><img class="pic" src="simo/book-03.svg" width="1000" height="640" alt="Page 3. Simo thinking it over. The digits said 172,800,000. Simo read on. 数字写的是 172,800,000。思墨接着往下读。" /></p>
+  <p class="leaf"><img class="pic" src="simo/book-04.svg" width="1000" height="640" alt="Page 4. Simo looking worried, with a drop of sweat. The words said 壹亿柒仟贰佰万. That is 172,000,000. 大写写的是壹亿柒仟贰佰万，也就是 172,000,000。" /></p>
+  <p class="leaf"><img class="pic" src="simo/book-05.svg" width="1000" height="640" alt="Page 5. Simo with a bright idea. Eight hundred thousand had gone missing between the digits and the words. 数字和大写之间，少了八十万。" /></p>
+  <p class="leaf"><img class="pic" src="simo/book-06.svg" width="1000" height="640" alt="Page 6. Simo pointing to the right. She did not guess which one was right. She showed both to a person. 她没有猜哪个是对的，而是把两个都拿给人看。" /></p>
+  <p class="leaf"><img class="pic" src="simo/book-07.svg" width="1000" height="640" alt="Page 7. Simo holding a calligraphy brush. The person asked the other side, and the page was corrected. 那个人问了对方，把这一页改好了。" /></p>
+  <p class="leaf"><img class="pic" src="simo/book-08.svg" width="1000" height="640" alt="Page 8. Simo holding up a tick. Nobody signed the wrong sum. Read it twice. 没有人在错的金额上签字。读两遍。" /></p>
+  <p class="small">The story is invented, and so is the contract in it. The Chinese text was written with the English and has not been read by a native speaker.</p>
+  <p class="small foot"><a href="simo-world.html">All of Simo's world</a> · <a href="simo.html">Meet Simo</a> · Simo is a mascot. Nothing here is legal, financial or medical advice.</p>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

@@ -50,7 +50,7 @@ const CSS = `
   .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
 `;
 
-function page({ file, lang = 'en', title, description, body, css = '', script = '', social = 'social-simo', nav = true, base = '', noindex = false }) {
+export function page({ file, lang = 'en', title, description, body, css = '', script = '', social = 'social-simo', nav = true, base = '', noindex = false }) {
   return `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
@@ -256,6 +256,7 @@ function hub() {
 
   <h2>Things to do with me</h2>
   <div class="grid">
+    <article class="card"><h3><a href="simo-world.html">Simo's world</a></h3><p>Everything else: the pause, everyday papers, the weekly puzzle, the course, her colleagues and the picture book.</p></article>
     <article class="card"><h3><a href="law-checker.html">Ask Simo</a></h3><p>Drop a contract on the page. Five checks, no model, no upload.</p></article>
     <article class="card"><h3><a href="simo-museum.html">The mistake museum</a></h3><p>Ten kinds of drafting mistake a script can catch, and what each check cannot do.</p></article>
     <article class="card"><h3><a href="simo-studio.html">The studio</a></h3><p>Pick a pose, write a line, save the picture for your team's chat.</p></article>

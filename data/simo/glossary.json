@@ -1,0 +1,135 @@
+{
+ "_note": "Plain meanings for reading a document. None of these is a legal definition; a document's own definitions always come first.",
+ "terms": [
+  {
+   "en": "defined term",
+   "zh": "定义术语",
+   "means": "A word or phrase given one fixed meaning for the whole document, usually written with capital letters."
+  },
+  {
+   "en": "recital",
+   "zh": "鉴于条款",
+   "means": "The opening lines that say who the parties are and why they are signing."
+  },
+  {
+   "en": "clause",
+   "zh": "条款",
+   "means": "One numbered part of a document."
+  },
+  {
+   "en": "cross-reference",
+   "zh": "交叉引用",
+   "means": "A pointer from one clause to another, such as \"subject to clause 9\"."
+  },
+  {
+   "en": "schedule",
+   "zh": "附表",
+   "means": "A list or table placed after the main text and referred to from it."
+  },
+  {
+   "en": "annex",
+   "zh": "附件",
+   "means": "A separate document attached to the main one."
+  },
+  {
+   "en": "party",
+   "zh": "当事方",
+   "means": "A person or company that signs the document and is bound by it."
+  },
+  {
+   "en": "capital-form numerals",
+   "zh": "大写数字",
+   "means": "The Chinese numerals used for sums of money, such as 壹, 贰 and 叁, which are hard to alter."
+  },
+  {
+   "en": "notice period",
+   "zh": "通知期",
+   "means": "How long in advance one side must tell the other of something."
+  },
+  {
+   "en": "business day",
+   "zh": "工作日",
+   "means": "A day that counts as a working day under the document's own definition."
+  },
+  {
+   "en": "instalment",
+   "zh": "分期付款",
+   "means": "One of several payments that together make up a price."
+  },
+  {
+   "en": "deposit",
+   "zh": "押金",
+   "means": "Money handed over at the start and returned at the end if the terms are kept."
+  },
+  {
+   "en": "subtotal",
+   "zh": "小计",
+   "means": "The sum of the lines before tax or other additions."
+  },
+  {
+   "en": "gross pay",
+   "zh": "应发工资",
+   "means": "Pay before anything is taken off."
+  },
+  {
+   "en": "net pay",
+   "zh": "实发工资",
+   "means": "Pay after everything is taken off: what reaches the bank."
+  },
+  {
+   "en": "redline",
+   "zh": "修订稿",
+   "means": "A copy of a document that shows what changed since the last version."
+  },
+  {
+   "en": "version",
+   "zh": "版本",
+   "means": "One saved state of a document. Two versions can differ by a single word."
+  },
+  {
+   "en": "seal",
+   "zh": "印章",
+   "means": "A stamp pressed on a document. Simo's red seal goes only on what was really checked."
+  },
+  {
+   "en": "skill",
+   "zh": "技能",
+   "means": "One page of written instructions that tells an AI assistant how to do one job well."
+  },
+  {
+   "en": "agent",
+   "zh": "智能体",
+   "means": "An AI assistant that can take steps by itself, such as reading files or sending messages."
+  },
+  {
+   "en": "context window",
+   "zh": "上下文窗口",
+   "means": "How much text an AI assistant can hold in mind at once."
+  },
+  {
+   "en": "receipt",
+   "zh": "回执",
+   "means": "A record of what a skill did: what it read, what it wrote and when."
+  },
+  {
+   "en": "pause",
+   "zh": "暂停确认",
+   "means": "The moment an agent stops and asks a person before it pays, signs, sends or deletes."
+  },
+  {
+   "en": "PRD",
+   "zh": "产品需求文档",
+   "means": "A product requirements document: what is to be built, for whom and why."
+  },
+  {
+   "en": "acceptance criteria",
+   "zh": "验收标准",
+   "means": "The conditions a piece of work must meet to count as done."
+  },
+  {
+   "en": "roadmap",
+   "zh": "路线图",
+   "means": "What a team plans to build, in order."
+  }
+ ]
+}

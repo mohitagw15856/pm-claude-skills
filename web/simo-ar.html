@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simo on your desk · 桌面上的思墨 | PM Skills</title>
+<meta name="description" content="Simo stands in front of your camera and walks you through five things to check before you sign. The picture stays on your device." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/simo-ar.html" />
+<meta property="og:title" content="Simo on your desk · 桌面上的思墨" />
+<meta property="og:description" content="Simo stands in front of your camera and walks you through five things to check before you sign. The picture stays on your device." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+
+  .four { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 10px 0; }
+  .four dt { color: #e0705c; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; align-self: center; }
+  .four dd { margin: 0; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+  .clause { white-space: pre-wrap; font: inherit; font-size: 16px; line-height: 1.6; background: #fbf7ef; color: #2b2f36; border-radius: 12px; padding: 14px 16px; margin: 10px 0; overflow-wrap: anywhere; }
+  .opts { display: grid; gap: 8px; margin: 10px 0; } .opts .btn { text-align: left; }
+  .btn.right { background: #2f6b47; border-color: #2f6b47; color: #fff; } .btn[disabled] { cursor: default; opacity: .9; }
+  .sw label { display: block; font-weight: 600; margin: 12px 0 4px; } .sw fieldset label, .sw li label { display: inline; font-weight: 400; }
+  .sw input[type=text], .sw input[type=number], .sw select, .sw textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); }
+  .sw textarea { min-height: 150px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; }
+  .sw fieldset { border: 1px solid var(--border, #343a41); border-radius: 14px; margin: 14px 0; padding: 10px 16px 14px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  .err { color: #ff9c8a; min-height: 1.4em; } .was { color: var(--muted, #8b95a3); text-decoration: line-through; } .now { font-weight: 600; }
+  .panel img { float: right; background: #fbf7ef; border-radius: 50%; }
+  .tiles { list-style: none; padding: 0; } .tiles li { margin: 8px 0; }
+  .foot { margin-top: 44px; border-top: 1px solid var(--border, #343a41); padding-top: 14px; }
+.scene { position: relative; min-height: 380px; border-radius: 18px; overflow: hidden; background: #2b2f36; } .scene video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .talk { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; gap: 10px; align-items: flex-end; } .talk img { flex: none; filter: drop-shadow(0 4px 10px rgba(0,0,0,.5)); } .bubble { background: #fbf7ef; color: #2b2f36; border-radius: 16px; padding: 10px 16px; font-size: 18px; font-weight: 600; } .bubble p { margin: 4px 0; } .bubble .small { color: #5b6370; font-weight: 400; }</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <h1>Simo on your desk</h1><p class="lead" lang="zh-CN">桌面上的思墨</p>
+  <div class="scene"><video id="view" autoplay playsinline muted hidden></video><div class="talk"><img id="simo-face" src="simo/read.svg" width="150" height="150" alt="Simo, showing which check comes next" /><div class="bubble"><p class="small" id="step"></p><p id="line"></p><p id="line-zh" lang="zh-CN"></p></div></div></div>
+  <p><button class="btn primary" type="button" id="next">Next check</button> <button class="btn" type="button" id="cam">Turn on the camera</button></p>
+  <p class="small" id="note" aria-live="polite">Scan the code on <a href="simo-desk-card.html">the desk card</a> with a phone, turn on the camera and she stands over whatever it sees.</p>
+  <p class="small">This is a picture of her laid over the camera view. It is not true augmented reality: she does not stand on a surface or stay put when the phone moves. The camera picture is shown on this page only and is sent nowhere. Not tried on a phone yet.</p>
+  <p class="small foot"><a href="simo-world.html">All of Simo's world</a> · <a href="simo.html">Meet Simo</a> · Simo is a mascot. Nothing here is legal, financial or medical advice.</p>
+</main>
+<script src="nav.js"></script>
+<script>
+// Shared by Simo's pages. Text reaches the page only as text nodes, never as markup.
+const $ = (id) => document.getElementById(id);
+function el(tag, props, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) { if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v; else if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v); }
+  for (const k of kids) if (k !== null && k !== undefined) n.append(k);
+  return n;
+}
+const clear = (n) => { while (n.firstChild) n.removeChild(n.firstChild); return n; };
+function face(pose) { const i = $('simo-face'); if (i) { i.src = 'simo/' + pose + '.svg'; } }
+// Her voice: the browser's own speech, where it has one. Nothing is sent anywhere by this page.
+const canSpeak = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+function speak(text, lang) { if (!canSpeak) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(String(text).slice(0, 600)); u.lang = lang || 'en-GB'; u.rate = 0.95; speechSynthesis.speak(u); }
+function hearButton(getText, lang) { if (!canSpeak) return null; return el('button', { class: 'btn', type: 'button', text: lang === 'zh-CN' ? '听一听' : 'Hear it', onclick: () => speak(getText(), lang) }); }
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } } };
+
+const DATA = {"steps":[["read","Sums: are the digits and the words the same number?","金额：数字和大写一致吗？"],["seal","Names: is each party written one way throughout?","名称：每一方的写法前后一致吗？"],["brush","Terms: is every defined term used, and every used term defined?","术语：定义了的都用了吗？用了的都定义了吗？"],["point","Pointers: does every cross-reference lead somewhere?","引用：每个交叉引用都找得到吗？"],["law","Two languages: do the numbers and dates match in both?","双语：两种文字里的数字和日期对得上吗？"]]};
+// Simo in front of your camera. The picture never leaves the device; this page sends nothing.
+let n = 0;
+function step() { const s = DATA.steps[n % DATA.steps.length]; $('step').textContent = (n % DATA.steps.length + 1) + ' of ' + DATA.steps.length; $('line').textContent = s[1]; $('line-zh').textContent = s[2]; $('simo-face').src = 'simo/' + s[0] + '.svg'; }
+$('next').addEventListener('click', () => { n++; step(); });
+$('cam').addEventListener('click', async () => {
+  try { const s = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' }, audio: false }); $('view').srcObject = s; $('view').hidden = false; $('cam').hidden = true; $('note').textContent = 'The camera is on. Point it at your desk.'; }
+  catch { $('note').textContent = 'No camera, or it was not allowed. Simo will stand on the page instead.'; }
+});
+step();
+
+</script>
+</body>
+</html>
