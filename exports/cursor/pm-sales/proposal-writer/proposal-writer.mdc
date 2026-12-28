@@ -1,5 +1,5 @@
 ---
-description: "Write a structured sales proposal or commercial proposal for any deal. Use when asked to write a proposal, sales proposal, commercial proposal, statement of work, or quote document. Produces a complete proposal with problem statement, solution, investment, and next steps."
+description: "Write a structured sales proposal or commercial proposal for any deal. Use when asked to write a proposal, sales proposal, commercial proposal, statement of work, or quote document. Produces a complete proposal with problem statement, solution, investment, and next steps. In everyday words: a formal written offer for a prospect, with scope, price and timeline."
 globs:
 alwaysApply: false
 ---
@@ -110,5 +110,5 @@ Writes commercial proposals that win business — structured around the prospect
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/proposal-writer.html
 
-<!-- pm-claude-skills v96.0.0 | skill: proposal-writer | source: skills/proposal-writer/SKILL.md | sha256: e2b85c8c49d95c562a355b6d887322c3415fca414079b84dd5f7d18b03b6b989 | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: proposal-writer | source: skills/proposal-writer/SKILL.md | sha256: 1704e66a69c8624714a6fde4091660ca65e42144662b6f878f1b4066672a13b4 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

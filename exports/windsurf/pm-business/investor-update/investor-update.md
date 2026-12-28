@@ -1,6 +1,6 @@
 ---
 trigger: model_decision
-description: "Write a structured monthly or quarterly investor update. Use when asked to write an investor update, investor newsletter, board update, or startup progress report for investors. Produces a clear, credible update with highlights, metrics, challenges, and asks — in the format investors actually want to read."
+description: "Write a structured monthly or quarterly investor update. Use when asked to write an investor update, investor newsletter, board update, or startup progress report for investors. Produces a clear, credible update with highlights, metrics, challenges, and asks — in the format investors actually want to read. In everyday words: monthly email to backers, numbers, wins, problems and what we need from them."
 ---
 
 # Investor Update Skill
@@ -136,5 +136,5 @@ Hi [Investor names or "all"],
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/investor-update.html
 
-<!-- pm-claude-skills v96.0.0 | skill: investor-update | source: skills/investor-update/SKILL.md | sha256: 7c43aa7b02be2b3c9a88521def27619f54f965905c7c865fd0c72fdc955ea880 | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: investor-update | source: skills/investor-update/SKILL.md | sha256: dba90e51dea657975fa2bc2f763382567847cb5cd1a825c915814625b880a65f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

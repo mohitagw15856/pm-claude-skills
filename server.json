@@ -6,12 +6,12 @@
     "url": "https://github.com/mohitagw15856/pm-claude-skills",
     "source": "github"
   },
-  "version": "96.0.0",
+  "version": "97.0.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "pm-claude-skills",
-      "version": "96.0.0",
+      "version": "97.0.0",
       "transport": {
         "type": "stdio"
       },

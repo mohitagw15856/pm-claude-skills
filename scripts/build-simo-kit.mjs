@@ -172,6 +172,7 @@ export const RELEASES = [
   ['v94.0.0', 'Proof and a face', ['The library measured, with no model', 'An English routing benchmark', 'A mascot for the project']],
   ['v95.0.0', 'Simo everywhere', ['Ask Simo: the checker has a face', 'Stickers, comics, rules and a studio', 'A shorter README that she explains']],
   ['v96.0.0', 'Simo\'s world', ['The pause: an agent asks before it acts', 'Invoices, payslips, leases and bills', 'Puzzles, a course and three colleagues']],
+  ['v97.0.0', 'Simo\'s office', ['Twenty rooms, from a trial to a tea break', 'A routing test on 500 requests', 'A sponsor room, and a pledge on what money never buys']],
 ];
 export function releaseArt([version, name, bullets]) {
   const W = 1280, H = 640;

@@ -1,0 +1,28 @@
+name: Write a letter to Simo
+description: A work problem, in a few lines. The answer is a walk through one skill or check, published only if you agree.
+title: "Letter: "
+labels: ["mascot"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Leave out names, employers and anything confidential. Simo is a mascot: the answer shows you what to look at, and never decides for you or gives legal, financial or medical advice.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What happened, and what you need to end up with.
+    validations:
+      required: true
+  - type: input
+    id: sign
+    attributes:
+      label: How to sign it
+      description: For example "A reader in procurement". No real name is needed.
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Publishing
+      options:
+        - label: I agree that this letter and its answer may be published on the Letters to Simo page.
+          required: true

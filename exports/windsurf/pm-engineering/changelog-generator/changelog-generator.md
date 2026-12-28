@@ -1,6 +1,6 @@
 ---
 trigger: model_decision
-description: "Convert a git log, commit list, or release notes into a polished, user-facing changelog. Use when writing release notes, generating a CHANGELOG.md entry, or documenting what changed in a version. Produces a structured changelog section with version header, categorised changes, and migration notes. For an already-curated change list use changelog-writer instead."
+description: "Convert a git log, commit list, or release notes into a polished, user-facing changelog. Use when writing release notes, generating a CHANGELOG.md entry, or documenting what changed in a version. Produces a structured changelog section with version header, categorised changes, and migration notes. For an already-curated change list use changelog-writer instead. In everyday words: turn the commits since the last tag into notes customers can read."
 ---
 
 # Changelog Generator Skill
@@ -124,5 +124,5 @@ Score any output of this skill before handing it over; 32+ is ship-quality.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/changelog-generator.html
 
-<!-- pm-claude-skills v96.0.0 | skill: changelog-generator | source: skills/changelog-generator/SKILL.md | sha256: 24331a3e5688a5a3777a73209bfb5750910869f68f24f7661301d8753cf99d46 | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: changelog-generator | source: skills/changelog-generator/SKILL.md | sha256: ac95e113992b3ac379c2e9b986c38168bbc3544954175a9bad1bb96718350034 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

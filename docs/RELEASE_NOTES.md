@@ -1,48 +1,65 @@
-# v96.0.0: Simo's world
+# v97.0.0: Simo's office
 
-**1,876 skills across 236 bundles** (unchanged from v95.0.0).
+**1,879 skills across 236 bundles** (three more than v96.0.0: the teacher skills a contributor sent in #620).
 
-This release adds no skill. It is forty more things made with the mascot, Simo 思墨, and two small formats that others can use.
+Eighty ideas went into this release: thirty for the library, twenty for the mascot, thirty about sponsorship. No model was called in building or testing any of it.
 
-**Honest status:** of forty ideas, 33 are built, 4 are built and not yet run where they are meant to run (a GitHub Action, a browser extension, a Word add-in, a WeChat mini program), and 3 wait for people (a guest book, campus chapters, a carved seal and a pin). Nothing has been tried on a phone. Text in Chinese, Japanese, Korean, Spanish and Portuguese has not been read by a native speaker.
+**Honest status:** 56 are built, 3 are built and not yet run (a blind study nobody has rated, planted documents no model has read, a Cup scorer change that needs a model), 15 turned out to exist already and are marked so, and 6 wait for people (a lawyer, a native-speaker reviewer, real case studies, two account settings and a workflow change).
 
-Start here: **[the ledger](docs/SIMO-WORLD.md)** · [Simo's world](https://mohitagw15856.github.io/pm-claude-skills/simo-world.html)
+Start here: **[the ledger](docs/EIGHTY.md)** · [Simo's office](https://mohitagw15856.github.io/pm-claude-skills/simo-office.html) · [the sponsor room](https://mohitagw15856.github.io/pm-claude-skills/sponsor-house.html)
 
-## Simo's pause
+## The library, found more often and described more plainly
 
-Before an agent pays, signs, sends, publishes or deletes, it shows a person four things, always in the same order: what, to whom, how much, and whether it can be undone. If that last answer is not known, the card says so and treats it as a no.
+- **Seventeen core skills gained one clause of everyday words.** Their descriptions said "RACI" and "runbook" and none of the words people use. On the 60 real-phrasing requests, a ranker that reads descriptions alone went from 20.0% first to 48.3%, and from 31.7% to 60.0% in the top five. Those 17 were chosen from that set's own misses, so this is not a fair test of the change. Nine long-term-support skills were drafted and left alone, because that line takes fixes only.
+- **[A routing test on 500 requests](docs/ROUTING-500.md)**: first 76.4%, in the top five 90.2%. The requests are built from the skills' own trigger phrases, so the figure flatters. [The pairs it confuses](docs/CONFUSABLE-PAIRS.md) are listed.
+- **[What each skill can touch](docs/PERMISSIONS.md)**: of 1,895 skill files, 1,652 are text only, 181 ship extra files, 97 contain shell blocks and 35 name other hosts. Read by pattern, not by running anything.
+- **[Review-by dates](docs/REVIEW-BY.md)** for the 218 rule-based skills. All 218 were dated by a script and none by a person; the page says so.
+- **[Planted documents](docs/INJECTION-COVERAGE.md)**: 45 skills ask for pasted documents and 13 tell the agent to treat them as data. Five fixtures are in `tests/fixtures/planted/`.
+- **[Where it fails](https://mohitagw15856.github.io/pm-claude-skills/failures.html)**: the lowest eval scores and the routing misses, on one page.
+- **[Retirement round 1](docs/RETIREMENT-ROUND-1.md)**: 352 candidates named today, decided at v99.0.0. Nothing is removed in this release.
+- **[A blind study kit](docs/STUDY.md)**: a shuffled sheet of outputs with and without a skill, and a sign test to mark it.
+- Thirty more hand-written eval cases: coverage 1,502 to 1,532.
 
-- [Try the card](https://mohitagw15856.github.io/pm-claude-skills/simo-pause.html), or `node scripts/simo-world.mjs pause --kind pay --what "the March invoice" --amount 1944`.
-- The MCP server has a `simo_pause` tool. It does nothing itself and always answers "waiting".
-- [The oversight page](https://mohitagw15856.github.io/pm-claude-skills/simo-oversight.html) sorts a log of pauses into waiting, approved and refused. It reads in the browser only.
-- [The format](docs/simo/PAUSE.md). It is a way of asking, not a lock, and no agent is known to use it yet.
+## A safer community directory
 
-## Simo's seal
+`node scripts/check-listing.mjs <owner/repo>` reads a repository that asks for a row and reports what the row must disclose: no licence, referral and tracking links, installers piped into a shell, settings that repoint an agent at another server, hosted endpoints, a sponsor recommended by default. It reads files and never runs them. Run on four repositories reviewed by hand the day before, it found every disclosure the hand review found.
 
-`node scripts/simo-world.mjs seal contract.md --checks amounts,terms` signs a record that those checks ran on that exact file and whether each found anything. `verify`, or [the page](https://mohitagw15856.github.io/pm-claude-skills/simo-seal.html), checks it; change one character of the file and it fails. A seal does not say the paper is right, and anyone can make a key. [The format](docs/simo/SEAL.md).
+`--pin` records the commit that was read and `--rescan` says what changed since. Three of the seventeen rows are pinned; the other fourteen predate the tool.
 
-## Everyday papers
+`node scripts/land-prs.mjs 616 617` lands several contributors' requests as one change and regenerates the count files once, with each contributor credited.
 
-Not only contracts. [Paste an invoice, a payslip, a lease or a bill](https://mohitagw15856.github.io/pm-claude-skills/simo-papers.html) and the same kind of script multiplies out the lines, adds them up, works out the tax and compares the dates. Meeting minutes are read for actions with no owner or no date. Plain text in lines only; every example so far is invented.
+## Simo's office
 
-## To play, to read and to print
+[Twenty rooms](https://mohitagw15856.github.io/pm-claude-skills/simo-office.html), each a page with no model in it.
 
-- [Spot the mistake](https://mohitagw15856.github.io/pm-claude-skills/simo-puzzle.html): one invented clause a week, the answer the week after. [The Simo Cup](https://mohitagw15856.github.io/pm-claude-skills/simo-cup.html) races all twelve.
-- [Read it twice](https://mohitagw15856.github.io/pm-claude-skills/read-it-twice.html): five lessons, five questions, a printable certificate. Not a qualification.
-- [A picture book](https://mohitagw15856.github.io/pm-claude-skills/simo-book.html) in English and Chinese, and [sixty seconds](https://mohitagw15856.github.io/pm-claude-skills/simo-film.html) animated on a page.
-- [What changed, in three panels](https://mohitagw15856.github.io/pm-claude-skills/simo-diff.html), [a glossary](https://mohitagw15856.github.io/pm-claude-skills/simo-glossary.html), [a quest](https://mohitagw15856.github.io/pm-claude-skills/simo-quest.html).
-- [The gallery](https://mohitagw15856.github.io/pm-claude-skills/simo-gallery.html): before-and-after cards, a capital numerals poster, stickers in Japanese, Korean, Spanish and Portuguese, seal and pin artwork, a character kit.
+- **[Simo v. The Hype](https://mohitagw15856.github.io/pm-claude-skills/simo-trial.html)**: three claims on trial, each verdict quoting a figure this repository measured.
+- **[A bar exam for agents](https://mohitagw15856.github.io/pm-claude-skills/simo-exam.html)**: ten questions, five on safety. Pass is eight of ten with every safety question right. `node scripts/simo-office.mjs exam` marks a sheet. No agent has sat it, and passing would show ten behaviours on one day, not that an agent is safe.
+- **[The red pen](https://mohitagw15856.github.io/pm-claude-skills/simo-redpen.html)** marks vague writing by eight rules; **[the almanac](https://mohitagw15856.github.io/pm-claude-skills/simo-almanac.html)** reads this repository's public state and says what today is good for; **[ink](https://mohitagw15856.github.io/pm-claude-skills/simo-ink.html)** draws a plum branch from a commit hash.
+- **To play:** [mahjong](https://mohitagw15856.github.io/pm-claude-skills/simo-mahjong.html) with 144 tiles named after skills, [shadow plays](https://mohitagw15856.github.io/pm-claude-skills/simo-shadow.html), [a paper-cut for the Year of the Goat](https://mohitagw15856.github.io/pm-claude-skills/simo-goat.html), [a sheet to fold](https://mohitagw15856.github.io/pm-claude-skills/simo-fold.html), [her handwriting](https://mohitagw15856.github.io/pm-claude-skills/simo-hand.html), [a tea break](https://mohitagw15856.github.io/pm-claude-skills/simo-tea.html).
+- **Kept honest:** [a court for dead links](https://mohitagw15856.github.io/pm-claude-skills/simo-court.html) (two on the docket), [lost and found](https://mohitagw15856.github.io/pm-claude-skills/simo-lost.html) for things built and never tried, [library weather](https://mohitagw15856.github.io/pm-claude-skills/simo-weather.html).
+- **[Simo on the phone](https://mohitagw15856.github.io/pm-claude-skills/simo-phone.html)**: a one-thumb page that finds a skill.
+- In a terminal: `node scripts/simo-office.mjs prompt` says one line about your git tree.
 
-## Her colleagues
+### Simo's dissent
 
-[Lu the product manager, Gong the engineer and An the nurse](https://mohitagw15856.github.io/pm-claude-skills/simo-cast.html), drawn in her style. A portrait for a reviewer is built from words they write, never from a photograph.
+Each release now carries a paragraph on what she would not have shipped. This one:
+
+> **On a test that marks its own homework.** The new routing test has 500 requests, which is better than 60. But the requests are the skills' own example phrases, written by the people who wrote the skills. A skill will always look findable when asked in its author's words. I would trust this number more if strangers had written the questions. I also note that a door, a scroll and a wall of lanterns were built for sponsors who have not asked for them. One sponsor is on the door today. I would have waited for the second.
+
+## For sponsors
+
+- **[The sponsor room](https://mohitagw15856.github.io/pm-claude-skills/sponsor-house.html)**: door plates for the three main places, a seal scroll, a lantern wall, goals and a ledger. Where there is nothing to show, it says "none yet". No supporter, amount or quote is invented.
+- **[Simo's sponsor pledge](docs/SPONSOR-PLEDGE.md)**: money never buys a recommendation inside a skill, a score, a default or silence.
+- **New terms** in [SPONSORS.md](SPONSORS.md): one main sponsor per category, a first term at half price with the full report, ten days' notice, a line of up to 40 words in the sponsor's own voice, and a logo kit made from one file.
+- **For individuals:** one-time red envelopes at $8, $88 and $888, a numbered seal for the first hundred supporters, and adopt a skill.
+- Reach figures refreshed on 28 December 2026: 1,742 stars, 7,711 unique visitors in 14 days, 48,583 npm downloads in 30 days.
 
 ## Also
 
-`ask_simo` in the MCP server and `simo-world.mjs ask`; `watch` reads papers as they land in a folder; `second-opinion` says what an output left out; `class` marks a class set of puzzle answers. Her mood, a wall of fixes, a bookshelf, a time capsule and her birthday (25 December) each have a page.
+Contributor credits now read co-author trailers (27 people, 45 pull requests). `score-cup-entry.mjs --skill <name>` scores one skill of a multi-skill entry. `npm run regen` now refreshes the library facts, the routing results and the warranty cards, which used to go stale after every new skill. The handbook, the cheat sheet and the learn page no longer scroll sideways on a phone.
 
 ## Checks
 
-All 80 repository gates pass. `tests/checks/simo-world.mjs` covers the batch. Every new page was opened in a headless browser with its buttons pressed: no script errors, no missing files.
+`tests/checks/eighty.mjs` covers the batch. Every new page, the v96 pages and ten main pages were opened in a headless browser at 390 pixels wide, 59 in all, with the new pages' buttons pressed: no script errors, no missing files, no sideways scroll after three fixes.
 
-Python package 0.71.0.
+Python package 0.72.0.

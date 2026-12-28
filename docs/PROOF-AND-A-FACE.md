@@ -26,7 +26,7 @@ The honest summary: the measuring tools are built, three real numbers now exist,
 
 | # | Item | Status | What exists | What does not |
 |---|---|---|---|---|
-| 6 | A router that returns a shortlist | Measured | `scripts/lib/bm25.mjs`, `routing-eval.mjs shortlist "<request>"`: five candidates for about 570 tokens | Not wired into the MCP server or the CLI. The right skill is in its first five only 56.7% of the time |
+| 6 | A router that returns a shortlist | Measured | `scripts/lib/bm25.mjs`, `routing-eval.mjs shortlist "<request>"`: five candidates for about 570 tokens | Not wired into the MCP server or the CLI. The right skill was in its first five only 56.7% of the time at v94. At v97, after seventeen descriptions gained everyday words chosen with these requests in view, it is 71.7% |
 | 7 | Description budget | Measured | `scripts/library-facts.mjs --check`, `data/description-budget.json`: descriptions total about 237,670 tokens, over a 200,000-token window | The ceiling is set at today's size. It stops growth; it does not shrink anything |
 | 8 | Routing benchmark | Measured | [ROUTING.md](ROUTING.md), `evals/routing/en.json`: sixty English requests, three routers scored | Sixty, not a thousand. Written by the maintainers' assistant, not collected, not reviewed by anyone else |
 | 9 | Focused skills | Partly built | [LIBRARY-FACTS.md](LIBRARY-FACTS.md): sections and words per skill, the largest ten listed | It measures and flags. Nothing splits a large skill into a root file and resources |
@@ -70,7 +70,7 @@ Built. [BRAND.md](BRAND.md) introduces Simo (思墨, "thought and ink"): a small
 ## The two unflattering numbers
 
 - **The library does not fit.** Its descriptions alone are larger than a 200,000-token context window. Any agent that "loads the library" is loading part of it.
-- **Its routers are weak in English.** The ranker the MCP server uses today puts the expected skill first for 3.3% of sixty natural requests. The best word-based ranker built here reaches 21.7%. A router that understands meaning is the next piece of work.
+- **Its routers are weak in English.** The ranker the MCP server uses today put the expected skill first for 3.3% of sixty natural requests at v94, and the best word-based ranker built here reached 21.7%. At v97 those figures are 18.3% and 43.3%, after seventeen descriptions were edited with the sixty requests in view, so the rise is not a fair test. A router that understands meaning is the next piece of work.
 
 Both were unknown before this batch. That is what measuring is for.
 

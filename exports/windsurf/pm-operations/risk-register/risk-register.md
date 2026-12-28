@@ -1,6 +1,6 @@
 ---
 trigger: model_decision
-description: "Build and maintain a project or product risk register. Use when asked to create a risk register, identify project risks, build a risk matrix, or document risks and mitigations for a programme. Produces a complete risk register with likelihood/impact scoring, RAG status, ownership, and prioritised mitigations."
+description: "Build and maintain a project or product risk register. Use when asked to create a risk register, identify project risks, build a risk matrix, or document risks and mitigations for a programme. Produces a complete risk register with likelihood/impact scoring, RAG status, ownership, and prioritised mitigations. In everyday words: what could go wrong, how likely and how bad, who owns each risk, migration or launch risks."
 ---
 
 # Risk Register Skill
@@ -220,5 +220,5 @@ A risk is closed when:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/risk-register.html
 
-<!-- pm-claude-skills v96.0.0 | skill: risk-register | source: skills/risk-register/SKILL.md | sha256: aa939cead9fc9228b1ad500741af68952fd8f08c17112e01738ac61362aa5ba0 | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: risk-register | source: skills/risk-register/SKILL.md | sha256: 306ca43b4a93dac2237687910ef80d5976abc46dd1e05c0aa806127452401054 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

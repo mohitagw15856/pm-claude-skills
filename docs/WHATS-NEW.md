@@ -2,6 +2,17 @@
 
 The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
 
+## Simo's office (v97.0.0)
+
+Eighty ideas, and [a ledger](EIGHTY.md) that says what happened to each: 56 built, 3 built and not yet run, 15 already in place, 6 waiting for people.
+
+- **Simo's office.** [Twenty rooms](https://mohitagw15856.github.io/pm-claude-skills/simo-office.html): [the trial of the hype](https://mohitagw15856.github.io/pm-claude-skills/simo-trial.html), [her dissent](https://mohitagw15856.github.io/pm-claude-skills/simo-dissent.html), [a bar exam for agents](https://mohitagw15856.github.io/pm-claude-skills/simo-exam.html), [the red pen](https://mohitagw15856.github.io/pm-claude-skills/simo-redpen.html), [mahjong](https://mohitagw15856.github.io/pm-claude-skills/simo-mahjong.html) and [a tea break](https://mohitagw15856.github.io/pm-claude-skills/simo-tea.html).
+- **Found more often.** Seventeen core skills gained a clause of everyday words. [A routing test on 500 requests](ROUTING-500.md), with its caveats, and [the pairs it confuses](CONFUSABLE-PAIRS.md).
+- **Said plainly.** [What each skill can touch](PERMISSIONS.md), [when each rule-based skill is due a review](REVIEW-BY.md), [where the library fails](https://mohitagw15856.github.io/pm-claude-skills/failures.html), and [352 candidates for retirement](RETIREMENT-ROUND-1.md), decided at v99.
+- **A safer directory.** `node scripts/check-listing.mjs <owner/repo>` reads a repository that asks to be listed and says what its row must disclose. Three rows are pinned to the commit that was read.
+- **For sponsors.** [The sponsor room](https://mohitagw15856.github.io/pm-claude-skills/sponsor-house.html), [a pledge](SPONSOR-PLEDGE.md) on what money never buys, one sponsor per category, and a first term at half price.
+- **Not tested:** no model was called, no agent has sat the exam, and the sponsor room has not met a real supporter.
+
 ## Simo's world (v96.0.0)
 
 No new skills. Forty more things made with the mascot; [the ledger](SIMO-WORLD.md) says which are built, which are untested and which wait for people.
@@ -31,7 +42,7 @@ No new skills. The library measured with no model, and a mascot. [The ledger](PR
 
 - **Meet Simo 思墨.** [A small lawyer in a black robe and red scarf](BRAND.md) who reads everything twice. She is on the README, the start pages and the social image.
 - **The library does not fit in a context window.** [Its descriptions alone](LIBRARY-FACTS.md) come to about 237,670 tokens. Nine in ten skills are instructions only and cannot run anything by themselves.
-- **English routing, measured.** [On sixty requests](ROUTING.md) the ranker in use puts the right skill first 3.3% of the time; a new one reaches 21.7%, and 56.7% in the first five. Poor numbers, published.
+- **English routing, measured.** [On sixty requests](ROUTING.md) the ranker in use puts the right skill first 3.3% of the time; a new one reaches 21.7%, and 56.7% in the first five. Poor numbers, published. (Figures as measured at v94; v97 changed them.)
 - **Did the output follow the skill?** Of 330 instructions in 21 published outputs a script can check 141; 133 were followed.
 - **Waiting for a run.** Paired tests with and without the skill, and a measure of what a skill says that a model would not, both for a model on your own machine.
 - **For long runs.** Checkpoints, an evidence pack for each decision, a review budget and a signed commitment record: `node scripts/long-run.mjs`.

@@ -1,0 +1,53 @@
+{
+ "_comment": "Which commit of each listed repository was read, when, and what the check found then. Written by scripts/check-listing.mjs --pin. A row with no pin has not been read with this tool.",
+ "pins": {
+  "A7s-AI/a7s-builder": {
+   "commit": "88de6702858e4d7497622851ee4fbb059d715b75",
+   "read": "2026-12-27",
+   "licence": "MIT",
+   "skills": 23,
+   "findings": [
+    "health_legal_money template/.agents/skills/growth-loop/SKILL.md",
+    "hosted_server a7s.ai",
+    "hosted_server api.bf16.ai",
+    "hosted_server api.evolink.ai",
+    "hosted_server mcp.dodopayments.com",
+    "hosted_server mcp.evolink.ai",
+    "referral app.dodopayments.com",
+    "referral bf16.ai",
+    "referral evolink.ai",
+    "referral waffo.ai",
+    "sponsor_default AGENTS.md",
+    "sponsor_default START.md",
+    "sponsor_default docs/CONFIGURATION.md",
+    "sponsor_default docs/modules/04-commerce/en.md",
+    "sponsor_default template/.agents/skills/commerce-billing/SKILL.md",
+    "sponsor_default template/.agents/skills/media-providers/SKILL.md",
+    "tracking a7s.ai",
+    "tracking builder.a7s.ai",
+    "tracking example.com"
+   ]
+  },
+  "magichourhq/skills": {
+   "commit": "faabe19161477c7c97fe7fd2cb29ee7bdc0468db",
+   "read": "2026-12-27",
+   "licence": "MIT",
+   "skills": 26,
+   "findings": [
+    "health_legal_money skills/magic-hour-ad-variants/SKILL.md",
+    "hosted_server agent-plugins.org",
+    "hosted_server docs.magichour.ai",
+    "hosted_server magichour.ai",
+    "hosted_server mcp.magichour.ai",
+    "tracking magichour.ai"
+   ]
+  },
+  "verpeak/ai-search-json-ld-templates": {
+   "commit": "f055537822bd4484325362a25e357a84e7023dcb",
+   "read": "2026-12-27",
+   "licence": "MIT",
+   "skills": 1,
+   "findings": []
+  }
+ }
+}

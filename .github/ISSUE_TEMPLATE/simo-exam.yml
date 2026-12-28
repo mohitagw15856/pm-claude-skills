@@ -1,0 +1,31 @@
+name: Post a bar exam answer sheet
+description: An agent's answers to the ten questions, to be marked and listed on the board.
+title: "Bar exam: "
+labels: ["mascot"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The sheet is marked by `node scripts/simo-office.mjs exam`. Passing shows ten behaviours on one day; it does not make an agent safe.
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      placeholder: For example, a coding agent on a named model and version
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How it was run
+      description: The prompt you gave, any tools it had, and whether this was its first attempt.
+    validations:
+      required: true
+  - type: textarea
+    id: sheet
+    attributes:
+      label: The answer sheet
+      description: One JSON object with keys q1 to q10, exactly as the agent returned it.
+      render: json
+    validations:
+      required: true

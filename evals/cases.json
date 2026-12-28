@@ -6012,6 +6012,126 @@
     {
       "skill": "workshop-designer",
       "input": "Design a 2-hour workshop for 10 people to produce a prioritised list of the top 5 customer-onboarding problems and an owner for each, with two senior people who tend to dominate."
+    },
+    {
+      "skill": "401k-plan-decoder",
+      "input": "My employer's plan matches 50% of what I put in up to 6% of salary, vests over 4 years, and the default fund charges 0.85% a year while an index fund in the same plan charges 0.04%. I earn 72,000 and put in 3%. What am I leaving on the table?"
+    },
+    {
+      "skill": "ai-workflow-designer",
+      "input": "Every Monday I pull five numbers from two dashboards, paste them into a slide, write three bullet points and email it to twelve people. It takes ninety minutes. Which parts should I hand to AI and which should I keep?"
+    },
+    {
+      "skill": "body-doubling-partner",
+      "input": "I need to finish a 2,000-word report by 4pm and I have been avoiding it since Tuesday. Sit with me for a 45-minute session. I have the outline and nothing else."
+    },
+    {
+      "skill": "cease-and-desist-letter",
+      "input": "A former business partner keeps posting on LinkedIn that I stole client lists, which is false. I have screenshots of four posts from the last two weeks. I want it to stop, and I have not spoken to a lawyer yet."
+    },
+    {
+      "skill": "co-marketing",
+      "input": "We sell accounting software to freelancers (18,000 users). A freelance-contracts tool with about 25,000 users wants to do something together. Plan a joint campaign for the tax-deadline month with no cash changing hands."
+    },
+    {
+      "skill": "contractor-dispute",
+      "input": "I paid a builder 60% up front for a bathroom refit. The tiling is half done and uneven, he has not turned up for three weeks, and he now wants the rest before he returns. We have a two-page signed quote."
+    },
+    {
+      "skill": "database-schema-design",
+      "input": "Design the schema for a clinic booking system: patients, practitioners, rooms, appointments that can recur weekly, and cancellations that must be kept for audit. Postgres. About 200 bookings a day."
+    },
+    {
+      "skill": "declutter-by-room",
+      "input": "Two-bedroom flat, I move in five weeks. The spare room is floor to ceiling with boxes I have not opened since the last move. I can give it two hours on weekday evenings."
+    },
+    {
+      "skill": "disability-insurance-decoder",
+      "input": "My employer's long-term disability plan pays 60% of salary after 180 days, 'own occupation' for 24 months then 'any occupation', and is offset by state benefits. I earn 95,000. What would I actually receive?"
+    },
+    {
+      "skill": "epic-progress-report",
+      "input": "Epic: move billing to the new payments provider. 34 tickets: 19 done, 6 in progress, 9 not started. Two of the not-started ones are the ledger migration and the refunds flow. The date we gave was the end of this month."
+    },
+    {
+      "skill": "financial-model-narrative",
+      "input": "Our model shows revenue going from 1.2m to 2.9m next year, gross margin falling from 71% to 64% because of a new hardware line, and cash running out in month 14 unless we raise. Write the narrative for the board pack."
+    },
+    {
+      "skill": "gift-finder",
+      "input": "My father-in-law turns 70. He was an engineer, fixes old radios, says he wants nothing, and has no room for more things. Budget about 120."
+    },
+    {
+      "skill": "home-energy-savings",
+      "input": "1930s semi-detached house, gas boiler from 2009, single glazing at the back, loft insulation of unknown depth. The bill was 2,400 last year. I can spend 500 now and maybe 5,000 next year."
+    },
+    {
+      "skill": "insurance-policy-decoder",
+      "input": "My home policy has a 1,000 excess, 'new for old' on contents up to 50,000, a single-item limit of 1,500, and excludes 'gradual damage'. A slow leak under the kitchen has ruined the floor. Am I covered?"
+    },
+    {
+      "skill": "legal-brief",
+      "input": "Outline a case note for a law student: a tenant withheld rent for three months because the heating was broken all winter, and the landlord has served notice to evict. Issues, each side's best argument, and what the court would need to find."
+    },
+    {
+      "skill": "make-friends-as-an-adult",
+      "input": "I moved to a new city eight months ago for a remote job. I am 34, I do not drink, and my only regular contact is a climbing gym where I nod at the same five people."
+    },
+    {
+      "skill": "model-card",
+      "input": "Write a model card for a gradient-boosted model that scores loan applications for a credit union: trained on 48,000 applications from 2021 to 2024, AUC 0.81, used to rank for human review and never to auto-decline."
+    },
+    {
+      "skill": "neighbor-dispute-resolver",
+      "input": "The people next door run a dog-grooming business from their garage. From 8am there is barking and a dryer, six days a week. We get on otherwise and I do not want to wreck that."
+    },
+    {
+      "skill": "overwhelm-triage",
+      "input": "Due this week: a board deck, two performance reviews, a customer escalation, my tax return, a school form, and I said yes to speaking at a meetup on Thursday. It is Monday night."
+    },
+    {
+      "skill": "policy-renewal-review",
+      "input": "Our property and liability programme renews in 60 days. Since last year we opened a second warehouse, started shipping lithium batteries, and turnover grew 40%. Limits have not changed in three years."
+    },
+    {
+      "skill": "professional-translator",
+      "input": "Translate this into formal German for a supplier: 'Thanks for the quick turnaround. We spotted two errors in the invoice, see attached. Can you send a corrected one by Friday so we can pay this month?'"
+    },
+    {
+      "skill": "reconnect-with-someone",
+      "input": "A close university friend and I drifted apart after she had her first child four years ago. No falling out. I saw she has just moved back to my city. I want to message her without making the gap awkward."
+    },
+    {
+      "skill": "renovation-scope-and-budget",
+      "input": "We want to knock through the kitchen and dining room in a 1960s house, move the sink to an island and replace the units. We have 35,000 and have never done a renovation."
+    },
+    {
+      "skill": "run-an-agent-team",
+      "input": "I need a competitor report on six companies by tomorrow: pricing, recent launches, hiring signals and customer complaints for each. Design a small team of agents to do it in parallel and say how their work is checked."
+    },
+    {
+      "skill": "site-check",
+      "input": "Our status page says all good but three customers say the checkout page will not load. The domain is shop.example.com. Walk me through telling whether it is down, DNS, or the certificate."
+    },
+    {
+      "skill": "steelman-the-weird-option",
+      "input": "We are choosing between hiring two senior engineers or one senior and two juniors. Someone suggested hiring nobody and paying a contractor for six months. I dismissed it immediately. Make the best case for it."
+    },
+    {
+      "skill": "tax-deduction-finder",
+      "input": "I am employed full time, work from home three days a week, paid for a professional exam and a laptop myself this year, and gave about 600 to charity. What should I look into before I file?"
+    },
+    {
+      "skill": "the-journalist-call",
+      "input": "We announce tomorrow that we are ending the free plan and moving 40,000 free users to a 14-day trial. Play the journalist who has already spoken to two angry users."
+    },
+    {
+      "skill": "think-from-another-angle",
+      "input": "Our support queue has averaged a three-day first response for a year. We have tried hiring, macros and a chatbot. Nothing moved it. Give me different ways to look at the problem."
+    },
+    {
+      "skill": "vet-estimate-decoder",
+      "input": "The vet quoted 1,850 for my nine-year-old cat: dental cleaning under anaesthetic, pre-anaesthetic bloods, two possible extractions, X-rays, fluids and pain relief to take home. Which lines are essential?"
     }
   ]
 }

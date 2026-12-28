@@ -55,6 +55,17 @@ export const GENERATORS = [
   'scripts/build-requests.mjs',
   'scripts/build-works-with.mjs',
   'scripts/build-china-report.mjs',
+  // Measurements and the pages that quote them: these go stale whenever a skill is added.
+  'scripts/library-facts.mjs',
+  'scripts/routing-eval.mjs',
+  'scripts/build-warranty-cards.mjs',
+  'scripts/library-value.mjs',
+  'scripts/build-skill-app.mjs',
+  'scripts/build-sealed-page.mjs',
+  'scripts/build-simo-pages.mjs',
+  'scripts/build-simo-world.mjs',
+  'scripts/build-simo-office.mjs',
+  'scripts/build-sponsor-house.mjs',
 ];
 
 function main() {

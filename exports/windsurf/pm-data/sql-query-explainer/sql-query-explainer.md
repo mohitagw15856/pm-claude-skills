@@ -1,6 +1,6 @@
 ---
 trigger: model_decision
-description: "Explains, optimises, writes, and documents SQL queries. Use when asked to explain a SQL query, optimise slow SQL, translate SQL to plain English for non-technical stakeholders, write a query from a natural language description, or produce query documentation. Produces plain-English explanations, annotated optimised queries, or a data dictionary covering output shape, assumptions, and known limitations. Works across PostgreSQL, MySQL, BigQuery, Snowflake, and standard SQL."
+description: "Explains, optimises, writes, and documents SQL queries. Use when asked to explain a SQL query, optimise slow SQL, translate SQL to plain English for non-technical stakeholders, write a query from a natural language description, or produce query documentation. Produces plain-English explanations, annotated optimised queries, or a data dictionary covering output shape, assumptions, and known limitations. Works across PostgreSQL, MySQL, BigQuery, Snowflake, and standard SQL. In everyday words: what does this query do, joins and window functions, why is it slow."
 ---
 
 # SQL Query Explainer Skill
@@ -167,5 +167,5 @@ Every mode returns the same disciplined shape:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/sql-query-explainer.html
 
-<!-- pm-claude-skills v96.0.0 | skill: sql-query-explainer | source: skills/sql-query-explainer/SKILL.md | sha256: ef92aaee5e5c8b614a099fe3ad8dd0ade30b496566857917c4ab353be010546e | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: sql-query-explainer | source: skills/sql-query-explainer/SKILL.md | sha256: dbf1317ab75024dca777eab017b37bd2cdb5bbd47b8706542f7ef00ff1f707a7 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

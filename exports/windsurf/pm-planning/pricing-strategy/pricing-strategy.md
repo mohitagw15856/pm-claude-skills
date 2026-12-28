@@ -1,6 +1,6 @@
 ---
 trigger: model_decision
-description: "Structure pricing strategy decisions, packaging options, and tier design for SaaS and digital products. Use when reviewing or setting pricing, designing pricing tiers, evaluating freemium vs paid, or preparing a pricing change. Produces a pricing strategy recommendation with model rationale, tier structure, competitive positioning, and rollout plan."
+description: "Structure pricing strategy decisions, packaging options, and tier design for SaaS and digital products. Use when reviewing or setting pricing, designing pricing tiers, evaluating freemium vs paid, or preparing a pricing change. Produces a pricing strategy recommendation with model rationale, tier structure, competitive positioning, and rollout plan. In everyday words: what to charge, per seat or per usage, where the tiers go, free plan or not."
 ---
 
 # Pricing Strategy Skill
@@ -163,5 +163,5 @@ Install only this skill: `npx pm-claude-skills add --skills pricing-strategy`
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/pricing-strategy.html
 
-<!-- pm-claude-skills v96.0.0 | skill: pricing-strategy | source: skills/pricing-strategy/SKILL.md | sha256: f6424f6e8b8041786432034f5c89af8b6108bdc946845f290d962228063eb6b8 | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: pricing-strategy | source: skills/pricing-strategy/SKILL.md | sha256: 4e9d5b53d1618e0501b6f56d6dccedf1316082e806053bac9656301b0aa6dc1c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

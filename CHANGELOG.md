@@ -9,6 +9,34 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [97.0.0] - Simo's office - 2026-12-28
+
+Three teacher skills from a contributor (landed in #620). Python package 0.72.0.
+
+### Added
+- **The eighty** ([docs/EIGHTY.md](docs/EIGHTY.md)): thirty ideas for the library, twenty for the mascot and thirty about sponsorship, each with an honest status. 56 are built, 3 are built and not yet run, 15 were already in place, 6 wait for people.
+- **Simo's office**: twenty pages. A trial of the hype with verdicts that quote measured figures, her dissent on each release, a bar exam of ten questions for agents, a red pen for vague writing, an almanac that reads this repository's public state, ink drawn from a commit hash, the contributors' seal scroll, shadow plays, a paper-cut for the Year of the Goat, mahjong, letters, a court for dead links, a museum guide, lost and found, library weather, her handwriting, a sheet to fold, a tea break, and a one-thumb page for the phone. `node scripts/simo-office.mjs` gives the terminal commands.
+- **Library reports** from `scripts/library-value.mjs`, all with no model: a routing test on 500 requests ([docs/ROUTING-500.md](docs/ROUTING-500.md)), confusable pairs, review-by dates, a permissions line for every skill, a count of the skills that read pasted documents and say to treat them as data, a blind before-and-after study kit, and a page of [where it fails](web/failures.html).
+- **Retirement round 1** ([docs/RETIREMENT-ROUND-1.md](docs/RETIREMENT-ROUND-1.md)): 352 candidates named, decided at v99.0.0. Nothing is removed in this release.
+- **`scripts/check-listing.mjs`**: reads a repository that asks for a directory row and reports what the row must disclose (no licence, referral and tracking links, piped installers, a repointed agent, hosted servers, sponsors by default). `--pin` records the commit that was read in `data/community-pins.json`; `--rescan` says what changed since.
+- **`scripts/land-prs.mjs`**: lands several contributors' requests as one change and regenerates the count files once.
+- **The sponsor room** ([web/sponsor-house.html](web/sponsor-house.html)) and **Simo's sponsor pledge** ([docs/SPONSOR-PLEDGE.md](docs/SPONSOR-PLEDGE.md)). New terms in SPONSORS.md: one main sponsor per category, a first term at half price, a line in the sponsor's own words, a logo kit from one file, one-time red envelopes, the founding hundred, adopt a skill. A supporter kit, a year-end report from recorded figures, and a build that fails on a second sponsor in a category or a quote from a non-sponsor.
+- Thirty hand-written eval cases for skills that had none (coverage 1,502 to 1,532) and five planted-document fixtures.
+- Three issue forms: a letter to Simo, a claim from lost and found, a bar exam answer sheet.
+
+### Changed
+- **17 core skill descriptions** gained one clause of everyday words. On the 60 real-phrasing requests, descriptions alone went from 20.0% first to 48.3%. The 17 were chosen from that set's misses, so this is not a fair test. Nine long-term-support skills were left as they are: that line takes fixes only.
+- Contributor credits now read co-author trailers: 27 people, 45 pull requests.
+- `score-cup-entry.mjs --skill <name>` scores one skill of a multi-skill entry.
+- `npm run regen` now also refreshes the library facts, the routing results, the warranty cards and the v97 pages.
+- Sponsor reach figures refreshed on 28 December 2026.
+
+### Fixed
+- The handbook, the cheat sheet and the learn page no longer scroll sideways on a phone.
+
+### Not tested
+- No model was called. Nothing here measures output quality. The bar exam has not been sat, the study sheet has not been rated, and nothing in the sponsor room has met a real supporter.
+
 ## [96.0.0] - Simo's world - 2026-12-27
 
 No new skills. Python package 0.71.0.

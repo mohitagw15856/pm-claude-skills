@@ -1,9 +1,9 @@
 {
  "skills_read": 1895,
  "budget": {
-  "total_tokens": 237892,
-  "total_chars": 936446,
-  "median_chars": 495,
+  "total_tokens": 238288,
+  "total_chars": 938037,
+  "median_chars": 496,
   "longest": [
    {
     "name": "law-regional-counsel-question-pack",
@@ -57,7 +57,7 @@
    }
   ],
   "over_1024_chars": 0,
-  "share_of_200k_window": 1.189
+  "share_of_200k_window": 1.191
  },
  "shape": {
   "median_sections": 7,

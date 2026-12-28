@@ -24,6 +24,23 @@ const WEB = join(ROOT, 'web', 'contributors.json');
 const LOGIN = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$/;
 const clean = (s) => String(s).replace(/[\r\n|]+/g, ' ').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 140);
 
+// Work that landed through a maintainer's batch pull request shows as "closed" on the contributor's
+// own request, so it is missed by the list of merged requests. The squash commit credits them in a
+// "Co-authored-by" line with their GitHub no-reply address; read those too. Pure.
+export function coAuthored(commits, owner) {
+  const out = [];
+  for (const c of commits || []) {
+    const lines = String(c.message || '').split('\n'); const num = (lines[0].match(/\(#(\d+)\)\s*$/) || [])[1];
+    if (!num || !/^\d{4}-\d{2}-\d{2}/.test(String(c.date))) continue;
+    for (const l of lines) {
+      const m = l.match(/^Co-authored-by:\s*[^<]*<(?:\d+\+)?([A-Za-z0-9-]+)@users\.noreply\.github\.com>\s*$/i);
+      if (!m || m[1] === owner || /\[bot\]$/.test(m[1]) || !LOGIN.test(m[1])) continue;
+      out.push({ number: Number(num), title: lines[0].replace(/\s*\(#\d+\)\s*$/, ''), author: { login: m[1] }, isCrossRepository: true, mergedAt: String(c.date) });
+    }
+  }
+  return out;
+}
+
 // Group merged fork pull requests by author. Pure, so it can be tested without the network.
 export function group(prs, owner) {
   const by = new Map();
@@ -74,7 +91,8 @@ function selftest() {
   eq('titles cannot break the table or carry markup', people[2].pulls[0].title, 'a b script');
   const md = renderMarkdown({ asOf: '2026-11-30', people, thanks: [{ login: 'cy', for: 'reviewed the Spanish README', ref: 537 }] });
   eq('the page states the totals and links each pull request', [md.includes('3 people outside the maintainer have had 4 pull requests merged'), md.includes('[#3](https://github.com/' + REPO + '/pull/3)'), md.includes('reviewed the Spanish README ([#537]')], [true, true, true]);
-  console.log(fails ? `contributors-record selftest: ${fails} failure(s)` : 'contributors-record selftest: 4 passed ✓');
+  eq('a co-author line on a batch commit is credited, and the maintainer and bots are not', coAuthored([{ date: '2026-12-27T10:00:00Z', message: 'community: batch (#620)\n\nCo-authored-by: a <1+ada-l@users.noreply.github.com>\nCo-authored-by: me <2+me@users.noreply.github.com>\nCo-Authored-By: Claude <noreply@anthropic.com>' }], 'me').map((x) => [x.author.login, x.number]), [['ada-l', 620]]);
+  console.log(fails ? `contributors-record selftest: ${fails} failure(s)` : 'contributors-record selftest: 5 passed ✓');
   return fails ? 1 : 0;
 }
 
@@ -84,7 +102,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   let d = existsSync(DATA) ? JSON.parse(readFileSync(DATA, 'utf8')) : { asOf: null, people: [], thanks: [] };
   if (argv.includes('--refresh')) {
     const prs = JSON.parse(execFileSync('gh', ['pr', 'list', '--repo', REPO, '--state', 'merged', '--limit', '5000', '--json', 'number,title,author,isCrossRepository,mergedAt'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }));
-    d = { _comment: 'Written by scripts/contributors-record.mjs --refresh. "thanks" is kept by hand: people who helped without a merged pull request.', asOf: new Date().toISOString().slice(0, 10), people: group(prs, REPO.split('/')[0]), thanks: d.thanks || [] };
+    const owner = REPO.split('/')[0];
+    let log = ''; try { log = execFileSync('git', ['log', 'origin/main', '-i', '--grep=users.noreply.github.com', '--format=%cI%x1f%B%x1e'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }); } catch { /* a shallow clone has no history: merged requests only */ }
+    const have = new Set(prs.map((p) => `${p.author && p.author.login} ${p.number}`));
+    const extra = coAuthored(log.split('\x1e').map((r) => r.trim()).filter(Boolean).map((r) => { const [date, message] = r.split('\x1f'); return { date, message }; }), owner).filter((p) => !have.has(`${p.author.login} ${p.number}`));
+    d = { _comment: 'Written by scripts/contributors-record.mjs --refresh. "thanks" is kept by hand: people who helped without a merged pull request.', asOf: new Date().toISOString().slice(0, 10), people: group([...prs, ...extra], owner), thanks: d.thanks || [] };
     writeFileSync(DATA, JSON.stringify(d, null, 2) + '\n');
   }
   if (!d.asOf) { console.error('No data yet. Run: node scripts/contributors-record.mjs --refresh'); process.exit(1); }

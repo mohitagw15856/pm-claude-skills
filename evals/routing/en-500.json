@@ -1,0 +1,2005 @@
+{
+ "_comment": "Written by scripts/library-value.mjs from the skills' own example phrases. Do not edit by hand. These requests were written by the skills' authors, so they flatter the library; evals/routing/en.json holds requests written the way people ask.",
+ "cases": [
+  {
+   "prompt": "Create a peer feedback survey for our upcoming performance cycle",
+   "expected": "360-feedback-template"
+  },
+  {
+   "prompt": "Decide whether to ship a variant.",
+   "expected": "ab-test-readout"
+  },
+  {
+   "prompt": "How do I ask for accommodations for my disability/condition?",
+   "expected": "accommodation-request"
+  },
+  {
+   "prompt": "What will DD find?",
+   "expected": "acquirer-red-team"
+  },
+  {
+   "prompt": "Wire a skill's output into GitHub/Linear/Slack.",
+   "expected": "action-runner"
+  },
+  {
+   "prompt": "My house flooded/burned.",
+   "expected": "after-the-disaster"
+  },
+  {
+   "prompt": "Prepare our shop for agentic commerce",
+   "expected": "agent-checkout-readiness"
+  },
+  {
+   "prompt": "Defend revenue as customers automate their own usage.",
+   "expected": "agent-era-pricing"
+  },
+  {
+   "prompt": "Set up summarise-only rules for a shared inbox",
+   "expected": "agent-inbox-rules"
+  },
+  {
+   "prompt": "Reconcile the agent's sales numbers with the shop report",
+   "expected": "agent-metrics-verifier"
+  },
+  {
+   "prompt": "Define quality and cost monitors.",
+   "expected": "agent-observability-spec"
+  },
+  {
+   "prompt": "Prepare for agentic traffic.",
+   "expected": "agent-readiness-audit"
+  },
+  {
+   "prompt": "Ending an AI pilot.",
+   "expected": "agent-severance"
+  },
+  {
+   "prompt": "Which agent plan can I cancel safely?",
+   "expected": "agent-subscription-audit"
+  },
+  {
+   "prompt": "Add an agent funnel to our dashboard",
+   "expected": "agent-traffic-metrics"
+  },
+  {
+   "prompt": "We need to talk about care.",
+   "expected": "aging-parent-talks"
+  },
+  {
+   "prompt": "Add an AI assistance note to this report.",
+   "expected": "ai-assistance-statement"
+  },
+  {
+   "prompt": "Build me a context block I can paste before my requests.",
+   "expected": "ai-context-primer"
+  },
+  {
+   "prompt": "Plan an AI capability.",
+   "expected": "ai-feature-prd"
+  },
+  {
+   "prompt": "Build the measurement plan before the next AI spend.",
+   "expected": "ai-roi-audit"
+  },
+  {
+   "prompt": "How bad is the pollution right now?",
+   "expected": "air-quality"
+  },
+  {
+   "prompt": "I've been asked to look into Y.",
+   "expected": "ambiguity-resolver"
+  },
+  {
+   "prompt": "Write the agenda for the annual meeting",
+   "expected": "annual-meeting-pack"
+  },
+  {
+   "prompt": "Turn a raw spec/Postman collection into documentation.",
+   "expected": "api-docs-writer"
+  },
+  {
+   "prompt": "Respond to a complaint with an apology.",
+   "expected": "apology-letter"
+  },
+  {
+   "prompt": "What should I follow up on this week?",
+   "expected": "application-tracker"
+  },
+  {
+   "prompt": "Compare these approval prompts and redesign the worst",
+   "expected": "approval-ux-teardown"
+  },
+  {
+   "prompt": "Capture why a technology.",
+   "expected": "architecture-decision-record"
+  },
+  {
+   "prompt": "Make history findable without cluttering today.",
+   "expected": "archive-strategy"
+  },
+  {
+   "prompt": "What hidden assumption could sink this?",
+   "expected": "assumption-audit"
+  },
+  {
+   "prompt": "Run an Amazon-style written decision process.",
+   "expected": "async-decision-memo"
+  },
+  {
+   "prompt": "Will this two-column CV get through Taleo?",
+   "expected": "ats-detector"
+  },
+  {
+   "prompt": "What should I ask Fair Work?",
+   "expected": "au-dismissal-facts-prep"
+  },
+  {
+   "prompt": "What evidence should I attach?",
+   "expected": "audit-finding-response"
+  },
+  {
+   "prompt": "What will the safety office ask me about this?",
+   "expected": "aviation-safety-report-writeup"
+  },
+  {
+   "prompt": "What's the 3-2-1 backup rule and how do I set it up?",
+   "expected": "backup-strategy"
+  },
+  {
+   "prompt": "Write me a message to ask the bank to reverse a charge.",
+   "expected": "bank-fee-refund"
+  },
+  {
+   "prompt": "What should I update after marriage/divorce/a birth?",
+   "expected": "beneficiary-audit"
+  },
+  {
+   "prompt": "Which reader comments should I act on?",
+   "expected": "beta-reader-brief"
+  },
+  {
+   "prompt": "I need my English resume in Chinese for a role in Shanghai.",
+   "expected": "bilingual-cv-zh-en"
+  },
+  {
+   "prompt": "Help our blended family get off to a good start.",
+   "expected": "blended-family-plan"
+  },
+  {
+   "prompt": "Record the board's decisions and actions.",
+   "expected": "board-minutes"
+  },
+  {
+   "prompt": "Sit with me while I write this, and keep me moving.",
+   "expected": "body-doubling-partner"
+  },
+  {
+   "prompt": "Sort bank transactions into the right buckets.",
+   "expected": "bookkeeping-categorization"
+  },
+  {
+   "prompt": "What happens if I leave early?",
+   "expected": "br-contrato-de-aluguel-check"
+  },
+  {
+   "prompt": "Write to RH about this desconto",
+   "expected": "br-holerite-decoder"
+  },
+  {
+   "prompt": "Organise my evidence for the JEC",
+   "expected": "br-juizado-especial-prep"
+  },
+  {
+   "prompt": "Prep evidence for a review/promotion.",
+   "expected": "brag-doc"
+  },
+  {
+   "prompt": "Prepare an impersonation playbook before it happens.",
+   "expected": "brand-impersonation-response"
+  },
+  {
+   "prompt": "Review my browser agent's setup.",
+   "expected": "browser-agent-preflight"
+  },
+  {
+   "prompt": "Find the root cause of this defect.",
+   "expected": "bug-diagnosis"
+  },
+  {
+   "prompt": "Help my AI remember my patterns and past mistakes.",
+   "expected": "build-my-memory-file"
+  },
+  {
+   "prompt": "Should I actually start this, or am I kidding myself?",
+   "expected": "business-idea-validator"
+  },
+  {
+   "prompt": "Are we missing any credits?",
+   "expected": "ca-benefits-and-credits-checklist"
+  },
+  {
+   "prompt": "Summarise my registered accounts on one page",
+   "expected": "ca-registered-accounts-organiser"
+  },
+  {
+   "prompt": "Ask my employer for more time",
+   "expected": "ca-termination-pay-review"
+  },
+  {
+   "prompt": "Produce a capacity review for a service.",
+   "expected": "capacity-planning"
+  },
+  {
+   "prompt": "What does this car really cost per month?",
+   "expected": "car-tco"
+  },
+  {
+   "prompt": "Can they make my parent leave?",
+   "expected": "care-home-contract-decoder"
+  },
+  {
+   "prompt": "Figure out what to work on to get promoted.",
+   "expected": "career-ladder-map"
+  },
+  {
+   "prompt": "Set up a care schedule.",
+   "expected": "caregiver-coordination"
+  },
+  {
+   "prompt": "Why should a donor give to us?",
+   "expected": "case-for-support"
+  },
+  {
+   "prompt": "Alert me about disputes and failed payments",
+   "expected": "cash-watch"
+  },
+  {
+   "prompt": "How do I manage resistance to [change]?",
+   "expected": "change-management-plan"
+  },
+  {
+   "prompt": "Summarise this commit range as a human changelog.",
+   "expected": "changelog-from-commits"
+  },
+  {
+   "prompt": "Where should things get posted?",
+   "expected": "channel-hygiene"
+  },
+  {
+   "prompt": "What are the exact values in this bar chart?",
+   "expected": "chart-data-extractor"
+  },
+  {
+   "prompt": "How do I choose childcare on a tight budget?",
+   "expected": "childcare-comparison"
+  },
+  {
+   "prompt": "Set citation norms for the team.",
+   "expected": "citation-hygiene"
+  },
+  {
+   "prompt": "Screen a claim for SIU referral.",
+   "expected": "claims-triage"
+  },
+  {
+   "prompt": "Assess whether a provision is standard.",
+   "expected": "clause-explainer"
+  },
+  {
+   "prompt": "How do I turn a finished project into more work?",
+   "expected": "client-offboarding"
+  },
+  {
+   "prompt": "Assess how climate scenarios affect an asset.",
+   "expected": "climate-risk-assessment"
+  },
+  {
+   "prompt": "Structure endpoints, eligibility and statistics for an interventional study.",
+   "expected": "clinical-trial-protocol"
+  },
+  {
+   "prompt": "Why did my costs go up?",
+   "expected": "closing-disclosure-decoder"
+  },
+  {
+   "prompt": "Plan my campus recruitment season in China for software engineering roles.",
+   "expected": "cn-campus-recruitment"
+  },
+  {
+   "prompt": "Practise a Chinese civil service structured interview with me.",
+   "expected": "cn-civil-exam-interview"
+  },
+  {
+   "prompt": "Write a JD.com listing for a 65W GaN charger.",
+   "expected": "cn-ecommerce-listing"
+  },
+  {
+   "prompt": "I just moved to Beijing for work",
+   "expected": "cn-expat-arrival-setup"
+  },
+  {
+   "prompt": "what should I check before signing a lease in China",
+   "expected": "cn-expat-rental-guide"
+  },
+  {
+   "prompt": "Write a field research report",
+   "expected": "cn-field-research-report"
+  },
+  {
+   "prompt": "What filings does our generative AI product need before launching in China?",
+   "expected": "cn-genai-filing"
+  },
+  {
+   "prompt": "Help me write a polite WeChat message to my child's teacher in Chinese.",
+   "expected": "cn-home-school-comms"
+  },
+  {
+   "prompt": "Can I get a Shanghai hukou, and how long would it take?",
+   "expected": "cn-hukou-points"
+  },
+  {
+   "prompt": "Plan my kaoyan preparation for an economics master's.",
+   "expected": "cn-kaoyan-planner"
+  },
+  {
+   "prompt": "Write a Chinese-format lesson plan for grade 5 English.",
+   "expected": "cn-lesson-plan"
+  },
+  {
+   "prompt": "Prepare our system for China's MLPS 2.0 assessment.",
+   "expected": "cn-mlps-checklist"
+  },
+  {
+   "prompt": "Write minutes for an official meeting",
+   "expected": "cn-official-meeting-minutes"
+  },
+  {
+   "prompt": "Write a PIPL impact assessment for our recommendation engine.",
+   "expected": "cn-pipl-pia"
+  },
+  {
+   "prompt": "Design a batch traceability plan for a Chinese electronics factory.",
+   "expected": "cn-quality-traceability"
+  },
+  {
+   "prompt": "Explain primary school entry in Shenzhen for a non-local family.",
+   "expected": "cn-school-entry"
+  },
+  {
+   "prompt": "Write to my regular customers",
+   "expected": "cn-shop-member-messages"
+  },
+  {
+   "prompt": "Make a weekly rota for my shop",
+   "expected": "cn-shop-staff-rota"
+  },
+  {
+   "prompt": "Write a shop-floor work instruction in Chinese for a soldering station.",
+   "expected": "cn-sop-writer"
+  },
+  {
+   "prompt": "Chase a late supplier delivery",
+   "expected": "cn-supplier-delivery-chaser"
+  },
+  {
+   "prompt": "Build an export quotation with a cost build-up for several Incoterms.",
+   "expected": "cn-trade-quotation"
+  },
+  {
+   "prompt": "Write a work bulletin item",
+   "expected": "cn-work-bulletin"
+  },
+  {
+   "prompt": "Write my year-end review in Chinese.",
+   "expected": "cn-year-end-review"
+  },
+  {
+   "prompt": "We have exams in May. Rework the plan around that.",
+   "expected": "coaching-season-plan"
+  },
+  {
+   "prompt": "Understand an unfamiliar snippet.",
+   "expected": "code-explainer"
+  },
+  {
+   "prompt": "Calculate lifetime value by acquisition period.",
+   "expected": "cohort-analysis"
+  },
+  {
+   "prompt": "Write a follow-up sequence for prospects who didn't reply.",
+   "expected": "cold-outreach-that-isnt-spam"
+  },
+  {
+   "prompt": "We disagree about the college list.",
+   "expected": "college-app-parent-guide"
+  },
+  {
+   "prompt": "Capture everything I do for the committee before I leave.",
+   "expected": "committee-handover-pack"
+  },
+  {
+   "prompt": "Set up an enforcement ladder for our community.",
+   "expected": "community-moderation-policy"
+  },
+  {
+   "prompt": "Turn my experience into a CV for this company.",
+   "expected": "company-tailored-cv"
+  },
+  {
+   "prompt": "Understand what has changed in the market this week.",
+   "expected": "competitive-intelligence-monitor"
+  },
+  {
+   "prompt": "Demand a refund/replacement.",
+   "expected": "complaint-letter"
+  },
+  {
+   "prompt": "Write a batch record with the calculations shown",
+   "expected": "compounding-record"
+  },
+  {
+   "prompt": "Help me get accepted at this conference.",
+   "expected": "conference-talk-proposal"
+  },
+  {
+   "prompt": "Write an RFI response with the cost implication",
+   "expected": "construction-rfi-response"
+  },
+  {
+   "prompt": "What should I post less of?",
+   "expected": "content-pillar-audit"
+  },
+  {
+   "prompt": "Reset the agent's memory after our pivot.",
+   "expected": "context-bankruptcy"
+  },
+  {
+   "prompt": "Set up auto-resume so we don't lose our place",
+   "expected": "context-mode"
+  },
+  {
+   "prompt": "What should I ask for on the renewal call tomorrow?",
+   "expected": "contract-renewal-brief"
+  },
+  {
+   "prompt": "Write a firm message demanding my contractor fix their work.",
+   "expected": "contractor-dispute"
+  },
+  {
+   "prompt": "Plan A/B tests for a page.",
+   "expected": "conversion-rate-optimization"
+  },
+  {
+   "prompt": "Beginner running plan, 3 days a week, bad knees.",
+   "expected": "couch-to-goal-runner"
+  },
+  {
+   "prompt": "Set a staged budget for this matter",
+   "expected": "counsel-outside-instruction-letter"
+  },
+  {
+   "prompt": "Decode this retention offer.",
+   "expected": "counteroffer-decoder"
+  },
+  {
+   "prompt": "Audit a policy portfolio.",
+   "expected": "coverage-gap-analysis"
+  },
+  {
+   "prompt": "Rank this week's posts by saves and shares",
+   "expected": "creator-weekly-review"
+  },
+  {
+   "prompt": "Spread these financials and check covenant headroom.",
+   "expected": "credit-memo"
+  },
+  {
+   "prompt": "How does the weather insurance on my bank loan pay out?",
+   "expected": "crop-insurance-claim"
+  },
+  {
+   "prompt": "Grill me on whether this is a good idea.",
+   "expected": "cross-examine-me"
+  },
+  {
+   "prompt": "Evaluate an account's likelihood to renew.",
+   "expected": "cs-health-scorecard"
+  },
+  {
+   "prompt": "Double-check these prices and version numbers.",
+   "expected": "current-practice-check"
+  },
+  {
+   "prompt": "We just signed them. How do we start well?",
+   "expected": "customer-kickoff-plan"
+  },
+  {
+   "prompt": "Make it US Letter, it's for a job in Boston.",
+   "expected": "cv-docx-export"
+  },
+  {
+   "prompt": "Find the root cause of a metric movement.",
+   "expected": "data-analysis-standard"
+  },
+  {
+   "prompt": "Stop a producer from silently breaking downstream consumers.",
+   "expected": "data-contract"
+  },
+  {
+   "prompt": "Explain why numbers look off.",
+   "expected": "data-quality-audit"
+  },
+  {
+   "prompt": "Coordinate a database schema update with a deployment.",
+   "expected": "database-migration-plan"
+  },
+  {
+   "prompt": "Roast my Hinge prompts.",
+   "expected": "dating-profile-doctor"
+  },
+  {
+   "prompt": "Write my resignation letter in German.",
+   "expected": "de-kuendigungsfrist-check"
+  },
+  {
+   "prompt": "How do I dispute a debt I don't think is mine?",
+   "expected": "debt-collector-scripts"
+  },
+  {
+   "prompt": "Turn this thread into a decision record.",
+   "expected": "decision-forensics"
+  },
+  {
+   "prompt": "Make this decision letter readable",
+   "expected": "decision-letter-to-family"
+  },
+  {
+   "prompt": "Convene a decision panel on whether to start this business.",
+   "expected": "decision-panel"
+  },
+  {
+   "prompt": "Build the presentation from my doc and save it to Drive.",
+   "expected": "deck-from-doc"
+  },
+  {
+   "prompt": "Our deck reviews are just font opinions.",
+   "expected": "deck-review-rubric"
+  },
+  {
+   "prompt": "Could we get CEO-frauded?",
+   "expected": "deepfake-drill"
+  },
+  {
+   "prompt": "Help me figure out what to delegate to AI vs keep doing myself.",
+   "expected": "delegate-to-ai"
+  },
+  {
+   "prompt": "Find hockey sticks in the numbers.",
+   "expected": "demand-forecast-review"
+  },
+  {
+   "prompt": "I need a no-signup demo. Make the data tell a story.",
+   "expected": "demo-data-generator"
+  },
+  {
+   "prompt": "Why do our crown claims keep getting denied?",
+   "expected": "dental-insurance-preauth"
+  },
+  {
+   "prompt": "Check how reliant I've gotten on this app.",
+   "expected": "dependency-check"
+  },
+  {
+   "prompt": "Do a heuristic evaluation of [screen/product]",
+   "expected": "design-critique"
+  },
+  {
+   "prompt": "What's wrong with our design system and what should we fix first?",
+   "expected": "design-system-audit"
+  },
+  {
+   "prompt": "I keep researching and never concluding.",
+   "expected": "desk-research-sprint"
+  },
+  {
+   "prompt": "Try to talk me out of this decision.",
+   "expected": "devils-advocate-on-demand"
+  },
+  {
+   "prompt": "Have a hard talk with a manager/report/peer.",
+   "expected": "difficult-conversation"
+  },
+  {
+   "prompt": "Fill in my DingTalk daily log from these notes.",
+   "expected": "dingtalk-work-log"
+  },
+  {
+   "prompt": "How much would I actually get?",
+   "expected": "disability-insurance-decoder"
+  },
+  {
+   "prompt": "What questions should I ask in a discovery call for [use case]?",
+   "expected": "discovery-call-prep"
+  },
+  {
+   "prompt": "Set up my job search log",
+   "expected": "dk-a-kasse-dagpenge-prep"
+  },
+  {
+   "prompt": "Who registered this domain?",
+   "expected": "dns-lookup"
+  },
+  {
+   "prompt": "Tidy my portfolio entry",
+   "expected": "doctor-appraisal-reflection"
+  },
+  {
+   "prompt": "What papers does my small business need to keep?",
+   "expected": "document-retention-map"
+  },
+  {
+   "prompt": "Write an intro email.",
+   "expected": "double-opt-in-intro"
+  },
+  {
+   "prompt": "How do I get my exposed information taken down fast?",
+   "expected": "doxxing-response"
+  },
+  {
+   "prompt": "Script for calling a prescriber about a warfarin interaction",
+   "expected": "drug-interaction-intervention"
+  },
+  {
+   "prompt": "What scams target the elderly?",
+   "expected": "elder-scam-briefing"
+  },
+  {
+   "prompt": "Write a re-engagement campaign for churned users",
+   "expected": "email-campaign"
+  },
+  {
+   "prompt": "Build me an email triage system.",
+   "expected": "email-triage-system"
+  },
+  {
+   "prompt": "My crisis grant application was refused, what now?",
+   "expected": "emergency-grant-application"
+  },
+  {
+   "prompt": "Daily close-out in the status vocabulary",
+   "expected": "end-of-day-report"
+  },
+  {
+   "prompt": "Write a project close-out.",
+   "expected": "engagement-retro"
+  },
+  {
+   "prompt": "Is this epic going to make the deadline? What would we have to drop?",
+   "expected": "epic-progress-report"
+  },
+  {
+   "prompt": "What would make me wrong on this position?",
+   "expected": "equity-research-note"
+  },
+  {
+   "prompt": "How do I go over someone's head professionally?",
+   "expected": "escalation-email"
+  },
+  {
+   "prompt": "Where do I start with a will and directives?",
+   "expected": "estate-planning-kit"
+  },
+  {
+   "prompt": "How long should a eulogy be and how do I get through it?",
+   "expected": "eulogy-and-obituary-writer"
+  },
+  {
+   "prompt": "What is our cost per head if only 150 people come?",
+   "expected": "event-budget-plan"
+  },
+  {
+   "prompt": "What should I ask suppliers to include in their quote?",
+   "expected": "event-vendor-brief"
+  },
+  {
+   "prompt": "How do I study for multiple exams?",
+   "expected": "exam-prep-planner"
+  },
+  {
+   "prompt": "What do execs actually want in a deck?",
+   "expected": "exec-vs-working-deck"
+  },
+  {
+   "prompt": "Turn these findings into an exec summary",
+   "expected": "executive-summary"
+  },
+  {
+   "prompt": "Is the exit interview confidential?",
+   "expected": "exit-interview-strategy"
+  },
+  {
+   "prompt": "Free up cash.",
+   "expected": "expense-audit"
+  },
+  {
+   "prompt": "My shoebox of receipts needs a system.",
+   "expected": "expense-sheet-design"
+  },
+  {
+   "prompt": "Decide ship/no-ship from test data.",
+   "expected": "experiment-readout"
+  },
+  {
+   "prompt": "Do risk-based exploration of a feature.",
+   "expected": "exploratory-test-charter"
+  },
+  {
+   "prompt": "Make a GLB viewer that works on phones, no build step.",
+   "expected": "explorer-viewer-builder"
+  },
+  {
+   "prompt": "Which failure patterns are we exposed to in this launch?",
+   "expected": "failure-pattern-library"
+  },
+  {
+   "prompt": "What should a kid's agent be allowed to do?",
+   "expected": "family-agent-rules"
+  },
+  {
+   "prompt": "Why does nobody find our answers?",
+   "expected": "faq-builder"
+  },
+  {
+   "prompt": "Work an example of this feature by hand",
+   "expected": "feature-definition-spec"
+  },
+  {
+   "prompt": "Retire an AI feature that didn't land.",
+   "expected": "feature-sunset-plan"
+  },
+  {
+   "prompt": "Which items must be ordered first?",
+   "expected": "ffe-schedule-builder"
+  },
+  {
+   "prompt": "What should I annotate before handing off this design?",
+   "expected": "figma-annotation-guide"
+  },
+  {
+   "prompt": "What needs fixing before we hand this off?",
+   "expected": "figma-design-qa"
+  },
+  {
+   "prompt": "Help me build the layout foundation for our Figma file",
+   "expected": "figma-spacing-system"
+  },
+  {
+   "prompt": "Fix the v2-final-FINAL problem.",
+   "expected": "filename-convention"
+  },
+  {
+   "prompt": "Is early retirement actually achievable on my income?",
+   "expected": "financial-independence-roadmap"
+  },
+  {
+   "prompt": "Is it worth appealing this ticket?",
+   "expected": "fine-appeal-letter"
+  },
+  {
+   "prompt": "Sequence the things I have to set up after incarceration.",
+   "expected": "first-90-days-out"
+  },
+  {
+   "prompt": "What obligations do I take on when I hire my first employee?",
+   "expected": "first-hire-plan"
+  },
+  {
+   "prompt": "Draft the client note on snagging",
+   "expected": "fit-out-snag-list"
+  },
+  {
+   "prompt": "My flashcards are not working. Fix them.",
+   "expected": "flashcard-deck-builder"
+  },
+  {
+   "prompt": "What can gate staff say right now?",
+   "expected": "flight-disruption-passenger-notice"
+  },
+  {
+   "prompt": "Show 'how this works' as a chart.",
+   "expected": "flowchart"
+  },
+  {
+   "prompt": "Plan check-ins during my job search.",
+   "expected": "follow-up-sequence"
+  },
+  {
+   "prompt": "Rewrite this formula with helper columns.",
+   "expected": "formula-detangler"
+  },
+  {
+   "prompt": "Write to payroll about this line",
+   "expected": "fr-bulletin-de-paie-decoder"
+  },
+  {
+   "prompt": "What does my guarantor need to provide?",
+   "expected": "fr-dossier-de-location"
+  },
+  {
+   "prompt": "What are the next steps after a mise en demeure?",
+   "expected": "fr-mise-en-demeure"
+  },
+  {
+   "prompt": "Convert my salary to a contract rate.",
+   "expected": "freelance-rate"
+  },
+  {
+   "prompt": "Establish the visual system for a new app.",
+   "expected": "frontend-design"
+  },
+  {
+   "prompt": "Write the narrative version of our fundraise.",
+   "expected": "fundraising-memo"
+  },
+  {
+   "prompt": "What will a publisher ask about this concept?",
+   "expected": "game-design-one-pager"
+  },
+  {
+   "prompt": "Show a project timeline.",
+   "expected": "gantt-roadmap"
+  },
+  {
+   "prompt": "What am I doing wrong that makes my AI results so basic?",
+   "expected": "get-more-from-ai"
+  },
+  {
+   "prompt": "Get out of a git mess.",
+   "expected": "git-troubleshooter"
+  },
+  {
+   "prompt": "What evidence am I missing for a talent visa?",
+   "expected": "global-talent-evidence-map"
+  },
+  {
+   "prompt": "Build a feature and use case list for [product]",
+   "expected": "go-to-market"
+  },
+  {
+   "prompt": "Help me with my CV for graduate schemes.",
+   "expected": "graduate-cv"
+  },
+  {
+   "prompt": "Audit environmental claims on a website.",
+   "expected": "greenwashing-self-audit"
+  },
+  {
+   "prompt": "Cut our food bill.",
+   "expected": "grocery-budget-audit"
+  },
+  {
+   "prompt": "Record an incident for insurance/legal.",
+   "expected": "guest-incident-log"
+  },
+  {
+   "prompt": "What should we change after this incident?",
+   "expected": "gym-incident-report"
+  },
+  {
+   "prompt": "Kick off an NPI program.",
+   "expected": "hardware-prd"
+  },
+  {
+   "prompt": "Get ready for the health department.",
+   "expected": "health-inspection-prep"
+  },
+  {
+   "prompt": "Prepare for handling PHI/ePHI.",
+   "expected": "hipaa-safeguards"
+  },
+  {
+   "prompt": "Write Cantonese social copy for our Hong Kong launch.",
+   "expected": "hk-cantonese-copy"
+  },
+  {
+   "prompt": "Can my condo association actually make me do this?",
+   "expected": "hoa-violation-response"
+  },
+  {
+   "prompt": "Should I still buy this house given the inspection?",
+   "expected": "home-inspection-decoder"
+  },
+  {
+   "prompt": "Make this thread starter more clickable.",
+   "expected": "hook-writer"
+  },
+  {
+   "prompt": "Agree screen-time rules as a family.",
+   "expected": "household-constitution"
+  },
+  {
+   "prompt": "Write a notice in Chinese and English for our Kuala Lumpur shop about the Chinese New Year opening hours.",
+   "expected": "huawen-business-writing"
+  },
+  {
+   "prompt": "It's 2am and I'm still at this. I need to stop.",
+   "expected": "hyperfocus-exit"
+  },
+  {
+   "prompt": "How do I dispute accounts opened by an identity thief?",
+   "expected": "identity-theft-recovery"
+  },
+  {
+   "prompt": "How do I explain my selection to the client?",
+   "expected": "image-delivery-notes"
+  },
+  {
+   "prompt": "Do I need to run anything after npx impeccable install?",
+   "expected": "impeccable-pointer"
+  },
+  {
+   "prompt": "We missed two months of GSTR-3B. What does it cost and what do we file first?",
+   "expected": "in-gst-return-explainer"
+  },
+  {
+   "prompt": "Check this F&F statement: they deducted 45 days of notice on gross and skipped leave encashment.",
+   "expected": "in-notice-period-fnf-settlement"
+  },
+  {
+   "prompt": "Run inbox zero.",
+   "expected": "inbox-zero-operator"
+  },
+  {
+   "prompt": "Why do people say index funds beat active investing?",
+   "expected": "index-fund-starter"
+  },
+  {
+   "prompt": "Produce a reusable IaC review checklist.",
+   "expected": "infra-as-code-review"
+  },
+  {
+   "prompt": "Reconcile these stats with what the app shows",
+   "expected": "instagram-insights-verifier"
+  },
+  {
+   "prompt": "The denial says 'insufficient documentation.' What exactly do I send?",
+   "expected": "insurance-claim-appeal"
+  },
+  {
+   "prompt": "Make a room-by-room requirements table",
+   "expected": "interior-design-brief"
+  },
+  {
+   "prompt": "Write competency-based questions for a product manager.",
+   "expected": "interview-question-bank"
+  },
+  {
+   "prompt": "How do I avoid screwing up this presentation?",
+   "expected": "inversion-thinking"
+  },
+  {
+   "prompt": "Where should I put money for retirement vs. a house deposit?",
+   "expected": "investment-account-picker"
+  },
+  {
+   "prompt": "Write our Series A investor newsletter",
+   "expected": "investor-update"
+  },
+  {
+   "prompt": "How good is this really, on a real scale?",
+   "expected": "is-this-actually-good"
+  },
+  {
+   "prompt": "Clean up the issue tracker and flag what needs me.",
+   "expected": "issue-triage-live"
+  },
+  {
+   "prompt": "Document what I found behind the panel",
+   "expected": "job-completion-report"
+  },
+  {
+   "prompt": "What are ban-the-box rules and how do they help me?",
+   "expected": "job-search-with-a-record"
+  },
+  {
+   "prompt": "Write a ringi-sho in Japanese to approve buying 20 laptops.",
+   "expected": "jp-ringisho"
+  },
+  {
+   "prompt": "What happens at jury duty?",
+   "expected": "jury-duty-navigator"
+  },
+  {
+   "prompt": "Prioritise what to write/fix.",
+   "expected": "kb-audit"
+  },
+  {
+   "prompt": "Screen-time and online rules that won't start a war with my kid.",
+   "expected": "kids-online-safety-plan"
+  },
+  {
+   "prompt": "Our dashboard exists but nobody acts on it.",
+   "expected": "kpi-tracker-design"
+  },
+  {
+   "prompt": "How does year-end tax settlement work in Korea? I changed jobs in July.",
+   "expected": "kr-year-end-tax-settlement"
+  },
+  {
+   "prompt": "Prepare the deviation record for QA",
+   "expected": "lab-deviation-record"
+  },
+  {
+   "prompt": "Write copy for our marketing site.",
+   "expected": "landing-page-copy"
+  },
+  {
+   "prompt": "What do I do before I leave my job?",
+   "expected": "last-two-weeks-handoff"
+  },
+  {
+   "prompt": "Is this release safe to ship?",
+   "expected": "launch-readiness"
+  },
+  {
+   "prompt": "Flag discrepancies between the bilingual versions",
+   "expected": "law-bilingual-clause-aligner"
+  },
+  {
+   "prompt": "Is this worth translating in full?",
+   "expected": "law-chinese-document-summary"
+  },
+  {
+   "prompt": "Does the offtake line up with the EPC contract?",
+   "expected": "law-concession-offtake-review"
+  },
+  {
+   "prompt": "Red flags for the board",
+   "expected": "law-dd-red-flag-report"
+  },
+  {
+   "prompt": "Brief the paralegals on document review",
+   "expected": "law-document-review-protocol"
+  },
+  {
+   "prompt": "First read of the design and build contract",
+   "expected": "law-epc-red-flag-review"
+  },
+  {
+   "prompt": "Who carries the risk if the supplier is late?",
+   "expected": "law-interface-risk-matrix"
+  },
+  {
+   "prompt": "Term list for the translators",
+   "expected": "law-matter-glossary"
+  },
+  {
+   "prompt": "Conditions timetable for an outbound deal",
+   "expected": "law-outbound-approval-questions"
+  },
+  {
+   "prompt": "Panel submission for a Chinese contractor",
+   "expected": "law-pitch-tailoring"
+  },
+  {
+   "prompt": "First project in the Gulf: questions for counsel",
+   "expected": "law-regional-counsel-question-pack"
+  },
+  {
+   "prompt": "Turn our advice into the client's internal paper",
+   "expected": "law-soe-approval-paper"
+  },
+  {
+   "prompt": "Review the notice to correct before we terminate",
+   "expected": "law-termination-notice-check"
+  },
+  {
+   "prompt": "Interview a Chinese-speaking witness for an English arbitration",
+   "expected": "law-witness-interview-guide"
+  },
+  {
+   "prompt": "What needs to happen this week?",
+   "expected": "layoff-financial-triage"
+  },
+  {
+   "prompt": "A real project to learn Python, scoped to a beginner.",
+   "expected": "learn-from-a-project"
+  },
+  {
+   "prompt": "Write a letter for my partner to read later.",
+   "expected": "legacy-letter"
+  },
+  {
+   "prompt": "Brief the credit risk committee.",
+   "expected": "lending-risk-brief"
+  },
+  {
+   "prompt": "What should the blockout prove?",
+   "expected": "level-design-brief"
+  },
+  {
+   "prompt": "Build a CRM messaging calendar.",
+   "expected": "lifecycle-crm-plan"
+  },
+  {
+   "prompt": "Find the gap for my thesis.",
+   "expected": "literature-review-builder"
+  },
+  {
+   "prompt": "Brief for a supplier call through an AI interpreter",
+   "expected": "live-translate-brief"
+  },
+  {
+   "prompt": "Set performance regression gates for CI.",
+   "expected": "load-testing-plan"
+  },
+  {
+   "prompt": "Write a getting-started guide for a codebase.",
+   "expected": "local-dev-setup"
+  },
+  {
+   "prompt": "Compare these two locations",
+   "expected": "location-recce-report"
+  },
+  {
+   "prompt": "Hand this research to an autonomous agent",
+   "expected": "long-task-handoff"
+  },
+  {
+   "prompt": "Turn these messy notes about why I love him into a letter.",
+   "expected": "love-letter-helper"
+  },
+  {
+   "prompt": "Making friends feels awkward and hard. Help.",
+   "expected": "make-friends-as-an-adult"
+  },
+  {
+   "prompt": "Taking over an existing team.",
+   "expected": "manager-first-90-days"
+  },
+  {
+   "prompt": "Am I making money selling snacks outside the school?",
+   "expected": "market-stall-pricing"
+  },
+  {
+   "prompt": "Write keyword-rich titles and bullets.",
+   "expected": "marketplace-listing-optimizer"
+  },
+  {
+   "prompt": "I'm sick of eating the same thing four days.",
+   "expected": "meal-prep-os"
+  },
+  {
+   "prompt": "Decode my hospital bill.",
+   "expected": "medical-bill-decoder"
+  },
+  {
+   "prompt": "Prepare a medication use review for this patient",
+   "expected": "medication-therapy-review"
+  },
+  {
+   "prompt": "Pull the context for my 1:1 and give me questions to ask.",
+   "expected": "meeting-prep-live"
+  },
+  {
+   "prompt": "Help me not shut down.",
+   "expected": "meltdown-map"
+  },
+  {
+   "prompt": "Engineer a menu for profitability.",
+   "expected": "menu-cost-engineer"
+  },
+  {
+   "prompt": "I inherited these metrics: can I trust them?",
+   "expected": "metric-gaslighting-detector"
+  },
+  {
+   "prompt": "I want to take 6 months off.",
+   "expected": "micro-retirement-planner"
+  },
+  {
+   "prompt": "How do we switch platforms safely?",
+   "expected": "migration-day-runbook"
+  },
+  {
+   "prompt": "What would a stranger need to re-run this?",
+   "expected": "ml-reproducibility-checklist"
+  },
+  {
+   "prompt": "Set rollback criteria for a model change.",
+   "expected": "model-migration-plan"
+  },
+  {
+   "prompt": "Help me break out of this stuck feeling.",
+   "expected": "momentum-map"
+  },
+  {
+   "prompt": "What should a morning brief read and ignore for a solo founder?",
+   "expected": "morning-brief-designer"
+  },
+  {
+   "prompt": "Everything's booked but I don't know what to pack when.",
+   "expected": "moving-house-checklist"
+  },
+  {
+   "prompt": "Prepare our MCP server for a connector review",
+   "expected": "muse-connector-brief"
+  },
+  {
+   "prompt": "Help me plan my day around my focus, not the clock.",
+   "expected": "my-energy-map"
+  },
+  {
+   "prompt": "What should I negotiate in this mutual NDA?",
+   "expected": "nda-analyser"
+  },
+  {
+   "prompt": "Introvert-friendly way to build professional connections.",
+   "expected": "networking-for-introverts"
+  },
+  {
+   "prompt": "What are the biggest mistakes new managers make and how do I avoid them?",
+   "expected": "new-manager-first-90-days"
+  },
+  {
+   "prompt": "Make my reading pile useful.",
+   "expected": "newsletter-digest-brief"
+  },
+  {
+   "prompt": "Abeg, break down how they arrived at this net pay.",
+   "expected": "ng-payslip-decoder"
+  },
+  {
+   "prompt": "What is missing from this non-conformance report?",
+   "expected": "non-conformance-report-draft"
+  },
+  {
+   "prompt": "Set me up a simple notes system, not an elaborate one.",
+   "expected": "note-taking-system"
+  },
+  {
+   "prompt": "Tidy my tasks DB: fill blanks, archive dead rows, fix statuses.",
+   "expected": "notion-db-hygiene"
+  },
+  {
+   "prompt": "Update this care plan after the patient fell last night.",
+   "expected": "nursing-care-plan"
+  },
+  {
+   "prompt": "What is still outstanding for the next shift from these notes?",
+   "expected": "nursing-shift-handover"
+  },
+  {
+   "prompt": "What photos should accompany this report?",
+   "expected": "object-condition-report"
+  },
+  {
+   "prompt": "Prepare a script for the verbal offer.",
+   "expected": "offer-letter"
+  },
+  {
+   "prompt": "Write a test matrix for sync",
+   "expected": "offline-sync-behaviour-spec"
+  },
+  {
+   "prompt": "Write activation messages for new users.",
+   "expected": "onboarding-copy"
+  },
+  {
+   "prompt": "Prepare an on-call handoff document.",
+   "expected": "oncall-runbook"
+  },
+  {
+   "prompt": "Give me a tl;dr brief of this product.",
+   "expected": "one-pager"
+  },
+  {
+   "prompt": "Map who reports to whom.",
+   "expected": "org-chart"
+  },
+  {
+   "prompt": "Get sign-off before drafting.",
+   "expected": "outline-before-prose"
+  },
+  {
+   "prompt": "Does my Instagram give away where I live?",
+   "expected": "oversharing-audit"
+  },
+  {
+   "prompt": "Convene an expert panel on this health-and-money decision.",
+   "expected": "panel-of-experts"
+  },
+  {
+   "prompt": "Raise a concern with a guardian.",
+   "expected": "parent-communication"
+  },
+  {
+   "prompt": "Reality-check these passive income ideas for me.",
+   "expected": "passive-income-reality-check"
+  },
+  {
+   "prompt": "Write a handover of my visiting for the next person",
+   "expected": "pastoral-visit-notes"
+  },
+  {
+   "prompt": "Check my paycheck for mistakes.",
+   "expected": "pay-stub-decoder"
+  },
+  {
+   "prompt": "Document performance regression policy.",
+   "expected": "performance-budget"
+  },
+  {
+   "prompt": "Help me prepare for a menopause appointment.",
+   "expected": "perimenopause-navigator"
+  },
+  {
+   "prompt": "What would smart advisors say?",
+   "expected": "personal-board-of-directors"
+  },
+  {
+   "prompt": "I start everything and complete nothing.",
+   "expected": "personal-wip-limits"
+  },
+  {
+   "prompt": "Help me phrase the questions I need answered about my methods chapter.",
+   "expected": "phd-supervisor-update"
+  },
+  {
+   "prompt": "Have we covered every deliverable?",
+   "expected": "photo-shot-list"
+  },
+  {
+   "prompt": "Write a note where the patient has not improved",
+   "expected": "physio-progress-note"
+  },
+  {
+   "prompt": "What do we need to transfer customer data out of China?",
+   "expected": "pipl-gdpr-crosswalk"
+  },
+  {
+   "prompt": "Shorten our onboarding assessment.",
+   "expected": "placement-test-design"
+  },
+  {
+   "prompt": "What should I actually get done today?",
+   "expected": "plan-my-day"
+  },
+  {
+   "prompt": "Turn these fixes into player language",
+   "expected": "player-patch-notes"
+  },
+  {
+   "prompt": "Review sprint health.",
+   "expected": "pm-weekly-review"
+  },
+  {
+   "prompt": "Write a polite follow-up",
+   "expected": "podcast-guest-pitch"
+  },
+  {
+   "prompt": "Write the episode description for the podcast apps.",
+   "expected": "podcast-show-notes"
+  },
+  {
+   "prompt": "Our policy doc is unreadable.",
+   "expected": "policy-drafter"
+  },
+  {
+   "prompt": "Prove I'm good at this with one page.",
+   "expected": "portfolio-page"
+  },
+  {
+   "prompt": "Simple daily routine to improve my posture.",
+   "expected": "posture-reset-plan"
+  },
+  {
+   "prompt": "What does this heads of terms leave open?",
+   "expected": "power-purchase-agreement-decoder"
+  },
+  {
+   "prompt": "Draft the PR body against main and match our template.",
+   "expected": "pr-description-live"
+  },
+  {
+   "prompt": "Attack this strategy before we commit.",
+   "expected": "premortem-assassin"
+  },
+  {
+   "prompt": "What do I say to the patient when I decline?",
+   "expected": "prescription-refusal-to-fill"
+  },
+  {
+   "prompt": "Turn this announcement into a press release: [paste notes]",
+   "expected": "press-release"
+  },
+  {
+   "prompt": "Name and describe a Free, Pro, and Enterprise plan for [product]",
+   "expected": "pricing-page-copy"
+  },
+  {
+   "prompt": "Help me quote without flinching.",
+   "expected": "pricing-your-services"
+  },
+  {
+   "prompt": "Draft this week's client update",
+   "expected": "procurement-tracker"
+  },
+  {
+   "prompt": "What do we need before this major update ships?",
+   "expected": "product-launch-checklist"
+  },
+  {
+   "prompt": "How do I find out if a food product I bought was recalled?",
+   "expected": "product-recall-check"
+  },
+  {
+   "prompt": "Translate this keeping the tone.",
+   "expected": "professional-translator"
+  },
+  {
+   "prompt": "Write the steering committee report for [project]",
+   "expected": "project-status-report"
+  },
+  {
+   "prompt": "Run the third step of the promote loop.",
+   "expected": "promoter-test"
+  },
+  {
+   "prompt": "How do I get consistent output from this prompt?",
+   "expected": "prompt-debugging"
+  },
+  {
+   "prompt": "Run the numbers on an investment property.",
+   "expected": "property-investment-analysis"
+  },
+  {
+   "prompt": "My proposals keep dying in review.",
+   "expected": "proposal-skeleton"
+  },
+  {
+   "prompt": "Write a price increase message",
+   "expected": "pt-pricing-and-packages"
+  },
+  {
+   "prompt": "How will we evaluate this event?",
+   "expected": "public-programme-plan"
+  },
+  {
+   "prompt": "Should I let Muse complete this purchase?",
+   "expected": "purchase-approval-check"
+  },
+  {
+   "prompt": "Summarise testing before we ship.",
+   "expected": "qa-release-signoff"
+  },
+  {
+   "prompt": "Make practice questions.",
+   "expected": "quiz-generator"
+  },
+  {
+   "prompt": "Improve an already-built knowledge assistant.",
+   "expected": "rag-architecture-review"
+  },
+  {
+   "prompt": "How do I actually improve at ranked?",
+   "expected": "ranked-climb-coach"
+  },
+  {
+   "prompt": "Help me get more out of the books I read.",
+   "expected": "reading-retention-system"
+  },
+  {
+   "prompt": "Does this doc have receipts?",
+   "expected": "receipts-audit"
+  },
+  {
+   "prompt": "A recovery day that isn't just errands.",
+   "expected": "recovery-day-planner"
+  },
+  {
+   "prompt": "Design tiers for my service",
+   "expected": "recurring-service-plan-offer"
+  },
+  {
+   "prompt": "What is the process for making someone redundant in the UK?",
+   "expected": "redundancy-consultation"
+  },
+  {
+   "prompt": "Recommend someone for a job.",
+   "expected": "reference-letter"
+  },
+  {
+   "prompt": "How do I ask my university alumni at Tencent for a referral?",
+   "expected": "referral-request"
+  },
+  {
+   "prompt": "Use the 'what would I regret at 80' lens on this.",
+   "expected": "regret-minimizer"
+  },
+  {
+   "prompt": "Which statements here need assurance?",
+   "expected": "regulatory-submission-narrative"
+  },
+  {
+   "prompt": "Should I submit to playlists?",
+   "expected": "release-day-countdown"
+  },
+  {
+   "prompt": "Create a renewal and expansion plan for [Account]",
+   "expected": "renewal-playbook"
+  },
+  {
+   "prompt": "How long until buying breaks even?",
+   "expected": "rent-vs-buy"
+  },
+  {
+   "prompt": "What are my options if repairs never happen?",
+   "expected": "repair-request-escalation"
+  },
+  {
+   "prompt": "The council won't fix this: what now?",
+   "expected": "report-a-hazard"
+  },
+  {
+   "prompt": "Review my resignation email.",
+   "expected": "resignation-letter"
+  },
+  {
+   "prompt": "A customer was promised a refund call by 5 pm. Put that in the handover properly.",
+   "expected": "retail-shift-handover"
+  },
+  {
+   "prompt": "How often should we retrain?",
+   "expected": "retraining-and-rollback-policy"
+  },
+  {
+   "prompt": "Write my CV for a returnship programme.",
+   "expected": "returner-cv"
+  },
+  {
+   "prompt": "Check that my rebuttal letter matches the revised manuscript.",
+   "expected": "reviewer-rebuttal-letter"
+  },
+  {
+   "prompt": "Decide which bidder to award.",
+   "expected": "rfp-scoring-matrix"
+  },
+  {
+   "prompt": "Apply an objective framework to a list of competing ideas.",
+   "expected": "rice-prioritisation"
+  },
+  {
+   "prompt": "Communicate quarterly plans to execs.",
+   "expected": "roadmap-presentation"
+  },
+  {
+   "prompt": "What's our revert plan if the pricing change goes sideways?",
+   "expected": "rollback-plan"
+  },
+  {
+   "prompt": "Make grading more objective.",
+   "expected": "rubric-builder"
+  },
+  {
+   "prompt": "Prepare an incident response playbook.",
+   "expected": "runbook-writer"
+  },
+  {
+   "prompt": "Build a SaaS metrics snapshot for the board.",
+   "expected": "saas-metrics"
+  },
+  {
+   "prompt": "Is this job offer's salary fair for my experience?",
+   "expected": "salary-benchmarking"
+  },
+  {
+   "prompt": "Script the talk track and aha moments for our product demo",
+   "expected": "sales-demo-script"
+  },
+  {
+   "prompt": "Which samples have no owner?",
+   "expected": "sample-inventory-map"
+  },
+  {
+   "prompt": "Protect the roadmap from a pet feature.",
+   "expected": "saying-no-kindly"
+  },
+  {
+   "prompt": "Make this page eligible for star ratings in search.",
+   "expected": "schema-markup"
+  },
+  {
+   "prompt": "Write a change order email.",
+   "expected": "scope-creep-response"
+  },
+  {
+   "prompt": "Sublet my flat in Stockholm",
+   "expected": "se-andrahand-uthyrning-check"
+  },
+  {
+   "prompt": "My phone's gone and it had my authenticator app on it.",
+   "expected": "secure-a-lost-phone"
+  },
+  {
+   "prompt": "Draft answers to this security review and list our gaps.",
+   "expected": "security-questionnaire-autofill"
+  },
+  {
+   "prompt": "Turn my year into a performance self-review.",
+   "expected": "self-review"
+  },
+  {
+   "prompt": "Build a content strategy brief for [topic]",
+   "expected": "seo-content-brief"
+  },
+  {
+   "prompt": "Onboard a new service to a service registry.",
+   "expected": "service-catalog-entry"
+  },
+  {
+   "prompt": "Where can I fit an urgent job this week?",
+   "expected": "service-round-schedule"
+  },
+  {
+   "prompt": "Who owns all these folders?",
+   "expected": "shared-drive-cleanup"
+  },
+  {
+   "prompt": "Should we ship on Friday or slip a week?",
+   "expected": "ship-or-slip"
+  },
+  {
+   "prompt": "Gut-check this message for me.",
+   "expected": "should-i-send-this"
+  },
+  {
+   "prompt": "What comes first legally and financially?",
+   "expected": "side-business-setup"
+  },
+  {
+   "prompt": "Should I use CPF or cash for my HDB down payment?",
+   "expected": "singapore-cpf-explainer"
+  },
+  {
+   "prompt": "Standardise our site diary format",
+   "expected": "site-daily-record"
+  },
+  {
+   "prompt": "Get the file ready for the claims consultant",
+   "expected": "site-monthly-record-pack"
+  },
+  {
+   "prompt": "Write a customer summary of the scope",
+   "expected": "site-survey-job-scope"
+  },
+  {
+   "prompt": "Assess whether an instruction file is safe to run.",
+   "expected": "skill-security-auditor"
+  },
+  {
+   "prompt": "Build an actual .pptx pitch deck.",
+   "expected": "slide-deck"
+  },
+  {
+   "prompt": "I never know how to end a conversation politely.",
+   "expected": "small-talk-survival"
+  },
+  {
+   "prompt": "Structure a paid social funnel for [offer]",
+   "expected": "social-ad-campaign"
+  },
+  {
+   "prompt": "Is anything in this note opinion stated as fact?",
+   "expected": "social-work-case-note"
+  },
+  {
+   "prompt": "Prepare a supply review readout.",
+   "expected": "sop-meeting-prep"
+  },
+  {
+   "prompt": "Verify this stat before the deck.",
+   "expected": "source-triangulation"
+  },
+  {
+   "prompt": "What should I make flashcards for vs. not?",
+   "expected": "spaced-repetition-setup"
+  },
+  {
+   "prompt": "Review our evaluation setup",
+   "expected": "split-and-leakage-review"
+  },
+  {
+   "prompt": "Help me pace with my chronic illness.",
+   "expected": "spoon-planner"
+  },
+  {
+   "prompt": "Is this sheet safe to build on?",
+   "expected": "spreadsheet-audit"
+  },
+  {
+   "prompt": "Produce a team-facing sprint overview.",
+   "expected": "sprint-brief"
+  },
+  {
+   "prompt": "Produce a retrospective data analysis.",
+   "expected": "sprint-velocity-analysis"
+  },
+  {
+   "prompt": "Plan stakeholder conversations for a major initiative.",
+   "expected": "stakeholder-influence-mapper"
+  },
+  {
+   "prompt": "Rewrite our SOP in step, key point, reason format",
+   "expected": "standard-work-instruction"
+  },
+  {
+   "prompt": "Decide whether something is worth building.",
+   "expected": "startup-idea-validator"
+  },
+  {
+   "prompt": "Make the rollup write itself.",
+   "expected": "status-report-pipeline"
+  },
+  {
+   "prompt": "How do we handle deliveries that arrive during the count?",
+   "expected": "stock-take-plan"
+  },
+  {
+   "prompt": "Daily shop health check",
+   "expected": "store-watch"
+  },
+  {
+   "prompt": "Make the roadmap tell a story.",
+   "expected": "strategic-narrative-generator"
+  },
+  {
+   "prompt": "Write grading comments.",
+   "expected": "student-feedback"
+  },
+  {
+   "prompt": "Organize this course material.",
+   "expected": "study-notes-synthesizer"
+  },
+  {
+   "prompt": "What recurring charges am I forgetting?",
+   "expected": "subscription-audit"
+  },
+  {
+   "prompt": "Fix the reading speed of these captions.",
+   "expected": "subtitle-caption"
+  },
+  {
+   "prompt": "Decide whether to escalate.",
+   "expected": "supplier-scorecard"
+  },
+  {
+   "prompt": "Write the tier-1 response procedure.",
+   "expected": "support-runbook"
+  },
+  {
+   "prompt": "I need a quadrant chart of these options as one HTML file.",
+   "expected": "svg-diagram-studio"
+  },
+  {
+   "prompt": "Architect a solution at scale.",
+   "expected": "system-design-interview"
+  },
+  {
+   "prompt": "What should I actually work on?",
+   "expected": "task-triage-matrix"
+  },
+  {
+   "prompt": "'do this with TDD' / write the test first.",
+   "expected": "tdd-workflow"
+  },
+  {
+   "prompt": "Plan a workshop on [topic] for [group]",
+   "expected": "teaching-lesson-plan"
+  },
+  {
+   "prompt": "Create a quarterly team health check template",
+   "expected": "team-health-check"
+  },
+  {
+   "prompt": "Build a debt reduction roadmap.",
+   "expected": "technical-debt-register"
+  },
+  {
+   "prompt": "Why does nobody use our templates?",
+   "expected": "template-designer"
+  },
+  {
+   "prompt": "Plan testing for a feature.",
+   "expected": "test-strategy-doc"
+  },
+  {
+   "prompt": "2-minute launch for cleaning my room.",
+   "expected": "the-2-minute-launch"
+  },
+  {
+   "prompt": "Prep me for the DD call.",
+   "expected": "the-due-diligence-call"
+  },
+  {
+   "prompt": "What will the insurance company try?",
+   "expected": "the-insurance-adjuster"
+  },
+  {
+   "prompt": "If I could only do one thing this week, what should it be?",
+   "expected": "the-one-thing"
+  },
+  {
+   "prompt": "Rehearse my three minutes.",
+   "expected": "the-planning-committee"
+  },
+  {
+   "prompt": "As the second half of a drafting duet: run any writing skill.",
+   "expected": "the-ruthless-editor"
+  },
+  {
+   "prompt": "Talk me through both extremes on whether this is worth it.",
+   "expected": "the-skeptic-and-the-believer"
+  },
+  {
+   "prompt": "Write a letter to my successor.",
+   "expected": "the-time-capsule"
+  },
+  {
+   "prompt": "Practice my student visa questions.",
+   "expected": "the-visa-interview"
+  },
+  {
+   "prompt": "Make a staying-well plan from what she told me",
+   "expected": "therapy-ending-summary"
+  },
+  {
+   "prompt": "What should I leave out of this letter?",
+   "expected": "therapy-referrer-letter"
+  },
+  {
+   "prompt": "Draft a counselling care plan with a review date",
+   "expected": "therapy-treatment-plan"
+  },
+  {
+   "prompt": "Set a rule for sharing other people's details",
+   "expected": "third-party-consent-check"
+  },
+  {
+   "prompt": "Apply STRIDE to a design.",
+   "expected": "threat-model"
+  },
+  {
+   "prompt": "Strip the filler from agent-to-agent messages.",
+   "expected": "token-diet"
+  },
+  {
+   "prompt": "Assess the risk of tooling before the design is frozen.",
+   "expected": "tooling-risk-assessment"
+  },
+  {
+   "prompt": "How do I quote a day rate vs fixed?",
+   "expected": "trade-quote-builder"
+  },
+  {
+   "prompt": "Have the cost conversation in a vet practice.",
+   "expected": "treatment-plan-estimate"
+  },
+  {
+   "prompt": "Help me plan a relaxed week in the mountains.",
+   "expected": "trip-planner"
+  },
+  {
+   "prompt": "Is a first/second-gen immigrant?",
+   "expected": "two-worlds-translator"
+  },
+  {
+   "prompt": "Does ui-ux-pro-max need Python?",
+   "expected": "ui-ux-pro-max-pointer"
+  },
+  {
+   "prompt": "What do I do if the reply is poor?",
+   "expected": "uk-nhs-complaint-letter"
+  },
+  {
+   "prompt": "What am I missing for my tax return?",
+   "expected": "uk-self-assessment-records-prep"
+  },
+  {
+   "prompt": "Is there really free money owed to me, or is that a scam?",
+   "expected": "unclaimed-money-tracer"
+  },
+  {
+   "prompt": "Users are angry about hitting limits; redesign it",
+   "expected": "usage-meter-design"
+  },
+  {
+   "prompt": "Find friction and drop-off points.",
+   "expected": "user-journey-map"
+  },
+  {
+   "prompt": "Write screener questions for [target user type]",
+   "expected": "ux-research-plan"
+  },
+  {
+   "prompt": "Write a care sheet from these maker instructions",
+   "expected": "variation-and-handover-pack"
+  },
+  {
+   "prompt": "Make this procurement decision defensible.",
+   "expected": "vendor-comparison-matrix"
+  },
+  {
+   "prompt": "Decide what due diligence a new tool needs.",
+   "expected": "vendor-security-review"
+  },
+  {
+   "prompt": "Re-check these security findings and tell me which are real.",
+   "expected": "verified-security-audit"
+  },
+  {
+   "prompt": "Check my app for the usual mistakes",
+   "expected": "vibe-app-launch-audit"
+  },
+  {
+   "prompt": "Build a repeatable system for creating high-reach content",
+   "expected": "viral-content-framework"
+  },
+  {
+   "prompt": "Build a VoC taxonomy and monthly readout",
+   "expected": "voice-of-customer-program"
+  },
+  {
+   "prompt": "Prepare a voyage summary for the charterer",
+   "expected": "voyage-report-digest"
+  },
+  {
+   "prompt": "Retailer and manufacturer keep pointing at each other. What now?",
+   "expected": "warranty-claim"
+  },
+  {
+   "prompt": "Write a WeChat Official Account article about our product launch.",
+   "expected": "wechat-article"
+  },
+  {
+   "prompt": "Fix my wedding speech draft.",
+   "expected": "wedding-speech"
+  },
+  {
+   "prompt": "Give me a version to read out on the day",
+   "expected": "weekly-notice-sheet"
+  },
+  {
+   "prompt": "Advise an owner on routine care for a puppy/kitten/adult/senior pet.",
+   "expected": "wellness-plan"
+  },
+  {
+   "prompt": "What needs to happen this week?",
+   "expected": "when-someone-dies"
+  },
+  {
+   "prompt": "Turn this napkin sketch into a spec.",
+   "expected": "whiteboard-to-spec"
+  },
+  {
+   "prompt": "Smart things to do with a tax refund?",
+   "expected": "windfall-plan"
+  },
+  {
+   "prompt": "Turn this into a proper Word document.",
+   "expected": "word-document"
+  },
+  {
+   "prompt": "What's the UTC offset somewhere?",
+   "expected": "world-clock"
+  },
+  {
+   "prompt": "Write a Xiaohongshu note about my new standing desk.",
+   "expected": "xiaohongshu-note"
+  },
+  {
+   "prompt": "Fill in the YouTube upload form for me.",
+   "expected": "youtube-title-and-description"
+  }
+ ]
+}
