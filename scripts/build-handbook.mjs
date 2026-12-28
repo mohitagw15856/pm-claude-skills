@@ -91,6 +91,8 @@ const html = `<!DOCTYPE html>
   .skill-body h3 { font-size: 14px; }
   .skill-body code { background: rgba(217,119,87,.1); padding: 1px 5px; border-radius: 4px; font-size: 12.5px; }
   .skill-body pre { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px; overflow-x: auto; font-size: 12px; }
+  .book pre { max-width: 100%; overflow-x: auto; } .book { overflow-wrap: anywhere; }
+  @media (max-width: 820px) { .book pre, .book pre code { white-space: pre-wrap; overflow-wrap: anywhere; } }
   .skill-body table { border-collapse: collapse; font-size: 13px; } .skill-body td, .skill-body th { border: 1px solid var(--border); padding: 5px 9px; }
   .alm-skill { margin: 22px 0; }
   .alm-skill h4 { margin: 0 0 6px; font-size: 14.5px; color: var(--accent); }

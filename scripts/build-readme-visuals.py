@@ -191,12 +191,12 @@ def agents(c):
 
 def releases(c):
     W,H=920,340
-    rel=[("v93.0.0","25 Dec","Sharp tools",["Ten checks, no model","Beijing desk, two matters","Memory, replay, signatures"],c['muted']),
-         ("v94.0.0","25 Dec","Proof and a face",["Library measured, no model","Routing benchmark, tiers","A mascot for the project"],c['blue']),
-         ("v95.0.0","25 Dec","Simo everywhere",["Ask Simo, mistake museum","Stickers, comics, a studio","A shorter README"],c['purple']),
-         ("v96.0.0","27 Dec","Simo's world",["A pause before an agent acts","Invoices, payslips, leases","Puzzles, a course, a cast"],c['green'])]
+    rel=[("v94.0.0","25 Dec","Proof and a face",["Library measured, no model","Routing benchmark, tiers","A mascot for the project"],c['muted']),
+         ("v95.0.0","25 Dec","Simo everywhere",["Ask Simo, mistake museum","Stickers, comics, a studio","A shorter README"],c['blue']),
+         ("v96.0.0","27 Dec","Simo's world",["A pause before an agent acts","Invoices, payslips, leases","Puzzles, a course, a cast"],c['purple']),
+         ("v97.0.0","28 Dec","Simo's office",["Twenty rooms, a bar exam","Routing test on 500 requests","A sponsor room and a pledge"],c['green'])]
     o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" {FONT}>',
-       "<title>Recent releases: v93.0.0 Sharp tools (25 December), v94.0.0 Proof and a face (25 December), v95.0.0 Simo everywhere (25 December) and v96.0.0 Simo's world (27 December), the latest.</title>",
+       "<title>Recent releases: v94.0.0 Proof and a face (25 December), v95.0.0 Simo everywhere (25 December), v96.0.0 Simo's world (27 December) and v97.0.0 Simo's office (28 December), the latest.</title>",
        f'<rect width="{W}" height="{H}" rx="16" fill="{c["bg"]}"/>',
        f'<text x="{W//2}" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="{c["text"]}">What\'s new, release by release</text>',
        f'<line x1="70" y1="96" x2="850" y2="96" stroke="{c["border"]}" stroke-width="4" stroke-linecap="round"/>']

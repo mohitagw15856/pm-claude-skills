@@ -1,0 +1,155 @@
+{
+ "_comment": "Thirty tasks for the blind study in docs/STUDY.md: the first thirty requests of evals/routing/en.json, each with the skill it was written for.",
+ "tasks": [
+  {
+   "id": "t01",
+   "request": "we're building a referral feature next quarter and eng wants a proper spec before they start",
+   "skill": "prd-template"
+  },
+  {
+   "id": "t02",
+   "request": "here's my messy notes from this morning's call, turn them into something I can send round with owners and dates",
+   "skill": "meeting-notes"
+  },
+  {
+   "id": "t03",
+   "request": "we have 9 engineers, two on holiday, help me work out what we can commit to in the next two weeks",
+   "skill": "sprint-planning"
+  },
+  {
+   "id": "t04",
+   "request": "leadership wants goals for Q2 with measurable results under each one",
+   "skill": "okr-builder"
+  },
+  {
+   "id": "t05",
+   "request": "list everything that could go wrong with this migration, how likely, how bad, and who owns each",
+   "skill": "risk-register"
+  },
+  {
+   "id": "t06",
+   "request": "nobody knows who signs off and who just needs telling on this launch, sort that out",
+   "skill": "raci-matrix"
+  },
+  {
+   "id": "t07",
+   "request": "checkout was down for 47 minutes last night, I need the blameless write-up with timeline and root cause",
+   "skill": "incident-postmortem"
+  },
+  {
+   "id": "t08",
+   "request": "boil this 30 page report down to one page the CEO will actually read",
+   "skill": "executive-summary"
+  },
+  {
+   "id": "t09",
+   "request": "three rivals just shipped the same thing as us, compare them properly",
+   "skill": "competitive-analysis"
+  },
+  {
+   "id": "t10",
+   "request": "we're announcing the funding round Tuesday, draft the announcement for journalists",
+   "skill": "press-release"
+  },
+  {
+   "id": "t11",
+   "request": "write the advert for a senior backend role, inclusive wording, clear about what the job is",
+   "skill": "job-description-writer"
+  },
+  {
+   "id": "t12",
+   "request": "I need a scorecard so all five interviewers judge candidates on the same things",
+   "skill": "hiring-rubric"
+  },
+  {
+   "id": "t13",
+   "request": "it's appraisal season and I have to write balanced feedback for a report who had a mixed year",
+   "skill": "performance-review"
+  },
+  {
+   "id": "t14",
+   "request": "new starter joins Monday, give me a first three months plan for her",
+   "skill": "onboarding-plan"
+  },
+  {
+   "id": "t15",
+   "request": "group users by signup month and show me how many are still around after 3 and 6 months",
+   "skill": "cohort-analysis"
+  },
+  {
+   "id": "t16",
+   "request": "customers keep cancelling in month two and I don't know why, structure the investigation",
+   "skill": "churn-analysis"
+  },
+  {
+   "id": "t17",
+   "request": "how many visitors do I need before I can trust the result of testing two button colours",
+   "skill": "ab-test-planner"
+  },
+  {
+   "id": "t18",
+   "request": "should we charge per seat or per usage, and where do the tiers go",
+   "skill": "pricing-strategy"
+  },
+  {
+   "id": "t19",
+   "request": "monthly email to our backers: numbers, wins, problems and what we need from them",
+   "skill": "investor-update"
+  },
+  {
+   "id": "t20",
+   "request": "applying to a foundation for funding for our literacy programme, help with the application",
+   "skill": "grant-proposal"
+  },
+  {
+   "id": "t21",
+   "request": "a supplier sent a confidentiality agreement, tell me clause by clause what I'm agreeing to",
+   "skill": "nda-analyser"
+  },
+  {
+   "id": "t22",
+   "request": "read this services agreement and flag anything risky before I sign",
+   "skill": "contract-review"
+  },
+  {
+   "id": "t23",
+   "request": "this query has four joins and a window function and I can't tell what it does",
+   "skill": "sql-query-explainer"
+  },
+  {
+   "id": "t24",
+   "request": "I want to propose moving us to event sourcing and get comments from the other teams first",
+   "skill": "rfc-writer"
+  },
+  {
+   "id": "t25",
+   "request": "write the step by step for restarting the payments worker so whoever is paged at 3am can follow it",
+   "skill": "runbook-writer"
+  },
+  {
+   "id": "t26",
+   "request": "walk through how someone could attack our new upload service, spoofing, tampering and the rest",
+   "skill": "security-threat-model"
+  },
+  {
+   "id": "t27",
+   "request": "we expect ten times the traffic on Black Friday, plan how we prove the system copes",
+   "skill": "load-testing-plan"
+  },
+  {
+   "id": "t28",
+   "request": "need to split the users table without taking the site down",
+   "skill": "database-migration-plan"
+  },
+  {
+   "id": "t29",
+   "request": "here are 60 commits since the last tag, turn them into notes customers can read",
+   "skill": "changelog-generator"
+  },
+  {
+   "id": "t30",
+   "request": "I've finished the branch, write up what changed and why for the reviewers",
+   "skill": "pr-description-writer"
+  }
+ ]
+}

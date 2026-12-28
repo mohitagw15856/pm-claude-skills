@@ -1,8 +1,8 @@
 {
  "cases": 60,
- "top1": 0.217,
- "top3": 0.5,
- "top5": 0.567,
+ "top1": 0.433,
+ "top3": 0.683,
+ "top5": 0.717,
  "misses": [
   {
    "prompt": "we're building a referral feature next quarter and eng wants a proper spec before they start",
@@ -11,16 +11,6 @@
     "qbr-deck",
     "feature-definition-spec",
     "figma-design-brief"
-   ],
-   "rank": null
-  },
-  {
-   "prompt": "here's my messy notes from this morning's call, turn them into something I can send round with owners and dates",
-   "expected": "meeting-notes",
-   "got": [
-    "meeting-action-extractor",
-    "candidate-scorecard",
-    "service-round-schedule"
    ],
    "rank": null
   },
@@ -43,16 +33,6 @@
     "pip-writer"
    ],
    "rank": 2
-  },
-  {
-   "prompt": "list everything that could go wrong with this migration, how likely, how bad, and who owns each",
-   "expected": "risk-register",
-   "got": [
-    "premortem-assassin",
-    "microservices-decomposition",
-    "deprecation-comms-plan"
-   ],
-   "rank": null
   },
   {
    "prompt": "nobody knows who signs off and who just needs telling on this launch, sort that out",
@@ -95,16 +75,6 @@
    "rank": 3
   },
   {
-   "prompt": "I need a scorecard so all five interviewers judge candidates on the same things",
-   "expected": "hiring-rubric",
-   "got": [
-    "engineering-hiring-rubric",
-    "candidate-scorecard",
-    "hiring-rubric"
-   ],
-   "rank": 3
-  },
-  {
    "prompt": "it's appraisal season and I have to write balanced feedback for a report who had a mixed year",
    "expected": "performance-review",
    "got": [
@@ -119,10 +89,10 @@
    "expected": "onboarding-plan",
    "got": [
     "hobby-starter-kit",
-    "apprentice-first-week",
-    "credit-from-scratch"
+    "onboarding-plan",
+    "apprentice-first-week"
    ],
-   "rank": null
+   "rank": 2
   },
   {
    "prompt": "group users by signup month and show me how many are still around after 3 and 6 months",
@@ -155,26 +125,6 @@
    "rank": null
   },
   {
-   "prompt": "should we charge per seat or per usage, and where do the tiers go",
-   "expected": "pricing-strategy",
-   "got": [
-    "agent-era-pricing",
-    "usage-based-pricing-model",
-    "usage-meter-design"
-   ],
-   "rank": 4
-  },
-  {
-   "prompt": "monthly email to our backers: numbers, wins, problems and what we need from them",
-   "expected": "investor-update",
-   "got": [
-    "all-hands-deck",
-    "investor-update",
-    "financial-checkup"
-   ],
-   "rank": 2
-  },
-  {
    "prompt": "applying to a foundation for funding for our literacy programme, help with the application",
    "expected": "grant-proposal",
    "got": [
@@ -185,82 +135,22 @@
    "rank": 2
   },
   {
-   "prompt": "read this services agreement and flag anything risky before I sign",
-   "expected": "contract-review",
-   "got": [
-    "contract-red-flags",
-    "vendor-contract-checklist",
-    "severance-agreement-decoder"
-   ],
-   "rank": null
-  },
-  {
-   "prompt": "this query has four joins and a window function and I can't tell what it does",
-   "expected": "sql-query-explainer",
-   "got": [
-    "sql-optimizer",
-    "sql-query-explainer",
-    "database-schema-design"
-   ],
-   "rank": 2
-  },
-  {
    "prompt": "I want to propose moving us to event sourcing and get comments from the other teams first",
    "expected": "rfc-writer",
    "got": [
     "calendar-defrag",
-    "speak-at-the-council",
-    "rfp-scoring-matrix"
+    "rfc-writer",
+    "speak-at-the-council"
    ],
-   "rank": null
-  },
-  {
-   "prompt": "write the step by step for restarting the payments worker so whoever is paged at 3am can follow it",
-   "expected": "runbook-writer",
-   "got": [
-    "agent-kill-switch-plan",
-    "oncall-runbook",
-    "br-ferias-decimo-terceiro-check"
-   ],
-   "rank": 5
-  },
-  {
-   "prompt": "we expect ten times the traffic on Black Friday, plan how we prove the system copes",
-   "expected": "load-testing-plan",
-   "got": [
-    "chess-opening-coach",
-    "promotion-plan",
-    "open-house-plan"
-   ],
-   "rank": null
-  },
-  {
-   "prompt": "need to split the users table without taking the site down",
-   "expected": "database-migration-plan",
-   "got": [
-    "site-check",
-    "cell-capacity-planning-note",
-    "action-feature-launch-gate"
-   ],
-   "rank": null
+   "rank": 2
   },
   {
    "prompt": "here are 60 commits since the last tag, turn them into notes customers can read",
    "expected": "changelog-generator",
    "got": [
     "changelog-from-commits",
-    "github-repo-vitals",
-    "changelog-for-humans"
-   ],
-   "rank": null
-  },
-  {
-   "prompt": "I've finished the branch, write up what changed and why for the reviewers",
-   "expected": "pr-description-writer",
-   "got": [
-    "pr-description-live",
-    "pr-description-writer",
-    "pr-description"
+    "changelog-generator",
+    "github-repo-vitals"
    ],
    "rank": 2
   },
@@ -283,16 +173,6 @@
     "cs-health-scorecard"
    ],
    "rank": 2
-  },
-  {
-   "prompt": "I'm talking to eight users next week, what do I ask so I don't lead them",
-   "expected": "discovery-interview-guide",
-   "got": [
-    "qbr-deck",
-    "cn-exam-results-talk",
-    "the-ick-decoder"
-   ],
-   "rank": null
   },
   {
    "prompt": "I have a ranked list of initiatives, turn it into a story about where we're going this year",
@@ -325,22 +205,12 @@
    "rank": 2
   },
   {
-   "prompt": "a prospect asked for a formal written offer with scope, price and timeline",
-   "expected": "proposal-writer",
-   "got": [
-    "client-red-flags",
-    "client-discovery",
-    "proposal-writer"
-   ],
-   "rank": 3
-  },
-  {
    "prompt": "contract is up in 90 days and they've gone quiet, plan how we keep them",
    "expected": "renewal-playbook",
    "got": [
     "manager-first-90-days",
-    "onboarding-plan",
-    "new-manager-first-90-days"
+    "new-manager-first-90-days",
+    "onboarding-plan"
    ],
    "rank": null
   },
@@ -476,18 +346,18 @@
   }
  ],
  "descriptions_only": {
-  "top1": 0.133,
-  "top3": 0.3,
-  "top5": 0.35
+  "top1": 0.4,
+  "top3": 0.567,
+  "top5": 0.6
  },
  "keyword": {
-  "top1": 0.033,
-  "top3": 0.1,
-  "top5": 0.117
+  "top1": 0.183,
+  "top3": 0.333,
+  "top5": 0.367
  },
  "cost": {
-  "all_tokens": 236085,
-  "mean_shortlist_tokens": 569,
+  "all_tokens": 236459,
+  "mean_shortlist_tokens": 572,
   "saving": 0.9976
  }
 }

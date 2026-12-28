@@ -12,9 +12,9 @@ An agent that loads every description before choosing a skill pays this on every
 
 | Measure | Value |
 |---|---|
-| All descriptions together | about 237,892 tokens (936,446 characters) |
-| Share of a 200,000-token window | 118.9% |
-| Median description | 495 characters |
+| All descriptions together | about 238,288 tokens (938,037 characters) |
+| Share of a 200,000-token window | 119.1% |
+| Median description | 496 characters |
 | Descriptions over 1,024 characters | 0 |
 | Ceiling this repository holds itself to | 243,000 tokens in total, 1,024 characters each |
 

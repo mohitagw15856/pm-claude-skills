@@ -215,19 +215,19 @@ cp -r pm-claude-skills/skills-i18n/zh-TW/tw-labour-standards ~/.claude/skills/
 把你的產品放到使用這個技能庫的產品經理、工程師、創業者和營運人員面前。共有六個贊助位，每個贊助位在約定期限內只給一家贊助方。
 
 <!-- sponsor-reach:start (written by scripts/sponsor-report.mjs --update-docs) -->
-資料截至 2026年11月30日：
+資料截至 2026年12月28日：
 
 | 指標 | 數值 | 來源 |
 |---|---:|---|
-| GitHub 星標 | 1,619 | GitHub |
-| Fork 數 | 296 | GitHub |
-| 儲存庫頁面瀏覽量（近 14 天） | 14,246 | GitHub 流量統計 |
-| 儲存庫不重複訪客（近 14 天） | 6,706 | GitHub 流量統計 |
-| 儲存庫首頁瀏覽量，也就是 README 橫幅所在頁面（近 14 天） | 1,783 (1,351 不重複訪客) | GitHub 流量統計 |
-| npm 下載量（近 7 天） | 2,269 | npm |
-| npm 下載量（近 30 天） | 11,626 | npm |
+| GitHub 星標 | 1,742 | GitHub |
+| Fork 數 | 321 | GitHub |
+| 儲存庫頁面瀏覽量（近 14 天） | 15,156 | GitHub 流量統計 |
+| 儲存庫不重複訪客（近 14 天） | 7,711 | GitHub 流量統計 |
+| 儲存庫首頁瀏覽量，也就是 README 橫幅所在頁面（近 14 天） | 2,061 (1,487 不重複訪客) | GitHub 流量統計 |
+| npm 下載量（近 7 天） | 12,200 | npm |
+| npm 下載量（近 30 天） | 48,583 | npm |
 
-這 14 天裡最大的訪客來源：Google，4,647 次瀏覽。
+這 14 天裡最大的訪客來源：Google，5,021 次瀏覽。
 <!-- sponsor-reach:end -->
 
 | 可預訂的位置 | 顯示在哪裡 |

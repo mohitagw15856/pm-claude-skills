@@ -1,6 +1,6 @@
 {
   "_comment": "Built by scripts/contributors-record.mjs. Do not edit by hand.",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-28",
   "people": [
     {
       "login": "thejesh23",
@@ -77,6 +77,135 @@
           "number": 195,
           "title": "fix(lib/scheduler): escape XML in plist and shell-quote crontab values",
           "merged": "2026-07-21"
+        }
+      ]
+    },
+    {
+      "login": "EminBudak",
+      "count": 2,
+      "first": "2026-11-10",
+      "latest": "2026-12-18",
+      "pulls": [
+        {
+          "number": 501,
+          "title": "community: add easybrandkit",
+          "merged": "2026-11-10"
+        },
+        {
+          "number": 597,
+          "title": "community: point easybrandkit at MakersMCP/easybrandkit",
+          "merged": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "login": "brucehu-create",
+      "count": 2,
+      "first": "2026-12-27",
+      "latest": "2026-12-27",
+      "pulls": [
+        {
+          "number": 620,
+          "title": "community: three teacher skills and three directory rows",
+          "merged": "2026-12-27"
+        },
+        {
+          "number": 620,
+          "title": "community: three teacher skills and three directory rows",
+          "merged": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "login": "liuxiaopai-ai",
+      "count": 2,
+      "first": "2026-12-27",
+      "latest": "2026-12-27",
+      "pulls": [
+        {
+          "number": 620,
+          "title": "community: three teacher skills and three directory rows",
+          "merged": "2026-12-27"
+        },
+        {
+          "number": 620,
+          "title": "community: three teacher skills and three directory rows",
+          "merged": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "login": "real-Darkshadow",
+      "count": 2,
+      "first": "2026-12-27",
+      "latest": "2026-12-27",
+      "pulls": [
+        {
+          "number": 620,
+          "title": "community: three teacher skills and three directory rows",
+          "merged": "2026-12-27"
+        },
+        {
+          "number": 620,
+          "title": "community: three teacher skills and three directory rows",
+          "merged": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "login": "runshouse",
+      "count": 2,
+      "first": "2026-12-27",
+      "latest": "2026-12-27",
+      "pulls": [
+        {
+          "number": 620,
+          "title": "community: three teacher skills and three directory rows",
+          "merged": "2026-12-27"
+        },
+        {
+          "number": 620,
+          "title": "community: three teacher skills and three directory rows",
+          "merged": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "login": "MatrixNeoKozak",
+      "count": 1,
+      "first": "2026-06-18",
+      "latest": "2026-06-18",
+      "pulls": [
+        {
+          "number": 54,
+          "title": "fix: guard install path + robust frontmatter parsing (#47)",
+          "merged": "2026-06-18"
+        }
+      ]
+    },
+    {
+      "login": "prajwal-28",
+      "count": 1,
+      "first": "2026-06-18",
+      "latest": "2026-06-18",
+      "pulls": [
+        {
+          "number": 56,
+          "title": "feat: add YouTube Script Writer skill (experimental) (#50)",
+          "merged": "2026-06-18"
+        }
+      ]
+    },
+    {
+      "login": "zeotrix",
+      "count": 1,
+      "first": "2026-06-18",
+      "latest": "2026-06-18",
+      "pulls": [
+        {
+          "number": 55,
+          "title": "feat: add stdlib feature-prioritisation helper script (#48, closes #39)",
+          "merged": "2026-06-18"
         }
       ]
     },
@@ -159,15 +288,15 @@
       ]
     },
     {
-      "login": "EminBudak",
+      "login": "andromia3",
       "count": 1,
-      "first": "2026-11-10",
-      "latest": "2026-11-10",
+      "first": "2026-11-26",
+      "latest": "2026-11-26",
       "pulls": [
         {
-          "number": 501,
-          "title": "community: add easybrandkit",
-          "merged": "2026-11-10"
+          "number": 524,
+          "title": "fix: reject invalid cohort inputs before writing projections",
+          "merged": "2026-11-26"
         }
       ]
     },
@@ -246,6 +375,71 @@
           "number": 548,
           "title": "fix(skills,router): escape XML sheet quotes, add DOCX RTL/pPr support, validate calculator inputs, and redact user paths",
           "merged": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "login": "shisan12323",
+      "count": 1,
+      "first": "2026-12-03",
+      "latest": "2026-12-03",
+      "pulls": [
+        {
+          "number": 572,
+          "title": "fix: cohort retention query, ad test duration rule, project context for interview synthesis, community listing",
+          "merged": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "login": "alebgl77",
+      "count": 1,
+      "first": "2026-12-18",
+      "latest": "2026-12-18",
+      "pulls": [
+        {
+          "number": 596,
+          "title": "Keep the last two Community Skills entries in the table and its validation",
+          "merged": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "login": "Goldloli",
+      "count": 1,
+      "first": "2026-12-22",
+      "latest": "2026-12-22",
+      "pulls": [
+        {
+          "number": 605,
+          "title": "zh: restore the prompt-injection guard in 12 translations (#297)",
+          "merged": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "login": "Ben-Home",
+      "count": 1,
+      "first": "2026-12-24",
+      "latest": "2026-12-24",
+      "pulls": [
+        {
+          "number": 607,
+          "title": "community: add CorpusIQ Skills",
+          "merged": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "login": "johnisanerd",
+      "count": 1,
+      "first": "2026-12-24",
+      "latest": "2026-12-24",
+      "pulls": [
+        {
+          "number": 575,
+          "title": "community: add App Store Optimization Reviews",
+          "merged": "2026-12-24"
         }
       ]
     }

@@ -5,14 +5,6 @@
   "verdicts": [
     {
       "skill": "meeting-notes",
-      "variant": "full",
-      "models": 2,
-      "ahead": 0,
-      "not_ahead": 2,
-      "verdict": "not-enough-data"
-    },
-    {
-      "skill": "meeting-notes",
       "variant": "slim",
       "models": 1,
       "ahead": 0,
@@ -69,7 +61,7 @@
       },
       "submitted_by": "mohitagw15856",
       "variant": "full",
-      "current": true
+      "current": false
     },
     {
       "skill": "meeting-notes",
@@ -87,7 +79,7 @@
       },
       "submitted_by": "mohitagw15856",
       "variant": "full",
-      "current": true
+      "current": false
     },
     {
       "skill": "meeting-notes",
@@ -106,7 +98,7 @@
         "ties": 0
       },
       "submitted_by": "mohitagw15856",
-      "current": true
+      "current": false
     },
     {
       "skill": "meeting-notes",

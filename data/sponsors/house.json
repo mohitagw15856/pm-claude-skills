@@ -1,0 +1,38 @@
+{
+  "$comment": "What Simo's sponsor room shows (scripts/build-sponsor-house.mjs). Current sponsors come from sponsors.json; this file adds what that file does not hold. Empty lists are shown as empty: nothing here is filled in to look busy. Amounts and money are the owner's to set and are never guessed.",
+  "categories": {
+    "focusee": "Screen recording and demo video"
+  },
+  "category_rule": "One main sponsor per category. A second sponsor in a taken category is offered the waiting list, not a place beside its rival.",
+  "quotes": {},
+  "envelopes": [
+    { "amount": 8, "zh": "发", "name": "A small red envelope", "gets": "Your name on the lantern wall." },
+    { "amount": 88, "zh": "发发", "name": "A double-luck envelope", "gets": "A small lantern with your name, and a carved seal of your handle." },
+    { "amount": 888, "zh": "发发发", "name": "A triple-luck envelope", "gets": "A numbered founding seal while the hundred last, a seal on the README scroll for the year, and the supporter kit." }
+  ],
+  "founding": [],
+  "individuals": [],
+  "adoptions": [],
+  "adoption_note": "An adopted skill shows 'kept sharp by' and the adopter's name on this page. The money pays for scoring that skill on a model; it buys no score and no change to what the skill says.",
+  "goals": [
+    { "name": "Score 200 more skills", "does": "Runs the eval on 200 skills that have a test case but no score.", "monthly": null },
+    { "name": "A practitioner's review each month", "does": "Pays one named professional to read a set of skills in their field against current practice.", "monthly": null },
+    { "name": "A native-speaker pass on one language", "does": "Pays a reviewer to read the 100 most-used skills in one language.", "monthly": null },
+    { "name": "A Cup prize every month", "does": "A cash prize for the best new skill, every month, without asking for a sponsor each time.", "monthly": null }
+  ],
+  "ledger": [],
+  "languages": [
+    { "code": "zh-CN", "name": "简体中文", "sponsor": null },
+    { "code": "zh-TW", "name": "繁體中文", "sponsor": null },
+    { "code": "ja", "name": "日本語", "sponsor": null },
+    { "code": "ko", "name": "한국어", "sponsor": null },
+    { "code": "es", "name": "Español", "sponsor": null },
+    { "code": "pt-BR", "name": "Português", "sponsor": null }
+  ],
+  "scholarships": [],
+  "apprentices": [],
+  "questions": [],
+  "episodes": [],
+  "trial": "A first-time main sponsor pays half the agreed price for the first term, and receives the full monthly report for it.",
+  "notice": "Either side may end at the close of a term with ten days' notice. A term already paid for runs to its end."
+}

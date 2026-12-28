@@ -35,12 +35,17 @@ const repo = process.env.GITHUB_REPOSITORY || 'mohitagw15856/pm-claude-skills';
 const p = gh(`repos/${repo}/pulls/${pr}`);
 const files = gh(`repos/${repo}/pulls/${pr}/files?per_page=100`);
 const added = files.filter((f) => f.status === 'added' && /^skills\/[a-z0-9]+(?:-[a-z0-9]+)*\/SKILL\.md$/.test(f.filename));
-if (added.length !== 1) fail(`a Cup entry adds exactly one skills/<name>/SKILL.md (this PR adds ${added.length}).`);
-const name = added[0].filename.split('/')[1];
+// A pack (several skills in one request, as the quarterly Hack allows) is scored one skill at a
+// time: pass --skill <name> for each, and the pack's score is the mean of its skills' scores.
+const pick = arg('skill');
+if (added.length !== 1 && !pick) fail(`a Cup entry adds exactly one skills/<name>/SKILL.md (this PR adds ${added.length}${added.length > 1 ? ': score a pack one skill at a time with --skill ' + added.map((f) => f.filename.split('/')[1]).join(' | ') : ''}).`);
+const chosen = pick ? added.find((f) => f.filename.split('/')[1] === pick) : added[0];
+if (!chosen) fail(`--skill ${pick} is not a skill this PR adds.`);
+const name = chosen.filename.split('/')[1];
 const headRepo = p.head.repo ? p.head.repo.full_name : repo;
 const fileAt = (path) => Buffer.from(gh(`repos/${headRepo}/contents/${path}?ref=${p.head.sha}`).content, 'base64').toString('utf8');
 
-const skillMd = fileAt(added[0].filename);
+const skillMd = fileAt(chosen.filename);
 const cases = (JSON.parse(fileAt('evals/cases.json')).cases || []).filter((c) => c.skill === name && typeof c.input === 'string' && c.input.trim()).slice(0, 3);
 if (!cases.length) fail(`add at least one eval case for "${name}" to evals/cases.json in the same PR.`);
 

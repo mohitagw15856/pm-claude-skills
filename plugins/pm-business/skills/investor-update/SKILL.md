@@ -1,6 +1,6 @@
 ---
 name: investor-update
-description: "Write a structured monthly or quarterly investor update. Use when asked to write an investor update, investor newsletter, board update, or startup progress report for investors. Produces a clear, credible update with highlights, metrics, challenges, and asks — in the format investors actually want to read."
+description: "Write a structured monthly or quarterly investor update. Use when asked to write an investor update, investor newsletter, board update, or startup progress report for investors. Produces a clear, credible update with highlights, metrics, challenges, and asks — in the format investors actually want to read. In everyday words: monthly email to backers, numbers, wins, problems and what we need from them."
 ---
 
 # Investor Update Skill

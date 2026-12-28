@@ -1,5 +1,5 @@
 ---
-description: "Structure and format meeting notes following PM best practices. Use when asked to create meeting notes, format discussion notes, capture action items, or document decisions from any meeting type. Produces structured notes with decisions, action items (owner + deadline), open questions, and next steps."
+description: "Structure and format meeting notes following PM best practices. Use when asked to create meeting notes, format discussion notes, capture action items, or document decisions from any meeting type. Produces structured notes with decisions, action items (owner + deadline), open questions, and next steps. In everyday words: call notes, minutes, a write-up to send round, who owns what and by when."
 globs:
 alwaysApply: false
 ---
@@ -347,5 +347,5 @@ For tool-using agents with connected MCP servers (Notion, Linear/Jira, Slack). R
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/meeting-notes.html
 
-<!-- pm-claude-skills v96.0.0 | skill: meeting-notes | source: skills/meeting-notes/SKILL.md | sha256: 49d1d9b4d2902dc2b41870fd6e8ab8cd0382229f54cd9a6ee14f3193e5b72cec | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: meeting-notes | source: skills/meeting-notes/SKILL.md | sha256: 101ba396f9f66e06d22d773948ddd787d0fc522ba545dae588a05fd8ed920430 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

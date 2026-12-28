@@ -1,5 +1,5 @@
 ---
-description: "Generate a structured interview scorecard and interview guide for any role. Use when asked to create a hiring rubric, interview scorecard, structured interview guide, or assessment criteria for a job. Produces a scorecard with competencies, behavioural questions, and scoring guidance."
+description: "Generate a structured interview scorecard and interview guide for any role. Use when asked to create a hiring rubric, interview scorecard, structured interview guide, or assessment criteria for a job. Produces a scorecard with competencies, behavioural questions, and scoring guidance. In everyday words: so every interviewer judges candidates on the same things, a candidate scoring sheet."
 globs:
 alwaysApply: false
 ---
@@ -139,5 +139,5 @@ Suggest how to divide competencies across interview rounds to avoid repetition:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/hiring-rubric.html
 
-<!-- pm-claude-skills v96.0.0 | skill: hiring-rubric | source: skills/hiring-rubric/SKILL.md | sha256: cd3c7d737877ccaf458520654aa7d47c51bf4b31b6dac431b79d8e66caa8eb8c | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: hiring-rubric | source: skills/hiring-rubric/SKILL.md | sha256: 958c90798cdebd3e1313b1c5f47243bfcfa95e1a801b89d79d9299cfde166f9c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -1,6 +1,6 @@
 ---
 trigger: model_decision
-description: "Define a RACI matrix for a cross-functional project or process. Use when asked to build a RACI, create a responsibility matrix, clarify ownership across teams, or document decision rights. Produces a complete RACI matrix with role definitions, decision mapping, and a process for resolving conflicts."
+description: "Define a RACI matrix for a cross-functional project or process. Use when asked to build a RACI, create a responsibility matrix, clarify ownership across teams, or document decision rights. Produces a complete RACI matrix with role definitions, decision mapping, and a process for resolving conflicts. In everyday words: who signs off, who decides, who just needs telling, who does the work."
 ---
 
 # RACI Matrix Skill
@@ -169,5 +169,5 @@ Please review the full matrix here: [Link]. Raise any concerns by [Date] — aft
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/raci-matrix.html
 
-<!-- pm-claude-skills v96.0.0 | skill: raci-matrix | source: skills/raci-matrix/SKILL.md | sha256: 96bec6f0551726aff91e9ddb8e4dd3656c62a4109044ab7fae1cc66c6ac9f7e9 | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: raci-matrix | source: skills/raci-matrix/SKILL.md | sha256: 16ebeefdd2781ca2e2955185686daa9c83a9b601ed17eb7ebf0c40cd4da1237a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

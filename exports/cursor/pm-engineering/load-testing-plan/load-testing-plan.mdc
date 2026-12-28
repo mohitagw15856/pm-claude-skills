@@ -1,5 +1,5 @@
 ---
-description: "Write a load and performance testing plan for a service. Use when asked to create a performance test plan, write load testing documentation, define stress or soak test scenarios, or set performance regression gates for CI. Produces a complete test plan document with scenario definitions, k6/Locust script skeleton, threshold table, result interpretation guide, and CI integration steps."
+description: "Write a load and performance testing plan for a service. Use when asked to create a performance test plan, write load testing documentation, define stress or soak test scenarios, or set performance regression gates for CI. Produces a complete test plan document with scenario definitions, k6/Locust script skeleton, threshold table, result interpretation guide, and CI integration steps. In everyday words: ten times the traffic, will the system cope, a peak day such as Black Friday."
 globs:
 alwaysApply: false
 ---
@@ -449,5 +449,5 @@ load-test:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/load-testing-plan.html
 
-<!-- pm-claude-skills v96.0.0 | skill: load-testing-plan | source: skills/load-testing-plan/SKILL.md | sha256: 4c772c2075caa76806263c439cbebe67b2333e0e8e26022a6cee7ddf1bd74b58 | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: load-testing-plan | source: skills/load-testing-plan/SKILL.md | sha256: 3f4a74d8bec284555c42d0d5756cd4f50ce459263170e68a9ec040860ad43c8d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

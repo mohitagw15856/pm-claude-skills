@@ -1,0 +1,23 @@
+name: Claim something from lost and found
+description: Take on one thing that was built and never finished or never tried.
+title: "Lost and found: "
+labels: ["mascot", "help wanted"]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: Which one
+      description: The name as it appears on the lost and found page.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: What you will try, and on what
+      description: For example "sideload the Word add-in in Word for Mac and report what breaks".
+    validations:
+      required: true
+  - type: textarea
+    id: found
+    attributes:
+      label: What you found (fill in later if you like)

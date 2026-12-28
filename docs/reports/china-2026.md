@@ -19,7 +19,7 @@ What this library offers people working in Chinese, and how much of it has been 
 
 | Check | Chinese-side skills | Of 302 |
 |---|---:|---:|
-| An eval case is kept with the skill | 290 | 96% |
+| An eval case is kept with the skill | 291 | 96% |
 | Measured with and without the skill | 3 | 1% |
 | Tester report on a named agent | 0 | 0% |
 | Reviewed by a practitioner | 0 | 0% |

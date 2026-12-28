@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The court of missing links | PM Skills</title>
+<meta name="description" content="Every dead link on this site, filed as a case until it is fixed." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/simo-court.html" />
+<meta property="og:title" content="The court of missing links" />
+<meta property="og:description" content="Every dead link on this site, filed as a case until it is fixed." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+
+  .sw label { display: block; font-weight: 600; margin: 12px 0 4px; }
+  .sw input[type=text], .sw input[type=number], .sw select, .sw textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); }
+  .sw textarea { min-height: 150px; }
+  .paper { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 16px 18px; margin: 12px 0; overflow-wrap: anywhere; white-space: pre-wrap; line-height: 1.7; }
+  .paper mark.pen { background: none; color: #c8452f; text-decoration: underline wavy #c8452f; } .pen-n { color: #c8452f; font-weight: 700; }
+  .pic { max-width: 100%; height: auto; border-radius: 14px; display: block; margin: 12px 0; } .pic.sm { max-width: 420px; }
+  .frame svg { max-width: 100%; height: auto; display: block; border-radius: 14px; }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 14px; padding: 12px 16px; } .card h3, .card h2 { margin: 4px 0 6px; font-size: 17px; }
+  .good { color: #7fae8c; } .bad { color: #ff9c8a; } .big { font-size: 34px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  table.t { border-collapse: collapse; width: 100%; } table.t td, table.t th { border-bottom: 1px solid var(--border, #343a41); padding: 8px 6px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+  .mjb { display: grid; grid-template-columns: repeat(18, minmax(0, 1fr)); gap: 3px; margin: 12px 0; }
+  .mj { aspect-ratio: 3 / 4; border-radius: 6px; border: 1px solid #b9ac8f; background: #fbf7ef; color: #2b2f36; padding: 0; font: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; overflow: hidden; }
+  .mj.shut { opacity: .45; cursor: default; } .mj.on { outline: 3px solid #c8452f; } .mj.gone { visibility: hidden; }
+  .mj-g { font-weight: 800; font-size: clamp(9px, 1.5vw, 17px); } .mj-t { font-size: clamp(5px, .7vw, 9px); line-height: 1.1; text-align: center; }
+  .mjb > :nth-child(6n+1):not(:nth-child(18n+1)) { margin-left: 8px; }
+  @media (max-width: 700px) { .mjb { grid-template-columns: repeat(6, minmax(0, 1fr)); } .mjb > :nth-child(6n+1):not(:nth-child(18n+1)) { margin-left: 0; } .mjb > :nth-child(6n) { margin-bottom: 0; } }
+  .foot { margin-top: 44px; border-top: 1px solid var(--border, #343a41); padding-top: 14px; }
+</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <div class="hero"><div class="stage"><img id="simo-face" src="simo/worry.svg" width="130" height="130" alt="Simo looking worried, with a drop of sweat" /></div><div>
+  <h1>The court of missing links</h1>
+  <p class="lead" lang="zh-CN">失踪链接法庭</p>
+  <p class="lead">She read 211 pages on this site and followed every link that points to another file here. 2 led nowhere. Each is a case until it is fixed.</p></div></div>
+  <table class="t"><thead><tr><th scope="col">Case</th><th scope="col">Page</th><th scope="col">Missing</th></tr></thead><tbody><tr><td>1</td><td>index.html</td><td><code>.well-known/agent-skills.json</code></td></tr><tr><td>2</td><td>index.html</td><td><code>mcp/README.md</code></td></tr></tbody></table>
+  <p class="small">Only links to files on this site are followed. Links to other sites, and to pages built at deploy time, are outside her jurisdiction.</p>
+  <p class="small foot"><a href="simo-office.html">Simo's office</a> · <a href="simo-world.html">Her world</a> · <a href="simo.html">Meet Simo</a> · Simo is a mascot. Nothing here is legal, financial or medical advice.</p>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 ---
 trigger: model_decision
-description: "Write a clear, structured pull request description from a git diff, branch summary, or commit list. Use when asked to write a PR description, draft a pull request, or document code changes. Produces a description with summary, motivation, changes made, testing steps, and reviewer guidance."
+description: "Write a clear, structured pull request description from a git diff, branch summary, or commit list. Use when asked to write a PR description, draft a pull request, or document code changes. Produces a description with summary, motivation, changes made, testing steps, and reviewer guidance. In everyday words: I finished the branch, write up what changed and why for the reviewers."
 ---
 
 # PR Description Writer Skill
@@ -119,5 +119,5 @@ Score any output of this skill before handing it over; 32+ is ship-quality.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/pr-description-writer.html
 
-<!-- pm-claude-skills v96.0.0 | skill: pr-description-writer | source: skills/pr-description-writer/SKILL.md | sha256: c30dacd0af41fbc32c939c3dbd10a5156cd8476cc3c3dcdc3efd210eb7bd0f92 | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: pr-description-writer | source: skills/pr-description-writer/SKILL.md | sha256: f1316121cae820c68f86f24570d6dac43a424ed92fefc878514929306705582c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

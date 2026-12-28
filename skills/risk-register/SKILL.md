@@ -1,6 +1,6 @@
 ---
 name: risk-register
-description: "Build and maintain a project or product risk register. Use when asked to create a risk register, identify project risks, build a risk matrix, or document risks and mitigations for a programme. Produces a complete risk register with likelihood/impact scoring, RAG status, ownership, and prioritised mitigations."
+description: "Build and maintain a project or product risk register. Use when asked to create a risk register, identify project risks, build a risk matrix, or document risks and mitigations for a programme. Produces a complete risk register with likelihood/impact scoring, RAG status, ownership, and prioritised mitigations. In everyday words: what could go wrong, how likely and how bad, who owns each risk, migration or launch risks."
 ---
 
 # Risk Register Skill

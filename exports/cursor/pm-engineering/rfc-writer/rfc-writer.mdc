@@ -1,5 +1,5 @@
 ---
-description: "Write an engineering RFC (Request for Comments) for a technical decision, architectural change, or significant implementation approach. Use when asked to write an RFC, document a technical proposal, create a design doc, write an architecture decision for review, or produce a technical specification for team feedback. Produces a complete RFC document covering problem statement, motivation, proposed solution, alternatives rejected, implementation plan, migration plan, security and performance implications, observability changes, rollout plan, and open questions."
+description: "Write an engineering RFC (Request for Comments) for a technical decision, architectural change, or significant implementation approach. Use when asked to write an RFC, document a technical proposal, create a design doc, write an architecture decision for review, or produce a technical specification for team feedback. Produces a complete RFC document covering problem statement, motivation, proposed solution, alternatives rejected, implementation plan, migration plan, security and performance implications, observability changes, rollout plan, and open questions. In everyday words: propose a change and get comments from other teams first, a proposal for review."
 globs:
 alwaysApply: false
 ---
@@ -417,5 +417,5 @@ Accept the current state and revisit the problem in [timeframe].
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/rfc-writer.html
 
-<!-- pm-claude-skills v96.0.0 | skill: rfc-writer | source: skills/rfc-writer/SKILL.md | sha256: b303b5509d28cf7ba4b70112b51df629b2a9d4755d5a930550135735c7a52c59 | licence: MIT
+<!-- pm-claude-skills v97.0.0 | skill: rfc-writer | source: skills/rfc-writer/SKILL.md | sha256: 25dbf194d705b39cdea2939645f0348152b57ee38747a285c6a391f724ca742c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

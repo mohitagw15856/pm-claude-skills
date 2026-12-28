@@ -23,19 +23,19 @@ This library is free and MIT-licensed. Sponsorship pays for the work that keeps 
 The audience is product managers, engineers, founders and operators who use AI assistants for professional work, plus a Chinese-speaking audience through the Chinese README and the Gitee and GitCode mirrors.
 
 <!-- sponsor-reach:start (written by scripts/sponsor-report.mjs --update-docs) -->
-Figures as of 30 November 2026:
+Figures as of 28 December 2026:
 
 | Measure | Figure | Source |
 |---|---:|---|
-| GitHub stars | 1,619 | GitHub |
-| Forks | 296 | GitHub |
-| Repository page views, last 14 days | 14,246 | GitHub traffic |
-| Unique repository visitors, last 14 days | 6,706 | GitHub traffic |
-| Views of the repository front page, where the README banner sits, last 14 days | 1,783 (1,351 unique) | GitHub traffic |
-| npm downloads, last 7 days | 2,269 | npm |
-| npm downloads, last 30 days | 11,626 | npm |
+| GitHub stars | 1,742 | GitHub |
+| Forks | 321 | GitHub |
+| Repository page views, last 14 days | 15,156 | GitHub traffic |
+| Unique repository visitors, last 14 days | 7,711 | GitHub traffic |
+| Views of the repository front page, where the README banner sits, last 14 days | 2,061 (1,487 unique) | GitHub traffic |
+| npm downloads, last 7 days | 12,200 | npm |
+| npm downloads, last 30 days | 48,583 | npm |
 
-Top source of visitors in those 14 days: Google, 4,647 views.
+Top source of visitors in those 14 days: Google, 5,021 views.
 <!-- sponsor-reach:end -->
 
 Most visitors arrive from search. Stars and weekly npm downloads refresh daily in the image below. Playground visit counts are available on request.
@@ -97,6 +97,12 @@ Placements can be combined. A natural pairing is a main sponsor place with a spo
 - **Changeover.** The logo goes up on the first day of the term and comes down on the last. Marks are removed promptly when a term ends.
 - **Click counts, if you want them.** Your link can go through a counting address on the project's own server, which records one number per month and nothing about the visitor, then sends the reader on to your page. It is off unless you ask for it. Counts include automated visits, so read them beside your own analytics.
 - **Links.** UTM parameters are welcome. GitHub strips scripts and tracking pixels, so none are accepted.
+- **One main sponsor per category.** Each main sponsor names its category (the current one is screen recording and demo video). A second company in a taken category is offered the waiting list, not a place beside its rival. The categories taken are listed on [Simo's sponsor room](https://mohitagw15856.github.io/pm-claude-skills/sponsor-house.html).
+- **First term at half price.** A first-time main sponsor pays half the agreed price for the first term and receives the full monthly report for it, so the decision to renew is made on figures.
+- **Notice.** Either side may end at the close of a term with ten days' notice. A term already paid for runs to its end.
+- **Your own words, if you want them.** A current sponsor may give one line of up to 40 words on why it sponsors, shown beside its plate. It is the sponsor's opinion, labelled as such, and comes down with the logo.
+- **A logo kit made for you.** Send one logo file; `node scripts/build-sponsor-house.mjs logo <file> --name "<company>"` makes the light and dark plates at the three widths the row uses, so nothing is redrawn by hand and nothing is stretched.
+- **What money never buys** is written down in [Simo's sponsor pledge](docs/SPONSOR-PLEDGE.md): no recommendation inside a skill, no score, no default, no silence.
 - **A polite no** to crypto, gambling and anything that conflicts with the project's trust model, whatever the budget.
 
 ## What you get back each month
@@ -126,6 +132,24 @@ Through [GitHub Sponsors](https://github.com/sponsors/mohitagw15856):
 | 🚀 **Backer** | $25 | Everything above · priority on your skill requests · a vote on the roadmap |
 | 🏢 **Sustaining** | $100 | Everything above · your logo and link on the site · one custom skill built for you each quarter |
 | 💎 **Partner** | $500 | Everything above · a private skill pack built for your team · priority support and a quarterly review call |
+
+### One-time thanks: red envelopes
+
+For people who would sooner give once than monthly. The amounts follow the custom of lucky eights.
+
+| Envelope | Once | What you get |
+|---|---:|---|
+| 🧧 A small red envelope | $8 | Your name on the lantern wall |
+| 🧧 A double-luck envelope | $88 | A small lantern with your name, and a carved seal of your handle |
+| 🧧 A triple-luck envelope | $888 | A numbered founding seal while the hundred last, a seal on the README scroll for the year, and the supporter kit |
+
+**The founding hundred.** The first hundred supporters at any amount get a number from 1 to 100, carved into their seal, and the number is never reissued. None has been given out yet.
+
+**Adopt a skill.** A sponsor at Backer level or above may adopt one skill for a year: the skill's page says who keeps it reviewed. Adoption pays for review. It never changes what the skill recommends, and a skill about the adopter's own product follows the sponsored-skill rules above.
+
+**The supporter kit.** `node scripts/build-sponsor-house.mjs kit <handle>` makes a seal, a thank-you card, a wallpaper and a badge for a supporter, on your own machine.
+
+All of this is drawn on [Simo's sponsor room](https://mohitagw15856.github.io/pm-claude-skills/sponsor-house.html): the door plates, the lantern wall, the goals and the ledger. The goals have no amounts yet and the ledger is empty; both are filled in by the maintainer from real figures and never estimated.
 
 The playground has its own naming tiers (a named Boardroom bench, a constellation label): see [docs/SPONSORSHIP.md](docs/SPONSORSHIP.md).
 

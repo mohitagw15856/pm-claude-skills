@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The failure gallery | PM Skills</title>
+<meta name="description" content="What did not work: requests that went to the wrong skill, the lowest scores, and things built and never tried." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/failures.html" />
+<meta property="og:title" content="The failure gallery" />
+<meta property="og:description" content="What did not work: requests that went to the wrong skill, the lowest scores, and things built and never tried." />
+<meta property="og:image" content="https://mohitagw15856.github.io/pm-claude-skills/docs-assets/social-simo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .stage { flex: none; background: #fbf7ef; border-radius: 50%; padding: 10px; line-height: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 6px 0; font-size: 15px; }
+  .card code, .sw code { font-size: 13px; overflow-wrap: anywhere; }
+  .num { display: inline-block; min-width: 1.7em; text-align: center; background: #c8452f; color: #fbf7ef; border-radius: 6px; font-weight: 700; margin-right: 6px; }
+  .small { color: var(--muted, #8b95a3); font-size: 14px; }
+  .btn { display: inline-block; border: 1px solid var(--border, #343a41); background: var(--panel, #1c2024); color: var(--text, #e7ebf0); border-radius: 10px; padding: 10px 16px; cursor: pointer; font: inherit; font-size: 15px; text-decoration: none; }
+  .btn.primary { background: #c8452f; border-color: #c8452f; color: #fff; }
+  .btn:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #f2d27a; outline-offset: 2px; }
+  .pic { width: 100%; height: auto; border-radius: 14px; background: #fbf7ef; }
+  .poses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; text-align: center; font-size: 13px; }
+  .poses div { background: #fbf7ef; color: #2b2f36; border-radius: 14px; padding: 8px 4px; }
+table.t { border-collapse: collapse; width: 100%; } table.t td, table.t th { border-bottom: 1px solid var(--border, #343a41); padding: 8px 6px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }</style>
+</head>
+<body>
+<nav class="toolbar-nav" id="toolbar" aria-label="Tools"></nav>
+<main class="sw">
+  <div class="hero"><div class="stage"><img src="simo/worry.svg" width="130" height="130" alt="Simo looking worried" /></div><div>
+  <h1>The failure gallery</h1><p class="lead" lang="zh-CN">失败陈列室</p>
+  <p class="lead">Most projects show what worked. This page shows what did not: requests that went to the wrong skill, skills that scored lowest, and things that were built and never tried. Every entry is read from a file in the repository.</p></div></div>
+  <section class="panel"><h2>Requests that went to the wrong skill</h2><p>On the 60 requests written the way people ask, the right skill was first 43.3% of the time and in the first five 71.7%. These 10 are from the 34 it missed.</p>
+  <table class="t"><thead><tr><th scope="col">Someone asked</th><th scope="col">Meant for</th><th scope="col">Got instead</th></tr></thead><tbody><tr><td>we're building a referral feature next quarter and eng wants a proper spec before they start</td><td><code>prd-template</code></td><td><code>qbr-deck</code>, <code>feature-definition-spec</code>, <code>figma-design-brief</code></td></tr><tr><td>we have 9 engineers, two on holiday, help me work out what we can commit to in the next two weeks</td><td><code>sprint-planning</code></td><td><code>cn-holiday-study-plan</code>, <code>engineering-weekly-report</code>, <code>public-holidays</code></td></tr><tr><td>leadership wants goals for Q2 with measurable results under each one</td><td><code>okr-builder</code></td><td><code>strategic-narrative-generator</code>, <code>okr-builder</code>, <code>pip-writer</code></td></tr><tr><td>nobody knows who signs off and who just needs telling on this launch, sort that out</td><td><code>raci-matrix</code></td><td><code>failure-pattern-library</code>, <code>social-work-supervision-prep</code>, <code>product-launch-checklist</code></td></tr><tr><td>boil this 30 page report down to one page the CEO will actually read</td><td><code>executive-summary</code></td><td><code>audited-boundary-check</code>, <code>live-page-teardown</code>, <code>executive-summary</code></td></tr><tr><td>three rivals just shipped the same thing as us, compare them properly</td><td><code>competitive-analysis</code></td><td><code>competitive-scan-lite</code>, <code>cn-cross-border-logistics-compare</code>, <code>competitive-analysis</code></td></tr><tr><td>we're announcing the funding round Tuesday, draft the announcement for journalists</td><td><code>press-release</code></td><td><code>the-journalist-call</code>, <code>announcement-card</code>, <code>press-release</code></td></tr><tr><td>it's appraisal season and I have to write balanced feedback for a report who had a mixed year</td><td><code>performance-review</code></td><td><code>doctor-appraisal-reflection</code>, <code>episode-retrospective</code>, <code>360-feedback-template</code></td></tr><tr><td>new starter joins Monday, give me a first three months plan for her</td><td><code>onboarding-plan</code></td><td><code>hobby-starter-kit</code>, <code>onboarding-plan</code>, <code>apprentice-first-week</code></td></tr><tr><td>group users by signup month and show me how many are still around after 3 and 6 months</td><td><code>cohort-analysis</code></td><td><code>demo-data-generator</code>, <code>cohort-analysis</code>, <code>onboarding-experiment-plan</code></td></tr></tbody></table>
+  <p class="small"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/ROUTING.md">The routing test</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/ROUTING-500.md">500 more requests</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/CONFUSABLE-PAIRS.md">Confusable pairs</a></p></section>
+  <section class="panel"><h2>The lowest scores on record</h2><p>The twelve lowest overall scores in the eval results. A model judged them, so a low score is a reason to read the skill, not proof it is bad.</p>
+  <table class="t"><thead><tr><th scope="col">Skill</th><th scope="col">Overall, out of 5</th><th scope="col">Weakest part</th></tr></thead><tbody><tr><td><a href="skill/returner-cv.html">returner-cv</a></td><td>1</td><td>structure 1</td></tr><tr><td><a href="skill/context-bankruptcy.html">context-bankruptcy</a></td><td>1.25</td><td>structure 1</td></tr><tr><td><a href="skill/schedule-recipe.html">schedule-recipe</a></td><td>1.25</td><td>structure 1</td></tr><tr><td><a href="skill/release-day-countdown.html">release-day-countdown</a></td><td>2</td><td>completeness 1</td></tr><tr><td><a href="skill/tabletop-negotiator.html">tabletop-negotiator</a></td><td>2.25</td><td>structure 2</td></tr><tr><td><a href="skill/cn-promotion-defence.html">cn-promotion-defence</a></td><td>2.5</td><td>completeness 1</td></tr><tr><td><a href="skill/explorer-viewer-builder.html">explorer-viewer-builder</a></td><td>2.5</td><td>completeness 2</td></tr><tr><td><a href="skill/career-inventory.html">career-inventory</a></td><td>2.75</td><td>structure 2</td></tr><tr><td><a href="skill/frontend-design-pointer.html">frontend-design-pointer</a></td><td>2.75</td><td>grounding 1</td></tr><tr><td><a href="skill/annual-report-tutor.html">annual-report-tutor</a></td><td>3</td><td>completeness 2</td></tr><tr><td><a href="skill/cn-civil-exam-essay.html">cn-civil-exam-essay</a></td><td>3.25</td><td>grounding 2</td></tr><tr><td><a href="skill/dating-profile-doctor.html">dating-profile-doctor</a></td><td>3.25</td><td>completeness 2</td></tr></tbody></table></section>
+  <section class="panel"><h2>Never read by a person</h2><p>218 of 218 rule-based skills have a review date set by a script. 32 of 45 skills that read pasted documents do not say to treat them as data.</p>
+  <p class="small"><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/REVIEW-BY.md">Review-by dates</a> · <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/INJECTION-COVERAGE.md">Planted instructions</a></p></section>
+  <section class="panel"><h2>Built and never tried</h2><ul><li><strong>A Word add-in that marks up a document.</strong> Built in v96. Never opened inside Word.</li><li><strong>A WeChat mini program.</strong> Built in v96. Never run in WeChat's developer tools.</li><li><strong>A keyring of Simo to 3D print.</strong> The file exists. Nobody has printed it.</li><li><strong>A person's review of 218 rule-based skills.</strong> Every one is dated by a script. None has been read against the current rule by a person.</li><li><strong>A paper Simo to fold.</strong> Drawn in v97. Never cut out and glued.</li><li><strong>The first sitting of the bar exam.</strong> Ten questions and a marker. No agent has sat it.</li><li><strong>A reader's letter.</strong> The only letter so far was written in-house.</li></ul><p class="small"><a href="simo-lost.html">Lost and found</a></p></section>
+  <section class="panel"><h2>Where a skill made an answer worse</h2><p>Nothing to show yet. The <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/STUDY.md">blind study</a> that would find these has not been run. When it is, the losses go here first.</p></section>
+  <p class="small" style="margin-top:44px">Written by <code>scripts/library-value.mjs</code>. Found a failure that is not here? <a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new">Open an issue</a>.</p>
+</main>
+<script src="nav.js"></script>
+</body>
+</html>

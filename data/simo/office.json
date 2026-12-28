@@ -1,0 +1,73 @@
+{
+  "$comment": "Words for the v97 Simo pages (scripts/build-simo-office.mjs). Figures in the trials are read from data/library-facts.json and evals/routing at build time, never typed here. Letters marked in_house were written by the maintainers; a reader's letter is added only with the reader's agreement.",
+  "trials": [
+    {
+      "id": "load-everything",
+      "claim": "Just load every skill and let the model choose.",
+      "prosecution": "A bigger context window makes routing unnecessary.",
+      "evidence": ["window", "shortlist"],
+      "verdict": "Not proven",
+      "reasons": "The descriptions alone do not fit in the window, so loading everything is not an option at this size. A shortlist fits easily, which is the argument for a router, not against one."
+    },
+    {
+      "id": "more-is-better",
+      "claim": "A library with more skills serves people better.",
+      "prosecution": "Every new skill is one more job covered.",
+      "evidence": ["first", "infive", "scored"],
+      "verdict": "Not proven",
+      "reasons": "A skill nobody can find covers nothing. On this library's own test the right skill is first about one time in five, and most skills have never been scored. Size is a cost until finding is fixed."
+    },
+    {
+      "id": "checked-means-right",
+      "claim": "If the checker found nothing, the document is fine.",
+      "prosecution": "No findings means no problems.",
+      "evidence": ["rules", "seeded"],
+      "verdict": "Dismissed",
+      "reasons": "A check reports what its rules can see. Silence from a rule is not approval, and the rule-based skills here were dated by a script, not read by a person. The pages say so and will keep saying so."
+    }
+  ],
+  "dissents": [
+    {
+      "version": "97.0.0",
+      "title": "On a test that marks its own homework",
+      "text": "The new routing test has 500 requests, which is better than 60. But the requests are the skills' own example phrases, written by the people who wrote the skills. A skill will always look findable when asked in its author's words. I would trust this number more if strangers had written the questions. I also note that a door, a scroll and a wall of lanterns were built for sponsors who have not asked for them. One sponsor is on the door today. I would have waited for the second."
+    }
+  ],
+  "letters": [
+    {
+      "id": "2026-12-28-two-totals",
+      "in_house": true,
+      "from": "A reader in procurement (written in-house as the first example)",
+      "asks": "My supplier's invoice has a total at the bottom that is not the sum of the lines. It is off by about ten. Accounts say pay it, it is small. Should I?",
+      "answer": "I cannot tell you whether to pay; that is yours and your accounts team's to decide. I can tell you what to look at first. Add the lines yourself, then see whether the difference is a round number, a tax line, or a line that appears twice. A difference of ten is often a line counted in one place and not the other. Put the invoice through the papers check, which adds the lines and compares them with the stated total, and take what it shows to the supplier as a question, not an accusation.",
+      "skill": "simo-papers.html",
+      "skill_label": "Read it twice: the papers check"
+    }
+  ],
+  "lost": [
+    { "what": "A Word add-in that marks up a document", "where": "integrations/word-simo/", "state": "Built in v96. Never opened inside Word.", "needs": "Someone with Word who will sideload it and say what breaks." },
+    { "what": "A WeChat mini program", "where": "integrations/wechat-miniprogram-simo/", "state": "Built in v96. Never run in WeChat's developer tools.", "needs": "Someone with a WeChat developer account." },
+    { "what": "A keyring of Simo to 3D print", "where": "docs/brand/kit/", "state": "The file exists. Nobody has printed it.", "needs": "A printer and a photograph." },
+    { "what": "A person's review of 218 rule-based skills", "where": "data/rules-reviewed.json", "state": "Every one is dated by a script. None has been read against the current rule by a person.", "needs": "A practitioner and an hour per skill." },
+    { "what": "A paper Simo to fold", "where": "docs/brand/office/simo-fold.svg", "state": "Drawn in v97. Never cut out and glued.", "needs": "Scissors, glue, and honesty about whether the tabs line up." },
+    { "what": "The first sitting of the bar exam", "where": "web/simo-exam.html", "state": "Ten questions and a marker. No agent has sat it.", "needs": "Anyone who runs an agent and will post its answer sheet." },
+    { "what": "A reader's letter", "where": "web/simo-letters.html", "state": "The only letter so far was written in-house.", "needs": "A real work problem, sent through the issue form." }
+  ],
+  "riddles": [
+    { "riddle": "Everyone was in the room, nobody agrees what was said. I am what you send afterwards.", "answer": "meeting-notes" },
+    { "riddle": "Engineers ask for me before they start. I say what, for whom, and how you will know it worked.", "answer": "prd-template" },
+    { "riddle": "I am a list of things that have not happened yet, each with an owner.", "answer": "risk-register" },
+    { "riddle": "Two parties, many pages. I read every one so you know what you are signing.", "answer": "contract-review" },
+    { "riddle": "Three letters. One ambition, a few numbers, a quarter to reach them.", "answer": "okr-builder" },
+    { "riddle": "Something broke at night. I am written in daylight, and I blame nobody.", "answer": "incident-postmortem" },
+    { "riddle": "I turn a pile of commits into something a user would read.", "answer": "changelog-generator" },
+    { "riddle": "You may tell me a secret. I tell you how long you must keep it.", "answer": "nda-analyser" },
+    { "riddle": "Two weeks, one team, more wishes than hours. I decide what fits.", "answer": "sprint-planning" },
+    { "riddle": "One page for the person who will not read the other forty.", "answer": "executive-summary" }
+  ],
+  "plays": [
+    { "id": "sum", "title": "The sum that did not agree", "zh": "对不上的金额", "props": "scroll", "lines": ["A contract arrives. The figure says one thing.", "The words beside it say another.", "She reads both, and stops the pen."] },
+    { "id": "ask", "title": "The agent that asked first", "zh": "先问一句的助手", "props": "coin", "lines": ["An agent is told to pay.", "It holds out the amount, the payee and the reason.", "A person nods. Only then does the coin move."] },
+    { "id": "find", "title": "The skill nobody could find", "zh": "找不到的技能", "props": "books", "lines": ["A shelf of nearly two thousand books.", "The right one is there. The reader walks past it.", "She puts five on the table instead."] }
+  ]
+}
