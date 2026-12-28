@@ -137,7 +137,7 @@ function runMcp(version, cwd) {
   });
 }
 
-const LIVING_DOCS = ['README.md', 'CHEATSHEET.md', 'QUICKSTART.md', 'mcp/README.md', 'mcp-remote/README.md', 'connectors/README.md', 'docs/installation.md'];
+const LIVING_DOCS = ['README.md', 'docs/CHEATSHEET.md', 'QUICKSTART.md', 'mcp/README.md', 'mcp-remote/README.md', 'connectors/README.md', 'docs/installation.md'];
 
 function checkDocs() {
   const offenders = LIVING_DOCS.filter((f) => existsSync(join(ROOT, f)) && hasBareMcpCommand(readFileSync(join(ROOT, f), 'utf8')));

@@ -85,10 +85,12 @@ for (const b of bundles) {
   }
 }
 
-const rows = CURATED.map((r) => `| ${r.job} | [${r.bundle}](plugins/${r.bundle}/) | ${r.get} | ${r.bring} |`).join('\n');
+const rows = CURATED.map((r) => `| ${r.job} | [${r.bundle}](../plugins/${r.bundle}/) | ${r.get} | ${r.bring} |`).join('\n');
 const block = `<!-- WHAT-YOU-CAN-DO:START -->\n| Your job this week | Bundle | What you get | What you bring |\n|---|---|---|---|\n${rows}\n<!-- WHAT-YOU-CAN-DO:END -->`;
-const readme = read('README.md');
-if (!readme.includes('<!-- WHAT-YOU-CAN-DO:START -->')) { console.error('✗ README.md is missing the WHAT-YOU-CAN-DO markers.'); process.exit(1); }
+// The table lives in the tour since the README was cut to one screen (docs/TOUR.md), so its links climb one level.
+const README_TABLE = 'docs/TOUR.md';
+const readme = read(README_TABLE);
+if (!readme.includes('<!-- WHAT-YOU-CAN-DO:START -->')) { console.error('✗ docs/TOUR.md is missing the WHAT-YOU-CAN-DO markers.'); process.exit(1); }
 const newReadme = readme.replace(/<!-- WHAT-YOU-CAN-DO:START -->[\s\S]*?<!-- WHAT-YOU-CAN-DO:END -->/, block);
 
 // The same curated bundles as a grid image above the table (docs/readme-assets/bundles*.svg).
@@ -122,7 +124,7 @@ const stale = [];
 const same = (p, want) => { try { return read(p) === want; } catch { return false; } };
 if (!same('docs/catalogue.md', md)) stale.push('docs/catalogue.md');
 if (!same('docs/catalogue.json', json)) stale.push('docs/catalogue.json');
-if (newReadme !== readme) stale.push('README.md (WHAT-YOU-CAN-DO rows)');
+if (newReadme !== readme) stale.push('docs/TOUR.md (WHAT-YOU-CAN-DO rows)');
 for (const [f, svg] of Object.entries(gridImages)) if (!same(f, svg)) stale.push(f);
 
 if (CHECK) {
@@ -131,7 +133,7 @@ if (CHECK) {
 } else {
   writeFileSync(join(root, 'docs', 'catalogue.md'), md);
   writeFileSync(join(root, 'docs', 'catalogue.json'), json);
-  if (newReadme !== readme) writeFileSync(join(root, 'README.md'), newReadme);
+  if (newReadme !== readme) writeFileSync(join(root, README_TABLE), newReadme);
   for (const [f, svg] of Object.entries(gridImages)) writeFileSync(join(root, f), svg);
   console.log(`Wrote docs/catalogue.md + docs/catalogue.json (${bundles.length} bundles, ${totalSkills} skills)${newReadme !== readme ? ' and refreshed the README rows' : ''}.`);
 }

@@ -92,7 +92,7 @@ let votes = existsSync(votesPath) ? JSON.parse(readFileSync(votesPath, 'utf8')) 
 const byName = new Map(votes.requests.map((r) => [r.name, r]));
 
 if (has('seed-votes')) {
-  const board = readFileSync(join(root, 'SKILL_REQUEST.md'), 'utf8');
+  const board = readFileSync(join(root, 'docs', 'SKILL_REQUEST.md'), 'utf8');
   const open = board.split('## Requested Skills (Open)')[1]?.split('\n---')[0] || '';
   for (const row of open.matchAll(/^\|\s*`([a-z0-9-]+)`\s*\|\s*([^|]+?)\s*\|/gm)) {
     if (!byName.has(row[1])) byName.set(row[1], { name: row[1], profession: row[2], votes: 0, issue: null });

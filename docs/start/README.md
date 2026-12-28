@@ -152,7 +152,7 @@ In Claude Code: `/plugin install pm-essentials@pm-claude-skills`
 
 <br>
 
-**Task:** pick a recipe from [WORKFLOWS.md](../../WORKFLOWS.md), such as Run Discovery, and run its skills in order in one conversation. Or run it headless with your own Anthropic API key:
+**Task:** pick a recipe from [WORKFLOWS.md](../WORKFLOWS.md), such as Run Discovery, and run its skills in order in one conversation. Or run it headless with your own Anthropic API key:
 
 ```bash
 npx pm-claude-skills chain run-discovery --input notes.txt

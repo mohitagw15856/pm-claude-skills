@@ -73,7 +73,7 @@ even *act* without you running scripts. Add only what you want:
 | Claude to read/write the `brain/` files itself | **filesystem** | `claude mcp add filesystem -- npx -y @modelcontextprotocol/server-filesystem .` |
 | The skills + brain available in every session | **pm-skills** | `claude mcp add pm-skills -- npx -y -p pm-claude-skills pm-claude-skills-mcp` |
 | `action-runner` to actually open tickets / post | **GitHub** | `claude mcp add github -- npx -y @modelcontextprotocol/server-github` (set a token) |
-| …or 500+ apps (Jira, Slack, Notion, Linear) | **Composio** | see [connectors/composio.md](connectors/composio.md) |
+| …or 500+ apps (Jira, Slack, Notion, Linear) | **Composio** | see [connectors/composio.md](../connectors/composio.md) |
 
 ### 👀 Worked example — the full hands-free loop
 One-time setup:
@@ -101,6 +101,6 @@ issue (github) → records that it did, with provenance. **Nothing happens witho
   skill (prd-template, meeting-notes, okr-builder, churn-analysis, executive-update,
   roadmap-narrative, competitive-analysis, cs-health-scorecard, sprint-planning, rice-prioritisation).
 - **Can I add it to my own skill?** Yes — copy that section as the pattern; details in
-  [`professional-brain`](skills/professional-brain/SKILL.md).
+  [`professional-brain`](../skills/professional-brain/SKILL.md).
 
 That's everything. Start with Part A (a folder + one file) and add MCPs later only if you want them.

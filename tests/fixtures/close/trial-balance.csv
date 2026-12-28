@@ -1,0 +1,7 @@
+account,name,debit,credit
+1000,Bank,"12,450.00",
+1200,Debtors,"3,154.00",
+2000,Creditors,,"2,100.00"
+3000,Capital,,"10,000.00"
+4000,Sales,,"8,145.00"
+5000,Rent,"4,650.00",

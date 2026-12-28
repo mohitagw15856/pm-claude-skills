@@ -5,7 +5,7 @@
 #
 # Hardware: a Raspberry Pi 5 (8 GB) with a 64 GB+ card, or any old laptop running
 # Debian or Ubuntu. Run once, while online:
-#   curl -fsSL https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/box/setup.sh | sudo bash
+#   curl -fsSL https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/integrations/box/setup.sh | sudo bash
 #   … or from a clone:  sudo bash box/setup.sh [--hotspot] [--model qwen2.5:3b]
 #
 # --hotspot  also turn the Wi-Fi into an access point named "PM-Skills" (password

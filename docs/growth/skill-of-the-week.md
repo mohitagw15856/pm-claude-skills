@@ -14,16 +14,16 @@ Alternate **emotional/human** weeks (grief, reentry, caregiving, hardship — th
 ## The first 4 posts (ready to run)
 
 **Week 1 — "Your landlord kept your deposit. Here's exactly what to do."**
-Skill: [security-deposit-recovery](../skills/security-deposit-recovery/SKILL.md). Emotional/human. Huge search volume, universally relatable.
+Skill: [security-deposit-recovery](../../skills/security-deposit-recovery/SKILL.md). Emotional/human. Huge search volume, universally relatable.
 
 **Week 2 — "Why your AI prompt keeps failing (and how to actually debug it)."**
-Skill: [prompt-debugging](../skills/prompt-debugging/SKILL.md). Builder/dev. Targets the exact audience that stars GitHub repos.
+Skill: [prompt-debugging](../../skills/prompt-debugging/SKILL.md). Builder/dev. Targets the exact audience that stars GitHub repos.
 
 **Week 3 — "Someone you love died. Here's the checklist no one gives you."**
-Skill: [notify-everyone-of-a-death](../skills/notify-everyone-of-a-death/SKILL.md). Emotional/human. The dignity angle that gets written about.
+Skill: [notify-everyone-of-a-death](../../skills/notify-everyone-of-a-death/SKILL.md). Emotional/human. The dignity angle that gets written about.
 
 **Week 4 — "Set up your repo so an AI agent works like a teammate, not a liability."**
-Skill: [claude-project-setup](../skills/claude-project-setup/SKILL.md). Builder/dev.
+Skill: [claude-project-setup](../../skills/claude-project-setup/SKILL.md). Builder/dev.
 
 ## Where to post
 - **Primary:** Medium (SEO longtail via `medium-pm-articles`), dev.to (dev audience), the newsletter.

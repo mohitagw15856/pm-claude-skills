@@ -67,7 +67,7 @@ export function exportBilingualDiff(out) {
   mkdirSync(join(out, 'example'), { recursive: true });
   const lib = read('scripts', 'lib', 'law-checks.mjs').replace(/^export /gm, '');
   writeFileSync(join(out, 'bilingual-diff.mjs'), `#!/usr/bin/env node\n// bilingual-diff ${version()}: do the two language versions of a contract say the same thing?\n// One file, no dependencies. Generated from https://github.com/mohitagw15856/pm-claude-skills\n// (scripts/lib/law-checks.mjs); change it there. MIT licence.\nimport { readFileSync } from 'node:fs';\nimport { inflateRawSync } from 'node:zlib';\n\n${lib}${MAIN}`);
-  for (const f of ['README.md', 'example/en.md', 'example/zh.md']) writeFileSync(join(out, f), read('standalone', 'bilingual-diff', f));
+  for (const f of ['README.md', 'example/en.md', 'example/zh.md']) writeFileSync(join(out, f), read('examples', 'standalone', 'bilingual-diff', f));
   writeFileSync(join(out, 'before-after.svg'), beforeAfter());
   writeFileSync(join(out, 'LICENSE'), read('LICENSE'));
   writeFileSync(join(out, 'package.json'), JSON.stringify({ name: 'bilingual-diff', version: version(), description: 'Do the English and Chinese versions of a contract say the same thing? One file, no dependencies, no model.', type: 'module', bin: { 'bilingual-diff': 'bilingual-diff.mjs' }, license: 'MIT', private: true }, null, 2) + '\n');
@@ -80,7 +80,7 @@ export function exportLegal(out) {
   mkdirSync(join(out, 'tools', 'lib'), { recursive: true }); mkdirSync(join(out, 'data'), { recursive: true });
   for (const f of ['law-check.mjs', 'lib/law-checks.mjs']) writeFileSync(join(out, 'tools', f), read('scripts', f));
   for (const f of ['cn-holidays.json', 'legal-glossary.json', 'legal-glossary.csv']) writeFileSync(join(out, 'data', f), read('data', f));
-  writeFileSync(join(out, 'README.md'), read('standalone', 'legal-agent-skills', 'README.md').replace('{{COUNT}}', String(skills.length)).replace('{{VERSION}}', version()));
+  writeFileSync(join(out, 'README.md'), read('examples', 'standalone', 'legal-agent-skills', 'README.md').replace('{{COUNT}}', String(skills.length)).replace('{{VERSION}}', version()));
   writeFileSync(join(out, 'LICENSE'), read('LICENSE'));
   if (existsSync(join(root, 'web', 'law-warranty.json'))) writeFileSync(join(out, 'WARRANTY.json'), read('web', 'law-warranty.json'));
   const title = (s) => ((/^#\s+(.+)$/m.exec(read('skills', s, 'SKILL.md').replace(/^---[\s\S]*?---/, '')) || [])[1] || s).replace(/\s+Skill$/, '');
@@ -104,7 +104,7 @@ if (process.argv[1] && process.argv[1].endsWith('export-standalone.mjs')) {
         const tool = run(['tools/law-check.mjs', 'days', '--from', '2027-01-29', '--add', '1', '--unit', 'working', '--json'], b);
         const ok = [
           diff.code === 1 && diff.out.includes('Only in the first: 30. Only in the second: 60.') && diff.out.includes('Only in the first: 10. Only in the second: 5.') && diff.out.includes('Clauses only in the second: 6'),
-          read('standalone', 'bilingual-diff', 'README.md').includes(diff.out.trim().split('\n')[3]),
+          read('examples', 'standalone', 'bilingual-diff', 'README.md').includes(diff.out.trim().split('\n')[3]),
           !readFileSync(join(a, 'bilingual-diff.mjs'), 'utf8').includes('export ') && existsSync(join(a, 'before-after.svg')) && existsSync(join(a, 'LICENSE')),
           n >= 40 && tool.code === 0 && JSON.parse(tool.out).date === '2027-01-31' && readFileSync(join(b, 'README.md'), 'utf8').includes(`${n} skills`) && !readFileSync(join(b, 'README.md'), 'utf8').includes('{{'),
           readdirSync(join(b, 'skills')).every((s) => s.startsWith('law-')),

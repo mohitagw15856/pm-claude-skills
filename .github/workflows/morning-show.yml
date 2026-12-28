@@ -27,6 +27,10 @@ jobs:
         with:
           node-version: '24'
 
+      # web/skills.json is built at deploy and is not tracked, so build it here first.
+      - name: Rebuild skills.json from SKILL.md files
+        run: node web/build-skills.mjs
+
       - name: Compose this week's issue
         run: node scripts/build-morning-show.mjs
 

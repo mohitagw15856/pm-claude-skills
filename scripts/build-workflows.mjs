@@ -52,10 +52,10 @@ for (const w of workflows) {
 }
 
 lines.push('---', '');
-lines.push('**Add your own:** define it in [`workflows.json`](workflows.json), add a matching `commands/<id>.md`, and run `node scripts/build-workflows.mjs`. Recipes are just composition — every step is an existing skill you can already run on its own.', '');
+lines.push('**Add your own:** define it in [`workflows.json`](../workflows.json), add a matching `commands/<id>.md`, and run `node scripts/build-workflows.mjs`. Recipes are just composition — every step is an existing skill you can already run on its own.', '');
 
 const md = lines.join('\n');
-const target = join(root, 'WORKFLOWS.md');
+const target = join(root, 'docs', 'WORKFLOWS.md');
 
 // Slim recipe data for the Workflow Canvas to load (id, name, summary, lifecycle, ordered skills).
 const webOut = join(root, 'web', 'workflows.json');

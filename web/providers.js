@@ -209,7 +209,7 @@
     return _tryEnabled;
   }
 
-  // PM Skills in a box (box/setup.sh): served from the box's own address with a local
+  // PM Skills in a box (integrations/box/setup.sh): served from the box's own address with a local
   // model behind /ollama. Only checked on .local names and private addresses, so
   // the public site makes no extra request. The box's model becomes the default.
   (function () {

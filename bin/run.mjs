@@ -117,6 +117,9 @@ No setup at all? Run any skill free in the browser: https://mohitagw15856.github
   if (outFile) { writeFileSync(outFile, out + '\n'); console.error(`✅ Wrote ${outFile}`); }
   else process.stdout.write(out + '\n');
 
+  // Opt-in local log (PM_SKILLS_USAGE_LOG=1): a line in ~/.pm-skills/usage.jsonl, never sent.
+  try { (await import('./usage.mjs')).record(skill); } catch { /* the log must never fail a run */ }
+
   // Opt-in telemetry: skill NAME only, never content or identity, and only when
   // the user set PM_SKILLS_TELEMETRY=1. Fire-and-forget; failures are silent.
   if (process.env.PM_SKILLS_TELEMETRY === '1') {

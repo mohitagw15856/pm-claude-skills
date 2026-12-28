@@ -109,11 +109,11 @@
 
 | Topic | Doc |
 |---|---|
-| Install on any tool | [docs/installation.md](../docs/installation.md) · [QUICKSTART.md](../QUICKSTART.md) · [CHEATSHEET.md](../CHEATSHEET.md) |
+| Install on any tool | [docs/installation.md](../docs/installation.md) · [QUICKSTART.md](../QUICKSTART.md) · [CHEATSHEET.md](CHEATSHEET.md) |
 | Write / contribute a skill | [SKILL-AUTHORING-STANDARD.md](../SKILL-AUTHORING-STANDARD.md) · [CONTRIBUTING.md](../CONTRIBUTING.md) · the [`SKILLSPEC`](../SKILLSPEC.md) |
-| The full skill listing | [SKILLS.md](../SKILLS.md) (auto-generated) · [TIERS.md](../TIERS.md) |
-| Chained recipes & orchestration | [WORKFLOWS.md](../WORKFLOWS.md) · [ORCHESTRATION.md](ORCHESTRATION.md) |
-| Memory & actions (the Brain) | [BRAIN.md](../BRAIN.md) · [BRAIN_QUICKSTART.md](../BRAIN_QUICKSTART.md) |
+| The full skill listing | [SKILLS.md](../SKILLS.md) (auto-generated) · [TIERS.md](TIERS.md) |
+| Chained recipes & orchestration | [WORKFLOWS.md](WORKFLOWS.md) · [ORCHESTRATION.md](ORCHESTRATION.md) |
+| Memory & actions (the Brain) | [BRAIN.md](BRAIN.md) · [BRAIN_QUICKSTART.md](BRAIN_QUICKSTART.md) |
 | Benchmark & evals | [skillbench/](../skillbench/) · [evals/](../evals/) · [live leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html) |
 | Publish your own skill | [community/](../community/) |
 | MCP / REST / A2A / connectors | [mcp-remote/](../mcp-remote/) · [connectors/](../connectors/) (incl. [MCP pairings](../connectors/mcp-pairings.md)) |
@@ -148,7 +148,7 @@ The whole playground is static files in `web/`: fork the repository and turn on 
 
 Everything below is *pull*: you show up and run something. **[The Firm](https://mohitagw15856.github.io/pm-claude-skills/firm.html)** is *push* — the endgame the whole library was building toward. Charter a standing team once, then convene: your **💰 CFO**, **❤️ Chief Customer Officer**, **🛠️ CTO**, and **🦈 Head of Strategy** (hire 📣 Growth and ⚖️ Counsel too, or excuse anyone) each file a **delta-aware memo** on their beat — what *changed*, never a restatement — ending in a **falsifiable prediction** with a check-by date. Then the staff **hold a boardroom session without you** and send you the minutes: decisions, asks, **dissent preserved**. As reality lands, score the predictions — and each staff member's card shows a live **calibration record**. You can performance-review your AI staff.
 
-In Claude Code, [`/firm`](../commands/firm.md) runs the same session natively — grounded in your `FIRM.md`, [Brain](../BRAIN.md), and git log, minutes saved to `firm-minutes/`, predictions to the Brain's ledger. **[Convene the Firm →](https://mohitagw15856.github.io/pm-claude-skills/firm.html)**
+In Claude Code, [`/firm`](../commands/firm.md) runs the same session natively — grounded in your `FIRM.md`, [Brain](BRAIN.md), and git log, minutes saved to `firm-minutes/`, predictions to the Brain's ledger. **[Convene the Firm →](https://mohitagw15856.github.io/pm-claude-skills/firm.html)**
 
 <table>
   <tr>
@@ -261,7 +261,7 @@ The whole repo on one poster — the 60-second start path, the six things no oth
   </a>
 </p>
 
-**[📥 Markdown](../CHEATSHEET.md)** · **[🖼️ Download PNG](https://mohitagw15856.github.io/pm-claude-skills/docs-assets/cheatsheet.png)** · **[📄 Download PDF](https://github.com/mohitagw15856/pm-claude-skills/raw/media/docs-assets/cheatsheet.pdf)** · **[🌐 Live poster](https://mohitagw15856.github.io/pm-claude-skills/cheatsheet.html)** — regenerate with `PAGES=cheatsheet node web/docs-assets/shoot.mjs`.
+**[📥 Markdown](CHEATSHEET.md)** · **[🖼️ Download PNG](https://mohitagw15856.github.io/pm-claude-skills/docs-assets/cheatsheet.png)** · **[📄 Download PDF](https://github.com/mohitagw15856/pm-claude-skills/raw/media/docs-assets/cheatsheet.pdf)** · **[🌐 Live poster](https://mohitagw15856.github.io/pm-claude-skills/cheatsheet.html)** — regenerate with `PAGES=cheatsheet node web/docs-assets/shoot.mjs`.
 
 > 📖 **Want the full walkthrough?** The **[Practical Guide](../web/guide.html)** is a 15-page,
 > example-driven manual — install → your first skill → worked examples (PRD, exec update, RICE,
@@ -279,7 +279,7 @@ Generic AI forgets everything between sessions, so you re-paste context forever 
 - **Provenance over confidence theatre** — every fact is tagged `[data] [interview] [external] [verbal] [hunch]`, so a hunch never poses as a measured result.
 - **It acts, safely** — the [`action-runner`](../skills/action-runner/) turns a skill's recommendations into real tickets/messages: dry-run, risk-rated, approval-gated, then recorded back. *Nothing acts silently.*
 
-**→ [Read the architecture](../BRAIN.md)** · **[5-min Quickstart](../BRAIN_QUICKSTART.md)** · **[try it in the browser](https://mohitagw15856.github.io/pm-claude-skills/brain.html)**
+**→ [Read the architecture](BRAIN.md)** · **[5-min Quickstart](BRAIN_QUICKSTART.md)** · **[try it in the browser](https://mohitagw15856.github.io/pm-claude-skills/brain.html)**
 
 ---
 
@@ -336,7 +336,7 @@ Individual skills are great. **Chaining** them is the superpower. A *recipe* run
 | `/rescue-an-account` | health score → churn cause → escalation → renewal plan | Measure → Communicate |
 | `/run-discovery` | frame → interview guide → synthesis → prioritise | Discover → Decide |
 
-→ Full detail and how to add your own in [**WORKFLOWS.md**](../WORKFLOWS.md). Recipes run as slash commands in Claude Code, or over MCP via the `get_workflow` tool.
+→ Full detail and how to add your own in [**WORKFLOWS.md**](WORKFLOWS.md). Recipes run as slash commands in Claude Code, or over MCP via the `get_workflow` tool.
 
 **Got a coding question?** Just [**❓ Ask**](https://mohitagw15856.github.io/pm-claude-skills/ask.html) — an error, a regex, a git mess, a dependency conflict, *"what does this code do?"* — and the right developer skill answers instantly (like StackOverflow, but the answer's already written), with a one-click path to the community [Q&A](https://github.com/mohitagw15856/pm-claude-skills/discussions) for a human follow-up.
 
@@ -383,7 +383,7 @@ Beyond running skills, the repo is becoming *infrastructure* for whatever agents
 | **Skills where work happens** | 🆕 Turnkey **CI recipes** (PR descriptions, release notes, postmortem scaffolds, doc lint — copy one file) + 🆕 **ambient hooks** for Claude Code (drafts that lint themselves, changelog nudges after commits, a session ledger for weekly reviews) | [action/examples/](../action/examples/) · [hooks/](../hooks/) |
 | **Skills that act, safely** | Optional `## Execution` blocks turn a skill into a bounded procedure for computer-use agents — closed allow-list of actions, human-approval gates, verification, rollback | [Spec §5](../SKILLSPEC.md) · examples: [`sprint-planning`](../skills/sprint-planning/SKILL.md), [`stakeholder-update`](../skills/stakeholder-update/SKILL.md) |
 | **Agents hiring the library** | The hosted Worker speaks agent-to-agent: a discovery card at `/.well-known/agent-card.json` and a JSON-RPC `message/send` endpoint — any agent sends a task, gets back the best skill's full instructions | [mcp-remote](../mcp-remote/) |
-| **Frameworks that earn trust** | The [`outcome-tracker`](../skills/outcome-tracker/SKILL.md) skill records every decision's falsifiable predictions to the [Brain](../BRAIN.md), scores them against reality on a schedule, and computes per-framework calibration — which frameworks *actually* predict outcomes | `skills/outcome-tracker` (in `pm-autopilot`) |
+| **Frameworks that earn trust** | The [`outcome-tracker`](../skills/outcome-tracker/SKILL.md) skill records every decision's falsifiable predictions to the [Brain](BRAIN.md), scores them against reality on a schedule, and computes per-framework calibration — which frameworks *actually* predict outcomes | `skills/outcome-tracker` (in `pm-autopilot`) |
 | **The library as a model** | The dataset pipeline (~1,500 routing pairs + SFT seeds + graded samples) now 🆕 **publishes to Hugging Face on every release** — step one toward `pm-skills-3b`, a fully local professional copilot | [dataset/](../dataset/) |
 | **Every language** | 🆕 A **localization pipeline** with hard structural guarantees and honest `review: pending` labelling — the library in Spanish, Portuguese, Hindi, Japanese, German, French, Chinese, Korean | [i18n/](../i18n/) |
 
@@ -534,7 +534,7 @@ Most skill repos are a folder of prompts. This one is a **system** — measured,
 | Improves itself | ✅ eval → critique → rewrite (kept only if it scores higher) | ✗ |
 | Grounded in frameworks | ✅ each cites its source (RICE, JTBD, Pyramid Principle…) | rarely |
 | Run without installing | ✅ [browser playground](https://mohitagw15856.github.io/pm-claude-skills/) + your key | ✗ copy-paste |
-| Compose / orchestrate | ✅ [recipes](../WORKFLOWS.md), a [visual canvas](https://mohitagw15856.github.io/pm-claude-skills/canvas.html), an [auto-agent](https://mohitagw15856.github.io/pm-claude-skills/agent.html) | ✗ |
+| Compose / orchestrate | ✅ [recipes](WORKFLOWS.md), a [visual canvas](https://mohitagw15856.github.io/pm-claude-skills/canvas.html), an [auto-agent](https://mohitagw15856.github.io/pm-claude-skills/agent.html) | ✗ |
 | Works beyond Claude | ✅ MCP · ChatGPT/Gemini exports · VS Code extension | usually one tool |
 | Community | ✅ per-skill discussions + a [hub](https://mohitagw15856.github.io/pm-claude-skills/community.html) | issues only |
 
@@ -651,7 +651,7 @@ The same 1879 skills reach you through every channel — pick whatever fits your
 
 > **153 curated eval cases ship with the library, and 28 skills carry published judge scores (avg 4.41/5)** — see the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html).
 
-> 🧠 **Give your skills memory:** the [Professional Brain](../BRAIN.md) is a local markdown folder skills read, write back to, and act on. It's a folder + one file to start — **[5-minute Quickstart](../BRAIN_QUICKSTART.md)**.
+> 🧠 **Give your skills memory:** the [Professional Brain](BRAIN.md) is a local markdown folder skills read, write back to, and act on. It's a folder + one file to start — **[5-minute Quickstart](BRAIN_QUICKSTART.md)**.
 
 </details>
 
@@ -1067,7 +1067,7 @@ wastes your time. Skills are tiered honestly so you can start with the best work
 - 🔵 **Stable** — solid, reliable, well-structured; the default for most of the library.
 - 🟡 **Experimental** — newer or dependent on an external tool/API/scrape (Gemini, Gmail, browser automation, social scraping). Useful, but more setup and more moving parts.
 
-**👉 Full breakdown: [TIERS.md](../TIERS.md)** — every Production-Ready and Experimental skill listed by name.
+**👉 Full breakdown: [TIERS.md](TIERS.md)** — every Production-Ready and Experimental skill listed by name.
 
 If you're new, install `pm-essentials` and try a couple of Production-Ready skills before going wide.
 
@@ -1211,7 +1211,7 @@ description: "One sentence. Use when [trigger condition]. Produces [output descr
 | `pitch-deck-feedback` | Startup | Investor-perspective critique of a pitch deck |
 | `board-minutes` | Governance | Formal board meeting minutes from discussion notes |
 
-Have a skill idea? Add it to [SKILL_REQUEST.md](../SKILL_REQUEST.md), [open an issue](../../issues), or raise it in [Discussions](../../discussions). Most-voted requests get built first.
+Have a skill idea? Add it to [SKILL_REQUEST.md](SKILL_REQUEST.md), [open an issue](../../issues), or raise it in [Discussions](../../discussions). Most-voted requests get built first.
 
 **Contributors** get credited in this README and in the article series. 🙌
 
@@ -1391,7 +1391,7 @@ Stars unlock the next wave of skills and features. We've hit every milestone so 
 
 **[⭐ Star this repo to unlock the next milestone →](https://github.com/mohitagw15856/pm-claude-skills)** — we're at **2,000⭐** next.
 
-Want a specific skill built? [Vote or request in SKILL_REQUEST.md](../SKILL_REQUEST.md).
+Want a specific skill built? [Vote or request in SKILL_REQUEST.md](SKILL_REQUEST.md).
 
 ### 📈 Star History
 

@@ -8,8 +8,9 @@ These are small, dependency-free, **read-only and non-blocking** example hooks. 
 
 | Hook | Event | What it does |
 |---|---|---|
-| [`load-context.sh`](load-context.sh) | `UserPromptSubmit` | Finds a `CONTEXT.md` in your project (walking up to the git root) and injects it into every prompt — so the model always knows your company, product, voice, and glossary. Pairs with [`CONTEXT.example.md`](../CONTEXT.example.md). |
+| [`load-context.sh`](load-context.sh) | `UserPromptSubmit` | Finds a `CONTEXT.md` in your project (walking up to the git root) and injects it into every prompt — so the model always knows your company, product, voice, and glossary. Pairs with [`CONTEXT.example.md`](../docs/CONTEXT.example.md). |
 | [`suggest-skill.sh`](suggest-skill.sh) | `UserPromptSubmit` | Scans your installed skills (`~/.claude/skills/`) and, when your prompt strongly matches one, nudges the model to apply it. Stays quiet when nothing fits. |
+| `node bin/cli.mjs usage log` | `PostToolUse` on `Skill` | Off unless `PM_SKILLS_USAGE_LOG=1`. Appends the time and the skill's name to `~/.pm-skills/usage.jsonl` on your machine and sends nothing anywhere. `npx pm-claude-skills usage` then shows what you really use, and `--unused` what you never have. Not yet tried in a live session. |
 | [`suggest-skill-jev.sh`](suggest-skill-jev.sh) 🆕 | `UserPromptSubmit` | The same nudge, chosen by **one typed decision call** (pack → skill, with confidence) instead of keyword overlap. Falls back to `suggest-skill.sh` without `JEV_API_KEY`, on timeout, or on any error — never blocks a prompt. See [`integrations/jev/`](../integrations/jev/). |
 | [`doc-quality-gate.sh`](doc-quality-gate.sh) 🆕 | `PostToolUse` (Write\|Edit) | **Ambient lint:** the model writes a `*.prd.md` / OKR / postmortem / status doc → the matching skill's Quality Checks + Anti-Patterns are injected as a self-review instruction, so it fixes its own draft before you read it. |
 | [`commit-changelog-nudge.sh`](commit-changelog-nudge.sh) 🆕 | `PostToolUse` (Bash) | After a `git commit` in a repo with a `CHANGELOG.md`, proposes the Keep-a-Changelog line for it (stays silent for merges/internal changes). |

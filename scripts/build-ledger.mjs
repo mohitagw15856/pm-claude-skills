@@ -7,6 +7,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { loadSkills } from './lib/skill-corpus.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://mohitagw15856.github.io/pm-claude-skills';
@@ -17,7 +18,14 @@ const week = (() => { const d = new Date(Date.UTC(now.getFullYear(), now.getMont
 const issueName = `${now.getFullYear()}-w${String(week).padStart(2, '0')}`;
 
 // ── The week's raw material ───────────────────────────────────────────────────
-const { skills } = JSON.parse(readFileSync(join(root, 'web', 'skills.json'), 'utf8'));
+// web/skills.json is built at deploy and is not tracked, so on a fresh checkout (the weekly
+// cron) read the SKILL.md files instead. The digest needs only a name, a title and a line.
+export function fromSkillFiles(list) {
+  const title = (n) => n.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+  return list.map((s) => ({ name: s.name, title: s.fm.title || title(s.name), summary: String(s.description || '').split(/(?<=\.)\s+/)[0].trim() }));
+}
+const skillsJson = join(root, 'web', 'skills.json');
+const skills = existsSync(skillsJson) ? JSON.parse(readFileSync(skillsJson, 'utf8')).skills : fromSkillFiles(loadSkills(root));
 const newSkillFiles = git(['log', '--since=7 days ago', '--diff-filter=A', '--name-only', '--pretty=format:', '--', 'skills/*/SKILL.md'])
   .split('\n').filter(Boolean);
 const newSkills = [...new Set(newSkillFiles.map((f) => f.split('/')[1]))].filter((n) => skills.some((s) => s.name === n));

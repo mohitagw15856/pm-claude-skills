@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RC = join(root, '.all-contributorsrc');
-const README = join(root, 'README.md');
+const README = join(root, 'docs', 'TOUR.md');   // the table moved to the tour when the README was cut to one screen
 const CARD = join(root, 'docs', 'readme-assets', 'contributor-levels.svg');
 const START = '<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->';
 const END = '<!-- ALL-CONTRIBUTORS-LIST:END -->';

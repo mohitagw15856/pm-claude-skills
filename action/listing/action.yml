@@ -1,0 +1,40 @@
+# The listing disclosure check from pm-claude-skills, for a repository of agent skills to run
+# on itself. It reads files and never runs them. No model, no key, no network.
+name: 'Skill listing disclosure check'
+description: 'Reports what a skills repository must disclose before a directory lists it: referral links, piped installers, hosted servers.'
+author: mohitagw15856
+
+branding:
+  icon: eye
+  color: gray-dark
+
+inputs:
+  path:
+    description: 'The folder to read. Defaults to the repository.'
+    required: false
+    default: '.'
+  strict:
+    description: 'Fail the job when anything must be disclosed. Off by default: a finding is something to say in your README, not always a fault.'
+    required: false
+    default: 'false'
+
+outputs:
+  findings:
+    description: 'The finding keys, separated by commas (empty when there are none).'
+    value: ${{ steps.check.outputs.findings }}
+
+runs:
+  using: composite
+  steps:
+    - id: check
+      shell: bash
+      env:
+        LISTING_PATH: ${{ inputs.path }}
+        LISTING_STRICT: ${{ inputs.strict }}
+        LISTING_REPO: ${{ github.repository }}
+      run: |
+        script="$GITHUB_ACTION_PATH/../../scripts/check-listing.mjs"
+        node "$script" --dir "$LISTING_PATH" --repo "$LISTING_REPO" | tee -a "$GITHUB_STEP_SUMMARY"
+        keys=$(node "$script" --dir "$LISTING_PATH" --repo "$LISTING_REPO" --json | node -e 'let s="";process.stdin.on("data",(d)=>s+=d).on("end",()=>console.log(JSON.parse(s).findings.join(",")))')
+        echo "findings=$keys" >> "$GITHUB_OUTPUT"
+        if [ "$LISTING_STRICT" = "true" ] && [ -n "$keys" ]; then echo "::error::Listing disclosure check found: $keys"; exit 1; fi

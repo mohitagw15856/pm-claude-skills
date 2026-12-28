@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # UserPromptSubmit hook — auto-inject your project's CONTEXT.md into every prompt.
 #
-# Pairs with the CONTEXT.md convention (see CONTEXT.example.md): drop a CONTEXT.md in
+# Pairs with the CONTEXT.md convention (see docs/CONTEXT.example.md): drop a CONTEXT.md in
 # your project root and every turn is grounded in your company/product/voice — without
 # pasting it each time. Whatever this script prints to stdout is added to the model's context.
 #

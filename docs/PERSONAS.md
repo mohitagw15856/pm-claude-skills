@@ -8,7 +8,7 @@ Personas drive the **"What do you do?"** chips in the [playground](https://mohit
 and are defined once in [`web/personas.json`](../web/personas.json). Use a loadout three ways:
 
 - **Playground:** pick your role on first visit → your starter skills are featured.
-- **Recipe:** run the persona's [Workflow Recipe](../WORKFLOWS.md) to chain its skills end-to-end (in the [Canvas](https://mohitagw15856.github.io/pm-claude-skills/canvas.html) or as a `/slash-command`).
+- **Recipe:** run the persona's [Workflow Recipe](WORKFLOWS.md) to chain its skills end-to-end (in the [Canvas](https://mohitagw15856.github.io/pm-claude-skills/canvas.html) or as a `/slash-command`).
 - **Subagent:** where listed, the [agent template](../agents/) is a specialist you can delegate to in Claude Code.
 
 | Persona | Loadout | Recipe | Subagent |

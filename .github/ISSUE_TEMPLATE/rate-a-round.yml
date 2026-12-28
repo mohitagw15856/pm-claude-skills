@@ -1,0 +1,39 @@
+name: Offer to rate a round
+description: Rate pairs of answers, one written with a skill and one without, not knowing which is which.
+title: "Rater: "
+labels: ["study"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. A round is ten pairs and takes about half an hour. The method is in `docs/RATING-ROUNDS.md`. Please post nothing private here: this issue is public.
+  - type: input
+    id: work
+    attributes:
+      label: The kind of work you do
+      placeholder: For example, product management, customer support, finance
+    validations:
+      required: true
+  - type: dropdown
+    id: wrote
+    attributes:
+      label: Have you written or edited a skill in this library?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: If your ratings are used, how would you like to be thanked?
+      options:
+        - By my GitHub handle
+        - Not named
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything else
+      description: Optional. For example, the languages you read comfortably.

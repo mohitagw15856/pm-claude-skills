@@ -46,7 +46,7 @@ library.
 **Cross-profession**
 `executive-summary` · `press-release` · `skill-security-auditor`
 
-**Modelling & simulation** _(promoted 2026-09-04 — the first round through [`scripts/tier-review.mjs`](scripts/tier-review.mjs): eval case + references/ or a helper script + zero SkillCheck warnings)_
+**Modelling & simulation** _(promoted 2026-09-04 — the first round through [`scripts/tier-review.mjs`](../scripts/tier-review.mjs): eval case + references/ or a helper script + zero SkillCheck warnings)_
 `cohort-curve-model` ⚙️ · `runway-monte-carlo` ⚙️ · `schedule-monte-carlo` ⚙️ · `pricing-sensitivity-model` ⚙️ · `tornado-sensitivity` ⚙️ · `support-staffing-model` ⚙️ · `outcome-tracker` ⚙️ · `win-loss-analysis` · `pixel-gif-maker` ⚙️
 
 ---
@@ -76,15 +76,15 @@ environment.
 
 Every skill not listed above is **Stable**: well-structured, reliable output, broadly
 useful — just with a shorter track record than the Production-Ready set. Browse the full
-list in the [README](README.md#️-all-167-skills).
+list in the [README](../README.md#️-all-167-skills).
 
 ---
 
 *Tiers are reviewed as skills mature. New skills enter as Experimental and are promoted
 once they have a stable output format and real-world use — see
-[SKILL-AUTHORING-STANDARD.md](SKILL-AUTHORING-STANDARD.md#7-tiering). Think a skill is
+[SKILL-AUTHORING-STANDARD.md](../SKILL-AUTHORING-STANDARD.md#7-tiering). Think a skill is
 mis-tiered? [Open an issue](../../issues).*
 
 > **For tooling:** the machine-readable tier membership lives in
-> [`skill-tiers.json`](skill-tiers.json) (the Skill Playground reads it to badge and
+> [`skill-tiers.json`](../skill-tiers.json) (the Skill Playground reads it to badge and
 > filter skills). Keep this page and that file in sync when re-tiering.
