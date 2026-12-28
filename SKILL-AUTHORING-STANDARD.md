@@ -147,5 +147,5 @@ Full normative rules live in [SKILLSPEC.md §5](SKILLSPEC.md). Worked examples:
 New self-contained skills that meet this standard enter as **Stable** (the library's
 default tier). **Experimental** is reserved for skills that depend on external services,
 scraping, or browser/desktop automation — more setup, more failure modes. Promotion to
-**Production-Ready** happens in [TIERS.md](TIERS.md) once a skill has an eval score and
+**Production-Ready** happens in [TIERS.md](docs/TIERS.md) once a skill has an eval score and
 real-world use. Tiering is honest signposting, not a value judgement on effort.

@@ -49,7 +49,7 @@ Plus: **🌌 [the Skill Galaxy](https://mohitagw15856.github.io/pm-claude-skills
 | **AI at work** 🆕 | `ai-usage-policy` · `ai-roi-audit` · `role-redesign-for-ai` · `ai-assisted-performance-review` |
 | Your career | the `pm-personal` bundle (résumé → LinkedIn → portfolio) + the Gauntlet |
 
-Every **Production-Ready** skill ships `references/` (the judgment calls) + `templates/` (fill-in worksheets). **15 chained recipes** turn fuzzy asks into finished artifact sets: `/ship-a-feature`, `/land-a-job`, `/ship-an-mcp-server`, `/adopt-ai-properly`… **En español también** — machine-translated editions with community review via [Crowdin](i18n/TRANSLATING.md), curated translations in 🇪🇸 🇫🇷 🇨🇳 🇯🇵 ([`skills-i18n/`](skills-i18n/)), and any skill runs in 10 output languages from the playground.
+Every **Production-Ready** skill ships `references/` (the judgment calls) + `templates/` (fill-in worksheets). **15 chained recipes** turn fuzzy asks into finished artifact sets: `/ship-a-feature`, `/land-a-job`, `/ship-an-mcp-server`, `/adopt-ai-properly`… **En español también** — machine-translated editions with community review via [Crowdin](../i18n/TRANSLATING.md), curated translations in 🇪🇸 🇫🇷 🇨🇳 🇯🇵 ([`skills-i18n/`](../skills-i18n/)), and any skill runs in 10 output languages from the playground.
 
 ---
 
@@ -63,10 +63,10 @@ Every **Production-Ready** skill ships `references/` (the judgment calls) + `tem
 | **ChatGPT / Claude.ai connector (hosted)** | `https://pm-skills-mcp.pm-claude-skills.workers.dev/` |
 | **Python (LangChain / CrewAI)** | `pip install pm-skills` |
 | **Claude Code plugin marketplace** | `/plugin marketplace add mohitagw15856/pm-claude-skills` |
-| **GitHub CI** (PR descriptions, changelogs, postmortem scaffolds, doc lint) | copy one file from [`action/examples/`](action/examples/) |
-| **Browser extension** — insert skills into ChatGPT/Claude/Gemini + **lint your own writing** against a skill's quality bar | [`extension/`](extension/) |
-| **Telegram / Slack** — `/find`, `/skill`, `/run` without leaving the chat | [`integrations/telegram/`](integrations/telegram/) · [`integrations/slack-app/`](integrations/slack-app/) |
-| **Keep vendored skills fresh** — Dependabot-for-skills opens the bump PR for you | [`action/update/`](action/update/) |
+| **GitHub CI** (PR descriptions, changelogs, postmortem scaffolds, doc lint) | copy one file from [`action/examples/`](../action/examples/) |
+| **Browser extension** — insert skills into ChatGPT/Claude/Gemini + **lint your own writing** against a skill's quality bar | [`extension/`](../extension/) |
+| **Telegram / Slack** — `/find`, `/skill`, `/run` without leaving the chat | [`integrations/telegram/`](../integrations/telegram/) · [`integrations/slack-app/`](../integrations/slack-app/) |
+| **Keep vendored skills fresh** — Dependabot-for-skills opens the bump PR for you | [`action/update/`](../action/update/) |
 
 ## 🧠 Memory that compounds
 
@@ -74,14 +74,14 @@ The **[Professional Brain](BRAIN.md)**: a local, plain-markdown memory the skill
 
 ## 🏗 It's infrastructure, not just a library
 
-- **📜 [SkillSpec](SKILLSPEC.md)** — the formal `SKILL.md` standard (conformance L1–L4), SkillCheck as reference validator; security-audited in CI
-- **🏛 [SkillBench](skillbench/)** — the benchmark for AI on *professional work*: 12 frozen tasks, every model scored bare vs. skill-instructed
-- **🌐 [Community registry](community/)** — publish `you/skill-name` via one PR; your skill stays in your repo, served live over REST + MCP
-- **🤝 Agents can hire it** — A2A discovery card + `message/send` on the hosted worker; **[MCP pairings](connectors/mcp-pairings.md)** make skills *act* (meeting notes file themselves in Notion, updates post to Slack — always approval-gated)
-- **🌍 Read-only REST API** — `GET /v1/skills` · `/v1/search?q=` · `/v1/workflows` · `/v1/community` on the hosted worker (no auth, open CORS) → n8n, Lovable, Obsidian [connectors](connectors/)
+- **📜 [SkillSpec](../SKILLSPEC.md)** — the formal `SKILL.md` standard (conformance L1–L4), SkillCheck as reference validator; security-audited in CI
+- **🏛 [SkillBench](../skillbench/)** — the benchmark for AI on *professional work*: 12 frozen tasks, every model scored bare vs. skill-instructed
+- **🌐 [Community registry](../community/)** — publish `you/skill-name` via one PR; your skill stays in your repo, served live over REST + MCP
+- **🤝 Agents can hire it** — A2A discovery card + `message/send` on the hosted worker; **[MCP pairings](../connectors/mcp-pairings.md)** make skills *act* (meeting notes file themselves in Notion, updates post to Slack — always approval-gated)
+- **🌍 Read-only REST API** — `GET /v1/skills` · `/v1/search?q=` · `/v1/workflows` · `/v1/community` on the hosted worker (no auth, open CORS) → n8n, Lovable, Obsidian [connectors](../connectors/)
 - **🤗 Training data** — the library distilled into a dataset, published to Hugging Face on every release
-- **🪟 MCP Apps widgets** 🆕 — health scorecards, RICE matrices, and roadmaps render as *interactive UI* inside Claude/ChatGPT via the [hosted connector](mcp-remote/)
-- **🤝 Shared sessions** 🆕 — on the [Org Edition](org/SESSIONS.md), a skill run becomes a linkable session teammates comment on and approve; editing an approved artifact reopens review
+- **🪟 MCP Apps widgets** 🆕 — health scorecards, RICE matrices, and roadmaps render as *interactive UI* inside Claude/ChatGPT via the [hosted connector](../mcp-remote/)
+- **🤝 Shared sessions** 🆕 — on the [Org Edition](../org/SESSIONS.md), a skill run becomes a linkable session teammates comment on and approve; editing an approved artifact reopens review
 
 ---
 

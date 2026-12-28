@@ -79,6 +79,13 @@ jobs:
             echo "registry scan FAILED (issue filed)";
           else echo "registry clean"; fi
 
+      - name: Weekly look at scheduled workflows (Mondays)
+        if: github.event.schedule == '43 6 * * 1' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        # A scheduled workflow that fails blocks nothing, so it can stay broken for weeks.
+        # Opens one issue when a workflow has failed twice running, unless one is already open.
+        run: node scripts/workflow-health.mjs --open-issue || true
+
       - name: Commit to vitals-data
         run: |
           git config user.name "vitals-bot"

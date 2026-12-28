@@ -200,9 +200,9 @@ Monday and composes ready-to-post X + LinkedIn copy (in the Action's job summary
 ## New assets & links (all live)
 - **REST API:** https://pm-skills-mcp.pm-claude-skills.workers.dev/v1/skills
 - **Connectors (n8n · Lovable · Obsidian):** https://github.com/mohitagw15856/pm-claude-skills/tree/main/connectors
-- **Professional Brain (architecture):** https://github.com/mohitagw15856/pm-claude-skills/blob/main/BRAIN.md
+- **Professional Brain (architecture):** https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/BRAIN.md
 - **In-browser Brain:** https://mohitagw15856.github.io/pm-claude-skills/brain.html
-- **Quickstart:** https://github.com/mohitagw15856/pm-claude-skills/blob/main/BRAIN_QUICKSTART.md
+- **Quickstart:** https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/BRAIN_QUICKSTART.md
 - **Install anywhere:** `npx pm-claude-skills add --agent claude` · `pip install pm-skills` · hosted MCP URL above
 
 ---
@@ -237,7 +237,7 @@ Monday and composes ready-to-post X + LinkedIn copy (in the Action's job summary
 > I have to trust. For a single product's context it's been more useful than retrieval, and a lot
 > easier to debug.
 >
-> Quickstart (a folder + one file): https://github.com/mohitagw15856/pm-claude-skills/blob/main/BRAIN_QUICKSTART.md
+> Quickstart (a folder + one file): https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/BRAIN_QUICKSTART.md
 > MIT. Curious where people think deterministic markdown memory breaks down vs. embeddings.
 
 *First action after posting: reply to the first few comments fast; the embeddings-vs-markdown debate is the thread.*

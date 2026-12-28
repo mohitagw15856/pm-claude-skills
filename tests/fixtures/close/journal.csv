@@ -1,0 +1,8 @@
+entry,date,account,debit,credit,description
+J1,2027-01-31,5000,200.00,,January rent
+J1,2027-01-31,1000,,200.00,January rent
+J2,2027-02-02,5100,80.00,,Stationery
+J2,2027-02-02,1000,,75.00,Stationery
+J3,2027-01-15,6000,10.00,,Bank charge
+J4,2027-01-20,5200,45.00,,Courier
+J4,2027-01-20,1000,,45.00,Courier

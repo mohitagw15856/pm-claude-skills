@@ -23,9 +23,9 @@ Stars set the order things were built in. All four milestones have been passed:
 | Milestone | Unlocked | Status |
 |---|---|---|
 | ✅ 100 ⭐ | 10 Figma skills and a quality rebuild across all skills (v6.0.0) | Shipped |
-| ✅ 250 ⭐ | Customer Success skills | Shipped: [`cs-health-scorecard`](skills/cs-health-scorecard/SKILL.md), [`qbr-deck`](skills/qbr-deck/SKILL.md), [`cs-escalation-brief`](skills/cs-escalation-brief/SKILL.md), [`churn-analysis`](skills/churn-analysis/SKILL.md) and others in [`pm-cs`](plugins/pm-cs/) |
-| ✅ 500 ⭐ | More Engineering skills | Shipped: [`cicd-playbook`](skills/cicd-playbook/SKILL.md), [`debugging-log-analyser`](skills/debugging-log-analyser/SKILL.md), [`developer-onboarding-doc`](skills/developer-onboarding-doc/SKILL.md), [`slo-error-budget`](skills/slo-error-budget/SKILL.md) and others in [`pm-engineering`](plugins/pm-engineering/) |
-| ✅ 1000 ⭐ | Startup Founder kit | Partly shipped: [`fundraising-memo`](skills/fundraising-memo/SKILL.md), [`investor-pitch-deck`](skills/investor-pitch-deck/SKILL.md) and [`founder-market-fit`](skills/founder-market-fit/SKILL.md) exist. A pitch critique and a co-founder agreement framework are still open requests below. |
+| ✅ 250 ⭐ | Customer Success skills | Shipped: [`cs-health-scorecard`](../skills/cs-health-scorecard/SKILL.md), [`qbr-deck`](../skills/qbr-deck/SKILL.md), [`cs-escalation-brief`](../skills/cs-escalation-brief/SKILL.md), [`churn-analysis`](../skills/churn-analysis/SKILL.md) and others in [`pm-cs`](../plugins/pm-cs/) |
+| ✅ 500 ⭐ | More Engineering skills | Shipped: [`cicd-playbook`](../skills/cicd-playbook/SKILL.md), [`debugging-log-analyser`](../skills/debugging-log-analyser/SKILL.md), [`developer-onboarding-doc`](../skills/developer-onboarding-doc/SKILL.md), [`slo-error-budget`](../skills/slo-error-budget/SKILL.md) and others in [`pm-engineering`](../plugins/pm-engineering/) |
+| ✅ 1000 ⭐ | Startup Founder kit | Partly shipped: [`fundraising-memo`](../skills/fundraising-memo/SKILL.md), [`investor-pitch-deck`](../skills/investor-pitch-deck/SKILL.md) and [`founder-market-fit`](../skills/founder-market-fit/SKILL.md) exist. A pitch critique and a co-founder agreement framework are still open requests below. |
 
 **[Star this repo →](https://github.com/mohitagw15856/pm-claude-skills)**
 
@@ -44,15 +44,15 @@ Add a request by opening an issue — these are current top asks from the commun
 
 | Requested as | Use this skill |
 |---|---|
-| `customer-health-scorecard` | [`cs-health-scorecard`](skills/cs-health-scorecard/SKILL.md) |
-| `qbr-deck-writer` | [`qbr-deck`](skills/qbr-deck/SKILL.md) |
-| `escalation-brief` | [`cs-escalation-brief`](skills/cs-escalation-brief/SKILL.md) |
-| `newsletter-issue-writer` | [`newsletter-writer`](skills/newsletter-writer/SKILL.md) |
-| `dissertation-chapter-planner` | [`thesis-chapter-plan`](skills/thesis-chapter-plan/SKILL.md) |
-| `youtube-script-writer` | [`youtube-script-writer`](skills/youtube-script-writer/SKILL.md) |
-| `fundraising-memo` | [`fundraising-memo`](skills/fundraising-memo/SKILL.md) |
-| `analytics-event-taxonomy` | [`analytics-event-taxonomy`](skills/analytics-event-taxonomy/SKILL.md) |
-| `kpi-tree-builder` | [`kpi-tree-builder`](skills/kpi-tree-builder/SKILL.md) |
+| `customer-health-scorecard` | [`cs-health-scorecard`](../skills/cs-health-scorecard/SKILL.md) |
+| `qbr-deck-writer` | [`qbr-deck`](../skills/qbr-deck/SKILL.md) |
+| `escalation-brief` | [`cs-escalation-brief`](../skills/cs-escalation-brief/SKILL.md) |
+| `newsletter-issue-writer` | [`newsletter-writer`](../skills/newsletter-writer/SKILL.md) |
+| `dissertation-chapter-planner` | [`thesis-chapter-plan`](../skills/thesis-chapter-plan/SKILL.md) |
+| `youtube-script-writer` | [`youtube-script-writer`](../skills/youtube-script-writer/SKILL.md) |
+| `fundraising-memo` | [`fundraising-memo`](../skills/fundraising-memo/SKILL.md) |
+| `analytics-event-taxonomy` | [`analytics-event-taxonomy`](../skills/analytics-event-taxonomy/SKILL.md) |
+| `kpi-tree-builder` | [`kpi-tree-builder`](../skills/kpi-tree-builder/SKILL.md) |
 
 > **To vote:** React with 👍 on the linked issue. To add a new request, open an issue with label `skill-request`.
 

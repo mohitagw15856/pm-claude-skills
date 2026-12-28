@@ -187,7 +187,7 @@ npx --registry=https://registry.npmmirror.com pm-claude-skills add --agent trae 
 
 <br>
 
-**任务：** 从 [WORKFLOWS.md](../../WORKFLOWS.md) 里挑一条工作流（比如 Run Discovery），在同一个对话里按顺序调用其中的技能。也可以用你自己的 Anthropic API Key 在命令行里一次跑完：
+**任务：** 从 [WORKFLOWS.md](../WORKFLOWS.md) 里挑一条工作流（比如 Run Discovery），在同一个对话里按顺序调用其中的技能。也可以用你自己的 Anthropic API Key 在命令行里一次跑完：
 
 ```bash
 npx pm-claude-skills chain run-discovery --input notes.txt

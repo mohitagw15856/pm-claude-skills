@@ -9,6 +9,24 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+Prove it, shrink it ([docs/TWENTY.md](docs/TWENTY.md)): twenty ideas, each with an honest status. Nine built, five already in place, one not built because its premise was wrong. No model was called and no skill was added, changed or removed.
+
+### Added
+- **Three routing measurements** from `scripts/prove-more.mjs`, with no model: [abstention](docs/ABSTAIN.md) (asked something no skill should answer, both routers return a skill anyway), [two-skill requests](docs/TWO-SKILL.md) (both skills are in the first five for one request in ten) and a [sealed set](docs/SEALED-SET.md) scorer that logs a hash and hit rates and never a request. No sealed set has been collected yet.
+- **[What is proven](docs/PROVEN.md)**: skills counted by the kind of evidence behind them, from a written test case down to a blind rating by a person, which stands at zero.
+- **A usage log that stays on your machine** (`npx pm-claude-skills usage`, [docs/USAGE-LOG.md](docs/USAGE-LOG.md)): off unless switched on, the time and the skill name only, no network code.
+- **Month-end checks with no model** (`scripts/close-check.mjs`, [docs/CLOSE-CHECK.md](docs/CLOSE-CHECK.md)): trial balance, journal, bank reconciliation, roll-forward, duplicate invoices and table totals, with invented papers that have mistakes planted in them.
+- **[The skill listing disclosure standard](docs/LISTING-STANDARD.md)**, `check-listing.mjs --strict` and `--json`, an Action wrapper in `action/listing/`, and [a count of what 100 public skill repositories would have to disclose](docs/reports/listing-census.md), with no repository named against a finding.
+- **`scripts/workflow-health.mjs`**: lists scheduled workflows that failed twice running. The weekly vitals run now opens one issue for them.
+- [Rating rounds](docs/RATING-ROUNDS.md) (how people, paid by a sponsor who chooses nothing, rate answers blind), [a thirty-day diary](docs/diary/README.md) with its rules and no entries, and [the notice that v100 removes things](docs/V100.md).
+
+### Changed
+- **The README is 149 lines, down from 683.** Everything it carried is in [the tour](docs/TOUR.md). The bundle table and the contributors table are generated there now.
+- **The top level has 114 entries, down from 125.** `BRAIN.md`, `BRAIN_QUICKSTART.md`, `CHEATSHEET.md`, `CONTEXT.example.md`, `SKILL_REQUEST.md`, `TIERS.md` and `WORKFLOWS.md` moved to `docs/`; `box/` to `integrations/box/`; `cookbooks/` to `docs/cookbooks/notebooks/`; `standalone/` to `examples/standalone/`; `growth/` to `docs/growth/`. Links from outside the repository to the old paths will fail. [Why the rest stays](docs/ROOT-TIDY.md).
+
+### Fixed
+- The weekly digest and the Monday newsletter had failed every week since late November, because both read `web/skills.json`, which is built at deploy and not tracked. Both now work on a fresh checkout.
+
 ## [97.0.0] - Simo's office - 2026-12-28
 
 Three teacher skills from a contributor (landed in #620). Python package 0.72.0.

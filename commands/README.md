@@ -13,7 +13,7 @@ Claude Code **slash commands** that run a skill on whatever you pass them.
 
 ## 🧩 Workflow recipes — chained commands
 
-These run **several skills in sequence**, passing each output forward as context. Full detail in [WORKFLOWS.md](../WORKFLOWS.md).
+These run **several skills in sequence**, passing each output forward as context. Full detail in [WORKFLOWS.md](../docs/WORKFLOWS.md).
 
 | Command | Chains | Lifecycle |
 |---|---|---|

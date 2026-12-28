@@ -20,7 +20,7 @@ The hash covers `SKILL.md` only. Helper scripts in a skill folder follow the nor
 
 Line **2026.10** runs from **2026-10-23** to **2027-10-23**. It holds 20 production-tier skills that cover the core of product work: PRDs, user stories, prioritisation, sprint planning, OKRs, metrics, experiments, assumptions, competition and win-loss, go-to-market, pricing, churn and cohorts, account health, runway, incidents, roadmaps and stakeholder communication. The full list, with pins, is in [`data/lts.json`](../data/lts.json).
 
-A skill joins a line only if it is in the production tier (see [TIERS.md](../TIERS.md) and `skill-tiers.json`), has an eval case in `evals/cases.json` (the check enforces both), and has been stable for at least one release.
+A skill joins a line only if it is in the production tier (see [TIERS.md](TIERS.md) and `skill-tiers.json`), has an eval case in `evals/cases.json` (the check enforces both), and has been stable for at least one release.
 
 ## How a fix is made
 

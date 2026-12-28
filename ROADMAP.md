@@ -10,14 +10,14 @@ Small, focused pull requests are the fastest way in: one skill, one fix, one doc
 
 For anything larger, such as a new bundle, a new export target or a change to a gate, please [open a discussion](https://github.com/mohitagw15856/pm-claude-skills/discussions) before writing it. Ten minutes of agreement saves a rejected pull request. Check the lists below first, so that you do not build what is already planned or already decided against.
 
-Want a skill that does not exist? [Request it](SKILL_REQUEST.md).
+Want a skill that does not exist? [Request it](docs/SKILL_REQUEST.md).
 
 ## ✅ Recently shipped
 
 - **Design taste** (v80.1.0): a five-stage UI pipeline, with pointers to five specialist design skills. [pm-design-taste](plugins/pm-design-taste/)
 - **The promote loop** (v80.0.0): scan your own transcripts for what you keep asking, draft it as a skill, test the triggers, publish. [docs/PROMOTE-LOOP.md](docs/PROMOTE-LOOP.md)
 - **The decision layer** (v79.0.0): typed questions with a probability per option, for routing, guarding and judging. [docs/JEV-DECISION-LAYER.md](docs/JEV-DECISION-LAYER.md)
-- **Skill chaining**: `pm-claude-skills chain <workflow>` runs a whole recipe headless. [WORKFLOWS.md](WORKFLOWS.md)
+- **Skill chaining**: `pm-claude-skills chain <workflow>` runs a whole recipe headless. [WORKFLOWS.md](docs/WORKFLOWS.md)
 - **A deprecation contract**: skills can be retired without breaking a published name. [docs/DEPRECATION.md](docs/DEPRECATION.md)
 - **Community skill packs**: [PACKS.md](PACKS.md)
 - **Exports to 12 platforms**, one install command, an MCP server, subagents and slash commands
@@ -58,7 +58,7 @@ Want a skill that does not exist? [Request it](SKILL_REQUEST.md).
 
 New here? These are good starter contributions. Open a pull request; `npm run skillcheck` must pass.
 
-1. **Add a requested skill** from [SKILL_REQUEST.md](SKILL_REQUEST.md). Scaffold it with `npm run new-skill -- --name your-skill`.
+1. **Add a requested skill** from [SKILL_REQUEST.md](docs/SKILL_REQUEST.md). Scaffold it with `npm run new-skill -- --name your-skill`.
 2. **Add an eval case** for a skill that has none. It is one entry in [`evals/cases.json`](evals/cases.json), and most skills still need one.
 3. **Strengthen an existing skill** by adding a missing *Quality Checks* or *Anti-Patterns* section. SkillCheck warns where they are absent: `node scripts/skillcheck.mjs`.
 4. **Add a Python helper** to a skill that would benefit from computed output. See the RICE, sprint and health examples under `skills/*/scripts/`.

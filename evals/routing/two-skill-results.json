@@ -1,0 +1,306 @@
+{
+  "cases": 30,
+  "both_in_five": 0.1,
+  "both_in_ten": 0.333,
+  "at_least_one_in_five": 0.733,
+  "first_step_ranked_first": 0.5,
+  "misses": [
+    {
+      "prompt": "I've got eight customer call transcripts, pull out what they're telling us and then turn it into a spec engineering can build from",
+      "expected": [
+        "user-interview-synthesis",
+        "prd-template"
+      ],
+      "ranks": [
+        null,
+        10
+      ]
+    },
+    {
+      "prompt": "tidy up what we agreed in this morning's call and then write the short note for the leadership team",
+      "expected": [
+        "meeting-notes",
+        "stakeholder-update"
+      ],
+      "ranks": [
+        null,
+        null
+      ]
+    },
+    {
+      "prompt": "look at how we stack up against the two rivals and give sales a one-pager they can use on calls",
+      "expected": [
+        "competitive-analysis",
+        "sales-battlecard"
+      ],
+      "ranks": [
+        7,
+        null
+      ]
+    },
+    {
+      "prompt": "write up last night's outage properly and then the step by step guide so on-call can handle it next time",
+      "expected": [
+        "incident-postmortem",
+        "runbook-writer"
+      ],
+      "ranks": [
+        null,
+        null
+      ]
+    },
+    {
+      "prompt": "work out why customers are leaving and then plan how we save the accounts coming up for renewal",
+      "expected": [
+        "churn-analysis",
+        "renewal-playbook"
+      ],
+      "ranks": [
+        null,
+        3
+      ]
+    },
+    {
+      "prompt": "set our goals for the quarter and then tell the story of what we're building to hit them",
+      "expected": [
+        "okr-builder",
+        "roadmap-narrative"
+      ],
+      "ranks": [
+        6,
+        3
+      ]
+    },
+    {
+      "prompt": "write the spec for saved searches and then break it into tickets with acceptance criteria",
+      "expected": [
+        "prd-template",
+        "user-story-writer"
+      ],
+      "ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "prompt": "design the experiment for the new checkout button and then describe the chart the analysts need to build to watch it",
+      "expected": [
+        "ab-test-planner",
+        "dashboard-brief"
+      ],
+      "ranks": [
+        null,
+        null
+      ]
+    },
+    {
+      "prompt": "go through this supplier agreement and then list what could go wrong for us with owners and mitigations",
+      "expected": [
+        "contract-review",
+        "risk-register"
+      ],
+      "ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "prompt": "look at what went well and badly last sprint and then plan the next one with realistic capacity",
+      "expected": [
+        "retro-analysis",
+        "sprint-planning"
+      ],
+      "ranks": [
+        7,
+        2
+      ]
+    },
+    {
+      "prompt": "explain why we overspent against budget this quarter and boil it down to a page for the board",
+      "expected": [
+        "budget-variance-analysis",
+        "executive-summary"
+      ],
+      "ranks": [
+        2,
+        null
+      ]
+    },
+    {
+      "prompt": "plan how we take the new product to market and then check we're actually ready to ship",
+      "expected": [
+        "go-to-market",
+        "launch-readiness"
+      ],
+      "ranks": [
+        5,
+        7
+      ]
+    },
+    {
+      "prompt": "write this month's note to investors and then outline the slides for the board meeting",
+      "expected": [
+        "investor-update",
+        "board-deck-narrative"
+      ],
+      "ranks": [
+        6,
+        1
+      ]
+    },
+    {
+      "prompt": "compare the three payroll vendors and then set out who decides, who is consulted and who is informed",
+      "expected": [
+        "vendor-evaluation",
+        "raci-matrix"
+      ],
+      "ranks": [
+        4,
+        6
+      ]
+    },
+    {
+      "prompt": "design the tables for the bookings feature and then plan how we move the old data across without downtime",
+      "expected": [
+        "database-schema-design",
+        "database-migration-plan"
+      ],
+      "ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "prompt": "agree reliability targets for the payments service and then write what the engineer on call does when they're breached",
+      "expected": [
+        "slo-error-budget",
+        "oncall-runbook"
+      ],
+      "ranks": [
+        1,
+        null
+      ]
+    },
+    {
+      "prompt": "brief a writer on an article about remote onboarding and then schedule the posts for the next month",
+      "expected": [
+        "seo-content-brief",
+        "content-calendar"
+      ],
+      "ranks": [
+        null,
+        7
+      ]
+    },
+    {
+      "prompt": "score these twelve feature ideas and then build the slides showing what we're doing in what order",
+      "expected": [
+        "feature-prioritisation",
+        "roadmap-presentation"
+      ],
+      "ranks": [
+        1,
+        null
+      ]
+    },
+    {
+      "prompt": "check our signup form for screen reader and contrast problems and then write the notes developers need to fix it",
+      "expected": [
+        "accessibility-audit",
+        "design-handoff-brief"
+      ],
+      "ranks": [
+        2,
+        null
+      ]
+    },
+    {
+      "prompt": "plan a stress test for the search service and then work out how many servers we need for next year",
+      "expected": [
+        "load-testing-plan",
+        "capacity-planning"
+      ],
+      "ranks": [
+        5,
+        null
+      ]
+    },
+    {
+      "prompt": "list where an attacker could get into the file upload feature and then check it against the rules we have to follow",
+      "expected": [
+        "security-threat-model",
+        "compliance-checklist"
+      ],
+      "ranks": [
+        null,
+        null
+      ]
+    },
+    {
+      "prompt": "write down how refunds are handled today and then make it the official procedure staff must follow",
+      "expected": [
+        "process-documentation",
+        "sop-writer"
+      ],
+      "ranks": [
+        null,
+        null
+      ]
+    },
+    {
+      "prompt": "decide what to charge for the team tier and then write the proposal for the customer who asked for it",
+      "expected": [
+        "pricing-strategy",
+        "proposal-writer"
+      ],
+      "ranks": [
+        1,
+        null
+      ]
+    },
+    {
+      "prompt": "write the design proposal for moving to event sourcing and then record the decision once we've chosen",
+      "expected": [
+        "rfc-writer",
+        "architecture-decision-record"
+      ],
+      "ranks": [
+        4,
+        10
+      ]
+    },
+    {
+      "prompt": "prepare for the first call with a logistics company and then build the plan for winning and growing that account",
+      "expected": [
+        "discovery-call-prep",
+        "account-plan"
+      ],
+      "ranks": [
+        5,
+        7
+      ]
+    },
+    {
+      "prompt": "list our old code problems with what they cost us and then write the weekly report for the engineering director",
+      "expected": [
+        "technical-debt-register",
+        "engineering-weekly-report"
+      ],
+      "ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "prompt": "plan a new starter's first three months and then write the doc that gets their laptop set up on day one",
+      "expected": [
+        "onboarding-plan",
+        "local-dev-setup"
+      ],
+      "ranks": [
+        1,
+        null
+      ]
+    }
+  ]
+}

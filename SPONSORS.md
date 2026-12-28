@@ -157,6 +157,7 @@ The playground has its own naming tiers (a named Boardroom bench, a constellatio
 
 - Prizes for the monthly [Skill Cup](SKILL-CUP.md): [sponsor a Cup](docs/SPONSOR-THE-CUP.md) and the winner is paid for the best new skill
 - New skills from [community requests](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=submit-skill.yml)
+- [Rating rounds](docs/RATING-ROUNDS.md): paying people to rate answers blind, with and without a skill. A sponsor may fund a round and is named on it whatever the result; the sponsor chooses nothing and sees nothing early
 - Re-running the [eval benchmark](https://mohitagw15856.github.io/pm-claude-skills/benchmark.html) as models change
 - Keeping the playground, Skills Hub and tools running and free
 

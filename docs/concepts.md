@@ -44,5 +44,5 @@ So 199 skills cost almost nothing until one is actually used. That's the whole t
 
 - Run any of the 199 skills free in the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/).
 - Ground a skill in **live data** via [**MCP connectors**](../connectors/README.md) (filesystem, GitHub) or [**Composio**](../connectors/composio.md) (500+ SaaS apps).
-- Chain skills into a [**workflow**](../WORKFLOWS.md) (the closest thing to a lightweight orchestrator).
+- Chain skills into a [**workflow**](WORKFLOWS.md) (the closest thing to a lightweight orchestrator).
 - Author your own with the [**`writing-great-skills`**](../skills/writing-great-skills/SKILL.md) skill.

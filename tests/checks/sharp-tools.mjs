@@ -58,7 +58,7 @@ const expect = (what, ok) => { if (!ok) planted.push(what); };
   expect('Lantern Quay 04: a valid credit code', L.checkEntities(paper('lantern-quay', '04-internal-note-zh.md')).codes[0].valid === true);
 }
 {
-  const ex = (f) => readFileSync(join(root, 'standalone', 'bilingual-diff', 'example', f), 'utf8');
+  const ex = (f) => readFileSync(join(root, 'examples', 'standalone', 'bilingual-diff', 'example', f), 'utf8');
   const d = L.diffVersions(ex('en.md'), ex('zh.md'));
   expect('bilingual-diff example: three differences and a renumbered clause', d.differences.length === 3 && d.only_in_a.join() === '5' && d.only_in_b.join() === '6');
   expect('docs/readme-assets/bilingual-diff.svg is the exporter\'s picture', readFileSync(join(root, 'docs', 'readme-assets', 'bilingual-diff.svg'), 'utf8') === beforeAfter());

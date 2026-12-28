@@ -17,6 +17,15 @@
     ],
     "PostToolUse": [
       {
+        "matcher": "Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "PM_SKILLS_USAGE_LOG=1 node /ABSOLUTE/PATH/pm-claude-skills/bin/cli.mjs usage log"
+          }
+        ]
+      },
+      {
         "matcher": "Write|Edit",
         "hooks": [
           {

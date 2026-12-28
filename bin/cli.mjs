@@ -1181,6 +1181,11 @@ else if (cmd === 'brief' || cmd === 'stats') {
   try { process.exit(await (cmd === 'brief' ? m.brief() : m.stats())); }
   catch (e) { console.error(`Error: ${e.message}`); process.exit(1); }
 }
+else if (cmd === 'usage') {
+  const { run } = await import('./usage.mjs');
+  try { process.exit(await run(process.argv.slice(3))); }
+  catch (e) { console.error(`Error: ${e.message}`); process.exit(1); }
+}
 else if (cmd === 'reckoning') {
   const { run } = await import('./reckoning.mjs');
   try { process.exit(await run(process.argv.slice(3))); }

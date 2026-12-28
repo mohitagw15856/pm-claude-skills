@@ -1,0 +1,438 @@
+{
+  "_comment": "Written by scripts/listing-census.mjs --run. Repositories and commits are listed so the count can be repeated; findings are totals only, by design.",
+  "read_on": "2026-12-28",
+  "topics": [
+    "claude-skills",
+    "agent-skills",
+    "claude-code-skills"
+  ],
+  "max_kb": 60000,
+  "asked": 100,
+  "totals": {
+    "read": 100,
+    "failed": 0,
+    "with_skills": 91,
+    "nothing_to_disclose": 21,
+    "counts": {
+      "no_licence": 5,
+      "no_skill": 9,
+      "referral": 18,
+      "tracking": 41,
+      "piped_installer": 35,
+      "repoints_agent": 20,
+      "hosted_server": 27,
+      "sponsor_default": 0,
+      "asks_secret": 4,
+      "health_legal_money": 45
+    },
+    "licence": {
+      "MIT": 80,
+      "Apache-2.0": 7,
+      "CC": 5,
+      "none detected": 5,
+      "present, kind not recognised": 3
+    }
+  },
+  "repositories": [
+    {
+      "repo": "addyosmani/agent-skills",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+    },
+    {
+      "repo": "Agents365-ai/drawio-skill",
+      "commit": "64032d259abf538cd31233abb202ee51c4b0519f"
+    },
+    {
+      "repo": "agentskills/agentskills",
+      "commit": "83021e2be457a9b6679148719c1f6074f0ad975e"
+    },
+    {
+      "repo": "AgriciDaniel/claude-ads",
+      "commit": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8"
+    },
+    {
+      "repo": "AgriciDaniel/claude-obsidian",
+      "commit": "fa71569952a20445cf2b46a35812e593fe7da8f8"
+    },
+    {
+      "repo": "alchaincyf/darwin-skill",
+      "commit": "753ad572714a7d31045dd93d02ae888c398075f4"
+    },
+    {
+      "repo": "alchaincyf/huashu-motion",
+      "commit": "eae3d7ff7195b03eba2c386e9c5f163696abc28e"
+    },
+    {
+      "repo": "alchaincyf/nuwa-skill",
+      "commit": "9ea3fb2512db53860639acce36ac04873073a720"
+    },
+    {
+      "repo": "alchaincyf/zhangxuefeng-skill",
+      "commit": "4fe47ccb6e30aa3d3fdf4fd3129b0084fbafc93b"
+    },
+    {
+      "repo": "alibaba/zvec",
+      "commit": "3a6c667a9471e5ef4428fca34eff6d6e582926ba"
+    },
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61"
+    },
+    {
+      "repo": "anthropics/skills",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+    },
+    {
+      "repo": "Appllama/appllama-skills",
+      "commit": "7682d2c38224e35366029dfac57e22d64d17f9f8"
+    },
+    {
+      "repo": "Ar9av/obsidian-wiki",
+      "commit": "880d00ae7326bb88290623e005671edfae95b22c"
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "commit": "7738b6a02d974a4c6c40ae071ac9e5976b104f26"
+    },
+    {
+      "repo": "artemnovitckii/claude-animation-skills",
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a"
+    },
+    {
+      "repo": "ayghri/i-have-adhd",
+      "commit": "658a9d0ff51e087300d864d8fa3569426337f997"
+    },
+    {
+      "repo": "backnotprop/pstack",
+      "commit": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7"
+    },
+    {
+      "repo": "blader/humanizer",
+      "commit": "897c4c2d4ba6af94e842382c0a1df9fea419e121"
+    },
+    {
+      "repo": "browser-act/skills",
+      "commit": "593316aa0f8ccd88bdf745c92b24a50641701973"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "commit": "9b05b657b0aa7623f125d2076207d45145beb809"
+    },
+    {
+      "repo": "ciembor/agent-rules-books",
+      "commit": "893a88a6fce3a80c565bf39ac65021b43a8b2990"
+    },
+    {
+      "repo": "citrolabs/ego-lite",
+      "commit": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f"
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "commit": "be2a406907dbc61b73e6827ded415c96139d13a2"
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5"
+    },
+    {
+      "repo": "davepoon/buildwithclaude",
+      "commit": "02ecb838d66cb7d76ef87989726d3869af39fb91"
+    },
+    {
+      "repo": "deanpeters/Product-Manager-Skills",
+      "commit": "222e27f4101d38146583874a92720593679dd809"
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+    },
+    {
+      "repo": "dreammis/social-auto-upload",
+      "commit": "ea113097bd14956975129f0008ecccd221d02218"
+    },
+    {
+      "repo": "EL4CTEO/blender-skills",
+      "commit": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e"
+    },
+    {
+      "repo": "EL4CTEO/fast-anything",
+      "commit": "36630542c4b1325336e7cb7f14457fc0bec46750"
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "commit": "7d9dee9660c4427ffa3c9bf9fe3f19b5b051e11b"
+    },
+    {
+      "repo": "emilkowalski/skills",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "commit": "33223f1272e4ef3eb7731cafdb1d5191804c4670"
+    },
+    {
+      "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "commit": "07bce98d05ba2a91b191a1e5fc543d9ea53dc6d1"
+    },
+    {
+      "repo": "glitternetwork/pinme",
+      "commit": "7822b0501607786958ecb458f3bd02a061933efa"
+    },
+    {
+      "repo": "google/elephant-goldfish-model",
+      "commit": "b60338cdfbccfd2783ada25473513f3b2a20ac5f"
+    },
+    {
+      "repo": "googleworkspace/cli",
+      "commit": "a03c82b813732736e64d62910fd98f48b01a40c7"
+    },
+    {
+      "repo": "gosom/google-maps-scraper",
+      "commit": "6432a0ebf65fbc2a8cd56fb952b68e0514a6c78b"
+    },
+    {
+      "repo": "hesreallyhim/awesome-claude-code",
+      "commit": "c5f961e1b4e0aecdf5fbf2e9eadb4a8325b6b6df"
+    },
+    {
+      "repo": "htdt/godogen",
+      "commit": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965"
+    },
+    {
+      "repo": "iart-ai/motion-skills",
+      "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1"
+    },
+    {
+      "repo": "ikaijua/Awesome-AITools",
+      "commit": "d343f0bfef16ee4e764dc0e012847ebdc9e287a3"
+    },
+    {
+      "repo": "Jakeschincariol/day-trader-skill",
+      "commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd"
+    },
+    {
+      "repo": "Jakeschincariol/founder-skill",
+      "commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d"
+    },
+    {
+      "repo": "Jakeschincariol/linkedin-agent-skill",
+      "commit": "add2c23882fe79180737d242ff80a5da205eda6a"
+    },
+    {
+      "repo": "Jakeschincariol/replica-skill",
+      "commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51"
+    },
+    {
+      "repo": "Jeffallan/claude-skills",
+      "commit": "2a775921812cc1621a104c29adc2a72d0d243b9d"
+    },
+    {
+      "repo": "JimLiu/baoyu-skills",
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c"
+    },
+    {
+      "repo": "jnMetaCode/superpowers-zh",
+      "commit": "cde642278e5a7ea1f85d1791f4cc348aad56d489"
+    },
+    {
+      "repo": "kaankiziltug/logo-design-skill",
+      "commit": "9e92d677c1c4b971c13f492d62d81a3de7d27442"
+    },
+    {
+      "repo": "KKKKhazix/khazix-skills",
+      "commit": "ccc441b85914c02d72455ab00bbe0e79b755dcb3"
+    },
+    {
+      "repo": "KnowifyLab/Understand-Anything",
+      "commit": "c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a"
+    },
+    {
+      "repo": "latent-spaces/brag",
+      "commit": "51a7c5adb8d8dbd766882b12aa35dd167dfa358f"
+    },
+    {
+      "repo": "liustack/modlens",
+      "commit": "3141ba7d34f32830dfabdac036bf28368192f814"
+    },
+    {
+      "repo": "ljagiello/ctf-skills",
+      "commit": "4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab"
+    },
+    {
+      "repo": "mcncarl/yichen-skills",
+      "commit": "891051c649013e3ea8adfdd2c4b13500f9c08e2d"
+    },
+    {
+      "repo": "michael-denyer/pstack-claude",
+      "commit": "7a08148e166b5a0f1596f831bfb7aa66234489c5"
+    },
+    {
+      "repo": "microsoft/SkillOpt",
+      "commit": "dd0cf7f41625fcb32f59ce2a55912885549c56a2"
+    },
+    {
+      "repo": "miqdadbadjuber/anti-slop",
+      "commit": "52d3fb00f8a7b66d34e0fdafd381920914e59c41"
+    },
+    {
+      "repo": "nanocoai/nanoclaw",
+      "commit": "13a1bb9a97e09d3f55f3b7ec4e9a9d255fe06109"
+    },
+    {
+      "repo": "NiazMorshed2007/reanimate",
+      "commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d"
+    },
+    {
+      "repo": "nidhinjs/prompt-master",
+      "commit": "b9f82f6173b93bc6a2663c131262aa49150ca045"
+    },
+    {
+      "repo": "ningzimu/codex-ppt-skill",
+      "commit": "781c3cc1a29fe91bda3392b684d104a13342dace"
+    },
+    {
+      "repo": "nowork-studio/notfair-plugin",
+      "commit": "9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190"
+    },
+    {
+      "repo": "NVIDIA/SkillSpector",
+      "commit": "94770978f4a3d2301cc5aced8063e926f143a0b7"
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5"
+    },
+    {
+      "repo": "oil-oil/oil-ui",
+      "commit": "5c8578209764900df93fba6762cd74ba88e23cab"
+    },
+    {
+      "repo": "Oldcircle/geo-sleuth",
+      "commit": "4f62919e0df45241148ccdd681bf51521a644534"
+    },
+    {
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
+    },
+    {
+      "repo": "OthmanAdi/planning-with-files",
+      "commit": "649f84280672737ae82a93fbf9228352f22524cf"
+    },
+    {
+      "repo": "parcadei/Continuous-Claude-v3",
+      "commit": "d07ff4b06b62f43771bc0c927d0211b734d6149e"
+    },
+    {
+      "repo": "patch-gg/pixelfx",
+      "commit": "5294518ce7c72e48b6100a744596e0acf57f2826"
+    },
+    {
+      "repo": "phuryn/pm-skills",
+      "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef"
+    },
+    {
+      "repo": "PopostAI/popost",
+      "commit": "4882b38f11db329fd5c4e91790d1aecd9d3e265c"
+    },
+    {
+      "repo": "QingYunA/answer-me-with-html",
+      "commit": "0cb929d89232ab64a70c96620410f026a43b087a"
+    },
+    {
+      "repo": "rebelytics/one-skill-to-rule-them-all",
+      "commit": "dc737c8bc563b3752044f3192075a2a4a0c58457"
+    },
+    {
+      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "commit": "401a57013da497525d83d044824510c62a2d079e"
+    },
+    {
+      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "commit": "8a417253da24e8378b609f71fd68411e42d7da7f"
+    },
+    {
+      "repo": "scenario-labs/skills",
+      "commit": "e179d186aefa3ea463ab2a36f6dea373b73c01d3"
+    },
+    {
+      "repo": "ScrapeCreators/social-media-research-skills",
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258"
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "commit": "690673a8f3a35af334ce5b816dce40d533bad9fe"
+    },
+    {
+      "repo": "SnailSploit/Claude-Red",
+      "commit": "6196ba7464662de34e8744d359f175d1a7bca530"
+    },
+    {
+      "repo": "teng-lin/notebooklm-py",
+      "commit": "7ea1676d4baea254de4d1c7d985ce2dd1e99b631"
+    },
+    {
+      "repo": "titanwings/distilly",
+      "commit": "0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa"
+    },
+    {
+      "repo": "trailofbits/skills",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
+    },
+    {
+      "repo": "travisvn/awesome-claude-skills",
+      "commit": "1da55aa810f206d3fe2005e7e3989b15a275d942"
+    },
+    {
+      "repo": "virgiliojr94/book-to-skill",
+      "commit": "263b0dfa0409ebd077659d126eb2e7769aa338c5"
+    },
+    {
+      "repo": "VoltAgent/awesome-openclaw-skills",
+      "commit": "a818ed645329a2e3009b01a2653235fb6ba04a13"
+    },
+    {
+      "repo": "VoltAgent/claude-code-skills",
+      "commit": "0a51e4a4160c27ff40a5d9c499de9d421cfe01f9"
+    },
+    {
+      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "commit": "aea9bbd1df13ca4776b41e29176ac5ce04b25dd5"
+    },
+    {
+      "repo": "wesammustafa/Claude-Code-Quest",
+      "commit": "287b474b2cb34356cf032a43676f859c3144c4c1"
+    },
+    {
+      "repo": "wondelai/skills",
+      "commit": "5702729f134fbaeb290d59ef438f561826affcb1"
+    },
+    {
+      "repo": "wshobson/agents",
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045"
+    },
+    {
+      "repo": "xingkongliang/skills-manager",
+      "commit": "28c9f62effb865aeb22849f6d199db50769eb0c8"
+    },
+    {
+      "repo": "xixu-me/xget",
+      "commit": "667de61bfe01695a840758315df959d7a66c9233"
+    },
+    {
+      "repo": "yusufkaraaslan/Skill_Seekers",
+      "commit": "64140df0668dc5bfe2409ae68b74701248247c99"
+    },
+    {
+      "repo": "zebbern/claude-code-guide",
+      "commit": "5b2b2b1678f5d2e8640fedda84224b1f9d4c21af"
+    },
+    {
+      "repo": "zenbu-labs/terminal-browser",
+      "commit": "3f6021741d9d5d636fd089d8e17e2458e19b7d3d"
+    },
+    {
+      "repo": "zenstory-ai/oh-story",
+      "commit": "1997a66e1465984e5b3c4eaf039539fd4280a42b"
+    }
+  ]
+}

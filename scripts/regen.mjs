@@ -58,6 +58,8 @@ export const GENERATORS = [
   // Measurements and the pages that quote them: these go stale whenever a skill is added.
   'scripts/library-facts.mjs',
   'scripts/routing-eval.mjs',
+  'scripts/prove-more.mjs',
+  'scripts/listing-census.mjs',
   'scripts/build-warranty-cards.mjs',
   'scripts/library-value.mjs',
   'scripts/build-skill-app.mjs',

@@ -1,0 +1,5 @@
+date,description,amount
+2027-01-04,Receipt,100.00
+2027-01-10,Payment,-40.00
+2027-01-30,Receipt,75.00
+2027-01-28,Bank charge,-3.50

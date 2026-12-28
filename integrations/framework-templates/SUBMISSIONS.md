@@ -40,4 +40,4 @@ Ready-to-open pull requests that put the skills inside each framework's own exam
 
 ## Directories that list MCP servers
 
-These are listings rather than templates, and they are often accepted faster: the MCP Registry (already published; see `server.json`), Smithery (`smithery.yaml`), and Glama (`glama.json`). See [growth/awesome-lists.md](../../growth/awesome-lists.md) for the awesome-list submissions.
+These are listings rather than templates, and they are often accepted faster: the MCP Registry (already published; see `server.json`), Smithery (`smithery.yaml`), and Glama (`glama.json`). See [growth/awesome-lists.md](../../docs/growth/awesome-lists.md) for the awesome-list submissions.

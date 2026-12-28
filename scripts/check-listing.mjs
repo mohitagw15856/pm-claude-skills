@@ -7,6 +7,8 @@
 //   node scripts/check-listing.mjs <owner/repo> --pin      report, and record the commit that was read
 //   node scripts/check-listing.mjs --rescan                re-read every pinned repository and say what changed
 //   node scripts/check-listing.mjs --unpinned              list directory rows with no pin
+//   node scripts/check-listing.mjs --dir . --strict        exit 1 when anything must be disclosed (for a repository checking itself)
+//   node scripts/check-listing.mjs <owner/repo> --json     the findings as JSON
 //   node scripts/check-listing.mjs --selftest
 //
 // It finds what the row must disclose: no licence, referral and tracking links, installers piped
@@ -127,7 +129,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const dirArg = flag('dir'); const repo = dirArg ? (flag('repo') || dirArg) : a.find((x) => !x.startsWith('--'));
   if (!repo) { console.error('Usage: check-listing.mjs <owner/repo> [--pin] | --dir <path> [--repo owner/repo] [--pin] | --rescan | --unpinned | --selftest'); process.exit(2); }
   const dir = dirArg || clone(repo); const r = scan(dir); const commit = head(dir);
-  console.log(report(repo, r, commit));
+  console.log(a.includes('--json') ? JSON.stringify({ repo, commit, licence: r.licence, skills: r.skills, findings: [...new Set(keys(r).map((k) => k.split(' ')[0]))] }, null, 2) : report(repo, r, commit));
   if (a.includes('--pin')) { if (!commit) { console.error('No commit to pin: the folder is not a git checkout.'); process.exit(2); } P.pins[repo] = { commit, read: flag('date') || new Date().toISOString().slice(0, 10), licence: r.licence, skills: r.skills, findings: keys(r) }; P.pins = Object.fromEntries(Object.entries(P.pins).sort(([x], [y]) => x.localeCompare(y))); writeFileSync(PINS, JSON.stringify(P, null, 1) + '\n'); console.log(`Pinned ${repo} at ${commit.slice(0, 10)}.`); }
   if (!dirArg) rmSync(dir, { recursive: true, force: true });
+  if (a.includes('--strict') && keys(r).length) process.exit(1);   // for a repository checking itself in CI
 }

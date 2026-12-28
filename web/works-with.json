@@ -408,6 +408,15 @@
    "readme": true
   },
   {
+   "id": "box",
+   "name": "Library in a box",
+   "kind": "device",
+   "what": "A Raspberry Pi or an old laptop serves the whole site and a local model over its own Wi-Fi, with no internet.",
+   "live": false,
+   "checked": null,
+   "readme": true
+  },
+  {
    "id": "law-trackers",
    "name": "Feishu, WPS and Excel trackers",
    "kind": "docs",

@@ -31,7 +31,7 @@ Open [law-checker.html](https://mohitagw15856.github.io/pm-claude-skills/law-che
 
 ## Try them on papers with mistakes planted in them
 
-The [Selwa Corridor](../../examples/matters/selwa-corridor/README.md) sample matter has four planted mistakes, and the repository's tests assert that the checks find all four. The [bilingual example](../../standalone/bilingual-diff/example/) has three more.
+The [Selwa Corridor](../../examples/matters/selwa-corridor/README.md) sample matter has four planted mistakes, and the repository's tests assert that the checks find all four. The [bilingual example](../../examples/standalone/bilingual-diff/example/) has three more.
 
 ## What each one cannot do
 

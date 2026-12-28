@@ -1,0 +1,7 @@
+supplier,invoice,date,amount
+Acme Ltd,INV-0042,2027-01-05,120.00
+acme ltd.,INV 42,2027-01-09,120.00
+Acme Ltd,INV-0042,2027-01-11,60.00
+Bolt,77,2027-01-05,9.00
+Bolt,78,2027-01-05,9.00
+Core,1,2027-01-05,9.00

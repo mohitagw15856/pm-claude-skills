@@ -46,6 +46,7 @@
     { "id": "ussd", "name": "USSD", "kind": "device", "what": "A menu you dial on any phone, with no data and no app." },
     { "id": "voice-assistants", "name": "Voice assistants", "kind": "device", "what": "Invoke the library by voice." },
     { "id": "eink", "name": "E-ink display", "kind": "device", "what": "A desk display that shows today's skill." },
+    { "id": "box", "name": "Library in a box", "kind": "device", "what": "A Raspberry Pi or an old laptop serves the whole site and a local model over its own Wi-Fi, with no internet." },
     {"id": "law-trackers", "name": "Feishu, WPS and Excel trackers", "kind": "docs", "what": "Blank notice, variation and payment trackers whose columns match what three legal skills write."},
     {"id": "sheets", "name": "Spreadsheets", "kind": "docs", "what": "Run a skill down a column of a CSV from any spreadsheet, or as a formula in Google Sheets."},
     {"id": "wechat-miniprogram-simo", "name": "思墨帮你查 (WeChat mini program)", "kind": "china", "what": "The source of a mini program that runs Simo's sums checks on a pasted paper, on the phone. Not yet opened in WeChat DevTools."},
