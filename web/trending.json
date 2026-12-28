@@ -1,17 +1,13 @@
 {
-  "generatedAt": "2026-12-21T16:57:58.295Z",
+  "generatedAt": "2026-12-28T17:56:21.219Z",
   "window": "7d",
   "skills": [
     {
       "name": "youtube-script-writer",
-      "count": 3
+      "count": 4
     },
     {
-      "name": "love-letter-helper",
-      "count": 2
-    },
-    {
-      "name": "process-documentation",
+      "name": "instagram-post-downloader",
       "count": 2
     },
     {
@@ -19,15 +15,19 @@
       "count": 2
     },
     {
-      "name": "meeting-notes",
-      "count": 2
-    },
-    {
-      "name": "explorer-viewer-builder",
+      "name": "chess-opening-coach",
       "count": 1
     },
     {
-      "name": "accessibility-audit",
+      "name": "car-buying-negotiation",
+      "count": 1
+    },
+    {
+      "name": "pptx-slide-auditor",
+      "count": 1
+    },
+    {
+      "name": "estate-planning-kit",
       "count": 1
     }
   ]
