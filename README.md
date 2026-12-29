@@ -90,7 +90,7 @@ The table of bundles, every agent route, the demo, the questions people ask and 
 
 ## 📱 Widgets (beta)
 
-Claude now makes Home Screen widgets on iPhone, iPad and Android; this library has three skills ([`pm-widgets`](docs/widgets/README.md)) and six prompts for asking well. Each prompt stays **untested** until someone runs it on a real phone and records the device, and none has been. Every limit lives in one file: [LIMITS.md](docs/widgets/LIMITS.md).
+Claude now makes Home Screen widgets on iPhone, iPad and Android; this library has three skills ([`pm-widgets`](docs/widgets/README.md)) and six prompts for asking well. Each prompt stays **untested** until someone runs it on a real phone and records the device; one has been so far. Every limit lives in one file: [LIMITS.md](docs/widgets/LIMITS.md).
 
 <!-- WIDGETS:START -->
 | Brief | Uses | Status |
@@ -100,7 +100,7 @@ Claude now makes Home Screen widgets on iPhone, iPad and Android; this library h
 | [Next meeting with prep notes](docs/widgets/briefs/next-meeting.md) | connector | untested |
 | [Oldest pull request waiting on my review](docs/widgets/briefs/oldest-review.md) | connector | untested |
 | [Repository stats](docs/widgets/briefs/repo-stats.md) | website | untested |
-| [Word of the day with a streak](docs/widgets/briefs/word-of-the-day.md) | none | untested |
+| [Word of the day with a streak](docs/widgets/briefs/word-of-the-day.md) | none | tested on a phone |
 <!-- WIDGETS:END -->
 
 ## 🇨🇳 中文用户

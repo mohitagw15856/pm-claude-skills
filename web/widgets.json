@@ -2,7 +2,7 @@
   "note": "Briefs for Claude Home Screen widgets. status is untested until a person records a device and a real screenshot.",
   "limits": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/LIMITS.md",
   "limitsLastChecked": "2026-12-29",
-  "seenOnARealPhone": 0,
+  "seenOnARealPhone": 1,
   "briefs": [
     {
       "name": "failing-workflows",
@@ -149,8 +149,8 @@
       "title": "Word of the day with a streak",
       "job": "Show one word a day in a language I am learning, and count my streak",
       "uses": "none",
-      "status": "untested",
-      "tested_on": null,
+      "status": "tested",
+      "tested_on": "iPhone 15 Pro Max, iOS 27.0.1, 2026-12-29 (partly: see \"Seen on the phone\")",
       "core": true,
       "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/word-of-the-day.md"
     }

@@ -4,7 +4,7 @@
 
 Claude can make a Home Screen widget when asked in a chat, on iPhone, iPad and Android. A widget cannot be shared, so what a library can offer is the prompt. This track holds a small number of prompts, each written from a seven-line brief, each with a status that says whether anyone has run it on a phone.
 
-**Seen on a real phone: 0 of 15.** Every brief ships as `untested`. The maintainer's assistant wrote them and cannot run a phone. A brief becomes `tested` only when a person records the device and adds a real screenshot ([how to contribute one](../../CONTRIBUTING.md#widget-briefs)).
+**Seen on a real phone: 1 of 15.** A brief starts as `untested`: the maintainer's assistant wrote them and cannot run a phone. A brief becomes `tested` only when a person records the device and adds a real screenshot ([how to contribute one](../../CONTRIBUTING.md#widget-briefs)).
 
 Every limit (plans, refresh timing, the daily Claude cap, what a widget cannot use) is in one file: **[LIMITS.md](LIMITS.md)**, last checked 2026-12-29. Nothing else in this track states a limit.
 
@@ -27,7 +27,7 @@ Every limit (plans, refresh timing, the daily Claude cap, what a widget cannot u
 | [Next meeting with prep notes](briefs/next-meeting.md) | Show my next meeting today and the first line of its notes | connector | untested |
 | [Oldest pull request waiting on my review](briefs/oldest-review.md) | Show the oldest open pull request that is waiting for my review | connector | untested |
 | [Repository stats](briefs/repo-stats.md) | Show the star count and last week's npm downloads for pm-claude-skills | website | untested |
-| [Word of the day with a streak](briefs/word-of-the-day.md) | Show one word a day in a language I am learning, and count my streak | none | untested |
+| [Word of the day with a streak](briefs/word-of-the-day.md) | Show one word a day in a language I am learning, and count my streak | none | tested on iPhone 15 Pro Max, iOS 27.0.1, 2026-12-29 (partly: see "Seen on the phone") |
 
 ## More briefs
 
