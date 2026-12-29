@@ -60,8 +60,17 @@ const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return
   expect('a tested brief says what was and was not checked', tested.every((b) => /## Seen on the phone/.test(b) && /Not checked yet:/.test(b)));
   const readme = read('README.md');
   const block = (readme.match(/<!-- WIDGETS:START -->([\s\S]*?)<!-- WIDGETS:END -->/) || [, ''])[1];
-  expect('the README has the widgets section with six rows and a link to the limits', /## .*Widgets \(beta\)/.test(readme) && (block.match(/^\| \[/gm) || []).length === 6 && /docs\/widgets\/LIMITS\.md/.test(readme));
-  expect('the README shows no brief as tested unless one is', (block.match(/tested on a phone/g) || []).length === tested.filter((b) => !/briefs\/more/.test(b)).length || (block.match(/tested on a phone/g) || []).length <= tested.length);
+  expect('the README has the widgets section, the true count of briefs and a link to the limits', /## .*Widgets \(beta\)/.test(readme) && block.includes(`**${briefs.length} widget prompts**`) && /docs\/widgets\/LIMITS\.md/.test(readme));
+  expect('the README counts the briefs run on a phone as the briefs do', block.includes(`${tested.length} run on a real phone so far`));
+  expect('every picture of a widget in the README is one a tested brief names', [...readme.matchAll(/docs\/widgets\/briefs\/([\w./-]+\.(?:png|jpe?g|gif|webp))/g)].every((m) => tested.some((b) => b.includes(m[1].split('/').pop()))));
+  // Ready is not tested: the word is only a label for "written and checked by the script".
+  expect('every brief is ready or tested, and a ready one says it has not been on a phone', briefs.every((b) => /^status: (ready|tested)$/m.test(b)) && briefs.filter((b) => /^status: ready$/m.test(b)).every((b) => /It has not been on a phone yet|尚未在手机上运行过/.test(b)));
+  expect('the track page says what ready means and gives the true count', read('docs', 'widgets', 'README.md').includes(`Run on a real phone so far: ${tested.length} of ${briefs.length}.`) && /not yet on a phone/.test(read('docs', 'widgets', 'README.md')));
+  const names = briefs.map((b) => (b.match(/^name: (.+)$/m) || [])[1]);
+  expect('no two briefs share a name, and each has its page', new Set(names).size === names.length && names.every((n) => existsSync(join(root, 'web', 'widgets', `${n}.html`))) && readdirSync(join(root, 'web', 'widgets')).length === names.length);
+  expect('a page shows a picture only for a tested brief, and the gallery says its pictures are captures', briefs.every((b) => { const n = (b.match(/^name: (.+)$/m) || [])[1]; return /^status: tested$/m.test(b) || !/<img/.test(read('web', 'widgets', `${n}.html`)); }) && /none is drawn or generated/.test(read('web', 'widgets.html')));
+  expect('the site data the briefs read is there', (() => { const d = json('web', 'widgets.json'); return d.data.cnWorkdays && d.data.solarTerms.length > 0 && d.data.exams.length > 0 && Number.isInteger(d.data.sponsorPlaces.open) && d.simoPuzzles.length > 0 && d.seenOnARealPhone === tested.length; })());
+  expect('the sitemap lists the widget pages', /web', 'widgets'/.test(read('scripts', 'build-skill-pages.mjs')) && /widgets\.html/.test(read('scripts', 'build-skill-pages.mjs')));
   expect('contributing asks for a real-device screenshot, the device, the system version and all seven lines', /## Widget briefs/.test(read('CONTRIBUTING.md')) && /real-device screenshot/i.test(read('CONTRIBUTING.md')) && /device model and the operating system version/.test(read('CONTRIBUTING.md')) && /All seven lines/.test(read('CONTRIBUTING.md')));
   expect('the Action says it is untested', /Untested in GitHub Actions/.test(read('action', 'widget-lint', 'README.md')) && existsSync(join(root, 'action', 'widget-lint', 'action.yml')));
   expect('the issue form requires a screenshot, a device and a system version', ['id: screenshot', 'id: device', 'id: os'].every((k) => read('.github', 'ISSUE_TEMPLATE', 'widget-brief.yml').includes(k)));

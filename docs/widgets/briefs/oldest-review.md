@@ -6,13 +6,13 @@ claude_requests_per_day: 0 (repository, title and age come straight from GitHub)
 sizes: small upward; at small, days waiting and repository, and the title drops
 platforms: ios, android (Android has no Lock Screen widget)
 lock_screen_safe: no (private repository names and pull request titles)
-status: untested
+status: ready
 tested_on: null
 screenshot: null
 ---
 # Oldest pull request waiting on my review
 
-Not run on a phone. Whether it works as written is unknown until someone tries it and records the device. Widgets are in beta and the limits can change: see [LIMITS.md](../LIMITS.md).
+Ready to paste into a Claude chat. It has not been on a phone yet; if you run it, [tell us the device](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=widget-brief.yml). Widgets are in beta and the limits can change: see [LIMITS.md](../LIMITS.md).
 
 ## Prompt to paste
 

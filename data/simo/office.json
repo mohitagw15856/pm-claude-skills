@@ -27,6 +27,7 @@
     }
   ],
   "dissents": [
+    {"version":"98.1.0","title":"On the word ready","text":"There are now sixty-five widget prompts, and one has been on a phone. The other sixty-four are called ready. That is a kinder word than untested, and it is true only in a narrow sense: a script has read them, and no phone has. I would not let the kinder word do more work than that. The count beside it, one of sixty-five, is the part I trust, and I would keep it on every page for as long as it is small. The public addresses answered a laptop; a widget may be refused where a laptop is not."},
     {"version":"98.0.0","title":"On prompts nobody has run","text":"This release offers fifteen widget prompts, and not one has been on a phone. Each says so, which is right. But a list of untested prompts with careful labels is still a list of untested prompts. The list of failures was written from a help page and from guesswork; I have not watched a widget fail. And the thirty requests that test the three new descriptions were written by the same hand that wrote the descriptions. I would have shipped two prompts that someone had run before fifteen that no one has."},
     {
       "version": "97.0.0",

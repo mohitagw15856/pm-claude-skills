@@ -6,13 +6,13 @@ claude_requests_per_day: 0 (a date is read and the days are counted on the phone
 sizes: small upward; at small, the number of days only
 platforms: ios, android (Android has no Lock Screen widget)
 lock_screen_safe: yes (a number and a date only; the event title is never shown anywhere on the widget)
-status: untested
+status: ready
 tested_on: null
 screenshot: null
 ---
 # Days to my next deadline
 
-Not run on a phone. Whether it works as written is unknown until someone tries it and records the device. Widgets are in beta and the limits can change: see [LIMITS.md](../../LIMITS.md).
+Ready to paste into a Claude chat. It has not been on a phone yet; if you run it, [tell us the device](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=widget-brief.yml). Widgets are in beta and the limits can change: see [LIMITS.md](../../LIMITS.md).
 
 From idea 16 of the twenty ([ledger](../../../WIDGETS-TWENTY.md)).
 

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Is my site up: a Claude widget prompt for iPhone and Android</title>
+<meta name="description" content="Show whether my own website answered, and when it last did. A prompt to paste into Claude to make this Home Screen widget, with the seven-line brief behind it and its known risks." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/widgets/is-my-site-up.html" />
+<meta property="og:title" content="Is my site up: a Claude widget prompt for iPhone and Android" />
+<meta property="og:description" content="Show whether my own website answered, and when it last did. A prompt to paste into Claude to make this Home Screen widget, with the seven-line brief behind it and its known risks." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://mohitagw15856.github.io/pm-claude-skills/widgets/is-my-site-up.html" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="../simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 14px 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 16px; }
+  .card p { margin: 4px 0; font-size: 14px; }
+  .tag { display: inline-block; border: 1px solid var(--border, #343a41); border-radius: 999px; padding: 1px 9px; font-size: 12px; margin-right: 6px; }
+  .shots { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+  .shots img, .shot { max-width: 100%; height: auto; border-radius: 18px; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid var(--border, #343a41); border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.55; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Is my site up: a Claude widget prompt for iPhone and Android","description":"Show whether my own website answered, and when it last did. A prompt to paste into Claude to make this Home Screen widget, with the seven-line brief behind it and its known risks.","inLanguage":"en","isAccessibleForFree":true,"url":"https://mohitagw15856.github.io/pm-claude-skills/widgets/is-my-site-up.html","isPartOf":{"@type":"CollectionPage","name":"Claude widget prompts","url":"https://mohitagw15856.github.io/pm-claude-skills/widgets.html"}}</script>
+</head>
+<body>
+<main class="sw">
+<p><a href="../index.html">PM Skills</a> · <a href="../widgets.html">Claude widget prompts</a></p>
+<h1>Is my site up</h1>
+<p class="lead">Show whether my own website answered, and when it last did.</p>
+<p><span class="tag">website</span><span class="tag">ios, android</span><span class="tag">Claude requests a day: 0</span></p>
+<p><strong>Ready to paste.</strong> It has not been on a phone yet. If you run it, <a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=widget-brief.yml">tell us the device</a> and it will be marked tested.</p>
+<h2>The prompt to paste into Claude</h2>
+<p>Fill in anything in square brackets, then paste this into a chat in the Claude app.</p>
+<pre>Make me a Home Screen widget.
+
+Job: Show whether [my site&#39;s address] answered the last time it was tried: &quot;Up&quot; or &quot;Down&quot;, and the time it last answered.
+Source: Request that one address and nothing else. No key and no sign-in.
+States: Before the first try show &quot;Not tried yet&quot;. If the request fails show &quot;Down&quot; and keep the time it last answered. It never asks Claude, so a daily limit notice should not appear; if one does, show it as it is.
+Smallest size: At the smallest size show &quot;Up&quot; or &quot;Down&quot;.
+Refresh: Show the time of the last try as well as the time it last answered. Say plainly that this is not live.
+Claude budget: Do not ask Claude for anything after the widget is built. That is 0 requests a day.
+Locked phone: Nothing here is private, so it may show on a locked phone.
+
+Show nothing else at any size. Before you build it, tell me anything here that you cannot do.</pre>
+<h2>The seven-line brief behind it</h2>
+<ol>
+<li><strong>Job:</strong> Show whether [my site&#39;s address] answered the last time it was tried: &quot;Up&quot; or &quot;Down&quot;, and the time it last answered.</li>
+<li><strong>Source:</strong> Request that one address and nothing else. No key and no sign-in.</li>
+<li><strong>States:</strong> Before the first try show &quot;Not tried yet&quot;. If the request fails show &quot;Down&quot; and keep the time it last answered. It never asks Claude, so a daily limit notice should not appear; if one does, show it as it is.</li>
+<li><strong>Smallest size:</strong> At the smallest size show &quot;Up&quot; or &quot;Down&quot;.</li>
+<li><strong>Refresh:</strong> Show the time of the last try as well as the time it last answered. Say plainly that this is not live.</li>
+<li><strong>Claude budget:</strong> Do not ask Claude for anything after the widget is built. That is 0 requests a day.</li>
+<li><strong>Locked phone:</strong> Nothing here is private, so it may show on a locked phone.</li>
+</ol>
+<h2>Known risks</h2>
+<ul>
+<li>A widget is tried when the phone refreshes it, so this can miss an outage or report one long after it ended. It is not monitoring.</li>
+<li>&quot;Down&quot; can mean the phone had no signal. That is why the widget keeps the time of the last answer.</li>
+<li>A widget cannot notify you. Use a monitoring service for anything that matters.</li>
+</ul>
+<h2>Before you rely on it</h2>
+<p>Widgets are in beta. What a widget can use, how often it updates and how often it may ask Claude are in one file, last checked 2026-12-29: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/LIMITS.md">the widget limits</a>. If the widget goes wrong, see <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/FAILURES.md">what to ask Claude for</a>.</p>
+<p><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/world/is-my-site-up.md">This brief in the repository</a> · <a href="../widgets.html">All widget prompts</a></p>
+</main>
+</body>
+</html>

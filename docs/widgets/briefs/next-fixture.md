@@ -6,13 +6,13 @@ claude_requests_per_day: 1 (one reading of the fixtures page a day if it cannot 
 sizes: small upward; at small, days to go and opponent, and the kick-off time and competition drop
 platforms: ios, android (no difference known)
 lock_screen_safe: yes (public fixture information)
-status: untested
+status: ready
 tested_on: null
 screenshot: null
 ---
 # Next fixture countdown
 
-Not run on a phone. Whether it works as written is unknown until someone tries it and records the device. Widgets are in beta and the limits can change: see [LIMITS.md](../LIMITS.md).
+Ready to paste into a Claude chat. It has not been on a phone yet; if you run it, [tell us the device](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=widget-brief.yml). Widgets are in beta and the limits can change: see [LIMITS.md](../LIMITS.md).
 
 ## Prompt to paste
 

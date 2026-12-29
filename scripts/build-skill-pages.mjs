@@ -458,7 +458,10 @@ const urls = [
   ...(existsSync(join(root, 'web', 'agent'))
     ? readdirSync(join(root, 'web', 'agent')).filter((f) => f.endsWith('.html')).map((f) => `${BASE}/agent/${f}`)
     : []),
-  `${BASE}/growth.html`, `${BASE}/clips.html`,
+  `${BASE}/growth.html`, `${BASE}/clips.html`, `${BASE}/widgets.html`,
+  ...(existsSync(join(root, 'web', 'widgets'))
+    ? readdirSync(join(root, 'web', 'widgets')).filter((f) => f.endsWith('.html')).map((f) => `${BASE}/widgets/${f}`)
+    : []),
   ...(existsSync(join(root, 'web', 'topic'))
     ? readdirSync(join(root, 'web', 'topic')).filter((f) => f.endsWith('.html')).map((f) => `${BASE}/topic/${f}`)
     : []),

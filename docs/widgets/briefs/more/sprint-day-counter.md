@@ -6,13 +6,13 @@ claude_requests_per_day: 0 (worked out on the phone from two values I give)
 sizes: small upward; at small, "Day N of M" only
 platforms: ios, android (no difference known)
 lock_screen_safe: yes (two numbers)
-status: untested
+status: ready
 tested_on: null
 screenshot: null
 ---
 # Sprint day counter
 
-Not run on a phone. Whether it works as written is unknown until someone tries it and records the device. Widgets are in beta and the limits can change: see [LIMITS.md](../../LIMITS.md).
+Ready to paste into a Claude chat. It has not been on a phone yet; if you run it, [tell us the device](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=widget-brief.yml). Widgets are in beta and the limits can change: see [LIMITS.md](../../LIMITS.md).
 
 From idea 17 of the twenty ([ledger](../../../WIDGETS-TWENTY.md)).
 

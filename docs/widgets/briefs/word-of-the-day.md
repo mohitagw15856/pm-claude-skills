@@ -44,6 +44,10 @@ Before you build it, tell me anything here that you cannot do.
 
 ![The widget on the Home Screen after "Got it" was tapped](word-of-the-day.jpg)
 
+![The same widget at the largest size tried, before "Got it" was tapped](word-of-the-day-large.jpg)
+
+Both pictures are captures from the phone, cropped to the widget.
+
 The device and date are in `tested_on`. The prompt above was pasted with "Mandarin" and "HSK 1 and 2" in the two brackets.
 
 Checked:

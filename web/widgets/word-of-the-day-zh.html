@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>每日一词（中文版）: a Claude widget prompt for iPhone and Android</title>
+<meta name="description" content="每天显示一个英语单词，并记录连续打卡天数. A prompt to paste into Claude to make this Home Screen widget, with the seven-line brief behind it and its known risks." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/widgets/word-of-the-day-zh.html" />
+<meta property="og:title" content="每日一词（中文版）: a Claude widget prompt for iPhone and Android" />
+<meta property="og:description" content="每天显示一个英语单词，并记录连续打卡天数. A prompt to paste into Claude to make this Home Screen widget, with the seven-line brief behind it and its known risks." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://mohitagw15856.github.io/pm-claude-skills/widgets/word-of-the-day-zh.html" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="../simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 14px 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 16px; }
+  .card p { margin: 4px 0; font-size: 14px; }
+  .tag { display: inline-block; border: 1px solid var(--border, #343a41); border-radius: 999px; padding: 1px 9px; font-size: 12px; margin-right: 6px; }
+  .shots { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+  .shots img, .shot { max-width: 100%; height: auto; border-radius: 18px; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid var(--border, #343a41); border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.55; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"每日一词（中文版）: a Claude widget prompt for iPhone and Android","description":"每天显示一个英语单词，并记录连续打卡天数. A prompt to paste into Claude to make this Home Screen widget, with the seven-line brief behind it and its known risks.","inLanguage":"en","isAccessibleForFree":true,"url":"https://mohitagw15856.github.io/pm-claude-skills/widgets/word-of-the-day-zh.html","isPartOf":{"@type":"CollectionPage","name":"Claude widget prompts","url":"https://mohitagw15856.github.io/pm-claude-skills/widgets.html"}}</script>
+</head>
+<body>
+<main class="sw">
+<p><a href="../index.html">PM Skills</a> · <a href="../widgets.html">Claude widget prompts</a></p>
+<h1>每日一词（中文版）</h1>
+<p class="lead">每天显示一个英语单词，并记录连续打卡天数.</p>
+<p><span class="tag">none</span><span class="tag">ios, android</span><span class="tag">Claude requests a day: 0</span></p>
+<p><strong>Ready to paste.</strong> It has not been on a phone yet. If you run it, <a href="https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=widget-brief.yml">tell us the device</a> and it will be marked tested.</p>
+<h2>The prompt to paste into Claude</h2>
+<p>Fill in anything in square brackets, then paste this into a chat in the Claude app.</p>
+<pre>请帮我做一个主屏幕小组件。
+
+用途: 每天显示一个适合[水平]学习者的英语单词：单词、中文释义、一个简短例句。点&quot;记住了&quot;按钮，连续打卡天数加一，每天只能加一次。
+来源: 不连接任何应用，也不访问任何网站。制作小组件时一次写入 90 个单词，每天换下一个。
+各种状态: 还没有打卡时，天数显示为 0。漏掉一天，天数归零，并提示一次。词表用完后从第一个重新开始。小组件不请求 Claude，所以不应出现每日上限提示。
+最小尺寸: 最小尺寸只显示单词和中文释义。
+刷新: 手机日期变化后更换单词，并在单词旁显示当天日期。
+Claude 请求预算: 小组件做好之后不要再请求 Claude，每天 0 次。
+锁屏: 没有任何隐私内容，可以显示在锁定屏幕上。
+
+开始制作之前，请先告诉我以上哪些要求做不到。</pre>
+<h2>The seven-line brief behind it</h2>
+<ol>
+<li><strong>用途:</strong> 每天显示一个适合[水平]学习者的英语单词：单词、中文释义、一个简短例句。点&quot;记住了&quot;按钮，连续打卡天数加一，每天只能加一次。</li>
+<li><strong>来源:</strong> 不连接任何应用，也不访问任何网站。制作小组件时一次写入 90 个单词，每天换下一个。</li>
+<li><strong>各种状态:</strong> 还没有打卡时，天数显示为 0。漏掉一天，天数归零，并提示一次。词表用完后从第一个重新开始。小组件不请求 Claude，所以不应出现每日上限提示。</li>
+<li><strong>最小尺寸:</strong> 最小尺寸只显示单词和中文释义。</li>
+<li><strong>刷新:</strong> 手机日期变化后更换单词，并在单词旁显示当天日期。</li>
+<li><strong>Claude 请求预算:</strong> 小组件做好之后不要再请求 Claude，每天 0 次。</li>
+<li><strong>锁屏:</strong> 没有任何隐私内容，可以显示在锁定屏幕上。</li>
+</ol>
+<h2>Known risks</h2>
+<ul>
+<li>无法确认中国大陆的用户能否使用 Claude 小组件，帮助页面没有说明。</li>
+<li>打卡天数只保存在这台手机上，退出登录或更换手机后会丢失，详见 <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/LIMITS.md">LIMITS.md</a> 的 &quot;Data stays on the device&quot; 一节。</li>
+<li>词表由 Claude 生成，可能有错，请先自己看一遍。</li>
+<li>这份简报由维护者的助手撰写，尚未经母语者审阅。</li>
+</ul>
+<h2>Before you rely on it</h2>
+<p>Widgets are in beta. What a widget can use, how often it updates and how often it may ask Claude are in one file, last checked 2026-12-29: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/LIMITS.md">the widget limits</a>. If the widget goes wrong, see <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/FAILURES.md">what to ask Claude for</a>.</p>
+<p><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/more/word-of-the-day-zh.md">This brief in the repository</a> · <a href="../widgets.html">All widget prompts</a></p>
+</main>
+</body>
+</html>

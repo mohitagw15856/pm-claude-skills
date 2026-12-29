@@ -169,5 +169,5 @@ Please review the full matrix here: [Link]. Raise any concerns by [Date] — aft
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/raci-matrix.html
 
-<!-- pm-claude-skills v98.0.0 | skill: raci-matrix | source: skills/raci-matrix/SKILL.md | sha256: 16ebeefdd2781ca2e2955185686daa9c83a9b601ed17eb7ebf0c40cd4da1237a | licence: MIT
+<!-- pm-claude-skills v98.1.0 | skill: raci-matrix | source: skills/raci-matrix/SKILL.md | sha256: 16ebeefdd2781ca2e2955185686daa9c83a9b601ed17eb7ebf0c40cd4da1237a | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
