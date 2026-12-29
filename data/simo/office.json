@@ -27,6 +27,7 @@
     }
   ],
   "dissents": [
+    {"version":"98.0.0","title":"On prompts nobody has run","text":"This release offers fifteen widget prompts, and not one has been on a phone. Each says so, which is right. But a list of untested prompts with careful labels is still a list of untested prompts. The list of failures was written from a help page and from guesswork; I have not watched a widget fail. And the thirty requests that test the three new descriptions were written by the same hand that wrote the descriptions. I would have shipped two prompts that someone had run before fifteen that no one has."},
     {
       "version": "97.0.0",
       "title": "On a test that marks its own homework",

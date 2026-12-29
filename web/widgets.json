@@ -1,0 +1,208 @@
+{
+  "note": "Briefs for Claude Home Screen widgets. status is untested until a person records a device and a real screenshot.",
+  "limits": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/LIMITS.md",
+  "limitsLastChecked": "2026-12-29",
+  "seenOnARealPhone": 0,
+  "briefs": [
+    {
+      "name": "failing-workflows",
+      "title": "Failing scheduled workflows",
+      "job": "Show how many scheduled workflows in one repository failed on their last run",
+      "uses": "connector",
+      "status": "untested",
+      "tested_on": null,
+      "core": false,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/more/failing-workflows.md"
+    },
+    {
+      "name": "my-open-pr",
+      "title": "My open pull request",
+      "job": "Show the state of my newest open pull request in one repository",
+      "uses": "connector",
+      "status": "untested",
+      "tested_on": null,
+      "core": false,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/more/my-open-pr.md"
+    },
+    {
+      "name": "next-deadline-count",
+      "title": "Days to my next deadline",
+      "job": "Show the number of days until the next calendar event I marked as a deadline",
+      "uses": "connector",
+      "status": "untested",
+      "tested_on": null,
+      "core": false,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/more/next-deadline-count.md"
+    },
+    {
+      "name": "simo-line",
+      "title": "Simo's line of the day",
+      "job": "Show one of Simo's drafting habits each day",
+      "uses": "website",
+      "status": "untested",
+      "tested_on": null,
+      "core": false,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/more/simo-line.md"
+    },
+    {
+      "name": "skill-of-the-week",
+      "title": "Skill of the week",
+      "job": "Show this week's featured skill from the library",
+      "uses": "website",
+      "status": "untested",
+      "tested_on": null,
+      "core": false,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/more/skill-of-the-week.md"
+    },
+    {
+      "name": "sponsor-reach",
+      "title": "Sponsor reach",
+      "job": "Show how many people saw the pm-claude-skills repository in the last 14 days",
+      "uses": "website",
+      "status": "untested",
+      "tested_on": null,
+      "core": false,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/more/sponsor-reach.md"
+    },
+    {
+      "name": "sprint-day-counter",
+      "title": "Sprint day counter",
+      "job": "Show which day of the sprint it is and how many working days are left",
+      "uses": "none",
+      "status": "untested",
+      "tested_on": null,
+      "core": false,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/more/sprint-day-counter.md"
+    },
+    {
+      "name": "weekly-review-nudge",
+      "title": "Weekly review nudge",
+      "job": "Remind me to do my weekly review and count the weeks I kept it up",
+      "uses": "none",
+      "status": "untested",
+      "tested_on": null,
+      "core": false,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/more/weekly-review-nudge.md"
+    },
+    {
+      "name": "word-of-the-day-zh",
+      "title": "每日一词（中文版）",
+      "job": "每天显示一个英语单词，并记录连续打卡天数",
+      "uses": "none",
+      "status": "untested",
+      "tested_on": null,
+      "core": false,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/more/word-of-the-day-zh.md"
+    },
+    {
+      "name": "morning-digest",
+      "title": "Morning digest from a scheduled task",
+      "job": "Show the three things I need to know before I start work",
+      "uses": "scheduled-task",
+      "status": "untested",
+      "tested_on": null,
+      "core": true,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/morning-digest.md"
+    },
+    {
+      "name": "next-fixture",
+      "title": "Next fixture countdown",
+      "job": "Show how long until my football club's next match",
+      "uses": "website",
+      "status": "untested",
+      "tested_on": null,
+      "core": true,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/next-fixture.md"
+    },
+    {
+      "name": "next-meeting",
+      "title": "Next meeting with prep notes",
+      "job": "Show my next meeting today and the first line of its notes",
+      "uses": "connector",
+      "status": "untested",
+      "tested_on": null,
+      "core": true,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/next-meeting.md"
+    },
+    {
+      "name": "oldest-review",
+      "title": "Oldest pull request waiting on my review",
+      "job": "Show the oldest open pull request that is waiting for my review",
+      "uses": "connector",
+      "status": "untested",
+      "tested_on": null,
+      "core": true,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/oldest-review.md"
+    },
+    {
+      "name": "repo-stats",
+      "title": "Repository stats",
+      "job": "Show the star count and last week's npm downloads for pm-claude-skills",
+      "uses": "website",
+      "status": "untested",
+      "tested_on": null,
+      "core": true,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/repo-stats.md"
+    },
+    {
+      "name": "word-of-the-day",
+      "title": "Word of the day with a streak",
+      "job": "Show one word a day in a language I am learning, and count my streak",
+      "uses": "none",
+      "status": "untested",
+      "tested_on": null,
+      "core": true,
+      "url": "https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/word-of-the-day.md"
+    }
+  ],
+  "simoLines": [
+    {
+      "en": "Write the sum twice, then compare the two.",
+      "zh": "金额写两遍，再对一遍。"
+    },
+    {
+      "en": "One name for each party, on every page.",
+      "zh": "每一方只用一个名称，全文一致。"
+    },
+    {
+      "en": "Define it, then use it. Use it, then define it.",
+      "zh": "定义了就要用，用了就要定义。"
+    },
+    {
+      "en": "Every \"see clause 12\" should lead somewhere.",
+      "zh": "每一处\"见第 12 条\"都要有去处。"
+    },
+    {
+      "en": "Two languages, one meaning. Check both.",
+      "zh": "两种语言，一个意思，两边都要看。"
+    },
+    {
+      "en": "A date is clearer than \"soon\".",
+      "zh": "写明日期，胜过\"尽快\"。"
+    },
+    {
+      "en": "Count working days on the right calendar.",
+      "zh": "工作日要按对的日历数。"
+    },
+    {
+      "en": "Read the numbers aloud once.",
+      "zh": "把数字念一遍。"
+    },
+    {
+      "en": "Say who does it, not only what is done.",
+      "zh": "写清楚谁来做，不只写做什么。"
+    },
+    {
+      "en": "Keep the last version. Say what changed.",
+      "zh": "保留上一版，写明改了什么。"
+    },
+    {
+      "en": "Do not send what the reader does not need.",
+      "zh": "对方不需要的资料，不要发。"
+    },
+    {
+      "en": "When you are not sure, say so.",
+      "zh": "不确定，就写不确定。"
+    }
+  ]
+}

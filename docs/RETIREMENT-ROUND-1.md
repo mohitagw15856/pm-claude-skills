@@ -14,8 +14,8 @@ Give it one realistic eval case in `evals/cases.json`. That is the usual answer 
 
 ## Named in this round and also not found from their own example
 
-11 of the candidates were also missed by the description ranker on [the 500](ROUTING-500.md). These are the weakest of the weak: nothing on file, and hard to find.
+6 of the candidates were also missed by the description ranker on [the 500](ROUTING-500.md). These are the weakest of the weak: nothing on file, and hard to find.
 
-`bank-fee-refund`, `cross-examine-me`, `email-campaign`, `estate-planning-kit`, `hyperfocus-exit`, `insurance-claim-appeal`, `moving-house-checklist`, `prompt-debugging`, `small-talk-survival`, `trip-planner`, `warranty-claim`
+`bank-fee-refund`, `design-system-generate`, `five-minds`, `good-enough-detector`, `poke-holes-in-this`, `price-match-request`
 
 The full list of names is in [data/retirement-round-1.json](../data/retirement-round-1.json).

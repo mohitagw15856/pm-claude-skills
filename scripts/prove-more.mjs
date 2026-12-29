@@ -199,6 +199,8 @@ The library's size is not evidence that it works. This page counts skills by the
 |---|---:|---:|---|
 ${r.proven.map((x) => `| ${x.rung} | ${x.count.toLocaleString('en-GB')} | ${pct(x.count / (total || 1))} | ${x.source} |`).join('\n')}
 
+Widget briefs are not skills and are counted on their own, by whether a person has run one on a phone: [widgets](widgets/README.md).
+
 ## How to read it
 
 - **A written test case** is an input and what a good answer must contain. It says the skill can be tested, not that it passed.

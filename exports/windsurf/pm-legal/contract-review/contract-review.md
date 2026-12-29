@@ -85,5 +85,5 @@ WARNING: This review is for informational purposes only and does not constitute 
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/contract-review.html
 
-<!-- pm-claude-skills v97.0.0 | skill: contract-review | source: skills/contract-review/SKILL.md | sha256: f743e99c466c0df243a1d54564bb7fbcb772fc4dd6e3f9aa10bf22580374e26f | licence: MIT
+<!-- pm-claude-skills v98.0.0 | skill: contract-review | source: skills/contract-review/SKILL.md | sha256: f743e99c466c0df243a1d54564bb7fbcb772fc4dd6e3f9aa10bf22580374e26f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

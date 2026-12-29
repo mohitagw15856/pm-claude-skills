@@ -65,6 +65,7 @@ export const STEPS = [
   "node scripts/build-china-report.mjs --check",
   "node scripts/mirror-extra.mjs --selftest",
   "node tests/teams-test.mjs",
+  "node scripts/check-widgets.mjs",
   "node tests/run-checks.mjs",
   "node tests/setup-test.mjs",
   "node scripts/build-catalogue.mjs --check",

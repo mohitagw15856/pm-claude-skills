@@ -9401,6 +9401,21 @@
    "effort": "medium",
    "rule": "vision"
   },
+  "widget-brief": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
+  "widget-fix": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "vision"
+  },
+  "widget-review": {
+   "role": "default",
+   "effort": "medium",
+   "rule": "base"
+  },
   "wiki-summary": {
    "role": "default",
    "effort": "medium",

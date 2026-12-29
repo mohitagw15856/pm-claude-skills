@@ -416,5 +416,5 @@ Accept the current state and revisit the problem in [timeframe].
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/rfc-writer.html
 
-<!-- pm-claude-skills v97.0.0 | skill: rfc-writer | source: skills/rfc-writer/SKILL.md | sha256: 25dbf194d705b39cdea2939645f0348152b57ee38747a285c6a391f724ca742c | licence: MIT
+<!-- pm-claude-skills v98.0.0 | skill: rfc-writer | source: skills/rfc-writer/SKILL.md | sha256: 25dbf194d705b39cdea2939645f0348152b57ee38747a285c6a391f724ca742c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

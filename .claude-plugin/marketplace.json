@@ -1,13 +1,21 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "pm-claude-skills",
-  "version": "97.0.0",
+  "version": "98.0.0",
   "description": "PM stands for Professional, not just Product Management. 1250 Claude Skills + 4 agent templates across 144 bundles covering 31 professions — engineering, security, AI/ML, customer success, legal, government & policy, finance, personal finance, HR, sales, design, Figma, marketing, social media, writers, developer relations, founders/startups, healthcare, nonprofit, crisis comms, educators, content creators, and more. Built by a PM, used by everyone. Building blocks for the Anthropic agent template architecture.",
   "owner": {
     "name": "Mohit Aggarwal",
     "email": "mohit15856@gmail.com"
   },
   "plugins": [
+    {
+      "name": "pm-widgets",
+      "description": "Claude Home Screen widgets done carefully: turn a want into a seven-line brief and a paste-ready prompt, review a widget prompt against the published limits, and fix a widget that went wrong",
+      "version": "1.0.0",
+      "category": "productivity",
+      "source": "./plugins/pm-widgets",
+      "homepage": "https://github.com/mohitagw15856/pm-claude-skills"
+    },
     {
       "name": "pm-contract-manager",
       "description": "Six skills for the site side of a construction contract: daily records, a notices register, early warnings, confirmation of instructions, a monthly record pack and payment application checks.",

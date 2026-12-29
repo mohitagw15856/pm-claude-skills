@@ -6,12 +6,14 @@ The library's size is not evidence that it works. This page counts skills by the
 
 | Evidence | Skills | Share | Counted from |
 |---|---:|---:|---|
-| Live in the library (deprecated names left out) | 1,879 | 100.0% | skills/ |
-| Have a written test case | 1,522 | 81.0% | evals/cases.json |
-| Are the expected answer in a routing test | 737 | 39.2% | evals/routing/, evals/zh-routing*.json |
+| Live in the library (deprecated names left out) | 1,882 | 100.0% | skills/ |
+| Have a written test case | 1,525 | 81.0% | evals/cases.json |
+| Are the expected answer in a routing test | 740 | 39.3% | evals/routing/, evals/zh-routing*.json |
 | Have had an output scored by a model judge | 399 | 21.2% | evals/results.json |
 | Have a rating from a person | 1 | 0.1% | web/feedback.json, data/outcomes.json, data/savings.json |
 | Have been rated blind against no skill | 0 | 0.0% | docs/STUDY.md |
+
+Widget briefs are not skills and are counted on their own, by whether a person has run one on a phone: [widgets](widgets/README.md).
 
 ## How to read it
 

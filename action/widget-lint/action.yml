@@ -1,0 +1,41 @@
+# The widget prompt lint from pm-claude-skills, for a repository that keeps prompts for
+# Claude Home Screen widgets. It reads text files and matches words. No model, no key, no network.
+name: 'Widget prompt lint'
+description: 'Reads prompts for Claude Home Screen widgets: which of seven lines each is missing, and which published limits it would break.'
+author: mohitagw15856
+
+branding:
+  icon: smartphone
+  color: gray-dark
+
+inputs:
+  files:
+    description: 'Prompt files to read, separated by spaces. Each file holds one widget prompt.'
+    required: true
+  strict:
+    description: 'Fail the job when a prompt is missing a line or breaks a limit. Off by default: the lint matches words and can be wrong.'
+    required: false
+    default: 'false'
+
+outputs:
+  failing:
+    description: 'The files with something missing or broken, separated by commas (empty when there are none).'
+    value: ${{ steps.lint.outputs.failing }}
+
+runs:
+  using: composite
+  steps:
+    - id: lint
+      shell: bash
+      env:
+        WIDGET_FILES: ${{ inputs.files }}
+        WIDGET_STRICT: ${{ inputs.strict }}
+      run: |
+        script="$GITHUB_ACTION_PATH/../../scripts/check-widgets.mjs"
+        failing=""
+        for f in $WIDGET_FILES; do
+          echo "### $f" | tee -a "$GITHUB_STEP_SUMMARY"
+          if node "$script" --lint "$f" | tee -a "$GITHUB_STEP_SUMMARY"; then :; else failing="${failing:+$failing,}$f"; fi
+        done
+        echo "failing=$failing" >> "$GITHUB_OUTPUT"
+        if [ "$WIDGET_STRICT" = "true" ] && [ -n "$failing" ]; then echo "::error::Widget prompt lint: $failing"; exit 1; fi

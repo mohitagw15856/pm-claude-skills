@@ -1,6 +1,17 @@
 # What's new
 
-The most recent additions, in full. The short version is in the [README](../README.md#-whats-new) and every release is in the [changelog](../CHANGELOG.md).
+The most recent additions, in full. Every release is in the [changelog](../CHANGELOG.md).
+
+## Widgets, and what is proven (v98.0.0)
+
+Two batches, each with a ledger: [the widgets track](WIDGETS-TWENTY.md) and [prove it, shrink it](TWENTY.md).
+
+- **Widgets (beta).** Claude can make a Home Screen widget on iPhone, iPad and Android. The library now has [one limits file](widgets/LIMITS.md) written from Anthropic's help pages, three skills that plan, review and fix a widget prompt, and [fifteen briefs](widgets/README.md). **None has been run on a phone**, and each says so until a person records a device and a real screenshot.
+- **Kept honest by a script.** `node scripts/check-widgets.mjs` refuses a brief marked tested without a device and a screenshot, more than one connected app, a daily Claude count over the cap, and any file that restates a limit. It also lints any widget prompt and works out a daily request range.
+- **What is proven.** [Skills counted by the evidence behind them](PROVEN.md), and three new routing measurements: [abstention](ABSTAIN.md), [two-skill requests](TWO-SKILL.md) and a way to score [a sealed set](SEALED-SET.md) nobody here has read.
+- **Smaller.** The README went from 683 lines to under 150; the long version is [the tour](TOUR.md). Eleven top-level entries moved ([why the rest stay](ROOT-TIDY.md)).
+- **Also:** [month-end checks with no model](CLOSE-CHECK.md), [a usage log that stays on your machine](USAGE-LOG.md), [a disclosure standard for skill listings](LISTING-STANDARD.md) and a weekly check on scheduled workflows.
+- **Not tested:** no model was called; no widget brief was run; the usage hook, both new Actions and the month-end checks on real papers are untried.
 
 ## Simo's office (v97.0.0)
 

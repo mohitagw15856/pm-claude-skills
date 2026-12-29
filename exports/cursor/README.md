@@ -3,7 +3,7 @@
 > Auto-generated from `skills/*/SKILL.md` by `scripts/build-exports.mjs`.
 > **Do not edit these files by hand** — edit the source skill and regenerate.
 
-1895 skills exported. Copy a `.mdc rule` into the tool to use it.
+1898 skills exported. Copy a `.mdc rule` into the tool to use it.
 
 Every file ends with a provenance comment: library version, source path, the SHA-256 of the source
 `SKILL.md` and the licence. The same hash is published at `https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json`,
@@ -1884,6 +1884,9 @@ so a copy can be checked against the library with `shasum -a 256` on the source 
 | Where Do I Start | `pm-focus` | `pm-focus/where-do-i-start/where-do-i-start.mdc` |
 | Which Skill Router | `pm-essentials` | `pm-essentials/which-skill/which-skill.mdc` |
 | Whiteboard To Spec | `pm-vision` | `pm-vision/whiteboard-to-spec/whiteboard-to-spec.mdc` |
+| Widget Brief | `pm-widgets` | `pm-widgets/widget-brief/widget-brief.mdc` |
+| Widget Fix | `pm-widgets` | `pm-widgets/widget-fix/widget-fix.mdc` |
+| Widget Review | `pm-widgets` | `pm-widgets/widget-review/widget-review.mdc` |
 | Wiki Summary | `pm-live` | `pm-live/wiki-summary/wiki-summary.mdc` |
 | Win/Loss Analysis | `pm-pmm` | `pm-pmm/win-loss-analysis/win-loss-analysis.mdc` |
 | Win-back Playbook | `pm-cs` | `pm-cs/winback-playbook/winback-playbook.mdc` |

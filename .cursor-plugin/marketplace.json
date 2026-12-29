@@ -9,6 +9,11 @@
   },
   "plugins": [
     {
+      "name": "pm-widgets",
+      "source": "plugins/pm-widgets",
+      "description": "Claude Home Screen widgets done carefully: turn a want into a seven-line brief and a paste-ready prompt, review a widget prompt against the published limits, and fix a widget that went wrong"
+    },
+    {
       "name": "pm-contract-manager",
       "source": "plugins/pm-contract-manager",
       "description": "Six skills for the site side of a construction contract: daily records, a notices register, early warnings, confirmation of instructions, a monthly record pack and payment application checks."

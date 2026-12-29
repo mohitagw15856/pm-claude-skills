@@ -1,0 +1,84 @@
+name: Widget brief, tested on a real phone
+description: Report that you ran a widget brief on a phone, offer a new brief, or report a failure you met.
+title: "Widget: "
+labels: ["widgets"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. A brief is marked tested only with a real screenshot from a real device, so the three device fields are required. The rules are in `CONTRIBUTING.md` under "Widget briefs". Before attaching a screenshot, check it shows nothing private: this issue is public.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this?
+      options:
+        - I ran an existing brief on my phone
+        - A new brief I have run on my phone
+        - A failure I met, and what fixed it
+    validations:
+      required: true
+  - type: input
+    id: brief
+    attributes:
+      label: Which brief
+      description: The file name of an existing brief, or a name for a new one.
+      placeholder: next-meeting
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device model
+      placeholder: For example, iPhone 17, Pixel 10, Galaxy Tab S11
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system version
+      placeholder: For example, iOS 26.4, Android 16
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date you ran it
+      placeholder: 2027-01-15
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot from the device
+      description: Drag the image in. A real capture only; no mock-up, no edited or generated image. Remove or avoid anything private first.
+    validations:
+      required: true
+  - type: textarea
+    id: lines
+    attributes:
+      label: The seven lines (for a new brief)
+      description: Job, source, states, smallest size, refresh, Claude budget, locked phone. One sentence each. Leave empty for an existing brief.
+  - type: textarea
+    id: prompt
+    attributes:
+      label: The prompt you pasted
+      description: Exactly as pasted, including anything you changed from the brief.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What worked, what did not, any notice the widget showed, and what you asked Claude to change.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Please confirm
+      options:
+        - label: The screenshot is from my own device and shows nothing private about anyone.
+          required: true
+        - label: I wrote this prompt or adapted one from this repository; it is not copied from another collection.
+          required: true

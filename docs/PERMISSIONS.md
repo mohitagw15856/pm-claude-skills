@@ -3,9 +3,9 @@
 
 A skill is text, and most are only text. This page counts the ones that are more: files of their own, shell commands to run, other hosts named. It is inferred from each SKILL.md by pattern, so it shows what a skill mentions, not what an agent will do with it.
 
-| Of 1895 skill files | Count |
+| Of 1898 skill files | Count |
 |---|---:|
-| Only text: none of the below | 1652 |
+| Only text: none of the below | 1655 |
 | Ship files beside SKILL.md (scripts, references) | 181 |
 | Contain shell blocks | 97 |
 | Name a host other than GitHub | 35 |

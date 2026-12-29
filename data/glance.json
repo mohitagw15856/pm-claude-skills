@@ -1,0 +1,25 @@
+{
+  "_note": "For each long-term-support skill, the one line of its output that can be read in two seconds: what a widget, a watch face, a notification or a status line would show. Written from each skill's name and description on 2026-12-29 and not yet checked against a real output. The skills themselves are frozen (docs/LTS.md), so this lives here and not in their frontmatter. Most of these lines hold business figures: treat them as private on a locked phone (docs/widgets/LOCK-SCREEN.md).",
+  "glance": {
+    "ab-test-planner": "Sample size for each arm, and the days the test must run.",
+    "assumption-mapper": "The riskiest untested assumption, and the test that would check it.",
+    "churn-analysis": "Churn rate for the period, and its largest single driver.",
+    "cohort-analysis": "The newest cohort's retention at its latest milestone, against the cohort before.",
+    "competitive-analysis": "The one competitor move that most changes your position.",
+    "cs-health-scorecard": "The account's health score and band, and the factor pulling it down.",
+    "executive-summary": "The decision being asked for, in one sentence.",
+    "go-to-market": "Launch date, target segment and the one message.",
+    "incident-postmortem": "Root cause in one line, and the number of follow-up actions still open.",
+    "metrics-framework": "The north star metric, and its value against target.",
+    "okr-builder": "The objective, and the key result furthest behind.",
+    "prd-template": "The problem statement, and the one success metric.",
+    "pricing-sensitivity-model": "The price point with the highest expected revenue, and its range.",
+    "rice-prioritisation": "The top-ranked initiative, and its score.",
+    "roadmap-narrative": "What ships this quarter, in one line.",
+    "runway-monte-carlo": "Median months of runway, and the chance of lasting to the target date.",
+    "sprint-planning": "Points committed against capacity.",
+    "stakeholder-update": "Overall status in a word, and the one ask.",
+    "user-story-writer": "The story sentence: as a, I want, so that.",
+    "win-loss-analysis": "Win rate for the period, and the top reason for losses."
+  }
+}

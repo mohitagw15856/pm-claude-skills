@@ -448,5 +448,5 @@ load-test:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/load-testing-plan.html
 
-<!-- pm-claude-skills v97.0.0 | skill: load-testing-plan | source: skills/load-testing-plan/SKILL.md | sha256: 3f4a74d8bec284555c42d0d5756cd4f50ce459263170e68a9ec040860ad43c8d | licence: MIT
+<!-- pm-claude-skills v98.0.0 | skill: load-testing-plan | source: skills/load-testing-plan/SKILL.md | sha256: 3f4a74d8bec284555c42d0d5756cd4f50ce459263170e68a9ec040860ad43c8d | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

@@ -10,8 +10,8 @@ What this library offers people working in Chinese, and how much of it has been 
 | Skills written for China, Hong Kong, Macau and Taiwan, or translated in full | 302 | `web/cn-lite.json` |
 | Bundles for the region | 33 | `plugins/` |
 | Bundles those skills sit in, in all | 70 | `web/cn-lite.json` |
-| Full Chinese translations of general skills | 128 of 1879 | `skills-i18n/zh` |
-| General skills with no Chinese version | 1751 | [translation queue](../zh/translation-queue.md) |
+| Full Chinese translations of general skills | 128 of 1882 | `skills-i18n/zh` |
+| General skills with no Chinese version | 1754 | [translation queue](../zh/translation-queue.md) |
 | Seasonal windows on the calendar | 15 | `web/cn-seasons.json` |
 | Learning paths, each runnable as a chain | 18 | `web/cn-paths.json` |
 
