@@ -55,11 +55,13 @@ const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return
   // The ledger, the README and the contributing rule.
   const ledger = read('docs', 'WIDGETS-TWENTY.md');
   expect('the ledger has twenty rows', [...ledger.matchAll(/^\| (\d+) \| /gm)].map((m) => +m[1]).join() === Array.from({ length: 20 }, (_, i) => i + 1).join());
-  expect('the ledger says nothing was run on a phone', /Nothing here was run on a phone/.test(ledger));
+  expect('the ledger says nothing was run on a phone when it was written', /Nothing here was run on a phone/.test(ledger));
+  expect('the ledger counts the tested briefs as the briefs do', tested.length === 0 || /has been run once on an iPhone|have been run on/.test(ledger));
+  expect('a tested brief says what was and was not checked', tested.every((b) => /## Seen on the phone/.test(b) && /Not checked yet:/.test(b)));
   const readme = read('README.md');
   const block = (readme.match(/<!-- WIDGETS:START -->([\s\S]*?)<!-- WIDGETS:END -->/) || [, ''])[1];
   expect('the README has the widgets section with six rows and a link to the limits', /## .*Widgets \(beta\)/.test(readme) && (block.match(/^\| \[/gm) || []).length === 6 && /docs\/widgets\/LIMITS\.md/.test(readme));
-  expect('the README shows no brief as tested unless one is', tested.length > 0 || !/tested on/.test(block));
+  expect('the README shows no brief as tested unless one is', (block.match(/tested on a phone/g) || []).length === tested.filter((b) => !/briefs\/more/.test(b)).length || (block.match(/tested on a phone/g) || []).length <= tested.length);
   expect('contributing asks for a real-device screenshot, the device, the system version and all seven lines', /## Widget briefs/.test(read('CONTRIBUTING.md')) && /real-device screenshot/i.test(read('CONTRIBUTING.md')) && /device model and the operating system version/.test(read('CONTRIBUTING.md')) && /All seven lines/.test(read('CONTRIBUTING.md')));
   expect('the Action says it is untested', /Untested in GitHub Actions/.test(read('action', 'widget-lint', 'README.md')) && existsSync(join(root, 'action', 'widget-lint', 'action.yml')));
   expect('the issue form requires a screenshot, a device and a system version', ['id: screenshot', 'id: device', 'id: os'].every((k) => read('.github', 'ISSUE_TEMPLATE', 'widget-brief.yml').includes(k)));

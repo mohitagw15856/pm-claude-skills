@@ -2,7 +2,7 @@
 
 Claude can make a Home Screen widget on iPhone, iPad and Android. This is the record of what the library did about it: the track the maintainer asked for (three skills, six briefs, one limits file, one check), and twenty further ideas. The track is in [docs/widgets/](widgets/README.md).
 
-**Nothing here was run on a phone.** Every brief is `untested`. No model was called. The limits were written from Anthropic's two help pages as they read on the date in [LIMITS.md](widgets/LIMITS.md).
+**Nothing here was run on a phone when it was written.** Since then one brief, [word-of-the-day](widgets/briefs/word-of-the-day.md), has been run once on an iPhone and partly checked; the other fourteen are `untested`. No model was called. The limits were written from Anthropic's two help pages as they read on the date in [LIMITS.md](widgets/LIMITS.md).
 
 ## What was asked for
 
@@ -11,7 +11,7 @@ Claude can make a Home Screen widget on iPhone, iPad and Android. This is the re
 | One limits file | [widgets/LIMITS.md](widgets/LIMITS.md) | Written from both pages; every other file links it |
 | Three skills | `widget-brief`, `widget-review`, `widget-fix` in the `pm-widgets` bundle | Written; no model has run them |
 | Held-out phrasings | [widgets/HELD-OUT.md](widgets/HELD-OUT.md) | Thirty, scored once, descriptions not changed afterwards |
-| Six briefs | [widgets/briefs/](widgets/README.md#the-six-briefs) | Written, all `untested` |
+| Six briefs | [widgets/briefs/](widgets/README.md#the-six-briefs) | Written; one run on a phone, five `untested` |
 | A check | `node scripts/check-widgets.mjs`, in `npm run check` | Passes its own tests |
 | README, registry, contributing | README section, marketplace entry, [CONTRIBUTING](../CONTRIBUTING.md#widget-briefs) | Done |
 
@@ -50,7 +50,7 @@ Counted: Built 7, Built and not run on a phone 7, Built differently 1, Partly 3,
 
 ## What nobody has checked
 
-- Whether any prompt here produces a good widget.
+- Whether any prompt here, other than the one that was run, produces a good widget.
 - Whether a widget can reach the public addresses the briefs name.
 - Whether a scheduled task's runs count against the plan and not the widget's own daily count. That is a reading of the help pages.
 - Whether the lint's word matching agrees with a careful reader.

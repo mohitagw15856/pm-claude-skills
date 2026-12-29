@@ -9,6 +9,9 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+### Changed
+- **First widget brief run on a phone.** [word-of-the-day](docs/widgets/briefs/word-of-the-day.md) was pasted into Claude and added to an iPhone Home Screen by the maintainer. The brief now carries the real screenshot, the device, what was checked, what was not, and what Claude added beyond the prompt. Seen on a real phone: 1 of 15.
+
 ## [98.0.0] - Widgets, and what is proven - 2026-12-29
 
 Two batches, each with a ledger that says what happened to every idea. Three skills were added (`widget-brief`, `widget-review`, `widget-fix`, in the new `pm-widgets` bundle); no other skill was added, changed or removed. No model was called.

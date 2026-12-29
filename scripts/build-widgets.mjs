@@ -58,7 +58,7 @@ function readme(list, limits) {
 
 Claude can make a Home Screen widget when asked in a chat, on iPhone, iPad and Android. A widget cannot be shared, so what a library can offer is the prompt. This track holds a small number of prompts, each written from a seven-line brief, each with a status that says whether anyone has run it on a phone.
 
-**Seen on a real phone: ${c.tested} of ${c.all}.** Every brief ships as \`untested\`. The maintainer's assistant wrote them and cannot run a phone. A brief becomes \`tested\` only when a person records the device and adds a real screenshot ([how to contribute one](../../CONTRIBUTING.md#widget-briefs)).
+**Seen on a real phone: ${c.tested} of ${c.all}.** A brief starts as \`untested\`: the maintainer's assistant wrote them and cannot run a phone. A brief becomes \`tested\` only when a person records the device and adds a real screenshot ([how to contribute one](../../CONTRIBUTING.md#widget-briefs)).
 
 Every limit (plans, refresh timing, the daily Claude cap, what a widget cannot use) is in one file: **[LIMITS.md](LIMITS.md)**, last checked ${limits.lastChecked}. Nothing else in this track states a limit.
 
@@ -222,7 +222,7 @@ export function outputs() {
   o['web/widgets.html'] = page(list, limits);
   const readmeFile = join(ROOT, 'README.md');
   const text = readFileSync(readmeFile, 'utf8');
-  const block = `<!-- WIDGETS:START -->\n${['| Brief | Uses | Status |', '|---|---|---|', ...list.filter((b) => b.core).map((b) => `| [${cell(b.title)}](${b.path}) | ${kind(b.uses)} | ${statusCell(b)} |`)].join('\n')}\n<!-- WIDGETS:END -->`;
+  const block = `<!-- WIDGETS:START -->\n${['| Brief | Uses | Status |', '|---|---|---|', ...list.filter((b) => b.core).map((b) => `| [${cell(b.title)}](${b.path}) | ${kind(b.uses)} | ${b.status === 'tested' ? 'tested on a phone' : 'untested'} |`)].join('\n')}\n<!-- WIDGETS:END -->`;
   if (/<!-- WIDGETS:START -->[\s\S]*?<!-- WIDGETS:END -->/.test(text)) o['README.md'] = text.replace(/<!-- WIDGETS:START -->[\s\S]*?<!-- WIDGETS:END -->/, block);
   return o;
 }

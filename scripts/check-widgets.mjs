@@ -187,7 +187,7 @@ export function checkAll(today = new Date().toISOString().slice(0, 10)) {
     const rel = relative(ROOT, f);
     for (const p of briefProblems(f, readFileSync(f, 'utf8'), limits, (s) => existsSync(join(dirname(f), s)))) problems.push(`${rel}: ${p}`);
   }
-  for (const f of proseFiles()) for (const p of repeatsLimit(readFileSync(f, 'utf8'), limits)) problems.push(`${relative(ROOT, f)}: ${p}`);
+  for (const f of proseFiles()) for (const p of repeatsLimit(readFileSync(f, 'utf8').replace(/tested on [^|\n]*/g, ''), limits)) problems.push(`${relative(ROOT, f)}: ${p}`);
   return { problems, warnings, briefs: files.length, limits };
 }
 
@@ -219,6 +219,7 @@ function selftest() {
     ['lint catches a fast refresh, two apps, a barred app and a Claude call on each refresh', (() => { const b = lint('Live dashboard of my Gmail and Google Calendar and Stripe balance, refreshing every minute, and ask Claude for a summary each time it refreshes.', L).breaks.map((x) => x.heading); return ['How often a widget updates', 'One connected app per widget', 'What a widget cannot use', 'Claude requests'].every((h) => b.includes(h)); })()],
     ['lint allows several apps behind a scheduled task', !lint('A scheduled task reads my Gmail and my calendar each morning; show what it wrote.', L).breaks.some((b) => b.heading.startsWith('One connected'))],
     ['lint catches a lock screen on Android', lint('On Android, put it on my lock screen.', L).breaks.some((b) => b.heading.startsWith('Lock Screen'))],
+    ['a device record in a status cell is not a restated limit', repeatsLimit('| x | tested on iPhone 15, iOS 27.0.1 |'.replace(/tested on [^|\n]*/g, ''), L).length === 0],
     ['article text ignores markup', articleText('<html><article><h1>A</h1><script>x()</script><p>b&nbsp;c</p></article></html>') === 'A b c'],
   ];
   let bad = 0;
