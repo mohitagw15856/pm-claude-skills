@@ -181,5 +181,5 @@ Score any output of this skill before handing it over; 32+ is ship-quality.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/runbook-writer.html
 
-<!-- pm-claude-skills v98.0.0 | skill: runbook-writer | source: skills/runbook-writer/SKILL.md | sha256: 7135dee33200dab286462d387c0da554dac63df1f23010c306d95b482490bf8f | licence: MIT
+<!-- pm-claude-skills v98.1.0 | skill: runbook-writer | source: skills/runbook-writer/SKILL.md | sha256: 7135dee33200dab286462d387c0da554dac63df1f23010c306d95b482490bf8f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

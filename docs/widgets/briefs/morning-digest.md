@@ -6,13 +6,13 @@ claude_requests_per_day: 0 (the task runs once each morning and counts toward th
 sizes: small upward; at small, the first line only
 platforms: ios, android (on Android, Claude is told not to send email or messages from a widget's task)
 lock_screen_safe: no (meeting titles, email subjects and task names)
-status: untested
+status: ready
 tested_on: null
 screenshot: null
 ---
 # Morning digest from a scheduled task
 
-Not run on a phone. Whether it works as written is unknown until someone tries it and records the device. Widgets are in beta and the limits can change: see [LIMITS.md](../LIMITS.md).
+Ready to paste into a Claude chat. It has not been on a phone yet; if you run it, [tell us the device](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=widget-brief.yml). Widgets are in beta and the limits can change: see [LIMITS.md](../LIMITS.md).
 
 ## Prompt to paste
 

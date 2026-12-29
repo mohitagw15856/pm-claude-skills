@@ -75,13 +75,13 @@ export function briefProblems(file, text, limits, has = () => true) {
   }
   if (fm.name && fm.name !== basename(file, '.md')) out.push(`name "${fm.name}" does not match the file name`);
   const status = fm.status;
-  if (status && !['untested', 'tested'].includes(status)) out.push(`status must be untested or tested, not "${status}"`);
+  if (status && !['ready', 'tested'].includes(status)) out.push(`status must be ready or tested, not "${status}"`);
   if (status === 'tested') {
     if (empty(fm.tested_on)) out.push('status is tested but tested_on is empty (device model and OS version)');
     if (empty(fm.screenshot)) out.push('status is tested but screenshot is empty');
     else if (!has(fm.screenshot)) out.push(`screenshot ${fm.screenshot} does not exist`);
   }
-  if (status === 'untested' && (!empty(fm.tested_on) || !empty(fm.screenshot))) out.push('status is untested but tested_on or screenshot is filled in');
+  if (status === 'ready' && (!empty(fm.tested_on) || !empty(fm.screenshot))) out.push('status is ready but tested_on or screenshot is filled in; a brief with a device and a real screenshot is tested');
   if (fm.uses) {
     const kinds = fm.uses.replace(/\([^)]*\)/g, '').split(/[,+]|\band\b/).map((s) => s.trim()).filter(Boolean);
     for (const k of kinds) if (!USES.includes(k)) out.push(`uses "${k}" is not one of ${USES.join(', ')}`);
@@ -193,15 +193,15 @@ export function checkAll(today = new Date().toISOString().slice(0, 10)) {
 
 function selftest() {
   const L = { claude_requests_per_day: 30, refresh_minutes: [15, 60], open_app_days: 7, connected_apps_per_widget: 1, android_text_characters: 500 };
-  const good = `---\nname: x\njob: Show one thing\nuses: connector (GitHub)\nclaude_requests_per_day: 0 (nothing is asked)\nsizes: small upward\nplatforms: ios, android\nlock_screen_safe: yes (public)\nstatus: untested\ntested_on: null\nscreenshot: null\n---\n# X\nSee [LIMITS.md](../LIMITS.md).\n\`\`\`text\nMake it.\n\`\`\`\n${[1, 2, 3, 4, 5, 6, 7].map((i) => `${i}. **L:** a`).join('\n')}\n## Known risks\n- none\n`;
+  const good = `---\nname: x\njob: Show one thing\nuses: connector (GitHub)\nclaude_requests_per_day: 0 (nothing is asked)\nsizes: small upward\nplatforms: ios, android\nlock_screen_safe: yes (public)\nstatus: ready\ntested_on: null\nscreenshot: null\n---\n# X\nSee [LIMITS.md](../LIMITS.md).\n\`\`\`text\nMake it.\n\`\`\`\n${[1, 2, 3, 4, 5, 6, 7].map((i) => `${i}. **L:** a`).join('\n')}\n## Known risks\n- none\n`;
   const P = (t, has) => briefProblems('x.md', t, L, has);
   const T = [
     ['a complete brief passes', P(good).length === 0],
     ['a missing field is caught', P(good.replace('sizes: small upward\n', '')).some((p) => p.includes('missing sizes'))],
-    ['tested with no device or picture is caught', P(good.replace('status: untested', 'status: tested')).filter((p) => p.includes('status is tested')).length === 2],
-    ['tested with a picture that is not there is caught', P(good.replace('status: untested', 'status: tested').replace('tested_on: null', 'tested_on: Pixel 9, Android 16').replace('screenshot: null', 'screenshot: shots/x.png'), () => false).some((p) => p.includes('does not exist'))],
-    ['tested with device and picture passes', P(good.replace('status: untested', 'status: tested').replace('tested_on: null', 'tested_on: Pixel 9, Android 16').replace('screenshot: null', 'screenshot: shots/x.png'), () => true).length === 0],
-    ['untested with a picture is caught', P(good.replace('screenshot: null', 'screenshot: mock.png')).some((p) => p.includes('untested but'))],
+    ['tested with no device or picture is caught', P(good.replace('status: ready', 'status: tested')).filter((p) => p.includes('status is tested')).length === 2],
+    ['tested with a picture that is not there is caught', P(good.replace('status: ready', 'status: tested').replace('tested_on: null', 'tested_on: Pixel 9, Android 16').replace('screenshot: null', 'screenshot: shots/x.png'), () => false).some((p) => p.includes('does not exist'))],
+    ['tested with device and picture passes', P(good.replace('status: ready', 'status: tested').replace('tested_on: null', 'tested_on: Pixel 9, Android 16').replace('screenshot: null', 'screenshot: shots/x.png'), () => true).length === 0],
+    ['ready with a picture is caught', P(good.replace('screenshot: null', 'screenshot: mock.png')).some((p) => p.includes('ready but'))],
     ['two connectors are caught', P(good.replace('connector (GitHub)', 'connector (GitHub, Slack)')).some((p) => p.includes('more than one connector')) && P(good.replace('connector (GitHub)', 'connector (GitHub), connector (Slack)')).some((p) => p.includes('more than one connector'))],
     ['one connector with an example is not two', P(good.replace('connector (GitHub)', 'connector (a calendar such as Google Calendar)')).length === 0],
     ['a count over the cap is caught', P(good.replace('0 (nothing is asked)', '48 (each half hour)')).some((p) => p.includes('over the cap'))],

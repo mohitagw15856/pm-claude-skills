@@ -2,6 +2,13 @@
 
 The most recent additions, in full. Every release is in the [changelog](../CHANGELOG.md).
 
+## Sixty-five widget prompts (v98.1.0)
+
+- **Fifty more prompts for Claude widgets**, which makes [65](widgets/README.md), in folders by theme: an agent that reports each morning, time left in the day, one flashcard, "go outside?", star velocity, a one-tap counter, China's working weekends, and a rota from a shared sheet.
+- **A page for each one** and a [gallery](https://mohitagw15856.github.io/pm-claude-skills/widgets.html) to browse them.
+- **`ready`, not `untested`.** A prompt that passes the check is `ready`. It becomes `tested` only with a device and a real screenshot. One of the 65 has been run on a phone, and every page says so.
+- **Not tested:** the other sixty-four on a phone; any scheduled task; the public sources from inside a widget. No picture is drawn or generated.
+
 ## Widgets, and what is proven (v98.0.0)
 
 Two batches, each with a ledger: [the widgets track](WIDGETS-TWENTY.md) and [prove it, shrink it](TWENTY.md).

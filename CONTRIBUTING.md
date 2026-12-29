@@ -228,7 +228,7 @@ library (playground, MCP, exports, leaderboard).
 
 ## Widget briefs
 
-A widget brief is a prompt for a Claude Home Screen widget, kept in [`docs/widgets/briefs/`](docs/widgets/README.md). The briefs written by the maintainers ship as `status: untested`, because nobody has run them. A brief from the community is different: it is accepted only when it has been run.
+A widget brief is a prompt for a Claude Home Screen widget, kept in [`docs/widgets/briefs/`](docs/widgets/README.md). The briefs written by the maintainers ship as `status: ready`: written to the seven lines and passing the check, and not yet run on a phone. Only a run on a real device, recorded with a real screenshot, makes one `tested`. A brief from the community is accepted only when it has been run.
 
 A community brief needs all of these:
 

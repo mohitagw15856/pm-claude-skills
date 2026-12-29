@@ -144,5 +144,5 @@ Score any output of this skill before handing it over; 32+ is ship-quality.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/discovery-interview-guide.html
 
-<!-- pm-claude-skills v98.0.0 | skill: discovery-interview-guide | source: skills/discovery-interview-guide/SKILL.md | sha256: 7d55a3aa6c4fa54ca68425f7ff9e38350cb2808a51d6178b2577a28558bded2b | licence: MIT
+<!-- pm-claude-skills v98.1.0 | skill: discovery-interview-guide | source: skills/discovery-interview-guide/SKILL.md | sha256: 7d55a3aa6c4fa54ca68425f7ff9e38350cb2808a51d6178b2577a28558bded2b | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

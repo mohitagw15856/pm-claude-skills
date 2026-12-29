@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Word of the day with a streak: a Claude widget prompt for iPhone and Android</title>
+<meta name="description" content="Show one word a day in a language I am learning, and count my streak. A prompt to paste into Claude to make this Home Screen widget, with the seven-line brief behind it and its known risks." />
+<link rel="canonical" href="https://mohitagw15856.github.io/pm-claude-skills/widgets/word-of-the-day.html" />
+<meta property="og:title" content="Word of the day with a streak: a Claude widget prompt for iPhone and Android" />
+<meta property="og:description" content="Show one word a day in a language I am learning, and count my streak. A prompt to paste into Claude to make this Home Screen widget, with the seven-line brief behind it and its known risks." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://mohitagw15856.github.io/pm-claude-skills/widgets/word-of-the-day.html" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="../simo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  .sw { max-width: 920px; margin: 0 auto; padding: 26px 22px 80px; }
+  .sw h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; }
+  .sw h2 { font-size: 20px; margin: 34px 0 10px; }
+  .sw p, .sw li { line-height: 1.65; }
+  .lead { color: var(--muted, #8b95a3); font-size: 17px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+  .card { border: 1px solid var(--border, #343a41); border-radius: 16px; background: var(--panel, #1c2024); padding: 14px 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 16px; }
+  .card p { margin: 4px 0; font-size: 14px; }
+  .tag { display: inline-block; border: 1px solid var(--border, #343a41); border-radius: 999px; padding: 1px 9px; font-size: 12px; margin-right: 6px; }
+  .shots { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+  .shots img, .shot { max-width: 100%; height: auto; border-radius: 18px; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid var(--border, #343a41); border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.55; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Word of the day with a streak: a Claude widget prompt for iPhone and Android","description":"Show one word a day in a language I am learning, and count my streak. A prompt to paste into Claude to make this Home Screen widget, with the seven-line brief behind it and its known risks.","inLanguage":"en","isAccessibleForFree":true,"url":"https://mohitagw15856.github.io/pm-claude-skills/widgets/word-of-the-day.html","isPartOf":{"@type":"CollectionPage","name":"Claude widget prompts","url":"https://mohitagw15856.github.io/pm-claude-skills/widgets.html"}}</script>
+</head>
+<body>
+<main class="sw">
+<p><a href="../index.html">PM Skills</a> · <a href="../widgets.html">Claude widget prompts</a></p>
+<h1>Word of the day with a streak</h1>
+<p class="lead">Show one word a day in a language I am learning, and count my streak.</p>
+<p><span class="tag">none</span><span class="tag">ios, android</span><span class="tag">Claude requests a day: 0</span></p>
+<p><strong>Run on a real phone:</strong> iPhone 15 Pro Max, iOS 27.0.1, 2026-12-29 (partly: see &quot;Seen on the phone&quot;).</p>
+<div class="shots">
+<img class="shot" src="https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/docs/widgets/briefs/word-of-the-day.jpg" width="320" alt="The widget on the Home Screen after &quot;Got it&quot; was tapped" loading="lazy">
+<img class="shot" src="https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/docs/widgets/briefs/word-of-the-day-large.jpg" width="320" alt="The same widget at the largest size tried, before &quot;Got it&quot; was tapped" loading="lazy">
+</div>
+<h2>The prompt to paste into Claude</h2>
+<p>Fill in anything in square brackets, then paste this into a chat in the Claude app.</p>
+<pre>Make me a Home Screen widget.
+
+Job: Show one word a day in [language] for a learner at [level]: the word, its meaning in English, and one short example sentence. A &quot;Got it&quot; button adds one to my streak, once a day.
+Source: No app and no website. Write a list of 90 words into the widget when you build it, and move to the next word each day.
+States: Before I have tapped anything show the streak as 0. If I miss a day the streak goes back to 0 and the widget says so once. When the list ends, start again from the first word. It never asks Claude, so a daily limit notice should not appear; if one does, show it as it is.
+Smallest size: At the smallest size show the word and its meaning only.
+Refresh: Change the word when the date changes on the phone. Show today&#39;s date beside the word so I can see it is current.
+Claude budget: Do not ask Claude for anything after the widget is built. That is 0 requests a day.
+Locked phone: Nothing here is private, so it may show on a locked phone.
+
+Before you build it, tell me anything here that you cannot do.</pre>
+<h2>The seven-line brief behind it</h2>
+<ol>
+<li><strong>Job:</strong> Show one word a day in [language] for a learner at [level]: the word, its meaning in English, and one short example sentence. A &quot;Got it&quot; button adds one to my streak, once a day.</li>
+<li><strong>Source:</strong> No app and no website. Write a list of 90 words into the widget when you build it, and move to the next word each day.</li>
+<li><strong>States:</strong> Before I have tapped anything show the streak as 0. If I miss a day the streak goes back to 0 and the widget says so once. When the list ends, start again from the first word. It never asks Claude, so a daily limit notice should not appear; if one does, show it as it is.</li>
+<li><strong>Smallest size:</strong> At the smallest size show the word and its meaning only.</li>
+<li><strong>Refresh:</strong> Change the word when the date changes on the phone. Show today&#39;s date beside the word so I can see it is current.</li>
+<li><strong>Claude budget:</strong> Do not ask Claude for anything after the widget is built. That is 0 requests a day.</li>
+<li><strong>Locked phone:</strong> Nothing here is private, so it may show on a locked phone.</li>
+</ol>
+<h2>Known risks</h2>
+<ul>
+<li>The streak is saved on the phone only. It is lost on sign-out, on a new phone and in the other cases listed under &quot;Data stays on the device&quot; in <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/LIMITS.md">LIMITS.md</a>.</li>
+<li>The word list is written by Claude and can hold mistakes. Read it before trusting it; ask for a correction in the same chat.</li>
+<li>The word changes when the phone next refreshes the widget after midnight, not at midnight. The widget that was built schedules the change for midnight itself; whether the phone honours that was not checked.</li>
+<li>The prompt says what to show and not what to leave out, so Claude filled the larger sizes with extras. To prevent that, add &quot;Show nothing else at any size.&quot;</li>
+</ul>
+<h2>Before you rely on it</h2>
+<p>Widgets are in beta. What a widget can use, how often it updates and how often it may ask Claude are in one file, last checked 2026-12-29: <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/LIMITS.md">the widget limits</a>. If the widget goes wrong, see <a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/FAILURES.md">what to ask Claude for</a>.</p>
+<p><a href="https://github.com/mohitagw15856/pm-claude-skills/blob/main/docs/widgets/briefs/word-of-the-day.md">This brief in the repository</a> · <a href="../widgets.html">All widget prompts</a></p>
+</main>
+</body>
+</html>

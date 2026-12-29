@@ -9,8 +9,24 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [98.1.0] - Sixty-five widget prompts - 2026-12-29
+
+No skill was added, changed or removed.
+
+### Added
+- **Fifty more widget prompts**, in folders by theme under [docs/widgets/briefs/](docs/widgets/README.md): an agent that works while you are away (ten, most fed by a scheduled task), time seen differently (ten), learning (five), the world as one verdict (seven, each from a public source with no key), a repository and its maintainers (six), one tap (five), China and Simo (five) and two that get round "no sharing" with a shared sheet. That makes 65. Each has the seven lines, a prompt to paste and its known risks, and passes `node scripts/check-widgets.mjs`.
+- **A page for each prompt** at `web/widgets/<name>.html`, and a rebuilt [gallery](https://mohitagw15856.github.io/pm-claude-skills/widgets.html) grouped by theme, with questions and answers and structured data. The pages are in the sitemap.
+- **A second capture from the phone** for [word-of-the-day](docs/widgets/briefs/word-of-the-day.md), at a larger size.
+- **Data for the briefs that read this site:** make-up working days, solar terms, exam dates, sponsor places and Simo's puzzles are now in `web/widgets.json`.
+
 ### Changed
-- **First widget brief run on a phone.** [word-of-the-day](docs/widgets/briefs/word-of-the-day.md) was pasted into Claude and added to an iPhone Home Screen by the maintainer. The brief now carries the real screenshot, the device, what was checked, what was not, and what Claude added beyond the prompt. Seen on a real phone: 1 of 15.
+- **The status word `untested` is now `ready`.** The rule did not change: a brief is `tested` only when a person records the device and adds a real screenshot, and the check still refuses anything else. `ready` means written to the seven lines and passing the check, and not yet on a phone. The count on every page stays true: 1 of 65 has been run.
+- **The README's widgets section** is one line of counts and a real picture; the tables moved to the track's own page.
+- **First widget brief run on a phone.** [word-of-the-day](docs/widgets/briefs/word-of-the-day.md) was pasted into Claude and added to an iPhone Home Screen by the maintainer. The brief carries the real screenshot, the device, what was checked and what was not.
+
+### Not tested
+- Sixty-four of the 65 prompts have not been on a phone. The public addresses in the "world" and "maker" briefs answered from a laptop on 2026-12-29 and were not tried from a widget. No scheduled task was run. No model was called.
+- No picture was drawn or generated. Both pictures in the track are captures from the maintainer's phone.
 
 ## [98.0.0] - Widgets, and what is proven - 2026-12-29
 

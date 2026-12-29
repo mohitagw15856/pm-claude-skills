@@ -90,17 +90,12 @@ The table of bundles, every agent route, the demo, the questions people ask and 
 
 ## 📱 Widgets (beta)
 
-Claude now makes Home Screen widgets on iPhone, iPad and Android; this library has three skills ([`pm-widgets`](docs/widgets/README.md)) and six prompts for asking well. Each prompt stays **untested** until someone runs it on a real phone and records the device; one has been so far. Every limit lives in one file: [LIMITS.md](docs/widgets/LIMITS.md).
+Claude now makes Home Screen widgets on iPhone, iPad and Android. A widget cannot be shared, so this library shares the prompt: paste one into a Claude chat and Claude builds it. Three skills ([`pm-widgets`](docs/widgets/README.md)) write, review and fix your own. A prompt is marked tested only after a run on a real phone; the picture is one, captured on an iPhone.
+
+<p align="center"><a href="docs/widgets/README.md"><img src="docs/widgets/briefs/word-of-the-day.jpg" width="440" alt="A word of the day widget made by Claude from one of these prompts, on an iPhone Home Screen"></a></p>
 
 <!-- WIDGETS:START -->
-| Brief | Uses | Status |
-|---|---|---|
-| [Morning digest from a scheduled task](docs/widgets/briefs/morning-digest.md) | scheduled-task | untested |
-| [Next fixture countdown](docs/widgets/briefs/next-fixture.md) | website | untested |
-| [Next meeting with prep notes](docs/widgets/briefs/next-meeting.md) | connector | untested |
-| [Oldest pull request waiting on my review](docs/widgets/briefs/oldest-review.md) | connector | untested |
-| [Repository stats](docs/widgets/briefs/repo-stats.md) | website | untested |
-| [Word of the day with a streak](docs/widgets/briefs/word-of-the-day.md) | none | tested on a phone |
+**65 widget prompts**, from an overnight agent report to a shared rota · 1 run on a real phone so far · **[browse them all](docs/widgets/README.md)** · [gallery](https://mohitagw15856.github.io/pm-claude-skills/widgets.html) · [the limits, in one file](docs/widgets/LIMITS.md)
 <!-- WIDGETS:END -->
 
 ## 🇨🇳 中文用户

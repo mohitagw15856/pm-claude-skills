@@ -6,13 +6,13 @@ claude_requests_per_day: 0（词表在制作小组件时一次写入，每天不
 sizes: small upward；最小尺寸只显示单词和中文释义，例句和打卡天数不显示
 platforms: ios, android（iPhone 上"记住了"按钮可以放进控制中心；Android 没有）
 lock_screen_safe: yes（只有词典里的单词和一个数字）
-status: untested
+status: ready
 tested_on: null
 screenshot: null
 ---
 # 每日一词（中文版）
 
-未在手机上运行过。限制以 [LIMITS.md](../../LIMITS.md) 为准。
+可以直接粘贴到 Claude 对话中使用，尚未在手机上运行过。限制以 [LIMITS.md](../../LIMITS.md) 为准。
 
 来自二十条建议中的第 18 条（[ledger](../../../WIDGETS-TWENTY.md)）。
 
