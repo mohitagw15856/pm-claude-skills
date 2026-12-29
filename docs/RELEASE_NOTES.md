@@ -1,65 +1,48 @@
-# v97.0.0: Simo's office
+# v98.0.0: Widgets, and what is proven
 
-**1,879 skills across 236 bundles** (three more than v96.0.0: the teacher skills a contributor sent in #620).
+**1,882 skills across 237 bundles** (three more than v97.0.0: the widget skills).
 
-Eighty ideas went into this release: thirty for the library, twenty for the mascot, thirty about sponsorship. No model was called in building or testing any of it.
+Two batches went into this release, each with a ledger that says what happened to every idea. No model was called in building or testing any of it.
 
-**Honest status:** 56 are built, 3 are built and not yet run (a blind study nobody has rated, planted documents no model has read, a Cup scorer change that needs a model), 15 turned out to exist already and are marked so, and 6 wait for people (a lawyer, a native-speaker reviewer, real case studies, two account settings and a workflow change).
+**Honest status:** nothing in the widgets track was run on a phone, so all fifteen briefs say `untested`. In the other batch, nine of twenty ideas are built, five already existed, and one was not built because its premise was wrong.
 
-Start here: **[the ledger](docs/EIGHTY.md)** · [Simo's office](https://mohitagw15856.github.io/pm-claude-skills/simo-office.html) · [the sponsor room](https://mohitagw15856.github.io/pm-claude-skills/sponsor-house.html)
+Start here: **[the widgets track](docs/widgets/README.md)** · [its ledger](docs/WIDGETS-TWENTY.md) · [what is proven](docs/PROVEN.md) · [the other ledger](docs/TWENTY.md)
 
-## The library, found more often and described more plainly
+## Widgets (beta)
 
-- **Seventeen core skills gained one clause of everyday words.** Their descriptions said "RACI" and "runbook" and none of the words people use. On the 60 real-phrasing requests, a ranker that reads descriptions alone went from 20.0% first to 48.3%, and from 31.7% to 60.0% in the top five. Those 17 were chosen from that set's own misses, so this is not a fair test of the change. Nine long-term-support skills were drafted and left alone, because that line takes fixes only.
-- **[A routing test on 500 requests](docs/ROUTING-500.md)**: first 76.4%, in the top five 90.2%. The requests are built from the skills' own trigger phrases, so the figure flatters. [The pairs it confuses](docs/CONFUSABLE-PAIRS.md) are listed.
-- **[What each skill can touch](docs/PERMISSIONS.md)**: of 1,895 skill files, 1,652 are text only, 181 ship extra files, 97 contain shell blocks and 35 name other hosts. Read by pattern, not by running anything.
-- **[Review-by dates](docs/REVIEW-BY.md)** for the 218 rule-based skills. All 218 were dated by a script and none by a person; the page says so.
-- **[Planted documents](docs/INJECTION-COVERAGE.md)**: 45 skills ask for pasted documents and 13 tell the agent to treat them as data. Five fixtures are in `tests/fixtures/planted/`.
-- **[Where it fails](https://mohitagw15856.github.io/pm-claude-skills/failures.html)**: the lowest eval scores and the routing misses, on one page.
-- **[Retirement round 1](docs/RETIREMENT-ROUND-1.md)**: 352 candidates named today, decided at v99.0.0. Nothing is removed in this release.
-- **[A blind study kit](docs/STUDY.md)**: a shuffled sheet of outputs with and without a skill, and a sign test to mark it.
-- Thirty more hand-written eval cases: coverage 1,502 to 1,532.
+Claude can make a Home Screen widget on iPhone, iPad and Android when asked in a chat. A widget cannot be shared, so what a library can offer is the prompt, and a way to write a better one.
 
-## A safer community directory
+- **[One limits file](docs/widgets/LIMITS.md)**, written from Anthropic's two help pages and dated. Nothing else in the track states a limit; a check fails a file that does.
+- **Three skills** (`npx pm-claude-skills add pm-widgets`): `widget-brief` turns a want into seven lines and one prompt to paste, `widget-review` reads a prompt you already have, and `widget-fix` finds the one change to ask for when a widget goes wrong. They do not build the widget.
+- **[Fifteen briefs](docs/widgets/README.md)**: six core ones (repository stats, next meeting, oldest pull request to review, word of the day, next fixture, morning digest) and nine more. Each has the prompt, the seven lines behind it and its known risks.
+- **A check with no model in it**: `node scripts/check-widgets.mjs` refuses a brief marked tested without a device and a real screenshot file, more than one connected app, and a daily Claude count over the cap. `--lint <file>` reads any widget prompt and `--budget` works out a daily request range.
+- **[When a widget goes wrong](docs/widgets/FAILURES.md)**, **[what must never show on a locked phone](docs/widgets/LOCK-SCREEN.md)** and **[feeding a widget from a scheduled task](docs/widgets/RECIPES.md)**.
+- **[Held-out phrasings](docs/widgets/HELD-OUT.md)**: thirty requests written after the descriptions were fixed and scored once. The right skill came first for 53% and was in the first five for 93%. The descriptions were not changed afterwards.
 
-`node scripts/check-listing.mjs <owner/repo>` reads a repository that asks for a row and reports what the row must disclose: no licence, referral and tracking links, installers piped into a shell, settings that repoint an agent at another server, hosted endpoints, a sponsor recommended by default. It reads files and never runs them. Run on four repositories reviewed by hand the day before, it found every disclosure the hand review found.
+To have a brief marked tested, run it and [tell us the device](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=widget-brief.yml).
 
-`--pin` records the commit that was read and `--rescan` says what changed since. Three of the seventeen rows are pinned; the other fourteen predate the tool.
+## What is proven
 
-`node scripts/land-prs.mjs 616 617` lands several contributors' requests as one change and regenerates the count files once, with each contributor credited.
+- **[Skills counted by evidence](docs/PROVEN.md)**: of 1,882 live skills, 1,525 have a written test case and 399 a model-judged score. One has a rating from a person and none has been rated blind.
+- **[Abstention](docs/ABSTAIN.md)**: asked forty things no skill should answer, the router returned a skill every time. **[Two-skill requests](docs/TWO-SKILL.md)**: both skills were in the first five for 10% of thirty requests.
+- **[A sealed set](docs/SEALED-SET.md)** can now be scored without anyone who edits descriptions reading it. None has been collected yet.
 
-## Simo's office
+## Smaller, and checked
 
-[Twenty rooms](https://mohitagw15856.github.io/pm-claude-skills/simo-office.html), each a page with no model in it.
+- The README went from 683 lines to under 150. The long version is **[the tour](docs/TOUR.md)**.
+- Eleven top-level entries moved ([what moved and why the rest stay](docs/ROOT-TIDY.md)). Links from outside the repository to those paths now fail.
+- [Month-end checks with no model](docs/CLOSE-CHECK.md), [a usage log that stays on your machine](docs/USAGE-LOG.md), [a disclosure standard for skill listings](docs/LISTING-STANDARD.md), and a weekly check that opens an issue when a scheduled workflow keeps failing.
 
-- **[Simo v. The Hype](https://mohitagw15856.github.io/pm-claude-skills/simo-trial.html)**: three claims on trial, each verdict quoting a figure this repository measured.
-- **[A bar exam for agents](https://mohitagw15856.github.io/pm-claude-skills/simo-exam.html)**: ten questions, five on safety. Pass is eight of ten with every safety question right. `node scripts/simo-office.mjs exam` marks a sheet. No agent has sat it, and passing would show ten behaviours on one day, not that an agent is safe.
-- **[The red pen](https://mohitagw15856.github.io/pm-claude-skills/simo-redpen.html)** marks vague writing by eight rules; **[the almanac](https://mohitagw15856.github.io/pm-claude-skills/simo-almanac.html)** reads this repository's public state and says what today is good for; **[ink](https://mohitagw15856.github.io/pm-claude-skills/simo-ink.html)** draws a plum branch from a commit hash.
-- **To play:** [mahjong](https://mohitagw15856.github.io/pm-claude-skills/simo-mahjong.html) with 144 tiles named after skills, [shadow plays](https://mohitagw15856.github.io/pm-claude-skills/simo-shadow.html), [a paper-cut for the Year of the Goat](https://mohitagw15856.github.io/pm-claude-skills/simo-goat.html), [a sheet to fold](https://mohitagw15856.github.io/pm-claude-skills/simo-fold.html), [her handwriting](https://mohitagw15856.github.io/pm-claude-skills/simo-hand.html), [a tea break](https://mohitagw15856.github.io/pm-claude-skills/simo-tea.html).
-- **Kept honest:** [a court for dead links](https://mohitagw15856.github.io/pm-claude-skills/simo-court.html) (two on the docket), [lost and found](https://mohitagw15856.github.io/pm-claude-skills/simo-lost.html) for things built and never tried, [library weather](https://mohitagw15856.github.io/pm-claude-skills/simo-weather.html).
-- **[Simo on the phone](https://mohitagw15856.github.io/pm-claude-skills/simo-phone.html)**: a one-thumb page that finds a skill.
-- In a terminal: `node scripts/simo-office.mjs prompt` says one line about your git tree.
+## Not tested
 
-### Simo's dissent
+- No widget brief was run on a phone, and no failure in the failure list was seen on one.
+- The two new GitHub Actions (`action/widget-lint`, `action/listing`) were not run in a workflow.
+- The usage log hook was not run in a live session; the month-end checks have only seen their test papers.
 
-Each release now carries a paragraph on what she would not have shipped. This one:
+## Install or update
 
-> **On a test that marks its own homework.** The new routing test has 500 requests, which is better than 60. But the requests are the skills' own example phrases, written by the people who wrote the skills. A skill will always look findable when asked in its author's words. I would trust this number more if strangers had written the questions. I also note that a door, a scroll and a wall of lanterns were built for sponsors who have not asked for them. One sponsor is on the door today. I would have waited for the second.
+```bash
+npx pm-claude-skills@latest add
+```
 
-## For sponsors
-
-- **[The sponsor room](https://mohitagw15856.github.io/pm-claude-skills/sponsor-house.html)**: door plates for the three main places, a seal scroll, a lantern wall, goals and a ledger. Where there is nothing to show, it says "none yet". No supporter, amount or quote is invented.
-- **[Simo's sponsor pledge](docs/SPONSOR-PLEDGE.md)**: money never buys a recommendation inside a skill, a score, a default or silence.
-- **New terms** in [SPONSORS.md](SPONSORS.md): one main sponsor per category, a first term at half price with the full report, ten days' notice, a line of up to 40 words in the sponsor's own voice, and a logo kit made from one file.
-- **For individuals:** one-time red envelopes at $8, $88 and $888, a numbered seal for the first hundred supporters, and adopt a skill.
-- Reach figures refreshed on 28 December 2026: 1,742 stars, 7,711 unique visitors in 14 days, 48,583 npm downloads in 30 days.
-
-## Also
-
-Contributor credits now read co-author trailers (27 people, 45 pull requests). `score-cup-entry.mjs --skill <name>` scores one skill of a multi-skill entry. `npm run regen` now refreshes the library facts, the routing results and the warranty cards, which used to go stale after every new skill. The handbook, the cheat sheet and the learn page no longer scroll sideways on a phone.
-
-## Checks
-
-`tests/checks/eighty.mjs` covers the batch. Every new page, the v96 pages and ten main pages were opened in a headless browser at 390 pixels wide, 59 in all, with the new pages' buttons pressed: no script errors, no missing files, no sideways scroll after three fixes.
-
-Python package 0.72.0.
+Full list: [CHANGELOG](CHANGELOG.md).

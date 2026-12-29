@@ -1,0 +1,41 @@
+{
+  "_comment": "Ten held-out phrasings for each of the three widget skills. Written on 2026-12-29 after the skill descriptions were fixed, by the same assistant that wrote the descriptions, so they are held out in time but not in authorship. The descriptions must not be edited to raise this score: if a description changes, write ten new phrasings and say so in docs/widgets/HELD-OUT.md. Scored by scripts/build-widgets.mjs with the BM25 ranker from scripts/routing-eval.mjs.",
+  "written": "2026-12-29",
+  "descriptions_sha256": {
+    "widget-brief": "e2c7e89b497f40675fbcc1e2a75889ee76f59148ef2140c24d7a70033a8361fd",
+    "widget-review": "d7153949d3960df22be3c8c34f363d0a267456e7d222c809e33f1219f6db646a",
+    "widget-fix": "3b587e58aa603d08826a9826b8ba0b8abd346f25448608be93ff197af19d135f"
+  },
+  "cases": [
+    { "prompt": "thinking of putting my gym schedule on my home screen, how should I ask claude for that", "expected": "widget-brief" },
+    { "prompt": "need a little thing on my phone that tells me when the bins go out, what do I say to get it built properly", "expected": "widget-brief" },
+    { "prompt": "before I ask for a widget, what do I need to decide", "expected": "widget-brief" },
+    { "prompt": "can you draft the request for a home screen tile showing my daughter's school timetable", "expected": "widget-brief" },
+    { "prompt": "I keep getting rubbish widgets from Claude, help me spec one properly this time", "expected": "widget-brief" },
+    { "prompt": "set out what a train departures widget should and shouldn't show before I get it made", "expected": "widget-brief" },
+    { "prompt": "I'd like my unread count and the weather in one widget, plan it for me", "expected": "widget-brief" },
+    { "prompt": "turn this idea into something I can paste: a widget counting days until my holiday", "expected": "widget-brief" },
+    { "prompt": "what's the right way to describe an Android widget to Claude so it doesn't waste my usage", "expected": "widget-brief" },
+    { "prompt": "write up a spec for a lock screen widget with my shopping list", "expected": "widget-brief" },
+    { "prompt": "someone on reddit posted this widget prompt, is it safe to use", "expected": "widget-review" },
+    { "prompt": "have a look at what I'm about to send claude for a widget and tell me what's missing", "expected": "widget-review" },
+    { "prompt": "does this prompt ask for anything widgets can't actually do", "expected": "widget-review" },
+    { "prompt": "audit this home screen widget request before I burn usage on it", "expected": "widget-review" },
+    { "prompt": "my colleague wrote this widget prompt, sanity check it", "expected": "widget-review" },
+    { "prompt": "will this run out of claude requests by lunchtime? here's the prompt", "expected": "widget-review" },
+    { "prompt": "spot the problems in this widget prompt from a prompt list", "expected": "widget-review" },
+    { "prompt": "this prompt wants gmail and slack in one widget, is that allowed", "expected": "widget-review" },
+    { "prompt": "second opinion on a widget prompt please, pasted below", "expected": "widget-review" },
+    { "prompt": "what would go wrong if I pasted this widget prompt as it is", "expected": "widget-review" },
+    { "prompt": "the widget claude made me just shows an empty box now", "expected": "widget-fix" },
+    { "prompt": "half the title is chopped off on my home screen widget", "expected": "widget-fix" },
+    { "prompt": "widget's stuck on yesterday's numbers", "expected": "widget-fix" },
+    { "prompt": "it worked for a week and now there's a message telling me to update in the app", "expected": "widget-fix" },
+    { "prompt": "getting a usage limit message on my widget, what do I change", "expected": "widget-fix" },
+    { "prompt": "my android widget says couldn't update every afternoon", "expected": "widget-fix" },
+    { "prompt": "the streak counter on my widget reset to zero for no reason", "expected": "widget-fix" },
+    { "prompt": "here's a screenshot of my broken widget, what do I tell claude", "expected": "widget-fix" },
+    { "prompt": "widget text is tiny and unreadable on my phone", "expected": "widget-fix" },
+    { "prompt": "my calendar widget shows a meeting that already finished", "expected": "widget-fix" }
+  ]
+}

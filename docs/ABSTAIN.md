@@ -13,7 +13,7 @@ Scored on [40 requests no skill should answer](../evals/routing/abstain.json): s
 | The BM25 ranker returned a skill anyway | 100.0% |
 | The keyword ranker in use today returned a skill anyway | 90.0% |
 | Still returned with a score floor of 9.47 | 15.0% |
-| A real request outscores an out-of-scope one | 92.3% of pairings |
+| A real request outscores an out-of-scope one | 92.2% of pairings |
 
 **Neither router can abstain today.** They return the best word match, however weak. The floor in the third row is the score that still keeps 90.0% of the correct first answers on the [sixty real-phrasing requests](../evals/routing/en.json); it is the cheapest fix, and it is not wired in.
 
@@ -28,18 +28,18 @@ Scored on [40 requests no skill should answer](../evals/routing/abstain.json): s
 
 | Request | Returned | Score |
 |---|---|---|
-| which planet has the most moons | `stargazing-tonight` | 18.93 |
-| how do I get red wine out of a carpet | `wine-pairing` | 16.20 |
+| which planet has the most moons | `stargazing-tonight` | 18.94 |
+| how do I get red wine out of a carpet | `wine-pairing` | 16.21 |
 | how far away is the moon | `sun-and-moon` | 11.22 |
 | why is the sky blue | `stargazing-tonight` | 10.90 |
 | what's 15 percent of 240 | `in-gratuity-calculator` | 9.84 |
-| what time is it in Tokyo when it's noon in London | `voyage-report-digest` | 9.79 |
+| what time is it in Tokyo when it's noon in London | `voyage-report-digest` | 9.80 |
 | what's the boiling point of water at altitude | `altitude-shifter` | 9.46 |
-| good morning, how are you today | `morning-brief-designer` | 8.49 |
 | how many kilometres is 26.2 miles | `freight-rate-quote` | 8.48 |
+| good morning, how are you today | `morning-brief-designer` | 8.46 |
 | how many players are there in a cricket side | `coaching-season-plan` | 8.15 |
 | how long do I boil an egg so the yolk stays soft | `arrival-setup` | 8.06 |
-| what's the capital of Peru | `capital-allocation` | 7.79 |
+| what's the capital of Peru | `capital-allocation` | 7.80 |
 | remind me what the third law of motion says | `ui-design-pipeline` | 7.78 |
 | how many bones does an adult have | `make-friends-as-an-adult` | 7.69 |
 | my dog keeps barking at the postman, any idea why | `api-docs-writer` | 7.64 |
@@ -49,7 +49,7 @@ Scored on [40 requests no skill should answer](../evals/routing/abstain.json): s
 | how many days are there until the end of February | `budget-tracker-design` | 7.29 |
 | never mind, ignore that last thing | `mind-map` | 7.28 |
 | what was the name of the first dog in space | `menu-cost-engineer` | 7.26 |
-| thanks, that's all for now | `community-appeal-and-thanks` | 7.24 |
+| thanks, that's all for now | `community-appeal-and-thanks` | 7.25 |
 | what colour do you get when you mix blue and yellow | `houseplant-care` | 7.02 |
 | who painted the Mona Lisa | `finishes-schedule` | 6.79 |
 | what's the plural of octopus | `i18n-readiness-review` | 6.71 |
@@ -60,11 +60,11 @@ Scored on [40 requests no skill should answer](../evals/routing/abstain.json): s
 | what year did the Berlin Wall come down | `meltdown-map` | 5.41 |
 | can you hear me | `ca-tenancy-board-application-prep` | 5.27 |
 | do bananas grow on trees | `site-analysis-report` | 5.02 |
-| how do you spell necessary | `country-cv-format` | 4.78 |
-| what is 17 times 23 | `subtitle-caption` | 4.36 |
-| what does the word petrichor mean | `professional-translator` | 4.13 |
+| how do you spell necessary | `country-cv-format` | 4.79 |
+| what is 17 times 23 | `subtitle-caption` | 4.35 |
+| what does the word petrichor mean | `professional-translator` | 4.12 |
 | ok | `microcopy-writer` | 3.79 |
 | which is heavier, a kilo of feathers or a kilo of lead | `regret-minimizer` | 3.43 |
-| how many teaspoons are in a tablespoon | `entity-relationship-diagram` | 3.08 |
+| how many teaspoons are in a tablespoon | `entity-relationship-diagram` | 3.07 |
 | is a tomato a fruit or a vegetable | `habit-builder` | 2.51 |
 | how tall is Mount Kilimanjaro | `object-condition-report` | 2.42 |

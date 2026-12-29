@@ -1,0 +1,23 @@
+{
+  "name": "pm-widgets",
+  "displayName": "PM Skills: Widgets",
+  "version": "1.0.0",
+  "description": "Claude Home Screen widgets done carefully: turn a want into a seven-line brief and a paste-ready prompt, review a widget prompt against the published limits, and fix a widget that went wrong",
+  "author": {
+    "name": "Mohit Aggarwal",
+    "email": "mohit15856@gmail.com"
+  },
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "repository": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "keywords": [
+    "widgets",
+    "home-screen",
+    "iphone",
+    "android",
+    "lock-screen",
+    "claude"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

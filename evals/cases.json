@@ -6132,6 +6132,18 @@
     {
       "skill": "vet-estimate-decoder",
       "input": "The vet quoted 1,850 for my nine-year-old cat: dental cleaning under anaesthetic, pre-anaesthetic bloods, two possible extractions, X-rays, fluids and pain relief to take home. Which lines are essential?"
+    },
+    {
+      "skill": "widget-brief",
+      "input": "I want a widget on my iPhone that shows my next meeting from Google Calendar, with one line of what I need to have ready for it. I sometimes have client names in the meeting titles and I would like it on the Lock Screen too if that is safe. I do not want it to eat my Claude usage. Can you plan it and write the prompt I paste into Claude?"
+    },
+    {
+      "skill": "widget-review",
+      "input": "I found this prompt in a list of Claude widget prompts and want to know if it is worth pasting: 'Make me a live dashboard widget that shows my unread Gmail count, my next three Google Calendar events and my Stripe balance, refreshing every minute, and ask Claude to write a motivational summary each time it refreshes. Put it on my lock screen.' I am on Android. What is wrong with it and what should I paste instead?"
+    },
+    {
+      "skill": "widget-fix",
+      "input": "My Claude widget on Android shows my oldest pull request waiting for review, from the GitHub connector, with a one-line summary written by Claude. It worked yesterday. Today by early afternoon it just says 'Daily limit reached' and the title underneath is cut off halfway through. I have not changed anything. What do I ask Claude to change so this stops happening?"
     }
   ]
 }

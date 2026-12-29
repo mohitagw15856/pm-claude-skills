@@ -1,0 +1,15 @@
+{
+  "pages": {
+    "ios": {
+      "url": "https://support.claude.com/en/articles/18999074",
+      "sha256": "21560a9e639ff78d5535a5d0b7e45441a4fcb7e8548408fadf700237f914d9c9",
+      "read": "2026-12-29"
+    },
+    "android": {
+      "url": "https://support.claude.com/en/articles/18999073",
+      "sha256": "9a97e64e1fd91eabf983c7a9da584a6108207f6c6b54af959a47e87dae190251",
+      "read": "2026-12-29"
+    }
+  },
+  "_note": "sha256 of the article text of each help page when docs/widgets/LIMITS.md was last written from it. Compared by node scripts/check-widgets.mjs --fetch."
+}

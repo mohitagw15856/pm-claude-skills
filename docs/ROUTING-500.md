@@ -5,7 +5,7 @@ The [routing test](ROUTING.md) has 60 requests written the way people ask. This 
 
 | Set | Requests | First | In three | In five |
 |---|---:|---:|---:|---:|
-| 500 from the skills' own example phrases | 500 | 76.4% | 88% | 90.2% |
+| 500 from the skills' own example phrases | 500 | 80.4% | 89.6% | 91.4% |
 | The 60 written the way people ask | 60 | 48.3% | 55% | 60% |
 
 **What changed in v97.** Seventeen of the most-used skills had descriptions written in the trade's words ("RACI", "runbook") and none of the words people use ("who signs off", "steps to follow when it breaks"). Each gained one clause of everyday words. On the 60, the description ranker went from 20.0% first and 31.7% in five to the figures above. Nine more were drafted and left alone because they are on the long-term-support line, where improvements wait for the next line. The 17 were chosen from that set's own misses, so the rise is not a fair measure of the change: it shows the clause works on requests like these, and new requests written by someone else are the real test.
@@ -14,58 +14,52 @@ The [routing test](ROUTING.md) has 60 requests written the way people ask. This 
 
 ## The skills this ranker could not find from their own example
 
-49 of 500. For each, the description does not contain the words its own example uses. The fix is in the description's "Use when" clause.
+43 of 500. For each, the description does not contain the words its own example uses. The fix is in the description's "Use when" clause.
 
 | Skill | Its own example | What came back instead |
 |---|---|---|
 | `audit-finding-response` | What evidence should I attach? | `cn-rectification-report`, `financial-aid-appeal`, `warranty-claim` |
 | `aviation-safety-report-writeup` | What will the safety office ask me about this? | `venue-access-check`, `cn-freelance-invoice-request`, `the-car-dealership` |
 | `bank-fee-refund` | Write me a message to ask the bank to reverse a charge. | `pt-pricing-and-packages`, `referral-request`, `rollback-plan` |
+| `brief-builder` | Interview me before you write anything. | `interview-me`, `podcast-guest-prep-brief`, `company-brief` |
 | `business-idea-validator` | Should I actually start this, or am I kidding myself? | `hazard-risk-map`, `the-2-minute-launch`, `tos-decoder` |
-| `ca-termination-pay-review` | Ask my employer for more time | `uk-flexible-working-request`, `ask-for-a-raise`, `fr-rupture-conventionnelle-prep` |
+| `cargo-damage-notice` | Who do we need to notify today? | `when-someone-dies`, `notify-everyone-of-a-death`, `planned-works-notification` |
+| `chuhai-market-entry` | Plan our expansion from China into Europe for the first year. | `cn-cooperative-plan`, `cn-company-registration`, `cn-graduate-gap-year-plan` |
 | `cn-ecommerce-listing` | Write a JD.com listing for a 65W GaN charger. | `job-description-writer`, `property-listing`, `cross-border-listing` |
-| `cn-hukou-points` | Can I get a Shanghai hukou, and how long would it take? | `future-selves-council`, `panel-of-experts`, `is-this-actually-good` |
 | `coaching-season-plan` | We have exams in May. Rework the plan around that. | `exam-prep-planner`, `plan-my-day`, `family-agent-rules` |
-| `cold-outreach-that-isnt-spam` | Write a follow-up sequence for prospects who didn't reply. | `follow-up-sequence`, `cn-inquiry-reply`, `service-complaint-recovery` |
-| `cross-examine-me` | Grill me on whether this is a good idea. | `business-idea-validator`, `startup-idea-validator`, `is-this-actually-good` |
-| `customer-kickoff-plan` | We just signed them. How do we start well? | `where-do-i-start`, `counsel-obligations-register`, `release-form-checklist` |
-| `cv-docx-export` | Make it US Letter, it's for a job in Boston. | `country-cv-format`, `job-application`, `offer-letter` |
-| `design-critique` | Do a heuristic evaluation of [screen/product] | `ai-product-canvas`, `tenant-screening-guide`, `product-naming` |
-| `email-campaign` | Write a re-engagement campaign for churned users | `retention-loop-design`, `winback-playbook`, `social-ad-campaign` |
-| `estate-planning-kit` | Where do I start with a will and directives? | `where-do-i-start`, `hazard-risk-map`, `kaizen-event-charter` |
-| `event-vendor-brief` | What should I ask suppliers to include in their quote? | `cn-shop-opening-plan`, `home-contractor-quote-decoder`, `dashboard-brief` |
-| `executive-summary` | Turn these findings into an exec summary | `exec-vs-working-deck`, `playtest-findings-synthesis`, `asset-condition-summary` |
-| `ffe-schedule-builder` | Which items must be ordered first? | `used-car-decoder`, `anz-arrival-setup-checklist`, `port-call-brief` |
-| `figma-annotation-guide` | What should I annotate before handing off this design? | `agent-design-review`, `tooling-risk-assessment`, `business-call-brief` |
-| `figma-design-qa` | What needs fixing before we hand this off? | `run-an-agent-team`, `cn-xhs-comment-dm-scripts`, `last-two-weeks-handoff` |
-| `financial-independence-roadmap` | Is early retirement actually achievable on my income? | `micro-retirement-planner`, `passive-income-reality-check`, `in-epf-withdrawal-guide` |
-| `fr-bulletin-de-paie-decoder` | Write to payroll about this line | `payroll-eve-check`, `uk-payslip-tax-code-decoder`, `au-payslip-super-check` |
-| `gym-incident-report` | What should we change after this incident? | `agent-incident-postmortem`, `incident-public-statement`, `balance-change-note` |
-| `huawen-business-writing` | Write a notice in Chinese and English for our Kuala Lumpur shop about the Chinese New Year opening hours. | `cn-shop-opening-plan`, `cn-shop-member-messages`, `law-matter-opening-checklist` |
-| `hyperfocus-exit` | It's 2am and I'm still at this. I need to stop. | `good-enough-detector`, `rollback-plan`, `cease-and-desist-letter` |
-| `insurance-claim-appeal` | The denial says 'insufficient documentation.' What exactly do I send? | `dental-clinical-note`, `claim-denial-decoder`, `disability-benefit-appeal` |
-| `law-chinese-document-summary` | Is this worth translating in full? | `localization-brief`, `net-worth-statement`, `in-notice-period-fnf-settlement` |
-| `law-dd-red-flag-report` | Red flags for the board | `acquirer-red-team`, `bid-tender-review`, `moving-company-estimate-decoder` |
-| `law-matter-glossary` | Term list for the translators | `glossary-builder`, `power-purchase-agreement-decoder`, `interconnect-agreement-decoder` |
-| `meeting-prep-live` | Pull the context for my 1:1 and give me questions to ask. | `meeting-action-extractor`, `earnings-call-summary`, `ai-context-primer` |
-| `ml-reproducibility-checklist` | What would a stranger need to re-run this? | `one-hard-truth`, `red-team-my-plan`, `decision-panel` |
-| `moving-house-checklist` | Everything's booked but I don't know what to pack when. | `where-do-i-start`, `investing-for-beginners`, `knowledge-gap-map` |
-| `object-condition-report` | What photos should accompany this report? | `location-recce-report`, `job-completion-report`, `cn-property-handover-inspection` |
-| `oversharing-audit` | Does my Instagram give away where I live? | `spot-ai-mistakes`, `instagram-post-downloader`, `give-hard-feedback-kindly` |
-| `phd-supervisor-update` | Help me phrase the questions I need answered about my methods chapter. | `viva-prep-pack`, `thesis-chapter-plan`, `uk-nhs-complaint-letter` |
-| `physio-progress-note` | Write a note where the patient has not improved | `safety-netting-advice`, `physio-discharge-summary`, `gp-specialist-referral-letter` |
-| `plan-my-day` | What should I actually get done today? | `the-one-thing`, `lab-notebook-entry`, `archive-strategy` |
-| `podcast-guest-pitch` | Write a polite follow-up | `trial-monitoring-visit-report`, `follow-up-sequence`, `follow-up-chaser` |
-| `procurement-tracker` | Draft this week's client update | `law-client-alert-drafter`, `therapy-referrer-letter`, `therapy-practice-policies` |
-| `prompt-debugging` | How do I get consistent output from this prompt? | `prompt-optimizer`, `eval-rubric-designer`, `prompt-library-builder` |
-| `qa-release-signoff` | Summarise testing before we ship. | `playtest-findings-synthesis`, `experiment-readout`, `ship-or-slip` |
-| `retail-shift-handover` | A customer was promised a refund call by 5 pm. Put that in the handover properly. | `variation-and-handover-pack`, `br-reclamacao-consumidor`, `pastoral-visit-notes` |
-| `sample-inventory-map` | Which samples have no owner? | `crm-hygiene-sweep`, `context-crusher`, `treatment-plan-estimate` |
-| `small-talk-survival` | I never know how to end a conversation politely. | `euthanasia-conversation`, `end-of-life-wishes-conversation`, `message-for-the-moment` |
-| `therapy-referrer-letter` | What should I leave out of this letter? | `jp-resignation-procedures`, `in-notice-period-fnf-settlement`, `za-retrenchment-package-check` |
-| `trip-planner` | Help me plan a relaxed week in the mountains. | `release-day-countdown`, `onboarding-plan`, `training-block-plan` |
-| `uk-nhs-complaint-letter` | What do I do if the reply is poor? | `billing-dispute-response`, `complaint-letter`, `service-enquiry-reply` |
-| `warranty-claim` | Retailer and manufacturer keep pointing at each other. What now? | `should-i-quit-or-push`, `back-cover-copy`, `price-match-request` |
+| `compute-request-justification` | What could we cut to halve this? | `recurring-meeting-pruner`, `benefits-cliff-check`, `scope-cutter` |
+| `de-steuererklaerung-prep` | Is it worth filing voluntarily for the last three years? | `layoff-financial-triage`, `offer-comparison`, `cn-pipl-pia` |
+| `design-system-generate` | Make a deck theme that matches our product | `slide-deck`, `deck-narrative-arc`, `deck-from-doc` |
+| `devils-twin` | Make the case that we should not do this. | `the-skeptic-and-the-believer`, `the-strong-no`, `sycophancy-challenger` |
+| `emil-design-eng-pointer` | My transitions feel sluggish. Which skill fixes that? | `deck-narrative-arc`, `writing-great-skills`, `skill-vetting` |
+| `executing-plans` | Follow the plan and tell me when it deviates. | `lab-sop-from-practice`, `cn-medical-report-reader`, `oral-history-kit` |
+| `figma-design-review` | What is missing from this design before we can build it? | `law-epc-red-flag-review`, `figma-design-qa`, `the-vibe-check` |
+| `financial-model-narrative` | Explain these financial results in plain English | `patient-results-letter`, `financial-statement-explainer`, `cap-table-explainer` |
+| `five-minds` | Run this decision through several clashing viewpoints. | `decision-panel`, `care-decision-family-meeting`, `parallel-agent-brief` |
+| `fr-declaration-revenus-prep` | What do I declare in my first year in France? | `fr-dossier-caf-prep`, `the-year-of-firsts`, `cn-cooperative-plan` |
+| `good-enough-detector` | Am I done, or does this still need work? | `uk-flexible-working-request`, `za-retrenchment-package-check`, `site-survey-job-scope` |
+| `habit-builder` | Help me break the habit of checking my phone first thing. | `cn-study-habit-plan`, `returner-cv`, `oee-loss-breakdown` |
+| `hobby-starter-kit` | Give me a first-month plan for learning to paint. | `language-learning-plan`, `onboarding-plan`, `learn-anything-roadmap` |
+| `hospital-stay-plan` | What do I need ready at home before they're discharged? | `care-home-contract-decoder`, `followup-sweep`, `apprentice-first-week` |
+| `inspection-deficiency-response` | Draft the cover note for our response | `reviewer-rebuttal-letter`, `back-cover-copy`, `cn-xhs-cover-title-test` |
+| `journaling-prompts` | Help me reflect on a stressful week. | `doctor-appraisal-reflection`, `post-event-debrief`, `year-in-review` |
+| `ksa-labour-contract-decoder` | The offer letter promised a housing allowance but the contract does not mention it. | `property-offer-letter`, `offer-letter`, `ca-termination-pay-review` |
+| `late-invoice-escalation` | Should I stop work until they pay? | `late-invoice-chaser`, `stop-the-bleed-triage`, `money-priorities-order` |
+| `law-enforcement-question-list` | Can we collect if we win? | `win-loss-analysis`, `uae-gratuity-calculator`, `persuasion-brief` |
+| `law-force-majeure-notice-drafter` | The port is closed, we cannot deliver: notify | `cn-video-hook-bank`, `when-someone-dies`, `port-call-brief` |
+| `legal-brief` | Write a letter before action for [situation] | `uk-letter-before-claim`, `kr-cover-letter`, `demand-letter` |
+| `marine-incident-report` | What evidence should we secure? | `password-and-2fa-setup`, `identity-theft-recovery`, `law-bond-call-response` |
+| `multi-agency-meeting-minutes` | Who owns what after this meeting? | `band-agreement`, `meeting-notes`, `meeting-action-extractor` |
+| `next-day-recheck` | We tried both questions. Here are the two anonymous tallies. What still needs checking? | `exit-ticket-triage`, `oee-loss-breakdown`, `law-bilingual-clause-aligner` |
+| `nursing-family-update` | Write a short message for the next of kin about the transfer to rehab. | `referral-request`, `number-porting-dispute-response`, `message-for-the-moment` |
+| `physio-discharge-summary` | How do I document discharging someone who stopped attending? | `ai-assisted-performance-review`, `emergency-doc-kit`, `skill-plateau-breaker` |
+| `poke-holes-in-this` | Rip into this draft so I can fix it. | `vehicle-maintenance-schedule`, `essay-feedback-coach`, `vuln-triage` |
+| `post-event-debrief` | What should we change for next year's gala? | `ev-vs-gas`, `year-in-review`, `cn-next-year-plan` |
+| `price-match-request` | Does this store do price adjustments, and am I still in the window? | `return-refund-policy`, `comparative-market-analysis`, `agent-store-listing` |
+| `product-positioning-doc` | Help me articulate our differentiation vs [Competitor] | `competitor-signal-tracker`, `screenshot-teardown`, `lesson-plan` |
+| `sourdough-troubleshooter` | It worked last month and now every loaf is a brick. | `handbook-page`, `agent-subscription-audit`, `cn-school-entry` |
+| `stop-the-bleed-triage` | Who do I call when I can't cover everything? | `cn-xhs-cover-title-test`, `rental-application`, `shoot-call-sheet` |
+| `trial-monitoring-visit-report` | Which previous actions are still open? | `marine-incident-report`, `law-client-explainer-zh`, `interior-design-brief` |
 | `weekly-notice-sheet` | Give me a version to read out on the day | `spoken-brief`, `action-receipt`, `event-run-of-show` |
 
 Run it: `node scripts/library-value.mjs`. No model is called.

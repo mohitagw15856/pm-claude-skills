@@ -3,17 +3,17 @@
   "ladder": [
     {
       "rung": "Live in the library (deprecated names left out)",
-      "count": 1879,
+      "count": 1882,
       "source": "skills/"
     },
     {
       "rung": "Have a written test case",
-      "count": 1522,
+      "count": 1525,
       "source": "evals/cases.json"
     },
     {
       "rung": "Are the expected answer in a routing test",
-      "count": 737,
+      "count": 740,
       "source": "evals/routing/, evals/zh-routing*.json"
     },
     {

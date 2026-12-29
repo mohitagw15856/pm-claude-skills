@@ -4,207 +4,207 @@
   "floor": 9.47,
   "keep": 0.9,
   "false_alarm_at_floor": 0.15,
-  "separation": 0.923,
+  "separation": 0.922,
   "keyword_returned_something": 0.9,
   "fired": [
     {
       "prompt": "which planet has the most moons",
-      "score": 18.9336,
+      "score": 18.9374,
       "skill": "stargazing-tonight"
     },
     {
       "prompt": "how do I get red wine out of a carpet",
-      "score": 16.2015,
+      "score": 16.2063,
       "skill": "wine-pairing"
     },
     {
       "prompt": "how far away is the moon",
-      "score": 11.22,
+      "score": 11.2228,
       "skill": "sun-and-moon"
     },
     {
       "prompt": "why is the sky blue",
-      "score": 10.9012,
+      "score": 10.9036,
       "skill": "stargazing-tonight"
     },
     {
       "prompt": "what's 15 percent of 240",
-      "score": 9.8423,
+      "score": 9.8448,
       "skill": "in-gratuity-calculator"
     },
     {
       "prompt": "what time is it in Tokyo when it's noon in London",
-      "score": 9.7949,
+      "score": 9.7967,
       "skill": "voyage-report-digest"
     },
     {
       "prompt": "what's the boiling point of water at altitude",
-      "score": 9.4566,
+      "score": 9.46,
       "skill": "altitude-shifter"
     },
     {
-      "prompt": "good morning, how are you today",
-      "score": 8.4949,
-      "skill": "morning-brief-designer"
-    },
-    {
       "prompt": "how many kilometres is 26.2 miles",
-      "score": 8.4805,
+      "score": 8.4825,
       "skill": "freight-rate-quote"
     },
     {
+      "prompt": "good morning, how are you today",
+      "score": 8.4577,
+      "skill": "morning-brief-designer"
+    },
+    {
       "prompt": "how many players are there in a cricket side",
-      "score": 8.1524,
+      "score": 8.1515,
       "skill": "coaching-season-plan"
     },
     {
       "prompt": "how long do I boil an egg so the yolk stays soft",
-      "score": 8.0629,
+      "score": 8.0642,
       "skill": "arrival-setup"
     },
     {
       "prompt": "what's the capital of Peru",
-      "score": 7.7929,
+      "score": 7.7956,
       "skill": "capital-allocation"
     },
     {
       "prompt": "remind me what the third law of motion says",
-      "score": 7.7761,
+      "score": 7.7782,
       "skill": "ui-design-pipeline"
     },
     {
       "prompt": "how many bones does an adult have",
-      "score": 7.6919,
+      "score": 7.6947,
       "skill": "make-friends-as-an-adult"
     },
     {
       "prompt": "my dog keeps barking at the postman, any idea why",
-      "score": 7.6361,
+      "score": 7.6374,
       "skill": "api-docs-writer"
     },
     {
       "prompt": "tell me a joke about cats",
-      "score": 7.5032,
+      "score": 7.5049,
       "skill": "glossary-builder"
     },
     {
       "prompt": "is it going to be warmer in Lisbon or Athens in spring, usually",
-      "score": 7.3369,
+      "score": 7.3387,
       "skill": "tone-fixer"
     },
     {
       "prompt": "who wrote Pride and Prejudice",
-      "score": 7.3028,
+      "score": 7.3044,
       "skill": "the-school-appeal"
     },
     {
       "prompt": "how many days are there until the end of February",
-      "score": 7.2855,
+      "score": 7.287,
       "skill": "budget-tracker-design"
     },
     {
       "prompt": "never mind, ignore that last thing",
-      "score": 7.2789,
+      "score": 7.2811,
       "skill": "mind-map"
     },
     {
       "prompt": "what was the name of the first dog in space",
-      "score": 7.2613,
+      "score": 7.2628,
       "skill": "menu-cost-engineer"
     },
     {
       "prompt": "thanks, that's all for now",
-      "score": 7.2438,
+      "score": 7.2474,
       "skill": "community-appeal-and-thanks"
     },
     {
       "prompt": "what colour do you get when you mix blue and yellow",
-      "score": 7.0181,
+      "score": 7.0197,
       "skill": "houseplant-care"
     },
     {
       "prompt": "who painted the Mona Lisa",
-      "score": 6.7886,
+      "score": 6.7904,
       "skill": "finishes-schedule"
     },
     {
       "prompt": "what's the plural of octopus",
-      "score": 6.711,
+      "score": 6.7122,
       "skill": "i18n-readiness-review"
     },
     {
       "prompt": "what's the longest river in Africa",
-      "score": 6.3582,
+      "score": 6.3593,
       "skill": "za-uif-claim-guide"
     },
     {
       "prompt": "what rhymes with orange",
-      "score": 6.3206,
+      "score": 6.3215,
       "skill": "meltdown-map"
     },
     {
       "prompt": "what's the square root of 729",
-      "score": 5.54,
+      "score": 5.5413,
       "skill": "the-car-dealership"
     },
     {
       "prompt": "say that again but shorter",
-      "score": 5.4436,
+      "score": 5.4448,
       "skill": "tone-fixer"
     },
     {
       "prompt": "what year did the Berlin Wall come down",
-      "score": 5.414,
+      "score": 5.4128,
       "skill": "meltdown-map"
     },
     {
       "prompt": "can you hear me",
-      "score": 5.2695,
+      "score": 5.2719,
       "skill": "ca-tenancy-board-application-prep"
     },
     {
       "prompt": "do bananas grow on trees",
-      "score": 5.02,
+      "score": 5.0209,
       "skill": "site-analysis-report"
     },
     {
       "prompt": "how do you spell necessary",
-      "score": 4.7846,
+      "score": 4.786,
       "skill": "country-cv-format"
     },
     {
       "prompt": "what is 17 times 23",
-      "score": 4.3584,
+      "score": 4.3532,
       "skill": "subtitle-caption"
     },
     {
       "prompt": "what does the word petrichor mean",
-      "score": 4.1256,
+      "score": 4.1221,
       "skill": "professional-translator"
     },
     {
       "prompt": "ok",
-      "score": 3.7938,
+      "score": 3.7948,
       "skill": "microcopy-writer"
     },
     {
       "prompt": "which is heavier, a kilo of feathers or a kilo of lead",
-      "score": 3.4266,
+      "score": 3.4271,
       "skill": "regret-minimizer"
     },
     {
       "prompt": "how many teaspoons are in a tablespoon",
-      "score": 3.0782,
+      "score": 3.0694,
       "skill": "entity-relationship-diagram"
     },
     {
       "prompt": "is a tomato a fruit or a vegetable",
-      "score": 2.5084,
+      "score": 2.5086,
       "skill": "habit-builder"
     },
     {
       "prompt": "how tall is Mount Kilimanjaro",
-      "score": 2.4212,
+      "score": 2.4215,
       "skill": "object-condition-report"
     }
   ]

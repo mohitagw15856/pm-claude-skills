@@ -106,5 +106,5 @@ New hire: Have the clarity, tools, support needed? What surprised you? What woul
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/onboarding-plan.html
 
-<!-- pm-claude-skills v97.0.0 | skill: onboarding-plan | source: skills/onboarding-plan/SKILL.md | sha256: 1ae814b8d5e31b661e02c630507938af521bce953efd22a76511c565ddb3fe66 | licence: MIT
+<!-- pm-claude-skills v98.0.0 | skill: onboarding-plan | source: skills/onboarding-plan/SKILL.md | sha256: 1ae814b8d5e31b661e02c630507938af521bce953efd22a76511c565ddb3fe66 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

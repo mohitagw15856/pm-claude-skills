@@ -27,7 +27,7 @@ The last row is close to a coin toss by design: a word-matching ranker has no id
 
 | Request | Expected | Ranks |
 |---|---|---|
-| I've got eight customer call transcripts, pull out what they're telling us and then turn it into a spec engineering can build from | `user-interview-synthesis` then `prd-template` | not in ten, 10 |
+| I've got eight customer call transcripts, pull out what they're telling us and then turn it into a spec engineering can build from | `user-interview-synthesis` then `prd-template` | not in ten, not in ten |
 | tidy up what we agreed in this morning's call and then write the short note for the leadership team | `meeting-notes` then `stakeholder-update` | not in ten, not in ten |
 | look at how we stack up against the two rivals and give sales a one-pager they can use on calls | `competitive-analysis` then `sales-battlecard` | 7, not in ten |
 | write up last night's outage properly and then the step by step guide so on-call can handle it next time | `incident-postmortem` then `runbook-writer` | not in ten, not in ten |

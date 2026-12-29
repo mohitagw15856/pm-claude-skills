@@ -226,6 +226,21 @@ library (playground, MCP, exports, leaderboard).
 
 ---
 
+## Widget briefs
+
+A widget brief is a prompt for a Claude Home Screen widget, kept in [`docs/widgets/briefs/`](docs/widgets/README.md). The briefs written by the maintainers ship as `status: untested`, because nobody has run them. A brief from the community is different: it is accepted only when it has been run.
+
+A community brief needs all of these:
+
+- **A real-device screenshot.** A capture from your own phone or tablet. No mock-up, no edited image, no generated image. Check it shows nothing private about anyone.
+- **The device model and the operating system version**, written into `tested_on`, with the date.
+- **All seven lines**: job, source, states, smallest size, refresh, Claude budget, locked phone ([what each means](docs/widgets/README.md#the-seven-lines)).
+- The frontmatter of the existing briefs, with every field filled in, and the prompt exactly as you pasted it.
+- No limit number. Link [`docs/widgets/LIMITS.md`](docs/widgets/LIMITS.md) instead.
+- Your own prompt, or one adapted from this repository. Nothing copied from another collection.
+
+Start with the [widget brief issue form](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=widget-brief.yml), or open a pull request that adds `docs/widgets/briefs/more/<name>.md` and the screenshot beside it. `node scripts/check-widgets.mjs` must pass: it refuses `status: tested` without a device and a screenshot file, more than one connector, and a daily Claude count over the cap. Running an existing brief and reporting what happened is just as welcome as a new one, and so is a failure with what fixed it ([`docs/widgets/FAILURES.md`](docs/widgets/FAILURES.md)).
+
 ## Skills Wishlist
 
 These have been requested but not yet built. Pick one up if you have the expertise:

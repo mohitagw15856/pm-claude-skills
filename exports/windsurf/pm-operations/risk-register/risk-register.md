@@ -220,5 +220,5 @@ A risk is closed when:
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/risk-register.html
 
-<!-- pm-claude-skills v97.0.0 | skill: risk-register | source: skills/risk-register/SKILL.md | sha256: 306ca43b4a93dac2237687910ef80d5976abc46dd1e05c0aa806127452401054 | licence: MIT
+<!-- pm-claude-skills v98.0.0 | skill: risk-register | source: skills/risk-register/SKILL.md | sha256: 306ca43b4a93dac2237687910ef80d5976abc46dd1e05c0aa806127452401054 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

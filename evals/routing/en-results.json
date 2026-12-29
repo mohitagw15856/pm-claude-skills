@@ -347,7 +347,7 @@
  ],
  "descriptions_only": {
   "top1": 0.4,
-  "top3": 0.567,
+  "top3": 0.55,
   "top5": 0.6
  },
  "keyword": {
@@ -356,7 +356,7 @@
   "top5": 0.367
  },
  "cost": {
-  "all_tokens": 236459,
+  "all_tokens": 236794,
   "mean_shortlist_tokens": 572,
   "saving": 0.9976
  }

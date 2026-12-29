@@ -1,4 +1,4 @@
-# 🗂️ All 1879 Skills — full catalog
+# 🗂️ All 1882 Skills — full catalog
 
 > The complete per-skill breakdown, grouped by domain. For an interactive, searchable version see the [**live catalog**](https://mohitagw15856.github.io/pm-claude-skills/catalog.html); to run any skill in your browser, use the [**Playground**](https://mohitagw15856.github.io/pm-claude-skills/). Back to the [README](README.md).
 >
@@ -838,7 +838,7 @@
 | **Resume** (`resume`) | Write a sharp, achievement-led resume/CV that passes ATS and earns the interview. | ✅ 4/5 |
 | **Trip Planner** (`trip-planner`) | Turn a destination, some dates, and your vibe into a realistic day-by-day trip itinerary — paced for real humans, with a packing list and a rough… | — |
 
-## 🌍 Industries & Public Sector (1352 skills)
+## 🌍 Industries & Public Sector (1355 skills)
 
 ### `other` — 24 skills · 11 eval-scored
 
@@ -3074,6 +3074,14 @@
 | **Sleep Reset Plan** (`sleep-reset-plan`) | Build a realistic plan to fix bad sleep — a wind-down routine, a consistent schedule, and the daytime and environment fixes that actually move the… | — |
 | **Stretching Routine** (`stretching-routine`) | Build a targeted stretching or mobility routine for the tightness you actually have — desk-stiff hips, a tight back, post-run legs — not a generic… | — |
 
+### `pm-widgets` — 3 skills
+
+| Skill | What it does | Eval |
+|---|---|---|
+| **Widget Brief** (`widget-brief`) | Plan a Claude Home Screen widget before asking for it. | — |
+| **Widget Fix** (`widget-fix`) | Work out what to ask Claude when a Home Screen widget went wrong. | — |
+| **Widget Review** (`widget-review`) | Check a Claude widget prompt before it is used. | — |
+
 ### `pm-zh-content` — 8 skills · 4 eval-scored
 
 | Skill | What it does | Eval |
@@ -3089,4 +3097,4 @@
 
 ---
 
-_1879 skills across 236 bundles · 399 eval-scored (21%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._
+_1882 skills across 237 bundles · 399 eval-scored (21%). See the [leaderboard](https://mohitagw15856.github.io/pm-claude-skills/leaderboard.html)._

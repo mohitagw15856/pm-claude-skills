@@ -4,8 +4,8 @@ Written by `scripts/build-sponsor-house.mjs` from the repository's own records. 
 
 ## What was shipped
 
-- **25 releases** are recorded in the changelog for 2026, from v80.1.0 to v97.0.0.
-- The library holds **1,895 skill files**, of which **1,532** have a written test case.
+- **26 releases** are recorded in the changelog for 2026, from v80.1.0 to v98.0.0.
+- The library holds **1,898 skill files**, of which **1,535** have a written test case.
 
 ## What the money did
 

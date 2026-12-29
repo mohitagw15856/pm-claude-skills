@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/build-catalogue.mjs",
-  "bundles": 236,
-  "skills": 1855,
+  "bundles": 237,
+  "skills": 1858,
   "items": [
     {
       "bundle": "pm-2027",
@@ -10367,6 +10367,29 @@
         {
           "name": "stretching-routine",
           "description": "Build a targeted stretching or mobility routine for the tightness you actually have — desk-stiff hips, a tight back, post-run legs — not a generic list."
+        }
+      ]
+    },
+    {
+      "bundle": "pm-widgets",
+      "description": "Claude Home Screen widgets done carefully: turn a want into a seven-line brief and a paste-ready prompt, review a widget prompt against the published limits, and fix a widget that went wrong",
+      "category": "productivity",
+      "install": {
+        "claude_code": "/plugin install pm-widgets@pm-claude-skills",
+        "any_tool": "npx pm-claude-skills add --bundle pm-widgets"
+      },
+      "skills": [
+        {
+          "name": "widget-brief",
+          "description": "Plan a Claude Home Screen widget before asking for it."
+        },
+        {
+          "name": "widget-fix",
+          "description": "Work out what to ask Claude when a Home Screen widget went wrong."
+        },
+        {
+          "name": "widget-review",
+          "description": "Check a Claude widget prompt before it is used."
         }
       ]
     },
