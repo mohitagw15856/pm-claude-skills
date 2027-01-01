@@ -1,32 +1,51 @@
-name: Run SkillBench
+name: SkillBench
 
-# Official model-benchmark runs (skillbench/). Manual only — it costs tokens.
-# Results are committed back to skillbench/results.json on main.
+# One workflow for the three ways SkillBench runs: the standard task set, the Chinese task
+# set (also monthly, and only when ALLOW_API_SPEND allows it) and a run against your own
+# endpoint. They were three workflow files until v98.2.0; "set" picks the job.
 on:
+  schedule:
+    - cron: '0 3 1 * *'
   workflow_dispatch:
     inputs:
-      models:
-        description: 'Comma-separated model ids (claude-*/gpt-*/gemini-*)'
+      set:
+        description: 'standard task set, zh (Chinese task set) or byo (your own endpoint)'
         required: true
-        default: 'claude-sonnet-5-5'
+        type: choice
+        default: 'standard'
+        options: [standard, zh, byo]
+      models:
+        description: 'standard and zh: comma-separated model ids (blank = the default for that set). byo: the model id as your endpoint expects it'
+        required: false
+        default: ''
       judge:
         description: 'Judge model (pinned; disclose changes in the report)'
         required: false
         default: 'claude-sonnet-4-6'
       only:
-        description: 'Diagnose: run only these task ids (comma-separated); results are not saved, outputs are uploaded'
+        description: 'standard: run only these task ids (comma-separated); results are not saved, outputs are uploaded'
+        required: false
+        default: ''
+      agent:
+        description: 'byo: optional label when an agent sits behind the endpoint'
         required: false
         default: ''
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  bench:
+  # Official model-benchmark runs (skillbench/). Manual only — it costs tokens.
+  # Results are committed back to skillbench/results.json on main.
+  standard:
+    name: Standard task set
+    if: github.event_name == 'workflow_dispatch' && inputs.set == 'standard'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '24'
       - name: Run the benchmark
@@ -34,7 +53,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MODELS: ${{ inputs.models }}
+          MODELS: ${{ inputs.models || 'claude-sonnet-5-5' }}
           JUDGE: ${{ inputs.judge }}
           ONLY: ${{ inputs.only }}
         run: |
@@ -49,7 +68,7 @@ jobs:
           fi
       - name: Upload the outputs (bare and with skill, per task)
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: skillbench-outputs
           path: skillbench-outputs/
@@ -62,5 +81,132 @@ jobs:
           git config user.email "actions@github.com"
           git checkout -B skillbench-results
           git add skillbench/results.json
-          git diff --cached --quiet || git commit -m "bench: SkillBench run — ${{ inputs.models }}"
+          git diff --cached --quiet || git commit -m "bench: SkillBench run — ${{ inputs.models || 'claude-sonnet-5-5' }}"
           git push -f origin skillbench-results
+
+  # Scores Chinese models on the Chinese task set (skillbench/tasks-zh.json):
+  # workplace, life admin, exams and content, bare and with the matching skill.
+  # Manual, and on the 1st of each month. The default models run on Cloudflare
+  # Workers AI's free daily allowance (cf:*, using the repository's CLOUDFLARE_ACCOUNT_ID
+  # and CLOUDFLARE_API_TOKEN; the token needs the Workers AI permission). hf:* needs
+  # Hugging Face credits (the October 2026 run failed with 402 when they ran out),
+  # modelscope:* needs the ModelScope account linked to Alibaba Cloud, and sf:* a
+  # mainland phone number. Paid keys still work if set: DEEPSEEK_API_KEY,
+  # DASHSCOPE_API_KEY (Qwen), MOONSHOT_API_KEY (Kimi), ZHIPU_API_KEY (GLM), ARK_API_KEY
+  # (Doubao). The judge needs ANTHROPIC_API_KEY. A model whose every call fails is
+  # reported in the log and never saved. Results land on the skillbench-zh-results
+  # branch and a pull request to main is opened. The monthly run uses the
+  # SKILLBENCH_ZH_MODELS repository variable, or the defaults below,
+  # so the Chinese leaderboard card (web/live/modelbench-zh*.svg) stays current.
+  zh:
+    name: Chinese task set
+    if: (github.event_name == 'workflow_dispatch' && inputs.set == 'zh') || (github.event_name == 'schedule' && vars.ALLOW_API_SPEND == 'true')
+    permissions:
+      contents: write
+      pull-requests: write
+    # Spends API credit: scheduled runs need ALLOW_API_SPEND=true; manual dispatch is your choice.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: '24'
+      # Shows in the log whether the Cloudflare token may use Workers AI, and which
+      # Chinese models it offers today (ids change; pick from this list).
+      - name: Check Workers AI access and list Chinese models
+        continue-on-error: true
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          for q in qwen deepseek glm kimi; do
+            curl -s "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/ai/models/search?search=$q&task=Text%20Generation" \
+              -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+              | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s||"{}");if(!j.success){console.log("::warning::Workers AI not available to this token: "+JSON.stringify(j.errors||j).slice(0,200));return;}console.log((j.result||[]).map(m=>"cf:"+m.name).join("\n"))})'
+          done
+      - name: Run the benchmark
+        env:
+          MODELS: ${{ inputs.models || vars.SKILLBENCH_ZH_MODELS || 'cf:@cf/qwen/qwen3-30b-a3b-fp8,cf:@cf/deepseek-ai/deepseek-r1-distill-qwen-32b,cf:@cf/qwen/qwq-32b' }}
+          JUDGE: ${{ inputs.judge || 'claude-sonnet-4-6' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          MOONSHOT_API_KEY: ${{ secrets.MOONSHOT_API_KEY }}
+          ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
+          ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          printf '%s' "$MODELS" | grep -Eq '^[A-Za-z0-9._:,/@-]+$' || { echo "::error::models must be comma-separated ids"; exit 1; }
+          printf '%s' "$JUDGE" | grep -Eq '^[A-Za-z0-9._:,-]+$' || { echo "::error::judge must be a model id"; exit 1; }
+          node skillbench/run-skillbench.mjs --models "$MODELS" --judge "$JUDGE" \
+            --tasks skillbench/tasks-zh.json --out skillbench/results-zh.json
+          node scripts/build-modelbench.mjs --results skillbench/results-zh.json \
+            --tasks skillbench/tasks-zh.json --out web/modelbench-zh.json
+      - name: Commit results and open a pull request
+        env:
+          MODELS: ${{ inputs.models || vars.SKILLBENCH_ZH_MODELS || 'default models' }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "skillbench-bot"
+          git config user.email "actions@github.com"
+          git checkout -B skillbench-zh-results
+          git add skillbench/results-zh.json web/modelbench-zh.json
+          git diff --cached --quiet || git commit -m "bench: SkillBench Chinese task set, $MODELS"
+          git push -f origin skillbench-zh-results
+          if [ "$(gh pr list --head skillbench-zh-results --state open --json number --jq length)" = "0" ]; then
+            gh pr create --base main --head skillbench-zh-results \
+              --title "bench: SkillBench Chinese task set results" \
+              --body "Automated run of the Chinese task set (skillbench/tasks-zh.json). Models: $MODELS. Review the scores in web/modelbench-zh.json before merging; the live leaderboard card picks them up on the next deploy." \
+              || echo "::warning::Could not open the pull request; open one from skillbench-zh-results by hand."
+          fi
+
+  # Bring-your-model SkillBench (the Agent Arena, docs/arena.md): run the benchmark
+  # on YOUR model or agent endpoint, in YOUR fork, on YOUR key. Fork this repo, add
+  # BYO_API_KEY (and BYO_BASE_URL for any OpenAI-compatible endpoint) as fork
+  # secrets, run this workflow, then PR the produced skillbench/community/<model>.json
+  # back. The file carries this run's link, which is the provenance reviewers check.
+  # Costs the submitter a few dollars of inference at most; costs this repo nothing.
+  byo:
+    name: Bring your model
+    if: github.event_name == 'workflow_dispatch' && inputs.set == 'byo'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with: { node-version: '24' }
+      - name: Run SkillBench
+        env:
+          MODEL: ${{ inputs.models }}
+          JUDGE: ${{ inputs.judge }}
+          BYO_BASE_URL: ${{ secrets.BYO_BASE_URL }}
+          OPENAI_API_KEY: ${{ secrets.BYO_API_KEY }}
+          LOCAL_API_KEY: ${{ secrets.BYO_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.BYO_JUDGE_KEY }}
+        run: |
+          set -euo pipefail
+          # A custom endpoint goes through the OpenAI-compatible local: route.
+          route="$MODEL"
+          if [ -n "${BYO_BASE_URL:-}" ] && [[ "$MODEL" != *:* ]]; then route="local:$MODEL"; export LOCAL_BASE_URL="$BYO_BASE_URL"; fi
+          node skillbench/run-skillbench.mjs --models "$route" --judge "$JUDGE" \
+            --out "$RUNNER_TEMP/byo.json" --save-outputs "$RUNNER_TEMP/outputs"
+      - name: Stage the Arena submission
+        env:
+          MODEL: ${{ inputs.models }}
+          AGENT: ${{ inputs.agent }}
+        run: |
+          set -euo pipefail
+          node scripts/stage-arena-submission.mjs --results "$RUNNER_TEMP/byo.json" --model "$MODEL" \
+            ${AGENT:+--agent "$AGENT"} --run "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: skillbench-community-result
+          path: |
+            skillbench/community/*.json
+            ${{ runner.temp }}/outputs/

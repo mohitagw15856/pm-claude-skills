@@ -73,5 +73,5 @@ One line: paste as it is, paste the corrected one, or start again with a brief.
 - "Will this widget hit the daily limit"
 - "Check this Claude widget prompt against the limits"
 
-<!-- pm-claude-skills v98.1.0 | skill: widget-review | source: skills/widget-review/SKILL.md | sha256: b3f605ec21bf346d544ca7a32372137c0a682352e207d40f13ab368690b0eb05 | licence: MIT
+<!-- pm-claude-skills v98.2.0 | skill: widget-review | source: skills/widget-review/SKILL.md | sha256: b3f605ec21bf346d544ca7a32372137c0a682352e207d40f13ab368690b0eb05 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

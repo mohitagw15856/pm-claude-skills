@@ -54,4 +54,4 @@ The Chinese test is small, so treat it as a sanity check rather than a benchmark
 
 ## Updates 更新
 
-Rebuilt and republished on every library release by `.github/workflows/publish-modelscope-model.yml` in the source repository. Version: {{TAG}}.
+Rebuilt and republished on every library release by the model job of `.github/workflows/publish-modelscope.yml` in the source repository. Version: {{TAG}}.

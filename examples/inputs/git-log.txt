@@ -1,0 +1,14 @@
+Made up for practice. No real project.
+
+a41c9e2 2026-03-20 feat(checkout): guest checkout on a single page (#412)
+9be03d1 2026-03-19 fix(events): checkout_started fired twice on Android (#409)
+77d2f0a 2026-03-19 feat(address): postcode lookup behind flag address_lookup (#405)
+c10e8b4 2026-03-18 chore(deps): bump payments-sdk from 3.1.0 to 3.2.1
+5fa9d67 2026-03-17 fix(tax): German orders showed net price on confirmation page (#401)
+e3b7741 2026-03-17 perf(checkout): lazy-load card form, first paint 2.9s to 1.8s (#398)
+2d9c1aa 2026-03-16 feat(promo)!: promo codes are now case-insensitive; API field promo_code renamed to promoCode (#395)
+b8e4f23 2026-03-13 fix(a11y): form errors announced to screen readers (#392)
+0c6a7de 2026-03-12 refactor(basket): move persistence to local storage adapter
+f19b0c8 2026-03-12 docs: runbook for killing a long-running migration
+6a2e5b9 2026-03-11 fix(db): create orders index with the online method (#388)
+d4470e1 2026-03-10 revert: "feat(db): add index to orders table" (#386)

@@ -1,0 +1,14 @@
+{
+  "_comment": "Starter packs for Claude Projects: per role, the skills to upload as project knowledge. Read by bin/kit.mjs (pm-claude-skills project). Every name must be a live skill.",
+  "packs": [
+    { "id": "product-manager", "title": "Product manager", "who": "someone who writes specs, weighs what to build next and keeps stakeholders informed", "skills": ["prd-template", "user-interview-synthesis", "feature-prioritisation", "roadmap-narrative", "stakeholder-update", "metrics-framework", "ab-test-planner", "competitive-analysis", "okr-builder", "meeting-notes"] },
+    { "id": "engineering-lead", "title": "Engineering lead", "who": "someone who leads a team that ships and runs software", "skills": ["technical-spec-template", "architecture-decision-record", "rfc-writer", "incident-postmortem", "code-review-checklist", "engineering-weekly-report", "sprint-planning", "technical-debt-register", "runbook-writer", "test-strategy-doc"] },
+    { "id": "customer-success", "title": "Customer success", "who": "someone who looks after accounts after the sale", "skills": ["account-plan", "cs-health-scorecard", "qbr-deck", "renewal-playbook", "churn-analysis", "cs-escalation-brief", "customer-success-plan"] },
+    { "id": "founder", "title": "Founder", "who": "someone running a small company and doing several jobs at once", "skills": ["investor-update", "investor-pitch-deck", "board-deck-narrative", "go-to-market-planner", "pricing-strategy", "financial-model-narrative", "hiring-rubric", "executive-summary", "press-release"] },
+    { "id": "marketer", "title": "Marketer", "who": "someone who plans campaigns and writes for an audience", "skills": ["content-calendar", "seo-content-brief", "email-campaign", "social-media-strategy", "product-positioning-doc", "press-release", "social-ad-campaign", "competitor-teardown"] },
+    { "id": "designer", "title": "Designer", "who": "someone who designs products and researches the people who use them", "skills": ["design-critique", "design-handoff-brief", "ux-research-plan", "accessibility-audit", "customer-journey-map", "design-system-audit", "user-research-synthesis"] },
+    { "id": "people-team", "title": "People team", "who": "someone who hires, onboards and reviews", "skills": ["job-description-writer", "hiring-rubric", "onboarding-plan", "performance-review", "employee-engagement-survey", "360-feedback-template", "team-health-check"] },
+    { "id": "sales", "title": "Sales", "who": "someone who runs deals from the first call to the proposal", "skills": ["discovery-call-prep", "sales-battlecard", "proposal-writer", "account-plan", "sales-forecasting-model", "partnership-proposal"] },
+    { "id": "in-house-legal", "title": "In-house legal", "who": "someone who reads contracts for a business; the pack structures a review and does not replace a lawyer", "skills": ["contract-review", "nda-analyser", "compliance-checklist", "legal-brief", "risk-register"] }
+  ]
+}

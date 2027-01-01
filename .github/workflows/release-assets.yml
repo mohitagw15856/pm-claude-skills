@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ github.event.release.tag_name || inputs.tag }}
       # scripts/release-create.mjs attaches the bundle to the draft before publishing. The
@@ -45,7 +45,7 @@ jobs:
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "The bundle is already attached to $TAG."
           fi
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         if: steps.have.outputs.skip != 'true'
         with:
           node-version: '24'

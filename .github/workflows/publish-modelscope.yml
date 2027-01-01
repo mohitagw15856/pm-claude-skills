@@ -1,27 +1,53 @@
-name: Publish dataset to ModelScope
+name: Publish to ModelScope
 
-# Mirrors dataset/ to ModelScope (魔搭), which is reachable from mainland China
-# where Hugging Face often is not. Runs on each release and on demand.
-#
-# Does nothing until it is set up:
-#   1. Create a dataset on ModelScope (for example mohitagw15856/pm-skills-instruct).
-#   2. Create an access token with write permission in your ModelScope account.
-#   3. Add the secret MODELSCOPE_TOKEN and the variable MODELSCOPE_DATASET
-#      (owner/name) to this repository. An account on the international site
-#      also needs the variable MODELSCOPE_HOST=www.modelscope.ai (default www.modelscope.cn).
-# ModelScope serves dataset repositories over git, with the token as the password
-# for the user "oauth2". See docs/CHINA.md.
-
+# One workflow for the four things this repository publishes to ModelScope: the instruction
+# dataset, the Chinese skills, the playground Studio and the router model. They were four
+# workflow files until v98.2.0; they are four jobs here, and "target" picks one or all.
+# Called by release.yml on every release (target: all), or run by hand.
 on:
-  # Called by release.yml when a release is published, so one run covers every publish step.
   workflow_call:
+    inputs:
+      target:
+        description: 'all, dataset, skills, studio or model'
+        required: false
+        type: string
+        default: 'all'
+      limit:
+        description: 'Skills job: publish at most this many new skills (0 = all)'
+        required: false
+        type: string
+        default: '0'
   workflow_dispatch:
+    inputs:
+      target:
+        description: 'What to publish'
+        required: false
+        type: choice
+        default: 'all'
+        options: [all, dataset, skills, studio, model]
+      limit:
+        description: 'Skills job: publish at most this many new skills (0 = all)'
+        required: false
+        default: '0'
 
 permissions:
   contents: read
 
 jobs:
-  publish:
+  # Mirrors dataset/ to ModelScope (魔搭), which is reachable from mainland China
+  # where Hugging Face often is not. Runs on each release and on demand.
+  #
+  # Does nothing until it is set up:
+  #   1. Create a dataset on ModelScope (for example mohitagw15856/pm-skills-instruct).
+  #   2. Create an access token with write permission in your ModelScope account.
+  #   3. Add the secret MODELSCOPE_TOKEN and the variable MODELSCOPE_DATASET
+  #      (owner/name) to this repository. An account on the international site
+  #      also needs the variable MODELSCOPE_HOST=www.modelscope.ai (default www.modelscope.cn).
+  # ModelScope serves dataset repositories over git, with the token as the password
+  # for the user "oauth2". See docs/CHINA.md.
+  dataset:
+    name: Dataset
+    if: inputs.target == 'all' || inputs.target == 'dataset' || inputs.target == ''
     runs-on: ubuntu-latest
     steps:
       - name: Check ModelScope is set up
@@ -39,9 +65,9 @@ jobs:
           else
             echo "enabled=true" >> "$GITHUB_OUTPUT"
           fi
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         if: steps.gate.outputs.enabled == 'true'
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         if: steps.gate.outputs.enabled == 'true'
         with:
           node-version: '24'
@@ -71,4 +97,193 @@ jobs:
           git add -A
           if git diff --cached --quiet; then echo "No dataset changes."; exit 0; fi
           git commit -q -m "Sync dataset from pm-claude-skills ${TAG}"
+          git push origin HEAD
+
+  # Creates every skill that has a Simplified or Traditional Chinese translation on
+  # ModelScope Skills Central (@owner/name), through the ModelScope OpenAPI. Skills that
+  # already exist are left alone, so re-running only adds new translations. Runs on each
+  # release and on demand. Reuses MODELSCOPE_TOKEN and MODELSCOPE_HOST; the owner is the
+  # account in MODELSCOPE_DATASET (owner/name).
+  skills:
+    name: Chinese skills
+    if: inputs.target == 'all' || inputs.target == 'skills' || inputs.target == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check ModelScope is set up
+        id: gate
+        env:
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          MODELSCOPE_DATASET: ${{ vars.MODELSCOPE_DATASET }}
+        run: |
+          if [ -z "$MODELSCOPE_TOKEN" ] || [ -z "$MODELSCOPE_DATASET" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::MODELSCOPE_TOKEN or MODELSCOPE_DATASET is not set; skipping."
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+            echo "owner=${MODELSCOPE_DATASET%%/*}" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        if: steps.gate.outputs.enabled == 'true'
+      - name: Publish
+        if: steps.gate.outputs.enabled == 'true'
+        env:
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          MODELSCOPE_HOST: ${{ vars.MODELSCOPE_HOST || 'www.modelscope.cn' }}
+          MODELSCOPE_OWNER: ${{ steps.gate.outputs.owner }}
+          LIMIT: ${{ inputs.limit || '0' }}
+        run: |
+          printf '%s' "$LIMIT" | grep -Eq '^[0-9]+$' || { echo "::error::limit must be a number"; exit 1; }
+          python3 scripts/publish-modelscope-skills.py --limit "$LIMIT"
+
+  # Mirrors the static playground (web/) to a ModelScope Studio, so people who
+  # cannot reach GitHub Pages can still use it. Runs on each release and on demand.
+  #
+  # Does nothing until it is set up:
+  #   1. Create a Studio on ModelScope (for example mohitagw15856/pm-skills-playground).
+  #   2. Reuse the secret MODELSCOPE_TOKEN (write access) and MODELSCOPE_HOST.
+  #   3. Add the variable MODELSCOPE_STUDIO (owner/name).
+  #   4. After the first push, choose Static as the deployment framework in the Studio's
+  #      settings and deploy. That writes ms_deploy.json, which later syncs keep.
+  # The social images (web/og), the docs assets and the full-text dump are left out
+  # to keep the Studio small; links to them fall back to GitHub Pages.
+  studio:
+    name: Playground Studio
+    if: inputs.target == 'all' || inputs.target == 'studio' || inputs.target == ''
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check ModelScope Studio is set up
+        id: gate
+        env:
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          MODELSCOPE_STUDIO: ${{ vars.MODELSCOPE_STUDIO }}
+        run: |
+          if [ -z "$MODELSCOPE_TOKEN" ] || [ -z "$MODELSCOPE_STUDIO" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::MODELSCOPE_TOKEN or MODELSCOPE_STUDIO is not set; skipping the Studio publish (see docs/CHINA.md)."
+          elif ! printf '%s' "$MODELSCOPE_STUDIO" | grep -Eq '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$'; then
+            echo "::error::MODELSCOPE_STUDIO must look like owner/name"
+            exit 1
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        if: steps.gate.outputs.enabled == 'true'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        if: steps.gate.outputs.enabled == 'true'
+        with:
+          node-version: '24'
+      - name: Build the playground data
+        if: steps.gate.outputs.enabled == 'true'
+        run: |
+          node web/build-skills.mjs
+          node scripts/build-samples.mjs
+      - name: Push to ModelScope Studio
+        if: steps.gate.outputs.enabled == 'true'
+        env:
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          MODELSCOPE_STUDIO: ${{ vars.MODELSCOPE_STUDIO }}
+          MODELSCOPE_HOST: ${{ vars.MODELSCOPE_HOST || 'www.modelscope.cn' }}
+          TAG: ${{ github.event.release.tag_name || 'manual' }}
+        run: |
+          set -euo pipefail
+          case "$MODELSCOPE_HOST" in www.modelscope.cn|www.modelscope.ai) ;; *) echo "::error::MODELSCOPE_HOST must be www.modelscope.cn or www.modelscope.ai"; exit 1;; esac
+          git config --global user.name "pm-skills-bot"
+          git config --global user.email "actions@github.com"
+          # The token goes through a credential helper so it never appears in a URL or a log.
+          git config --global credential.helper '!f() { echo "username=oauth2"; echo "password=${MODELSCOPE_TOKEN}"; }; f'
+          git lfs install
+          git clone --depth 1 "https://${MODELSCOPE_HOST}/studios/${MODELSCOPE_STUDIO}.git" studio
+          # Keep the Studio's own deployment config (ms_deploy.json: sdk_type static), set in its settings page.
+          find studio -mindepth 1 -maxdepth 1 ! -name .git ! -name .gitattributes ! -name ms_deploy.json -exec rm -rf {} +
+          rsync -a --exclude 'og/' --exclude 'docs-assets/' --exclude 'llms-full.txt' web/ studio/
+          cp integrations/modelscope-studio/README.md studio/README.md
+          cd studio
+          git add -A
+          if git diff --cached --quiet; then echo "No playground changes."; exit 0; fi
+          git commit -q -m "Sync playground from pm-claude-skills ${TAG}"
+          git push origin HEAD
+
+  # Trains the dependency-free skill router (integrations/router-model) and publishes
+  # it as a ModelScope model, with its evaluation in the model card. Runs on each
+  # release and on demand.
+  #
+  # Does nothing until it is set up:
+  #   1. Create a model on ModelScope (for example mohitagw15856/pm-skills-router).
+  #   2. Reuse the secret MODELSCOPE_TOKEN (write access) and MODELSCOPE_HOST.
+  #   3. Add the variable MODELSCOPE_MODEL (owner/name).
+  model:
+    name: Router model
+    if: inputs.target == 'all' || inputs.target == 'model' || inputs.target == ''
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check ModelScope model is set up
+        id: gate
+        env:
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          MODELSCOPE_MODEL: ${{ vars.MODELSCOPE_MODEL }}
+        run: |
+          if [ -z "$MODELSCOPE_TOKEN" ] || [ -z "$MODELSCOPE_MODEL" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::MODELSCOPE_TOKEN or MODELSCOPE_MODEL is not set; skipping the model publish (see docs/CHINA.md)."
+          elif ! printf '%s' "$MODELSCOPE_MODEL" | grep -Eq '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$'; then
+            echo "::error::MODELSCOPE_MODEL must look like owner/name"
+            exit 1
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        if: steps.gate.outputs.enabled == 'true'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        if: steps.gate.outputs.enabled == 'true'
+        with:
+          node-version: '24'
+      - name: Train and evaluate the router
+        if: steps.gate.outputs.enabled == 'true'
+        env:
+          MODELSCOPE_MODEL: ${{ vars.MODELSCOPE_MODEL }}
+          TAG: ${{ github.event.release.tag_name || 'manual' }}
+        run: |
+          set -euo pipefail
+          node scripts/build-dataset.mjs
+          mkdir -p out
+          python3 integrations/router-model/pm_router.py train --repo . --out out/router.json
+          cp integrations/router-model/pm_router.py out/
+          printf '{"framework": "other", "task": "text-classification"}\n' > out/configuration.json
+          python3 - <<'PY'
+          import json, os
+          m = json.load(open("out/router.json"))
+          e = m["evaluation"]
+          h, z = e["held_out_phrases"], e.get("chinese_eval_inputs", {"top1": "n/a", "top3": "n/a", "n": 0})
+          pct = lambda v: f"{v:.0%}" if isinstance(v, float) else str(v)
+          card = open("integrations/router-model/MODEL_CARD.md", encoding="utf-8").read()
+          for k, v in {"{{SKILLS}}": f"{m['skills']:,} skills", "{{OWNER_NAME}}": os.environ["MODELSCOPE_MODEL"],
+                       "{{H1}}": pct(h["top1"]), "{{H3}}": pct(h["top3"]), "{{HN}}": str(h["n"]),
+                       "{{Z1}}": pct(z["top1"]), "{{Z3}}": pct(z["top3"]), "{{ZN}}": str(z["n"]),
+                       "{{TAG}}": os.environ["TAG"]}.items():
+              card = card.replace(k, v)
+          open("out/README.md", "w", encoding="utf-8").write(card)
+          PY
+      - name: Push to ModelScope
+        if: steps.gate.outputs.enabled == 'true'
+        env:
+          MODELSCOPE_TOKEN: ${{ secrets.MODELSCOPE_TOKEN }}
+          MODELSCOPE_MODEL: ${{ vars.MODELSCOPE_MODEL }}
+          MODELSCOPE_HOST: ${{ vars.MODELSCOPE_HOST || 'www.modelscope.cn' }}
+          TAG: ${{ github.event.release.tag_name || 'manual' }}
+        run: |
+          set -euo pipefail
+          case "$MODELSCOPE_HOST" in www.modelscope.cn|www.modelscope.ai) ;; *) echo "::error::MODELSCOPE_HOST must be www.modelscope.cn or www.modelscope.ai"; exit 1;; esac
+          git config --global user.name "pm-skills-bot"
+          git config --global user.email "actions@github.com"
+          # The token goes through a credential helper so it never appears in a URL or a log.
+          git config --global credential.helper '!f() { echo "username=oauth2"; echo "password=${MODELSCOPE_TOKEN}"; }; f'
+          git lfs install
+          git clone --depth 1 "https://${MODELSCOPE_HOST}/${MODELSCOPE_MODEL}.git" model
+          find model -mindepth 1 -maxdepth 1 ! -name .git ! -name .gitattributes -exec rm -rf {} +
+          cp -R out/. model/
+          cd model
+          git add -A
+          if git diff --cached --quiet; then echo "No model changes."; exit 0; fi
+          git commit -q -m "Router from pm-claude-skills ${TAG}"
           git push origin HEAD

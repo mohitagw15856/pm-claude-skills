@@ -66,5 +66,5 @@ One next step, and what to tell Claude then.
 - "It says Update in Claude and stopped updating"
 - "How do I fix my Claude widget"
 
-<!-- pm-claude-skills v98.1.0 | skill: widget-fix | source: skills/widget-fix/SKILL.md | sha256: 5c04acc13a7263dfd6bbd0733dcef61d5ae2395af65302d7fa32d1e2dd819bf3 | licence: MIT
+<!-- pm-claude-skills v98.2.0 | skill: widget-fix | source: skills/widget-fix/SKILL.md | sha256: 5c04acc13a7263dfd6bbd0733dcef61d5ae2395af65302d7fa32d1e2dd819bf3 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

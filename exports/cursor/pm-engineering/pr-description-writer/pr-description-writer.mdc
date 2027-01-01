@@ -120,5 +120,5 @@ Score any output of this skill before handing it over; 32+ is ship-quality.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/pr-description-writer.html
 
-<!-- pm-claude-skills v98.1.0 | skill: pr-description-writer | source: skills/pr-description-writer/SKILL.md | sha256: f1316121cae820c68f86f24570d6dac43a424ed92fefc878514929306705582c | licence: MIT
+<!-- pm-claude-skills v98.2.0 | skill: pr-description-writer | source: skills/pr-description-writer/SKILL.md | sha256: f1316121cae820c68f86f24570d6dac43a424ed92fefc878514929306705582c | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

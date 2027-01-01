@@ -38,6 +38,24 @@ Same start as above, then instead of Quick Look:
 
 Your key lives inside your own shortcut on your own device — the worker never sees it.
 
+## Shortcut 3: "Skill on selection" (no key, no model call)
+
+For when you have text selected and want a skill applied to it in the Claude app you already use. The shortcut only assembles the prompt; Claude does the work under your own account.
+
+1. New Shortcut. In its settings turn on **Show in Share Sheet** and set it to accept **Text**.
+2. **Ask for Input** (Text, prompt: "Which task?"), for example "meeting notes".
+3. **Get Contents of URL**:
+   `https://pm-skills-mcp.pm-claude-skills.workers.dev/v1/search?q=[Provided Input]`
+4. **Get Dictionary Value** `skills`, then **Choose from List** showing `name`.
+5. **Get Contents of URL**:
+   `https://pm-skills-mcp.pm-claude-skills.workers.dev/v1/skills/[Chosen Item]?format=md`
+6. **Text**: the skill markdown, a blank line, the line `Apply the skill above to this text:`, a blank line, then **Shortcut Input**.
+7. **Copy to Clipboard**, then **Open App**: Claude. Paste.
+
+Select text anywhere, tap Share, tap the shortcut. Nothing but the search words goes to the library's API; the selected text goes only to the clipboard and then wherever you paste it.
+
+Written in v98.2.0 and not yet built on a device by the maintainer.
+
 ## Owner step — publish one-tap installs
 
 Build the two shortcuts once, then Share → **Copy iCloud Link** and add the links

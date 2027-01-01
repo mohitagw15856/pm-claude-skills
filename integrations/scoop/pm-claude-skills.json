@@ -1,0 +1,21 @@
+{
+  "version": "97.0.0",
+  "description": "Professional agent skills for Claude, ChatGPT, Gemini, Cursor and others",
+  "homepage": "https://github.com/mohitagw15856/pm-claude-skills",
+  "license": "MIT",
+  "depends": "nodejs",
+  "url": "https://registry.npmjs.org/pm-claude-skills/-/pm-claude-skills-97.0.0.tgz",
+  "hash": "f8c2b9421b3a8854c14a2405fed76c54b758263c76545c22b74387f4e8da089b",
+  "extract_dir": "package",
+  "pre_install": [
+    "Set-Content -Path \"$dir\\pm-claude-skills.cmd\" -Value '@node \"%~dp0bin\\cli.mjs\" %*' -Encoding Ascii"
+  ],
+  "bin": "pm-claude-skills.cmd",
+  "checkver": {
+    "url": "https://registry.npmjs.org/pm-claude-skills/latest",
+    "jsonpath": "$.version"
+  },
+  "autoupdate": {
+    "url": "https://registry.npmjs.org/pm-claude-skills/-/pm-claude-skills-$version.tgz"
+  }
+}

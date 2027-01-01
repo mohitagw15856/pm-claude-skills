@@ -30,3 +30,11 @@ Tested: the CSV handling (quotes, commas and line breaks inside cells, Chinese t
 It has not been run inside a Google Sheet by the maintainers. Read the notes at the top of the file first: every recalculation is a paid call to the endpoint you set, a slow answer times out at 30 seconds, and the cell's text leaves the sheet. Google Sheets is not reachable from mainland China without a proxy; use the CSV route there.
 
 WPS and Feishu have no equivalent of a custom formula that can call a model, which is why the CSV route exists.
+
+## A skill picker for Google Docs
+
+[`docs-picker.gs`](docs-picker.gs) adds a "PM Skills" menu to a Google Doc. Type what you need, pick a skill, and it copies a ready prompt (the skill, then the text you have selected) for you to paste into Claude. It calls no model and needs no key. The words you search for go to the library's public search address; the selected text stays in your browser.
+
+To try it: in a document open Extensions, then Apps Script, paste the file, save and reload the document.
+
+**Untested.** Written in v98.2.0 and not yet run inside Google Docs by the maintainers. The Word add-in under `integrations/office-addin/` is in the same state.

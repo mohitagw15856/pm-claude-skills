@@ -174,6 +174,7 @@ export const RELEASES = [
   ['v96.0.0', 'Simo\'s world', ['The pause: an agent asks before it acts', 'Invoices, payslips, leases and bills', 'Puzzles, a course and three colleagues']],
   ['v97.0.0', 'Simo\'s office', ['Twenty rooms, from a trial to a tea break', 'A routing test on 500 requests', 'A sponsor room, and a pledge on what money never buys']],
   ['v98.0.0', 'Widgets, and what is proven', ['Widget prompts with an honest test status', 'One limits file, and a check that keeps it', 'Skills counted by the evidence behind them']],
+  ['v98.2.0', 'First run, and a tidier house', ['Start from the file in your hand', 'Transcripts and tracker exports, read with no model', 'Every action pinned, 79 workflows down to 73']],
   ['v98.1.0', 'Sixty-five widget prompts', ['Fifty more prompts, in folders by theme', 'A page for each one, and a gallery', 'Ready is not tested: one of 65 run on a phone']],
 ];
 export function releaseArt([version, name, bullets]) {

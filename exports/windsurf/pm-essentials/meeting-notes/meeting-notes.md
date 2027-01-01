@@ -346,5 +346,5 @@ For tool-using agents with connected MCP servers (Notion, Linear/Jira, Slack). R
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/meeting-notes.html
 
-<!-- pm-claude-skills v98.1.0 | skill: meeting-notes | source: skills/meeting-notes/SKILL.md | sha256: 101ba396f9f66e06d22d773948ddd787d0fc522ba545dae588a05fd8ed920430 | licence: MIT
+<!-- pm-claude-skills v98.2.0 | skill: meeting-notes | source: skills/meeting-notes/SKILL.md | sha256: 101ba396f9f66e06d22d773948ddd787d0fc522ba545dae588a05fd8ed920430 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

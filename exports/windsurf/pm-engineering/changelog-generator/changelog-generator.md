@@ -124,5 +124,5 @@ Score any output of this skill before handing it over; 32+ is ship-quality.
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/changelog-generator.html
 
-<!-- pm-claude-skills v98.1.0 | skill: changelog-generator | source: skills/changelog-generator/SKILL.md | sha256: ac95e113992b3ac379c2e9b986c38168bbc3544954175a9bad1bb96718350034 | licence: MIT
+<!-- pm-claude-skills v98.2.0 | skill: changelog-generator | source: skills/changelog-generator/SKILL.md | sha256: ac95e113992b3ac379c2e9b986c38168bbc3544954175a9bad1bb96718350034 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

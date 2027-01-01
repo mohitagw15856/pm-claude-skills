@@ -1,0 +1,11 @@
+{
+  "_comment": "Ratchet for scripts/repo-census.mjs --check: these counts may fall, never rise.",
+  "counts": {
+    "scriptsUncalled": 14,
+    "dataUnread": 0,
+    "docsUnlinked": 9,
+    "commandsUntested": 23,
+    "mediaUnreferenced": 0,
+    "workflows": 73
+  }
+}

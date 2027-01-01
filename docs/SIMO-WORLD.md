@@ -17,7 +17,7 @@ Start at [the index page](https://mohitagw15856.github.io/pm-claude-skills/simo-
 | 3 | Ask Simo inside every agent | Built | The `ask_simo` tool in the MCP server and `simo-world.mjs ask`. The server's tool matches keywords; the command uses the better word ranker (BM25), which is still not in the server because the npm package does not carry it. |
 | 4 | An oversight dashboard | Built | [A page](https://mohitagw15856.github.io/pm-claude-skills/simo-oversight.html) that sorts a pause log into waiting, approved and refused. It reads only; it shows only what an agent wrote down. |
 | 5 | A GitHub Action | Built, not yet run | [action/simo-check](../action/simo-check/README.md). Its logic has a selftest; it has not run in any workflow. |
-| 6 | A browser extension | Built, not yet run | [extension-simo](../extension-simo/README.md). Not loaded in a browser by the maintainer, no icons, not in a store. |
+| 6 | A browser extension | Built, not yet run | [integrations/browser-simo](../integrations/browser-simo/README.md). Not loaded in a browser by the maintainer, no icons, not in a store. |
 | 7 | A Word add-in | Built, not yet run | [integrations/word-simo](../integrations/word-simo/README.md). Not loaded in Word, not in AppSource. |
 | 8 | A WeChat mini program | Built, not yet run | [integrations/wechat-miniprogram-simo](../integrations/wechat-miniprogram-simo/README.md), as source. Not opened in WeChat DevTools, not registered. |
 | 9 | A desktop companion | Built | `simo-world.mjs watch <folder>` reads each paper saved into a folder and reacts in the terminal. It is not a character on the screen. |

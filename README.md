@@ -52,6 +52,8 @@ Turn them into a one-page PRD, a risk register with owners, and a
 stakeholder update I can send to leadership today.
 ```
 
+Nothing to paste? `npx pm-claude-skills sample meeting-notes` prints a made-up input: **[try it](docs/TRY-IT.md)** · **[Claude Project packs](docs/CLAUDE-PROJECTS.md)**.
+
 ## ✅ What is proven
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-trust.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-trust-light.svg"><img src="docs/readme-assets/simo-says-trust.svg" width="100%" alt="Simo says: I count. I do not guess. Every number here comes from a script you can run yourself."></picture></p>
@@ -86,7 +88,7 @@ On requests phrased the way people really type, the right skill comes first 43.3
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/bundles.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/bundles-light.svg"><img src="docs/readme-assets/bundles.svg" width="100%" alt="Pick the job you have this week: thirteen bundles, from turning research into decisions and writing the PRD to reading before you sign and landing the next job, each with its number of skills." /></picture></p>
 
-The table of bundles, every agent route, the demo, the questions people ask and each release in words are in **[the tour](docs/TOUR.md)**. Every skill: **[SKILLS.md](SKILLS.md)** · every bundle: **[the catalogue](docs/catalogue.md)** · try without installing: **[the playground](https://mohitagw15856.github.io/pm-claude-skills/)**. · [changelog](CHANGELOG.md)
+The table of bundles, every agent route, the demo, the questions people ask and each release in words are in **[the tour](docs/TOUR.md)**. Every skill: **[SKILLS.md](SKILLS.md)** · every bundle: **[the catalogue](docs/catalogue.md)** · try without installing: **[the playground](https://mohitagw15856.github.io/pm-claude-skills/)**. · [changelog](CHANGELOG.md) · [kept or cut](docs/KEEP-OR-CUT.md)
 
 ## 📱 Widgets (beta)
 
@@ -137,7 +139,7 @@ Current sponsor: **[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=di
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-assets/simo-says-help.svg"><source media="(prefers-color-scheme: light)" srcset="docs/readme-assets/simo-says-help-light.svg"><img src="docs/readme-assets/simo-says-help.svg" width="100%" alt="Simo says: Want to help? Fix a skill, add one, or draw me a new pose."></picture></p>
 
-Add a skill by pull request: [the standard](SKILL-AUTHORING-STANDARD.md) · [CONTRIBUTING](CONTRIBUTING.md) · [everyone credited](docs/TOUR.md#contributors) · [roadmap](ROADMAP.md).
+Add a skill by pull request: [the standard](SKILL-AUTHORING-STANDARD.md) · [CONTRIBUTING](CONTRIBUTING.md) · [everyone credited](docs/TOUR.md#contributors) · [roadmap](ROADMAP.md) · [break a skill](docs/BOUNTY.md).
 
 **MIT.** Use them, fork them, ship them at work. Skills are judgment, and judgment wants to be free.
 

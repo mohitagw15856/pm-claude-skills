@@ -13,6 +13,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const FIRST_PARTY = 'mohitagw15856';
 const fetchMode = process.argv.includes('--fetch');
 const fileArg = process.argv.indexOf('--file');
 const reg = JSON.parse(readFileSync(fileArg > 0 ? process.argv[fileArg + 1] : join(root, 'community', 'registry.json'), 'utf8'));
@@ -54,7 +55,11 @@ for (const s of reg.skills || []) {
   if (seen.has(s.name)) errors.push(`${tag}: duplicate name`);
   seen.add(s.name);
   const [handle, skillName] = (s.name || '').split('/');
-  if (curated.has(skillName)) errors.push(`${tag}: shadows the curated skill "${skillName}" — pick a distinct name`);
+  // The guard is against someone else borrowing a curated name. The maintainer's own namespace
+  // is checked against the repository owner below, so an entry there is not an impersonation:
+  // mohitagw15856/podcast-guest-pitch is the registry's worked example and predates the curated
+  // skill of the same name.
+  if (curated.has(skillName) && handle !== FIRST_PARTY) errors.push(`${tag}: shadows the curated skill "${skillName}" — pick a distinct name`);
   if (!/^https:\/\/github\.com\/[^/]+\/[^/]+\/?$/.test(s.repo || '')) errors.push(`${tag}: repo must be a github.com/<owner>/<repo> URL`);
   else {
     const owner = s.repo.split('/')[3].toLowerCase();

@@ -961,6 +961,16 @@ Usage:
   npx pm-claude-skills install @<namespace>/<skill>   # by name from the signed community registry (hash-pinned; --verify-signature)
   npx pm-claude-skills prove --skill <dir> --tasks <file>  # A/B-verify a skill: on vs off, real token counts\n  npx pm-claude-skills mcp-audit [--connect]        # your MCP servers are charging you rent - measure it
   npx pm-claude-skills skillcheck [--dir <path>]    # validate your own SKILL.md files (--strict, --json)\n  npx pm-claude-skills docx <file.md>               # a skill's output as a Word file (--compare old.md for tracked changes)\n  npx pm-claude-skills team init                    # start a team setup: .pm-skills.json, CONTEXT.md and an onboarding checklist (--name, --agents, --bundles, --dry-run)\n  npx pm-claude-skills team check                   # is the team setup complete: valid config, filled-in context with an owner, matching version\n  npx pm-claude-skills lint <file.md>               # lint a finished document: placeholders, PRD metrics with no number, unowned actions (--type, --strict, --json)\n  npx pm-claude-skills verify                 # integrity check: detect drift in anything "install" brought in
+  npx pm-claude-skills ready <skill>          # what to have to hand before you run it, read from the skill
+  npx pm-claude-skills sample <skill>         # a made-up input to try the skill on (--list for all of them)
+  npx pm-claude-skills have [transcript|csv|contract|...]   # start from what you hold: the skills that ask for it
+  npx pm-claude-skills clean <transcript>     # a Zoom, Otter, Fireflies or Granola export (VTT, SRT, text) tidied for a skill
+  npx pm-claude-skills tracker <export.csv>   # a Jira or Linear export as sprint history with computed figures
+  npx pm-claude-skills excalidraw <file>      # arrows in a file (A --> B) as an Excalidraw drawing you can edit
+  npx pm-claude-skills pptx <outline.md>      # a markdown outline as a PowerPoint file (needs python3)
+  npx pm-claude-skills project <role>         # a starter pack for a Claude Project: instructions to paste, skill files to upload (--list)
+  npx pm-claude-skills completion zsh|bash|fish   # tab-completion for commands and skill names
+  npx pm-claude-skills labs                   # commands that run but have no test yet, labelled as such
   npx pm-claude-skills chain <workflow>       # run a whole multi-skill pipeline (chain --list to see them)
   npx pm-claude-skills pipeline list|validate|run <id> --input in.json   # typed chains: each step bound to the next by contract
   npx pm-claude-skills mission list|plan|run <id> --input in.json        # pipelines chained into one long run with checkpoints and resume
@@ -1031,6 +1041,11 @@ else if (cmd === 'uninstall') await uninstallCmd(opts);
 else if (cmd === 'update') updateCmd(opts);
 else if (cmd === 'sync') sync(opts);
 else if (cmd === 'lock') lockCmd(opts);
+else if (['ready', 'sample', 'have', 'clean', 'tracker', 'excalidraw', 'pptx', 'project', 'completion', 'labs'].includes(cmd)) {
+  // The try-it kit: what a skill needs, a made-up input, and adapters for what tools export. No model call.
+  const { run } = await import('./kit.mjs');
+  process.exit(run(cmd, process.argv.slice(3)));
+}
 else if (cmd === 'githook') {
   const { main } = await import('./githook.mjs');
   try { process.exit(await main(process.argv.slice(3))); }

@@ -1,0 +1,22 @@
+{
+  "_comment": "Made-up inputs in examples/inputs/ and the skills each one can be tried on. Every name, company and figure is invented. Read by bin/kit.mjs (pm-claude-skills sample) and scripts/build-materials.mjs.",
+  "inputs": [
+    { "id": "interview-transcript", "file": "interview-transcript.md", "material": "transcript", "title": "A customer interview with a shop owner", "skills": ["user-interview-synthesis", "user-research-synthesis", "job-story-mapper", "assumption-mapper", "multi-source-signal-synthesiser"] },
+    { "id": "meeting-raw-notes", "file": "meeting-raw-notes.md", "material": "notes", "title": "Rough notes from a project sync", "skills": ["meeting-notes", "stakeholder-update", "executive-update", "raci-matrix", "risk-register", "project-status-report"] },
+    { "id": "sprint-export", "file": "sprint-export.csv", "material": "tracker", "title": "Four sprints exported from a tracker (run it through: pm-claude-skills tracker)", "skills": ["sprint-velocity-analysis", "retro-analysis", "sprint-planning", "sprint-brief"] },
+    { "id": "churn-table", "file": "churn-table.md", "material": "metrics", "title": "A quarter of churn figures with exit survey reasons", "skills": ["churn-analysis", "retention-analysis", "cohort-analysis", "cs-health-scorecard"] },
+    { "id": "saas-contract", "file": "saas-contract.md", "material": "contract", "title": "A one-sided software subscription agreement", "skills": ["contract-review", "vendor-evaluation", "compliance-checklist"] },
+    { "id": "nda", "file": "nda.md", "material": "contract", "title": "A mutual NDA with some unusual clauses", "skills": ["nda-analyser"] },
+    { "id": "feature-backlog", "file": "feature-backlog.md", "material": "backlog", "title": "Eight candidate features with evidence and sizes", "skills": ["rice-prioritisation", "feature-prioritisation", "rice-impact-matrix", "roadmap-narrative", "okr-builder"] },
+    { "id": "incident-timeline", "file": "incident-timeline.md", "material": "incident", "title": "The timeline of a 42-minute payments outage", "skills": ["incident-postmortem", "runbook-writer", "oncall-runbook", "debugging-log-analyser"] },
+    { "id": "product-metrics", "file": "product-metrics.md", "material": "metrics", "title": "Three months of product and revenue numbers", "skills": ["product-health-analysis", "metrics-framework", "dashboard-brief", "executive-summary", "investor-update"] },
+    { "id": "competitor-notes", "file": "competitor-notes.md", "material": "notes", "title": "Field notes on two competitors", "skills": ["competitive-analysis", "competitor-teardown", "sales-battlecard", "product-positioning-doc"] },
+    { "id": "feature-brief", "file": "feature-brief.md", "material": "brief", "title": "A feature idea with a small test behind it", "skills": ["prd-template", "user-story-writer", "technical-spec-template", "product-launch-checklist", "go-to-market-planner", "press-release", "launch-readiness", "design-handoff-brief"] },
+    { "id": "budget-table", "file": "budget-table.md", "material": "finance", "title": "A quarter of budget against actuals", "skills": ["budget-variance-analysis", "financial-model-narrative"] },
+    { "id": "git-log", "file": "git-log.txt", "material": "code", "title": "Twelve commits from a fortnight of work", "skills": ["changelog-generator", "engineering-weekly-report"] },
+    { "id": "job-brief", "file": "job-brief.md", "material": "brief", "title": "A hiring brief for a designer", "skills": ["job-description-writer", "hiring-rubric", "onboarding-plan"] },
+    { "id": "account-notes", "file": "account-notes.md", "material": "notes", "title": "Notes on a customer account at risk", "skills": ["account-plan", "renewal-playbook", "qbr-deck", "discovery-call-prep", "customer-success-plan", "cs-escalation-brief"] },
+    { "id": "team-survey", "file": "team-survey.csv", "material": "survey", "title": "Nine team survey questions with answer counts", "skills": ["team-health-check"] },
+    { "id": "ab-test-idea", "file": "ab-test-idea.md", "material": "brief", "title": "A test idea with traffic and baseline figures", "skills": ["ab-test-planner"] }
+  ]
+}

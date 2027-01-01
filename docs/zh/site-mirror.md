@@ -1,6 +1,6 @@
 # 网站国内镜像（阿里云 OSS）
 
-> **In English, briefly.** `.github/workflows/mirror-site-cn.yml` copies the published playground, including the live README cards, to an Alibaba Cloud OSS bucket after every deploy, so it loads reliably inside mainland China. It does nothing until four repository secrets are set. Serving web pages from a mainland bucket needs a custom domain, and a custom domain on a mainland bucket needs an ICP filing (备案). Without one, use a Hong Kong bucket or mirror only the images. Steps below, in Chinese.
+> **In English, briefly.** The site job of `.github/workflows/mirror-china.yml` copies the published playground, including the live README cards, to an Alibaba Cloud OSS bucket after every deploy, so it loads reliably inside mainland China. It does nothing until four repository secrets are set. Serving web pages from a mainland bucket needs a custom domain, and a custom domain on a mainland bucket needs an ICP filing (备案). Without one, use a Hong Kong bucket or mirror only the images. Steps below, in Chinese.
 
 GitHub Pages 在国内有时打不开或很慢。这个工作流在每次部署 GitHub Pages 之后，把同一份网站文件（包括 README 里的实时卡片）同步到阿里云 OSS 的一个存储空间（Bucket）里。
 
@@ -51,7 +51,7 @@ GitHub Pages 在国内有时打不开或很慢。这个工作流在每次部署 
 | `OSS_BUCKET` | Bucket 名，例如 `pm-skills-site` |
 | `OSS_ENDPOINT` | Endpoint，例如 `oss-cn-hangzhou.aliyuncs.com` |
 
-加好以后，在 Actions 里手动运行一次 “Mirror site to China (Alibaba Cloud OSS)”。之后每次网站部署成功，它都会自动同步；实时卡片的缓存时间设为 10 分钟，其他文件 1 小时。
+加好以后，在 Actions 里手动运行一次 “Mirror to China”（what 选 site）。之后每次网站部署成功，它都会自动同步；实时卡片的缓存时间设为 10 分钟，其他文件 1 小时。
 
 ## 第四步（可选）：自定义域名和 CDN
 
@@ -65,7 +65,7 @@ GitHub Pages 在国内有时打不开或很慢。这个工作流在每次部署 
 
 ## 工作流做了什么
 
-`.github/workflows/mirror-site-cn.yml`：
+`.github/workflows/mirror-china.yml`（site 任务）：
 
 1. 在 “Deploy Skill Playground” 成功之后触发（也可以手动运行）。
 2. 下载那次部署上传的 Pages 文件包，解压。

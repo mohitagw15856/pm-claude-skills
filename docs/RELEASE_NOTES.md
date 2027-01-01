@@ -1,49 +1,54 @@
-# v98.1.0: Sixty-five widget prompts
+# v98.2.0: First run, and a tidier house
 
-**1,882 skills across 237 bundles** (the same as v98.0.0: no skill was added, changed or removed).
+**1,882 skills across 237 bundles** (the same as v98.1.0: no skill was added, changed or removed).
 
-Claude can make a Home Screen widget on iPhone, iPad and Android, and a widget cannot be shared. So this release shares prompts: fifty more, which makes 65, each one ready to paste into a Claude chat.
+Two halves. The first is for the five minutes before a skill is any use: finding the one that fits the file in your hand, knowing what it will ask for, and getting a real export into a shape it can read. The second is housekeeping ahead of [v100](docs/V100.md), which has promised to remove things and needs to know what is there.
 
-**Honest status:** one of the 65 has been run on a real phone. The other sixty-four are marked `ready`, which means written to the seven lines and passing the check, and not yet on a phone. No picture in the track is drawn or generated; both are captures from the maintainer's iPhone.
+Thirty-five items went into one pull request. **Honest status:** thirteen are built and tested; ten are built and have not yet run where they are meant to run; seven are only part of the idea; four turned out to be here already; one waits on a decision. Every row: **[the ledger](docs/THIRTY-FIVE.md)**.
 
-Start here: **[all 65 prompts](docs/widgets/README.md)** · [the gallery](https://mohitagw15856.github.io/pm-claude-skills/widgets.html) · [the limits, in one file](docs/widgets/LIMITS.md)
+## Start from what you hold
 
-![A word of the day widget made by Claude from one of these prompts](docs/widgets/briefs/word-of-the-day.jpg)
+```bash
+npx pm-claude-skills have transcript        # the skills that ask for one
+npx pm-claude-skills ready meeting-notes    # what that skill needs before you run it
+npx pm-claude-skills sample meeting-notes   # a made-up input to try it on
+npx pm-claude-skills clean call.vtt         # a Zoom, Teams or Meet transcript, tidied
+npx pm-claude-skills tracker export.csv     # a Jira or Linear export, as sprint history
+```
 
-## The fifty, by theme
+None of these calls a model or the network. There are ten new commands in all; the others are `excalidraw` (arrows into a drawing file), `pptx` (an outline into slides), `project` (a Claude Project starter pack for nine roles), `completion` (zsh, bash, fish) and `labs`. Guide: **[try it](docs/TRY-IT.md)** · [skills by material](docs/BY-MATERIAL.md) · [Claude Projects](docs/CLAUDE-PROJECTS.md).
 
-| Theme | How many | For example |
-|---|---:|---|
-| An agent that works while you are away | 10 | [Overnight report](docs/widgets/briefs/agent/overnight-report.md), [Who is waiting on me](docs/widgets/briefs/agent/waiting-on-me.md), [Quiet widget](docs/widgets/briefs/agent/quiet-widget.md) |
-| Time, seen differently | 10 | [Life in weeks](docs/widgets/briefs/time/life-in-weeks.md), [Deep work left today](docs/widgets/briefs/time/deep-work-left.md), [Time capsule](docs/widgets/briefs/time/time-capsule.md) |
-| Learning that adapts | 5 | [One flashcard](docs/widgets/briefs/learn/one-flashcard.md), [Phrase for the trip](docs/widgets/briefs/learn/phrase-for-the-trip.md) |
-| The world, as one verdict | 7 | [Go outside?](docs/widgets/briefs/world/go-outside.md), [Look up tonight](docs/widgets/briefs/world/look-up-tonight.md), [Is my site up](docs/widgets/briefs/world/is-my-site-up.md) |
-| For a repository and its maintainers | 6 | [Star velocity](docs/widgets/briefs/maker/star-velocity.md), [New contributor waiting](docs/widgets/briefs/maker/new-contributor-waiting.md) |
-| One tap | 5 | [Log one thing](docs/widgets/briefs/tap/log-one-thing.md), [Focus block](docs/widgets/briefs/tap/focus-block.md) |
-| China, and Simo | 5 | [Is this weekend a working day?](docs/widgets/briefs/china/working-saturday.md), [Simo's slip of the day](docs/widgets/briefs/china/simo-puzzle.md) |
-| Getting round "no sharing" | 2 | [Whose turn](docs/widgets/briefs/shared/whose-turn.md), [Team mood dot](docs/widgets/briefs/shared/team-mood-dot.md) |
+## Examples you can check
 
-## What else changed
+- **[Three skills run on public documents](docs/PUBLIC-GALLERY.md)**: a licence, fourteen real commits and a published outage timeline, each with its source linked so the output can be held against it.
+- **One example in each of nine more languages**, in [`examples/i18n/`](examples/i18n/README.md).
+- **[The public Agent Skills specification, measured](docs/AGENT-SKILLS-SPEC.md)**: every skill folder meets its required rules, and the page records where the library differs from a recommendation.
+- **[Break a skill](docs/BOUNTY.md)**: what counts as a wrong answer and how to report one. The reward is credit; no money is promised.
 
-- **A page for each prompt** on the site, a gallery grouped by theme, and all of them in the sitemap.
-- **`untested` became `ready`.** The rule behind it is unchanged: `tested` needs a device and a real screenshot, and `node scripts/check-widgets.mjs` refuses anything else.
-- **A second capture** of the word-of-the-day widget, at a larger size.
-- **Data for the briefs that read this site**: make-up working days, solar terms, exam dates, sponsor places and Simo's puzzles, in `widgets.json`.
-- **The README's widgets section** is now one line of counts and a real picture.
+## A tidier house
+
+- **Every third-party action is pinned to a commit**: 206 references. The tag stays as a comment so Dependabot still proposes updates.
+- **79 workflows became 73**: the ModelScope publishers, the SkillBench runs and the China mirrors were each merged into one file.
+- **[A census](docs/CENSUS.md)** of scripts nothing calls, data nothing reads and docs nothing links to, with a check that fails when any count rises.
+- **[One ledger](docs/LEDGER.md)** across every batch page: what is done, what was built and never proven, what waits on a person.
+- **[What is kept and what is cut](docs/KEEP-OR-CUT.md)**: the Python package stays; the Cockpit desktop app, with three to eight downloads of its last release, is recommended for retirement at v100.
+- **One command bumps the version** in all five files.
+- Two of the four failing scheduled workflows are fixed; one was fixed last release and one fails only until npm has this version.
+
+Also new: three company-stage lenses as output styles, a Scoop manifest for Windows, JetBrains External Tools, a Google Docs skill picker, a keyless Apple Shortcuts recipe, a tldr page and a week-long widget diary.
 
 ## Not tested
 
-- Sixty-four of the 65 prompts on a phone.
-- Any scheduled task that the "agent" prompts describe.
-- The public sources from inside a widget; they answered from a laptop on 2026-12-29.
-- No model was called.
+- The merged and pinned workflows have not run in Actions.
+- The transcript and tracker adapters pass fixtures written for this repository. Neither has read a file exported from a real workspace.
+- The drawing file has not been opened in Excalidraw. The Scoop manifest, the JetBrains file, the Docs picker, the Shortcuts recipe and the Project packs have not been run where they are meant to run. The fish completion was not loaded.
+- The gallery and the language examples were written by Claude in one pass each. No person has reviewed them, and no native speaker has read the translations.
+- No week of page views is recorded yet, so no page has been named for retirement.
 
-## Help wanted
-
-Run one prompt, then [send the device and a screenshot](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=widget-brief.yml). That is what turns `ready` into `tested`.
-
-## Install
+## Upgrade
 
 ```bash
-npx pm-claude-skills add pm-widgets
+npx pm-claude-skills@latest add
 ```
+
+The Python package is `pm-skills` 0.75.0.

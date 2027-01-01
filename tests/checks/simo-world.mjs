@@ -32,7 +32,7 @@ const read = (...p) => readFileSync(join(root, ...p), 'utf8');
 
   // Honesty: what has not been run or used is said to be so.
   expect('the ledger says what is not tested', /## What is not tested/.test(ledger) && /Any page on a phone/.test(ledger) && /every example is invented/.test(ledger));
-  expect('the action, the extension, the add-in and the mini program each say they are untested', ['action/simo-check/README.md', 'extension-simo/README.md', 'integrations/word-simo/README.md', 'integrations/wechat-miniprogram-simo/README.md'].every((f) => /untested/.test(read(f))));
+  expect('the action, the extension, the add-in and the mini program each say they are untested', ['action/simo-check/README.md', 'integrations/browser-simo/README.md', 'integrations/word-simo/README.md', 'integrations/wechat-miniprogram-simo/README.md'].every((f) => /untested/.test(read(f))));
   expect('the formats say what they do not prove', /not a lock/.test(read('docs', 'simo', 'PAUSE.md')) && /Anyone can make a key/.test(read('docs', 'simo', 'SEAL.md')));
   expect('the kits say nothing has happened yet', ['No event has been held', 'No chapter exists', 'No panel about any news story has been made', 'Nothing has been carved or made', 'No one has signed'].every((s) => read('docs', 'simo', 'KITS.md').includes(s)));
   expect('the empty data files are still empty, or the pages that show them must change', JSON.parse(read('data', 'simo', 'guestbook.json')).entries.length === 0 && JSON.parse(read('data', 'simo', 'mistake-counts.json')).contributions.length === 0);

@@ -72,5 +72,5 @@ Two or three bullets: what to tap "Allow" for, which platform difference applies
 - "Help me plan a home screen widget for my reading streak"
 - "Make a widget brief for my to-do list"
 
-<!-- pm-claude-skills v98.1.0 | skill: widget-brief | source: skills/widget-brief/SKILL.md | sha256: 855d77c2e830c3d3cc1eb69391f680e2f6975f8822fdac8a6a05e6678d687659 | licence: MIT
+<!-- pm-claude-skills v98.2.0 | skill: widget-brief | source: skills/widget-brief/SKILL.md | sha256: 855d77c2e830c3d3cc1eb69391f680e2f6975f8822fdac8a6a05e6678d687659 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->
