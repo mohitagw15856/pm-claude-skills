@@ -12,6 +12,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadSkills } from './lib/skill-corpus.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const reportOnly = process.argv.includes('--report');
@@ -21,7 +22,12 @@ const tok = (s) => (String(s || '').toLowerCase().match(/[a-z0-9]+/g) || []).fil
 const bag = (s) => new Set(tok(s));
 function jaccard(a, b) { let inter = 0; for (const x of a) if (b.has(x)) inter++; const uni = a.size + b.size - inter; return uni ? inter / uni : 0; }
 
-const skills = (JSON.parse(readFileSync(join(root, 'web', 'skills.json'), 'utf8')).skills) || [];
+// web/skills.json is built at deploy and is not tracked, so the monthly run on a fresh checkout
+// has none: read the SKILL.md files instead. Matching needs only a name, a title and a line.
+const skillsJson = join(root, 'web', 'skills.json');
+const skills = existsSync(skillsJson)
+  ? (JSON.parse(readFileSync(skillsJson, 'utf8')).skills || [])
+  : loadSkills(root).filter((s) => !s.fm.deprecated).map((s) => ({ name: s.name, title: s.fm.title || s.name.replace(/-/g, ' '), description: s.description }));
 const skillBags = skills.map((s) => ({ name: s.name, title: s.title, bag: bag([s.name, s.title, s.summary || s.description || '', (s.keywords || []).join(' ')].join(' ')) }));
 
 const requests = JSON.parse(readFileSync(join(root, 'data', 'skill-requests.json'), 'utf8')).requests || [];

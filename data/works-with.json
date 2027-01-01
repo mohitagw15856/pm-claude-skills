@@ -50,6 +50,9 @@
     {"id": "law-trackers", "name": "Feishu, WPS and Excel trackers", "kind": "docs", "what": "Blank notice, variation and payment trackers whose columns match what three legal skills write."},
     {"id": "sheets", "name": "Spreadsheets", "kind": "docs", "what": "Run a skill down a column of a CSV from any spreadsheet, or as a formula in Google Sheets."},
     {"id": "wechat-miniprogram-simo", "name": "思墨帮你查 (WeChat mini program)", "kind": "china", "what": "The source of a mini program that runs Simo's sums checks on a pasted paper, on the phone. Not yet opened in WeChat DevTools."},
+    {"id": "jetbrains", "name": "JetBrains IDEs", "kind": "editor", "what": "Five External Tools entries that run the command-line tool from IntelliJ, PyCharm or WebStorm. Not yet loaded in an IDE."},
+    {"id": "scoop", "name": "Scoop (Windows)", "kind": "editor", "what": "Install the command-line tool on Windows with one Scoop command. Not yet run on Windows."},
+    {"id": "browser-simo", "name": "Ask Simo in the browser", "kind": "docs", "what": "A browser extension that checks the sums and dates on the page you are reading. Not yet loaded in a browser."},
     {"id": "word-simo", "name": "Ask Simo for Word", "kind": "docs", "what": "A Word add-in with one button that checks the sums in the open document. Not yet loaded in Word."}
   ]
 }

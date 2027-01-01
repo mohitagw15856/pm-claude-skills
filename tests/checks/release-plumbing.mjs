@@ -47,7 +47,9 @@ const onRelease = (y) => {
 };
 const release = readFileSync(join(wf, 'release.yml'), 'utf8');
 const called = [...release.matchAll(/uses:\s*\.\/\.github\/workflows\/([\w.-]+\.yml)/g)].map((m) => m[1]);
-assert.ok(called.length >= 10, `release.yml calls ${called.length} workflows`);
+// Eight since v98.2.0: the four ModelScope publishers became one workflow with four jobs.
+assert.ok(called.length >= 8, `release.yml calls ${called.length} workflows`);
+assert.ok(called.includes('publish-modelscope.yml'), 'release.yml still publishes to ModelScope');
 for (const f of called) {
   const y = readFileSync(join(wf, f), 'utf8');
   assert.match(y, /^\s{2}workflow_call:/m, `${f} can be called`);

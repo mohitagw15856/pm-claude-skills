@@ -137,5 +137,5 @@ Hi [Investor names or "all"],
 
 Run this skill in your browser: https://mohitagw15856.github.io/pm-claude-skills/skill/investor-update.html
 
-<!-- pm-claude-skills v98.1.0 | skill: investor-update | source: skills/investor-update/SKILL.md | sha256: dba90e51dea657975fa2bc2f763382567847cb5cd1a825c915814625b880a65f | licence: MIT
+<!-- pm-claude-skills v98.2.0 | skill: investor-update | source: skills/investor-update/SKILL.md | sha256: dba90e51dea657975fa2bc2f763382567847cb5cd1a825c915814625b880a65f | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

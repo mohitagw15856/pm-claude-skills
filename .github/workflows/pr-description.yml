@@ -29,7 +29,7 @@ jobs:
     steps:
       - name: Check for API key and an empty PR body
         id: gate
-        uses: actions/github-script@v9
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
         with:
           script: |
             const hasKey = !!process.env.ANTHROPIC_API_KEY;
@@ -40,7 +40,7 @@ jobs:
 
       - name: Checkout
         if: steps.gate.outputs.go == 'true'
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with: { fetch-depth: 0 }
 
       - name: Collect the diff
@@ -66,7 +66,7 @@ jobs:
 
       - name: Update the PR body
         if: steps.gate.outputs.go == 'true'
-        uses: actions/github-script@v9
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
         env:
           BODY: ${{ steps.skill.outputs.result }}
         with:

@@ -9,6 +9,36 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+## [98.2.0] - First run, and a tidier house - 2027-01-01
+
+No skill was added, changed or removed. Thirty-five items in one pull request; each has a row with its honest status in [docs/THIRTY-FIVE.md](docs/THIRTY-FIVE.md).
+
+### Added
+- **Ten commands for the first five minutes**, none of which calls a model: `have` (skills by the material you hold), `ready` (what a skill needs), `sample` (a made-up input to try it on), `clean` (a Zoom, Teams or Meet transcript into clean turns), `tracker` (a Jira or Linear CSV into sprint history), `excalidraw` (arrows into a drawing file), `pptx` (an outline into slides), `project` (a Claude Project starter pack for nine roles), `completion` (zsh, bash, fish) and `labs`. Guide: [docs/TRY-IT.md](docs/TRY-IT.md).
+- **Seventeen made-up sample inputs** in `examples/inputs/`, and an index of skills [by material](docs/BY-MATERIAL.md).
+- **A public-document gallery**: three skills run on documents anyone can open, with the source linked. [docs/PUBLIC-GALLERY.md](docs/PUBLIC-GALLERY.md).
+- **Example outputs in nine more languages**, one each, in `examples/i18n/`. None has been read by a native speaker, and each file says so.
+- **The public Agent Skills specification, measured**: every skill folder meets its required rules. [docs/AGENT-SKILLS-SPEC.md](docs/AGENT-SKILLS-SPEC.md).
+- **Break a skill**: what counts as a wrong answer, how to report one, and a board. Credit only; no money is promised. [docs/BOUNTY.md](docs/BOUNTY.md).
+- **Three stage lenses** as output styles (startup, scale-up, enterprise); a Scoop manifest for Windows; JetBrains External Tools; a Google Docs skill picker; a keyless Apple Shortcuts recipe; a tldr page; a week-long widget diary.
+- **Upkeep scripts**: `repo-census` (what nothing calls, reads or links to, with a ratchet), `pin-actions`, `bump-version`, `page-views`, `build-idea-ledger` and `check-agent-skills-spec`. Pages: [CENSUS](docs/CENSUS.md), [LEDGER](docs/LEDGER.md), [PAGE-VIEWS](docs/PAGE-VIEWS.md), [KEEP-OR-CUT](docs/KEEP-OR-CUT.md).
+
+### Changed
+- **Every third-party action is pinned to a commit**: 206 references, with the tag kept as a comment so Dependabot still proposes updates.
+- **Workflows merged, 79 to 73**: four ModelScope publishers into one, three SkillBench workflows into one, two China mirrors into one. Triggers and steps are the same.
+- **`extension-simo/` moved to `integrations/browser-simo/`.**
+- **The registry check** no longer refuses the maintainer's own entry for sharing a name with a curated skill.
+- **The gap miner** reads the skill files when the built index is absent, which is what failed the weekly "Grow the library" run.
+- **The Homebrew formula** points at 97.0.0, the newest version on npm; it had been at 91.0.0. `update-formula` now writes the Scoop manifest too.
+
+### Removed
+- `scripts/add-plugin-json.sh` and `scripts/setup-marketplace.sh`: one-off bootstrap scripts from April 2026 that committed and pushed.
+
+### Not tested
+- The merged and pinned workflows have not run in Actions. The adapters have passed fixtures written for this repository and not a file exported from a real workspace. The drawing file has not been opened in Excalidraw. The Scoop manifest, the JetBrains file, the Docs picker, the Shortcuts recipe and the Project packs have not been run where they are meant to run. The fish completion was not loaded. No page-view week is recorded yet.
+- The gallery and the language examples were written by Claude in one pass and reviewed by nobody.
+- Four of the thirty-five ideas described something that was already here, and seven were built only in part. The ledger says which.
+
 ## [98.1.0] - Sixty-five widget prompts - 2026-12-29
 
 No skill was added, changed or removed.

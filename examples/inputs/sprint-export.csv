@@ -1,0 +1,16 @@
+Issue key,Summary,Issue Type,Status,Status Category,Custom field (Story Points),Sprint,Sprint,Resolved
+CHK-201,Guest checkout single page,Story,Done,Done,8,Checkout Sprint 21,,2026-02-06
+CHK-202,Postcode lookup behind flag,Story,Done,Done,5,Checkout Sprint 21,,2026-02-05
+CHK-203,Saved card step,Story,Done,Done,8,Checkout Sprint 21,Checkout Sprint 22,2026-02-19
+CHK-204,Fix double event on Android,Bug,Done,Done,3,Checkout Sprint 21,,2026-02-04
+CHK-205,Tax breakdown on confirmation,Story,Done,Done,5,Checkout Sprint 22,,2026-02-18
+CHK-206,Error state copy,Task,Done,Done,2,Checkout Sprint 22,,2026-02-13
+CHK-207,Address form validation,Story,Done,Done,5,Checkout Sprint 22,Checkout Sprint 23,2026-03-04
+CHK-208,Apple Pay spike,Task,Won't Do,Done,3,Checkout Sprint 22,,2026-02-17
+CHK-209,Order summary redesign,Story,Done,Done,8,Checkout Sprint 23,,2026-03-05
+CHK-210,Promo code field,Story,Done,Done,5,Checkout Sprint 23,,2026-03-03
+CHK-211,Basket persistence,Story,In Progress,In Progress,8,Checkout Sprint 23,Checkout Sprint 24,
+CHK-212,Checkout load time under 2s,Story,Done,Done,5,Checkout Sprint 24,,2026-03-18
+CHK-213,Refund status page,Story,Done,Done,3,Checkout Sprint 24,,2026-03-19
+CHK-214,Currency switcher,Story,To Do,To Do,8,Checkout Sprint 24,,
+CHK-215,Accessibility pass on forms,Task,Done,Done,3,Checkout Sprint 24,,2026-03-20

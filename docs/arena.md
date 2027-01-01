@@ -16,7 +16,7 @@ The Arena starts empty. Nothing is seeded, estimated or copied from elsewhere.
 ## Enter with GitHub Actions (recommended)
 
 1. Fork the repository. In the fork, add these secrets: `BYO_API_KEY` (your endpoint's key), `BYO_BASE_URL` (any OpenAI-compatible base URL, such as `https://my-host.example/v1`; leave it out for OpenAI itself), and `BYO_JUDGE_KEY` (an Anthropic key for the pinned judge).
-2. In the fork, run the **SkillBench (bring your model)** workflow. Give the model id your endpoint expects. If an agent sits behind the endpoint, add a label such as `My agent 2.1`.
+2. In the fork, run the **SkillBench** workflow with the set `byo`. Give the model id your endpoint expects. If an agent sits behind the endpoint, add a label such as `My agent 2.1`.
 3. Download the `skillbench-community-result` artifact. It holds `skillbench/community/<model>.json` and the saved outputs.
 4. Open a pull request here that adds only that JSON file.
 

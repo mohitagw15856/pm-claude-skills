@@ -1,0 +1,6 @@
+ID,Title,Status,Estimate,Cycle Number,Cycle Name,Created,Completed,Canceled,Assignee
+LIN-1,Onboarding checklist,Done,5,1,Cycle 1,2026-03-30,2026-04-03,,ana@example.com
+LIN-2,Invite flow,Done,3,1,Cycle 1,2026-03-30,2026-04-05,,tom@example.com
+LIN-3,Empty states,In Progress,5,1,Cycle 1,2026-03-31,,,ana@example.com
+LIN-4,Dark mode,Canceled,8,2,Cycle 2,2026-04-13,,2026-04-15,tom@example.com
+LIN-5,Billing page copy,Done,2,2,Cycle 2,2026-04-13,2026-04-17,,ana@example.com

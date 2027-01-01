@@ -45,23 +45,8 @@ jobs:
     secrets: inherit
 
   modelscope:
-    name: ModelScope dataset
+    name: ModelScope (dataset, skills, studio, model)
     uses: ./.github/workflows/publish-modelscope.yml
-    secrets: inherit
-
-  modelscope-skills:
-    name: ModelScope skills
-    uses: ./.github/workflows/publish-modelscope-skills.yml
-    secrets: inherit
-
-  modelscope-studio:
-    name: ModelScope studio
-    uses: ./.github/workflows/publish-modelscope-studio.yml
-    secrets: inherit
-
-  modelscope-model:
-    name: ModelScope model
-    uses: ./.github/workflows/publish-modelscope-model.yml
     secrets: inherit
 
   dataset:

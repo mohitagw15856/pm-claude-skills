@@ -86,10 +86,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Set up Node
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '24'
 
@@ -188,7 +188,7 @@ jobs:
       - name: Sign the release bundle and the registry (build provenance)
         id: sign
         continue-on-error: true
-        uses: actions/attest-build-provenance@v4
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4
         with:
           subject-path: 'web/releases/*.tar.gz, web/releases/*.sbom.cdx.json, web/registry/registry.json'
       - name: Record whether this deploy was signed
@@ -326,7 +326,7 @@ jobs:
           grep -q "${SHA:0:12}" web/sw.js
 
       - name: Configure Pages
-        uses: actions/configure-pages@v6
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
 
       # The large demo recordings live on the media branch, not on main. Copy them in
       # so their site URLs (…/docs-assets/<name>.webp) keep working. Never overwrites a
@@ -351,7 +351,7 @@ jobs:
           node scripts/build-mcpb.mjs --out web/downloads/pm-skills.mcpb
 
       - name: Upload web/ as Pages artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: web
           # For web/.well-known/ (the agent-skills.json discovery file); web/ has no other dotfiles.
@@ -366,7 +366,7 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
 
   # Tell Baidu and IndexNow (Bing, Yandex and others) about new pages once they are
   # live. Each engine is skipped without its secret; a failed ping only warns.
@@ -377,8 +377,8 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '24'
       - name: Push the sitemap to search engines

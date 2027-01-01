@@ -29,8 +29,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '24'
 
@@ -50,7 +50,7 @@ jobs:
 
       # main is protected (requires PRs), so open a PR instead of pushing directly.
       - name: Open a PR with the launch draft
-        uses: peter-evans/create-pull-request@v8
+        uses: peter-evans/create-pull-request@9f65713476493cc4f5e5936bffc153e912e103d6 # v8
         with:
           add-paths: docs/launch-drafts
           branch: launch-posts-draft

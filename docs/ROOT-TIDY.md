@@ -14,6 +14,12 @@ The top level had 125 tracked entries. A first tidy moved 11 of them, leaving 11
 
 Every relative link to and from these was rewritten by script, and a before-and-after scan found no link that the move broke. Links from outside the repository to the old paths will now fail; GitHub does not redirect a moved file.
 
+## Moved since
+
+| When | Was | Now | Why |
+|---|---|---|---|
+| v98.2.0 | `extension-simo/` | `integrations/browser-simo/` | It sits with the other Simo surfaces (the Word add-in and the mini program), and only its generator and one test named the path. The top level is now 113. |
+
 ## Why the rest stays, for now
 
 | Reason | Entries | Examples |
@@ -23,7 +29,7 @@ Every relative link to and from these was rewritten by script, and a before-and-
 | **Installed copies or other sites fetch it by address.** The registry, the plugin marketplace, exports and published schemas are read from `main` by URL. | 12 | `plugins`, `exports`, `community`, `packs`, `spec`, `skillspec`, `conformance`, `sponsors.json`, `SKILLS.md`, `SKILLSPEC.md`, `COMMUNITY-SKILLS.md`, `SPONSORS.md` |
 | **A workflow names the path.** These can move, but the workflow's path filter must move in the same change, and workflow triggers are left alone outside a planned change. | 19 | `cockpit`, `credentials`, `design-system`, `firm-sessions`, `newsletters`, `proposals`, `seasons`, `site`, `skill-releases`, `skill-dupes-allow.json`, `web-budget.json`, `DISAMBIGUATION.md`, `EVOLUTION.md`, `SKILL-CUP.md`, `dataset`, `training`, `skillbench`, `python`, `tools-pkg` |
 | **It is part of the offline bundle's layout.** The bundle copies these to its own top level, and their links are written for that. | 3 | `PACKS.md`, `JOURNEYS.md`, `OFFLINE-README.md` |
-| **Nothing holds it; it was not reached this time.** | 23 | `action`, `assets`, `config`, `docs`, `evals`, `examples`, `extension`, `extension-simo`, `vscode-extension`, `hooks`, `i18n`, `integrations`, `journeys`, `mcp-remote`, `newsletter`, `overlays`, `print`, `scripts`, `starters`, `tests`, `QUICKSTART.md`, `ROADMAP.md`, `SKILL-AUTHORING-STANDARD.md` |
+| **Nothing holds it; it was not reached this time.** | 22 | `action`, `assets`, `config`, `docs`, `evals`, `examples`, `extension`, `vscode-extension`, `hooks`, `i18n`, `integrations`, `journeys`, `mcp-remote`, `newsletter`, `overlays`, `print`, `scripts`, `starters`, `tests`, `QUICKSTART.md`, `ROADMAP.md`, `SKILL-AUTHORING-STANDARD.md` |
 
 The counts are a reading of the tree on 2026-12-28, not a generated figure. Several of the last row belong at the top in any layout (`docs`, `scripts`, `tests`, `evals`, `integrations`).
 
@@ -31,6 +37,6 @@ The counts are a reading of the tree on 2026-12-28, not a generated figure. Seve
 
 1. **A second tidy at [v100](V100.md)** for the workflow-held row: move each folder and its path filter in one change, and run the workflow once by hand to see it still fires.
 2. **A layout decision for the package.** Getting much below 80 means moving what ships in npm, which needs a major version of the CLI that reads both the old and the new paths for a while.
-3. **One home for extensions** (`extension`, `extension-simo`, `vscode-extension`) and one for newsletters (`newsletter`, `newsletters`), which are two folders by accident.
+3. **One home for extensions** (`extension`, `vscode-extension`; `extension-simo` moved in v98.2.0) and one for newsletters (`newsletter`, `newsletters`), which are two folders by accident.
 
 Until then, [REPO-MAP.md](REPO-MAP.md) is the guide to what you can ignore.

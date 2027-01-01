@@ -1,0 +1,11 @@
+Issue key,Summary,Issue Type,Status,Status Category,Custom field (Story Points),Sprint,Sprint,Resolved
+PAY-101,"Card form, mobile layout",Story,Done,Done,5,Payments Sprint 11,,2026-03-06
+PAY-102,Refund webhook,Story,Done,Done,8,Payments Sprint 11,,2026-03-10
+PAY-103,3DS retry,Story,Done,Done,8,Payments Sprint 11,Payments Sprint 12,2026-03-24
+PAY-104,"Ledger export, CSV",Story,Done,Done,5,Payments Sprint 12,,2026-03-25
+PAY-105,Dispute inbox,Story,In Progress,In Progress,8,Payments Sprint 12,Payments Sprint 13,
+PAY-106,Fix rounding on refunds,Bug,Done,Done,2,Payments Sprint 12,,2026-03-20
+PAY-107,Apple Pay button,Story,Won't Do,Done,5,Payments Sprint 13,,2026-04-02
+PAY-108,Receipt email copy,Task,Done,Done,3,Payments Sprint 13,,2026-04-07
+PAY-109,Chargeback report,Story,To Do,To Do,,Payments Sprint 13,,
+PAY-110,Spike: bank transfers,Task,To Do,To Do,3,,,

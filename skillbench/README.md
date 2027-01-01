@@ -49,7 +49,7 @@ ANTHROPIC_API_KEY=… OPENAI_API_KEY=… GEMINI_API_KEY=… \
 node skillbench/run-skillbench.mjs --lineup current --dry-run   # the four current Claude models, with list prices
 ```
 
-Results append to [`results.json`](results.json) (per-model, per-task, bare + skilled + judge scores, with harness + judge versions). The **Run SkillBench** GitHub Action (manual dispatch) produces official runs.
+Results append to [`results.json`](results.json) (per-model, per-task, bare + skilled + judge scores, with harness + judge versions). The **SkillBench** GitHub Action (manual dispatch) produces official runs.
 
 ## Launch-day verdicts
 
@@ -73,7 +73,7 @@ node scripts/build-modelbench.mjs --results skillbench/results-zh.json \
   --tasks skillbench/tasks-zh.json --out web/modelbench-zh.json
 ```
 
-Model ids pick the provider by prefix: `deepseek-*` (DEEPSEEK_API_KEY), `qwen-*` (DASHSCOPE_API_KEY), `kimi-*` or `moonshot-*` (MOONSHOT_API_KEY), `glm-*` (ZHIPU_API_KEY) and `doubao-*` (ARK_API_KEY). In CI, add those keys as repository secrets and run the **Run SkillBench (Chinese task set)** workflow. Provider model names change often; use the current id from each provider's console.
+Model ids pick the provider by prefix: `deepseek-*` (DEEPSEEK_API_KEY), `qwen-*` (DASHSCOPE_API_KEY), `kimi-*` or `moonshot-*` (MOONSHOT_API_KEY), `glm-*` (ZHIPU_API_KEY) and `doubao-*` (ARK_API_KEY). In CI, add those keys as repository secrets and run the **SkillBench** workflow with the set `zh`. Provider model names change often; use the current id from each provider's console.
 
 ## The State of Professional AI report
 

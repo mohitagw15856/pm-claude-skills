@@ -2,6 +2,18 @@
 
 The most recent additions, in full. Every release is in the [changelog](../CHANGELOG.md).
 
+## First run, and a tidier house (v98.2.0)
+
+Thirty-five items, each with its status in [the ledger](THIRTY-FIVE.md). No skill was added.
+
+- **Start from what you hold.** `have transcript` lists the skills that ask for one, `ready <skill>` says what to have to hand, `sample <skill>` prints a made-up input. [Try it](TRY-IT.md).
+- **Real exports in.** `clean` reads a Zoom, Teams or Meet transcript; `tracker` reads a Jira or Linear CSV and works out sprint history. Neither calls a model.
+- **Files out.** `excalidraw` and `pptx`.
+- **In Claude itself.** `project <role>` writes a [Claude Project starter pack](CLAUDE-PROJECTS.md) for nine roles.
+- **Checkable examples.** [Three skills run on public documents](PUBLIC-GALLERY.md), and one example in each of nine more languages.
+- **A tidier house.** Every action pinned to a commit, 79 workflows down to 73, a [census](CENSUS.md) of what nothing uses, [one ledger](LEDGER.md) for every batch, and [what is kept and what is cut](KEEP-OR-CUT.md).
+- **Not tested:** the merged workflows in Actions; the adapters on a real export; the Windows, JetBrains, Google Docs and Shortcuts pieces where they run. Nobody has reviewed the gallery or the language examples.
+
 ## Sixty-five widget prompts (v98.1.0)
 
 - **Fifty more prompts for Claude widgets**, which makes [65](widgets/README.md), in folders by theme: an agent that reports each morning, time left in the day, one flashcard, "go outside?", star velocity, a one-tap counter, China's working weekends, and a rota from a shared sheet.

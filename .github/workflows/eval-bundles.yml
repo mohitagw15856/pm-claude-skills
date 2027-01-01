@@ -54,10 +54,10 @@ jobs:
     timeout-minutes: 50
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Set up Node
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '24'
 
@@ -114,7 +114,7 @@ jobs:
       - name: Open a PR with the refreshed results
         if: ${{ github.event.inputs.mode == 'evaluate' && steps.pick.outputs.bundles != '' }}
         id: cpr
-        uses: peter-evans/create-pull-request@v8
+        uses: peter-evans/create-pull-request@9f65713476493cc4f5e5936bffc153e912e103d6 # v8
         with:
           add-paths: evals/results.json
           branch: eval-bundles-results

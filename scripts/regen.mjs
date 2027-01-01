@@ -69,6 +69,12 @@ export const GENERATORS = [
   'scripts/build-simo-world.mjs',
   'scripts/build-simo-office.mjs',
   'scripts/build-sponsor-house.mjs',
+  // The try-it kit's index, and the upkeep pages. The census goes last: it counts what the others wrote.
+  'scripts/build-materials.mjs',
+  'scripts/check-agent-skills-spec.mjs',
+  'scripts/build-idea-ledger.mjs',
+  'scripts/page-views.mjs',
+  'scripts/repo-census.mjs',
 ];
 
 function main() {

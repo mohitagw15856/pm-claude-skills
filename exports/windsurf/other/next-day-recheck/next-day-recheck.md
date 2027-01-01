@@ -69,5 +69,5 @@ Add the branch actually used if known, the next step, and what awaits teacher ap
 - “Here is yesterday's Recheck brief. What can I put on the board in six minutes?”
 - “We tried both questions. Here are the two anonymous tallies. What still needs checking?”
 
-<!-- pm-claude-skills v98.1.0 | skill: next-day-recheck | source: skills/next-day-recheck/SKILL.md | sha256: 101b48afddd63d1500d39abd2230b8dd78b633ddd677be5e698ebd307ef00306 | licence: MIT
+<!-- pm-claude-skills v98.2.0 | skill: next-day-recheck | source: skills/next-day-recheck/SKILL.md | sha256: 101b48afddd63d1500d39abd2230b8dd78b633ddd677be5e698ebd307ef00306 | licence: MIT
      verify: this hash is published at https://mohitagw15856.github.io/pm-claude-skills/.well-known/agent-skills.json -->

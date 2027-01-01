@@ -1,0 +1,10 @@
+Priya Nair  0:00
+Thanks for joining. Um, today is about the export feature.
+
+Tom Becker  0:14
+We agreed one thing: ship the export first.
+Note: finance needs it by month end.
+
+[01:05] Ana Ruiz: I can take the API work.
+Priya Nair (1:20):
+Good. Let us close there.
