@@ -2,10 +2,6 @@
   "_comment": "The monthly Skill Cup. Entries are scored by scripts/score-cup-entry.mjs (via the skill-cup workflow) and the month is closed by scripts/close-skill-cup.mjs. Themes are taken from the front of the queue each month. Never edit a closed cup.",
   "themes": [
     {
-      "theme": "Caring for someone",
-      "brief": "Skills for unpaid carers: appointments, benefits forms, care plans, talking to doctors and care homes."
-    },
-    {
       "theme": "Trades and site work",
       "brief": "Skills for electricians, plumbers and builders: quotes, variations, snagging lists, safety paperwork."
     },
@@ -63,6 +59,15 @@
       "brief": "Skills for classroom teachers: lesson plans, parent emails, report comments, behaviour plans, marking rubrics.",
       "opens": "2026-12-01",
       "closes": "2026-12-31",
+      "entries": [],
+      "winner": "none"
+    },
+    {
+      "month": "2027-01",
+      "theme": "Caring for someone",
+      "brief": "Skills for unpaid carers: appointments, benefits forms, care plans, talking to doctors and care homes.",
+      "opens": "2027-01-01",
+      "closes": "2027-01-31",
       "entries": [],
       "winner": null
     }
