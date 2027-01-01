@@ -15,7 +15,7 @@ const throws = (fn) => { try { fn(); return false; } catch { return true; } };
 
 // Sponsor block
 const sb = await load('scripts/build-sponsor-block.mjs');
-const main = (name, extra = {}) => ({ name, placement: 'readme-banner', since: '2026-11-25', banner: { href: `https://${name}.example/?a=1&b=2`, light: 'assets/sponsors/focusee-light.png', dark: 'assets/sponsors/focusee-dark.png', alt: name, width: 830 }, ...extra });
+const main = (name, extra = {}) => ({ name, placement: 'readme-banner', since: '2026-11-25', banner: { href: `https://${name}.example/?a=1&b=2`, light: 'assets/sponsors/example-light.png', dark: 'assets/sponsors/example-dark.png', alt: name, width: 830 }, ...extra });
 const text = (name, extra = {}) => ({ name, placement: 'readme-text', url: `https://${name}.example/`, text: 'search results as an API', since: '2026-12-01', ...extra });
 const withText = sb.render([main('alpha')], { text: [text('Beta Co')] });
 ok('the text row sits between the logos and the open-places line', /<\/p>\n<p align="center"><sub>Also supported by: <a href="https:\/\/Beta%20Co\.example\/">Beta Co<\/a>, search results as an API<\/sub><\/p>\n<p align="center"><sub>Main sponsors:/.test(withText), withText);

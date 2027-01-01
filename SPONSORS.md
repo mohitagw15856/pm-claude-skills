@@ -5,18 +5,9 @@ This library is free and MIT-licensed. Sponsorship pays for the work that keeps 
 - **Companies:** the placements below put your product in front of the people who use this library. To book one, email **[mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills)**.
 - **Individuals:** **[become a sponsor on GitHub](https://github.com/sponsors/mohitagw15856)** or **[buy me a coffee](https://www.buymeacoffee.com/mohit15856)**.
 
-## Current sponsor
+## Current sponsors
 
-<p>
-  <a href="https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=sponsors_page">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/focusee-dark.png">
-      <img src="assets/sponsors/focusee-light.png" alt="FocuSee: Record Better Software Demos and Tutorials with Auto-Editing" width="415">
-    </picture>
-  </a>
-</p>
-
-**FocuSee** is a main sponsor at the top of the README. It went live on 25 November 2026. One of the three main sponsor places is taken; two are open.
+There is no main sponsor at present. All three main sponsor places at the top of the README are open.
 
 ## Who you reach
 
@@ -88,7 +79,7 @@ Placements can be combined. A natural pairing is a main sponsor place with a spo
 
 ## Terms
 
-- **Fixed term.** A slot runs for a term agreed up front, normally one month from the day it goes live, and carries its month in the repository history, for example "Add FocuSee sponsor banner (Nov 2026)".
+- **Fixed term.** A slot runs for a term agreed up front, normally one month from the day it goes live, and carries its month in the repository history.
 - **Three main sponsors at most.** The top of the README never carries more than three logos. They are shown at equal size, with no rotation inside a term. A line under the logos says how many places are open.
 - **How the row is drawn.** One main sponsor is shown as a full-width banner. With two or three, the logos share the row: about 400 pixels wide each for two, about 260 each for three.
 - **Sponsors who joined under the earlier terms.** A term agreed when the top of the README was sold to a single sponsor keeps that position to itself until the term ends, unless the sponsor agrees to share it sooner.

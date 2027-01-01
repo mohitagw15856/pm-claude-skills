@@ -99,8 +99,6 @@ PM Skills에는 기획, 개발, 데이터, 디자인, 마케팅, 영업, 인사,
 
 **예약 및 가격 문의:** [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills)으로 메일을 보내 주세요. 기간, 매달 받는 보고서, 후원 스킬 규칙은 **[SPONSORS.md](SPONSORS.md)**(영문)에 있습니다. 개인은 [GitHub Sponsors](https://github.com/sponsors/mohitagw15856)로 후원할 수 있습니다.
 
-현재 후원사: **[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=readme_sponsor_section)**, 2026년 11월 25일부터.
-
 ## 참여하기
 
 - 한국 실정에 맞지 않는 스킬이 있나요? 한국어로 [Issue](https://github.com/mohitagw15856/pm-claude-skills/issues)를 열어 주세요

@@ -10,9 +10,9 @@ Each thing below was looked for by name in every other tracked file (generated e
 | Data files in `data/` | 78 | 0 |
 | Top-level pages in `docs/` | 150 | 9 |
 | CLI command files in `bin/` | 37 | 23 with no test, 4 in neither the help nor a doc |
-| Media files of 300 KB or more | 15 (9.6 MB) | 0 |
+| Media files of 300 KB or more | 14 (9.2 MB) | 0 |
 | Workflows | 73 | see `node scripts/workflow-health.mjs` |
-| Tracked files | 12976 | |
+| Tracked files | 12974 | |
 
 `npm run check` fails if any figure in the right-hand column, or the workflow count, goes up. To lower one, remove the thing or give it a caller, then run `node scripts/repo-census.mjs`.
 
@@ -140,7 +140,6 @@ Removing a file from the tree does not shrink a clone: the history keeps it. A n
 - `web/docs-assets/playground.png (425 KB)`
 - `web/docs-assets/brain.png (377 KB)`
 - `docs/readme-assets/poster-zh.png (369 KB)`
-- `assets/sponsors/focusee-dark.png (331 KB)`
 - `web/docs-assets/showcase/boardroom.png (321 KB)`
 - `web/docs-assets/showcase/artifacts.png (312 KB)`
 - `web/docs-assets/showcase/xray.png (309 KB)`

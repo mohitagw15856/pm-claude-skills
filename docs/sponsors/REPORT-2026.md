@@ -19,7 +19,7 @@ No ledger lines are published for this year. Income and spending have not been e
 
 ## Who was on the door
 
-- FocuSee, since 2026-11-25
+- FocuSee, from 2026-11-25; the placement was removed on 2027-01-01
 
 ## What is next
 

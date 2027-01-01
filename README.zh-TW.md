@@ -241,8 +241,6 @@ cp -r pm-claude-skills/skills-i18n/zh-TW/tw-labour-standards ~/.claude/skills/
 
 **預訂或詢價：** 來信 [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills)。期限、每月回報給你的數據報告，以及贊助技能的規則，請見 **[SPONSORS.md](SPONSORS.md)**（英文）。個人可以透過 [GitHub Sponsors](https://github.com/sponsors/mohitagw15856) 贊助。
 
-目前贊助方：**[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=readme_sponsor_section)**，自 2026 年 11 月 25 日起。
-
 ## 參與貢獻
 
 - 某個技能不符合香港或台灣的實際情況？用繁體中文開 [Issue](https://github.com/mohitagw15856/pm-claude-skills/issues) 就好

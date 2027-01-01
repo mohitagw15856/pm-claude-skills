@@ -9,6 +9,9 @@ each new wave of skills bumps the **major** version, extensions and fixes bump
 
 ## [Unreleased]
 
+### Removed
+- **The FocuSee sponsor placement.** Its term has ended and was not renewed. The banner, the sponsor pages, the click-counter link and the logo files are gone; all three main sponsor places are open. The 2026 sponsor report keeps its figures as a record.
+
 ## [98.2.0] - First run, and a tidier house - 2027-01-01
 
 No skill was added, changed or removed. Thirty-five items in one pull request; each has a row with its honest status in [docs/THIRTY-FIVE.md](docs/THIRTY-FIVE.md).

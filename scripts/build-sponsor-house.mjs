@@ -168,7 +168,7 @@ ${spent.length ? spent.map((l) => `- ${l.month}: ${l.amount} for ${l.what}`).joi
 
 ## Who was on the door
 
-${main.length ? main.map((s) => `- ${s.name}, since ${s.since}`).join('\n') : '- Nobody.'}
+${(() => { const past = (json('data/sponsors/house.json').past || []).filter((p) => Number(p.since.slice(0, 4)) <= year && Number(p.removed.slice(0, 4)) >= year); const lines = [...main.map((s) => `- ${s.name}, since ${s.since}`), ...past.map((p) => `- ${p.name}, from ${p.since}; the placement was removed on ${p.removed}`)]; return lines.length ? lines.join('\n') : '- Nobody.'; })()}
 
 ## What is next
 

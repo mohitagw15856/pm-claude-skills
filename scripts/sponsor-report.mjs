@@ -7,7 +7,7 @@
 // owner-only). npm downloads come from the public npm API.
 //
 //   node scripts/sponsor-report.mjs                               record traffic, print this month
-//   node scripts/sponsor-report.mjs --month 2026-11 --sponsor FocuSee
+//   node scripts/sponsor-report.mjs --month 2026-11 --sponsor "Sponsor name"
 //   node scripts/sponsor-report.mjs --month 2026-11 --out report.md
 //   node scripts/sponsor-report.mjs --no-fetch --month 2026-11    report from the log only
 //   node scripts/sponsor-report.mjs --update-docs                 also refresh the reach table in SPONSORS.md and every README language

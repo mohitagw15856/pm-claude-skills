@@ -41,25 +41,7 @@
       ]
     }
   ],
-  "sponsors": [
-    {
-      "name": "FocuSee",
-      "url": "https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=site_wall",
-      "logo": "https://raw.githubusercontent.com/mohitagw15856/pm-claude-skills/main/assets/sponsors/focusee-light.png",
-      "tier": "Main sponsor",
-      "placement": "readme-banner",
-      "since": "2026-11-25",
-      "banner": {
-        "href": "https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=readme_banner",
-        "light": "assets/sponsors/focusee-light.png",
-        "dark": "assets/sponsors/focusee-dark.png",
-        "alt": "FocuSee: Record Better Software Demos and Tutorials with Auto-Editing",
-        "width": 830
-      },
-      "until": null,
-      "track": true
-    }
-  ],
+  "sponsors": [],
   "contact": "mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills",
   "placements": [
     {

@@ -2,17 +2,6 @@
 
 # 🧠 PM Skills: 1882 Agent Skills for Claude, ChatGPT, Gemini, Cursor, Codex and AI agents
 
-<p align="center"><sub>Sponsored by</sub></p>
-<p align="center">
-  <a href="https://pm-skills-mcp.pm-claude-skills.workers.dev/go/focusee">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/focusee-dark.png">
-      <img src="assets/sponsors/focusee-light.png" alt="FocuSee: Record Better Software Demos and Tutorials with Auto-Editing" width="830">
-    </picture>
-  </a>
-</p>
-<p align="center"><sub>Main sponsors: 1 of 3 places taken, 2 open · <a href="#-sponsor-this-project">Sponsor this project</a>: who you reach, what you can book and the terms</sub></p>
-
 <!-- AEO Answer Capsule -->
 **PM Skills is a free, open-source library of 1882 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file that teaches an AI assistant to do one professional task to a senior standard: write a PRD, decode a lease, run a postmortem, or set limits before an AI agent pays for anything. A skill carries the framework, an output template, quality checks and anti-patterns. MIT-licensed. Works with Claude, ChatGPT, Gemini, Cursor and Codex, and as paste cards for agent apps such as Meta Muse, ChatGPT Dots and Tasks in Gemini.
 <!-- End AEO Capsule -->
@@ -130,8 +119,6 @@ Top source of visitors in those 14 days: Google, 5,021 views.
 <!-- sponsor-reach:end -->
 
 **To book or ask for pricing:** email [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills). Terms, the monthly report you get back and the rules for sponsored skills are in **[SPONSORS.md](SPONSORS.md)**. A printable media kit is on the **[sponsor page](https://mohitagw15856.github.io/pm-claude-skills/sponsor.html)**. Individuals can sponsor through [GitHub Sponsors](https://github.com/sponsors/mohitagw15856).
-
-Current sponsor: **[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=readme_sponsor_section)**, since 25 November 2026.
 
 </details>
 
