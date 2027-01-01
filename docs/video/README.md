@@ -4,7 +4,7 @@ Prompts for making a short demo video per skill with an AI video generator (for 
 
 ## Read this first
 
-- **An AI generator cannot show the real product.** It invents screens. Use it for the opening, transitions and closing card. For the part that shows a skill running, record your own screen (FocuSee, or any screen recorder), then cut it together with [`demo-video-kit`](../../skills/demo-video-kit/SKILL.md).
+- **An AI generator cannot show the real product.** It invents screens. Use it for the opening, transitions and closing card. For the part that shows a skill running, record your own screen with any screen recorder, then cut it together with [`demo-video-kit`](../../skills/demo-video-kit/SKILL.md).
 - **It cannot upload for you.** Download the file and upload it to YouTube yourself, with the metadata below.
 - **Check every generated frame for invented text.** Generators write plausible nonsense on screens. Regenerate or crop any shot with made-up numbers, logos or product names.
 - **Keep it true.** Do not show results the skill did not produce. Run the skill on the sample input in `evals/cases.json` and show that output.

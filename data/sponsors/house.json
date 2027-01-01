@@ -1,8 +1,9 @@
 {
   "$comment": "What Simo's sponsor room shows (scripts/build-sponsor-house.mjs). Current sponsors come from sponsors.json; this file adds what that file does not hold. Empty lists are shown as empty: nothing here is filled in to look busy. Amounts and money are the owner's to set and are never guessed.",
-  "categories": {
-    "focusee": "Screen recording and demo video"
-  },
+  "categories": {},
+  "past": [
+    {"name": "FocuSee", "since": "2026-11-25", "removed": "2027-01-01"}
+  ],
   "category_rule": "One main sponsor per category. A second sponsor in a taken category is offered the waiting list, not a place beside its rival.",
   "quotes": {},
   "envelopes": [

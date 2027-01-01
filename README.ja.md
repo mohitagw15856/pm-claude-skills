@@ -103,8 +103,6 @@ npx pm-claude-skills add --bundle pm-japan
 
 **予約と料金のお問い合わせ:** [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills) までメールでご連絡ください。期間、毎月お送りするレポート、スポンサードスキルのルールは **[SPONSORS.md](SPONSORS.md)**（英語）にあります。個人の方は [GitHub Sponsors](https://github.com/sponsors/mohitagw15856) から支援できます。
 
-現在のスポンサー: **[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=readme_sponsor_section)**（2026 年 11 月 25 日から）
-
 ## 🤝 参加する
 
 スキルの追加は PR で([執筆標準](SKILL-AUTHORING-STANDARD.md)・[CONTRIBUTING](CONTRIBUTING.md))、欲しいスキルは [リクエスト](https://github.com/mohitagw15856/pm-claude-skills/issues/new?labels=skill-request&title=Skill:%20)から。使ってみた結果の共有は [Show and Tell](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=show-and-tell.yml) へ。

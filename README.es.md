@@ -96,8 +96,6 @@ Principal origen de las visitas en esos 14 días: Google, 5021 vistas.
 
 **Para reservar o pedir precios:** escribe a [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills). Las condiciones, el informe mensual que recibes y las reglas de las skills patrocinadas están en **[SPONSORS.md](SPONSORS.md)** (en inglés). Las personas pueden patrocinar mediante [GitHub Sponsors](https://github.com/sponsors/mohitagw15856).
 
-Patrocinador actual: **[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=readme_sponsor_section)**, desde el 25 de noviembre de 2026.
-
 ## 🤝 Participa
 
 Añade una skill con un pull request ([el estándar](SKILL-AUTHORING-STANDARD.md), [CONTRIBUTING](CONTRIBUTING.md)), [pide una](https://github.com/mohitagw15856/pm-claude-skills/issues/new?labels=skill-request&title=Skill:%20) y vótala en el [tech tree](https://mohitagw15856.github.io/pm-claude-skills/tech-tree/), o comparte un resultado en [Show and Tell](https://github.com/mohitagw15856/pm-claude-skills/issues/new?template=show-and-tell.yml).

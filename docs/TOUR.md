@@ -543,8 +543,6 @@ Reach figures, refreshed by script, are in [the README](../../README.md#-sponsor
 
 **To book or ask for pricing:** email [mohit15856@gmail.com](mailto:mohit15856@gmail.com?subject=Sponsoring%20PM%20Skills). Terms, the monthly report you get back and the rules for sponsored skills are in **[SPONSORS.md](../SPONSORS.md)**. A printable media kit is on the **[sponsor page](https://mohitagw15856.github.io/pm-claude-skills/sponsor.html)**. Individuals can sponsor through [GitHub Sponsors](https://github.com/sponsors/mohitagw15856).
 
-Current sponsor: **[FocuSee](https://focusee.ai/?utm_source=github&utm_medium=display&utm_campaign=pm_claude_skills_2611&utm_content=readme_sponsor_section)**, since 25 November 2026.
-
 </details>
 
 ## 🙌 Community
